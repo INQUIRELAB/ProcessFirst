@@ -1,0 +1,972 @@
+{
+  "execution_time_s": 178.22,
+  "bootstrap_resamples": 10000,
+  "cohort_A1_stratified_220_doi_or_library_clusters": [
+    {
+      "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 218,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 2,
+      "record_weighted": {
+        "rate_A": 0.3955,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.5682,
+        "doi_clustered_bootstrap_95ci": [
+          0.5,
+          0.6335
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.3945,
+        "rate_B": 0.9633,
+        "delta_B_minus_A": 0.5688,
+        "doi_clustered_bootstrap_95ci": [
+          0.5,
+          0.633
+        ],
+        "cluster_wilcoxon_p": 2.2717364522173917e-28,
+        "cluster_paired_ttest_p": 1.570254682816127e-40
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 218,
+        "rec_delta_min": 0.5642,
+        "rec_delta_median": 0.5662,
+        "rec_delta_max": 0.5753,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.5668,
+        "pub_delta_median": 0.5668,
+        "pub_delta_max": 0.576,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1021/acs.chemmater.5b01464",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.5753,
+            "pub_delta_without_group": 0.576,
+            "abs_rec_shift": 0.00716
+          },
+          {
+            "group": "10.1016/j.jeurceramsoc.2005.03.137",
+            "n_records": 2,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.5734,
+            "pub_delta_without_group": 0.5714,
+            "abs_rec_shift": 0.00521
+          },
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.5642,
+            "pub_delta_without_group": 0.5668,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1016/j.solidstatesciences.2010.10.021",
+            "n_records": 1,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.5708,
+            "pub_delta_without_group": 0.5714,
+            "abs_rec_shift": 0.00259
+          },
+          {
+            "group": "10.1016/j.ssc.2008.05.010",
+            "n_records": 1,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.5708,
+            "pub_delta_without_group": 0.5714,
+            "abs_rec_shift": 0.00259
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "ProcessFirst_D_vs_MethodAgnostic__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 218,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 2,
+      "record_weighted": {
+        "rate_A": 0.8591,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1045,
+        "doi_clustered_bootstrap_95ci": [
+          0.0642,
+          0.1493
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.8624,
+        "rate_B": 0.9633,
+        "delta_B_minus_A": 0.1009,
+        "doi_clustered_bootstrap_95ci": [
+          0.0642,
+          0.1422
+        ],
+        "cluster_wilcoxon_p": 2.7265046561554873e-06,
+        "cluster_paired_ttest_p": 1.593363211703102e-06
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 218,
+        "rec_delta_min": 0.0963,
+        "rec_delta_median": 0.105,
+        "rec_delta_max": 0.1055,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.0968,
+        "pub_delta_median": 0.1014,
+        "pub_delta_max": 0.1014,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.0963,
+            "pub_delta_without_group": 0.0968,
+            "abs_rec_shift": 0.00822
+          },
+          {
+            "group": "10.1016/j.solidstatesciences.2010.10.021",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.0968,
+            "abs_rec_shift": 0.00409
+          },
+          {
+            "group": "10.1016/j.jallcom.2009.11.103",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.0968,
+            "abs_rec_shift": 0.00409
+          },
+          {
+            "group": "10.1007/s10948-021-06019-1",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.0968,
+            "abs_rec_shift": 0.00409
+          },
+          {
+            "group": "10.1007/s10854-018-8782-0",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.0968,
+            "abs_rec_shift": 0.00409
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "ProcessFirst_D_vs_Stage2NoPhysics_B__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 218,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 2,
+      "record_weighted": {
+        "rate_A": 0.8318,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1318,
+        "doi_clustered_bootstrap_95ci": [
+          0.0872,
+          0.1802
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.8349,
+        "rate_B": 0.9633,
+        "delta_B_minus_A": 0.1284,
+        "doi_clustered_bootstrap_95ci": [
+          0.0872,
+          0.1743
+        ],
+        "cluster_wilcoxon_p": 1.2131545083660686e-07,
+        "cluster_paired_ttest_p": 4.881367700309851e-08
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 218,
+        "rec_delta_min": 0.1239,
+        "rec_delta_median": 0.1324,
+        "rec_delta_max": 0.133,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.1244,
+        "pub_delta_median": 0.129,
+        "pub_delta_max": 0.129,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1239,
+            "pub_delta_without_group": 0.1244,
+            "abs_rec_shift": 0.00796
+          },
+          {
+            "group": "10.1016/j.jallcom.2009.11.103",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.1244,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1007/s10948-021-06019-1",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.1244,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1007/s10854-018-8782-0",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.1244,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1016/j.jhazmat.2021.126980",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.1244,
+            "abs_rec_shift": 0.00396
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__method_accuracy",
+      "n_records": 220,
+      "n_unique_clusters": 218,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 2,
+      "record_weighted": {
+        "rate_A": 0.5455,
+        "rate_B": 0.9364,
+        "delta_B_minus_A": 0.3909,
+        "doi_clustered_bootstrap_95ci": [
+          0.3243,
+          0.4566
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.5413,
+        "rate_B": 0.9358,
+        "delta_B_minus_A": 0.3945,
+        "doi_clustered_bootstrap_95ci": [
+          0.3303,
+          0.4587
+        ],
+        "cluster_wilcoxon_p": 4.835288369272499e-20,
+        "cluster_paired_ttest_p": 9.759545162152485e-25
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 218,
+        "rec_delta_min": 0.3881,
+        "rec_delta_median": 0.3927,
+        "rec_delta_max": 0.3973,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.3917,
+        "pub_delta_median": 0.3963,
+        "pub_delta_max": 0.4009,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1016/j.vacuum.2020.109290",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.3973,
+            "pub_delta_without_group": 0.4009,
+            "abs_rec_shift": 0.00635
+          },
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.3945,
+            "pub_delta_without_group": 0.3963,
+            "abs_rec_shift": 0.00359
+          },
+          {
+            "group": "10.1016/j.jeurceramsoc.2005.03.137",
+            "n_records": 2,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.3945,
+            "pub_delta_without_group": 0.3963,
+            "abs_rec_shift": 0.00359
+          },
+          {
+            "group": "https://htem.nlr.gov/library/10285",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.3881,
+            "pub_delta_without_group": 0.3917,
+            "abs_rec_shift": 0.00278
+          },
+          {
+            "group": "https://htem.nlr.gov/library/8799",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.3881,
+            "pub_delta_without_group": 0.3917,
+            "abs_rec_shift": 0.00278
+          }
+        ]
+      }
+    }
+  ],
+  "cohort_A2_stratified_220_htem_collapsed_macro_cluster": [
+    {
+      "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__admissible__HTEM_COLLAPSED",
+      "n_records": 220,
+      "n_unique_clusters": 119,
+      "max_cluster_size": 100,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.3955,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.5682,
+        "doi_clustered_bootstrap_95ci": [
+          0.2833,
+          0.7074
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.5896,
+        "rate_B": 0.9411,
+        "delta_B_minus_A": 0.3515,
+        "doi_clustered_bootstrap_95ci": [
+          0.2605,
+          0.4425
+        ],
+        "cluster_wilcoxon_p": 3.876174119717605e-10,
+        "cluster_paired_ttest_p": 3.811757195181784e-12
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 119,
+        "rec_delta_min": 0.35,
+        "rec_delta_median": 0.5708,
+        "rec_delta_max": 0.5753,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.346,
+        "pub_delta_median": 0.3545,
+        "pub_delta_max": 0.363,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "HTEM_FACILITY_ALL_100",
+            "n_records": 100,
+            "group_delta": 0.83,
+            "rec_delta_without_group": 0.35,
+            "pub_delta_without_group": 0.3475,
+            "abs_rec_shift": 0.21818
+          },
+          {
+            "group": "10.1021/acs.chemmater.5b01464",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.5753,
+            "pub_delta_without_group": 0.363,
+            "abs_rec_shift": 0.00716
+          },
+          {
+            "group": "10.1016/j.jeurceramsoc.2005.03.137",
+            "n_records": 2,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.5734,
+            "pub_delta_without_group": 0.3545,
+            "abs_rec_shift": 0.00521
+          },
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.5642,
+            "pub_delta_without_group": 0.346,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1016/j.solidstatesciences.2010.10.021",
+            "n_records": 1,
+            "group_delta": 0.0,
+            "rec_delta_without_group": 0.5708,
+            "pub_delta_without_group": 0.3545,
+            "abs_rec_shift": 0.00259
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "ProcessFirst_D_vs_MethodAgnostic__admissible__HTEM_COLLAPSED",
+      "n_records": 220,
+      "n_unique_clusters": 119,
+      "max_cluster_size": 100,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.8591,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1045,
+        "doi_clustered_bootstrap_95ci": [
+          0.0535,
+          0.2314
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.7729,
+        "rate_B": 0.9411,
+        "delta_B_minus_A": 0.1682,
+        "doi_clustered_bootstrap_95ci": [
+          0.101,
+          0.2356
+        ],
+        "cluster_wilcoxon_p": 7.097908330908269e-06,
+        "cluster_paired_ttest_p": 3.2397264809611867e-06
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 119,
+        "rec_delta_min": 0.0963,
+        "rec_delta_median": 0.105,
+        "rec_delta_max": 0.175,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.1612,
+        "pub_delta_median": 0.1697,
+        "pub_delta_max": 0.1697,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "HTEM_FACILITY_ALL_100",
+            "n_records": 100,
+            "group_delta": 0.02,
+            "rec_delta_without_group": 0.175,
+            "pub_delta_without_group": 0.1695,
+            "abs_rec_shift": 0.07045
+          },
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.0963,
+            "pub_delta_without_group": 0.1612,
+            "abs_rec_shift": 0.00822
+          },
+          {
+            "group": "10.1016/j.solidstatesciences.2010.10.021",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.1612,
+            "abs_rec_shift": 0.00409
+          },
+          {
+            "group": "10.1016/j.jallcom.2009.11.103",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.1612,
+            "abs_rec_shift": 0.00409
+          },
+          {
+            "group": "10.1007/s10948-021-06019-1",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1005,
+            "pub_delta_without_group": 0.1612,
+            "abs_rec_shift": 0.00409
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "ProcessFirst_D_vs_Stage2NoPhysics_B__admissible__HTEM_COLLAPSED",
+      "n_records": 220,
+      "n_unique_clusters": 119,
+      "max_cluster_size": 100,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.8318,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1318,
+        "doi_clustered_bootstrap_95ci": [
+          0.0721,
+          0.275
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.7308,
+        "rate_B": 0.9411,
+        "delta_B_minus_A": 0.2103,
+        "doi_clustered_bootstrap_95ci": [
+          0.1429,
+          0.286
+        ],
+        "cluster_wilcoxon_p": 5.337263600339106e-07,
+        "cluster_paired_ttest_p": 1.3547553280769717e-07
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 119,
+        "rec_delta_min": 0.1239,
+        "rec_delta_median": 0.1324,
+        "rec_delta_max": 0.2167,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.2036,
+        "pub_delta_median": 0.2121,
+        "pub_delta_max": 0.2121,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "HTEM_FACILITY_ALL_100",
+            "n_records": 100,
+            "group_delta": 0.03,
+            "rec_delta_without_group": 0.2167,
+            "pub_delta_without_group": 0.2119,
+            "abs_rec_shift": 0.08485
+          },
+          {
+            "group": "10.1039/b921017m",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1239,
+            "pub_delta_without_group": 0.2036,
+            "abs_rec_shift": 0.00796
+          },
+          {
+            "group": "10.1016/j.jallcom.2009.11.103",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.2036,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1007/s10948-021-06019-1",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.2036,
+            "abs_rec_shift": 0.00396
+          },
+          {
+            "group": "10.1007/s10854-018-8782-0",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1279,
+            "pub_delta_without_group": 0.2036,
+            "abs_rec_shift": 0.00396
+          }
+        ]
+      }
+    }
+  ],
+  "cohort_B_temporal_150_doi_clusters": [
+    {
+      "comparison": "Temporal2021_2024_ProcessFirst_vs_PrecursorFirst__strict_accepted",
+      "n_records": 150,
+      "n_unique_clusters": 125,
+      "max_cluster_size": 4,
+      "multi_record_clusters_n": 18,
+      "record_weighted": {
+        "rate_A": 0.64,
+        "rate_B": 0.88,
+        "delta_B_minus_A": 0.24,
+        "doi_clustered_bootstrap_95ci": [
+          0.1458,
+          0.3355
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.632,
+        "rate_B": 0.872,
+        "delta_B_minus_A": 0.24,
+        "doi_clustered_bootstrap_95ci": [
+          0.152,
+          0.328
+        ],
+        "cluster_wilcoxon_p": 3.086229100658883e-06,
+        "cluster_paired_ttest_p": 6.183352744791605e-07
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 125,
+        "rec_delta_min": 0.2192,
+        "rec_delta_median": 0.2416,
+        "rec_delta_max": 0.2568,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.2339,
+        "pub_delta_median": 0.2419,
+        "pub_delta_max": 0.25,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1016/j.jmmm.2021.168445",
+            "n_records": 4,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.2192,
+            "pub_delta_without_group": 0.2339,
+            "abs_rec_shift": 0.02082
+          },
+          {
+            "group": "10.1016/j.jssc.2021.122832",
+            "n_records": 2,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.2568,
+            "pub_delta_without_group": 0.25,
+            "abs_rec_shift": 0.01676
+          },
+          {
+            "group": "10.1016/j.jallcom.2021.160820",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.2297,
+            "pub_delta_without_group": 0.2339,
+            "abs_rec_shift": 0.01027
+          },
+          {
+            "group": "10.1088/1361-648x/acf74e",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.2297,
+            "pub_delta_without_group": 0.2339,
+            "abs_rec_shift": 0.01027
+          },
+          {
+            "group": "10.1088/1402-4896/acb513",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.2297,
+            "pub_delta_without_group": 0.2339,
+            "abs_rec_shift": 0.01027
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "Temporal2021_2024_ProcessFirst_vs_PrecursorFirst__precursor_top1",
+      "n_records": 150,
+      "n_unique_clusters": 125,
+      "max_cluster_size": 4,
+      "multi_record_clusters_n": 18,
+      "record_weighted": {
+        "rate_A": 0.5067,
+        "rate_B": 0.5467,
+        "delta_B_minus_A": 0.04,
+        "doi_clustered_bootstrap_95ci": [
+          -0.021,
+          0.1118
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.504,
+        "rate_B": 0.52,
+        "delta_B_minus_A": 0.016,
+        "doi_clustered_bootstrap_95ci": [
+          -0.036,
+          0.068
+        ],
+        "cluster_wilcoxon_p": 0.6794165604736253,
+        "cluster_paired_ttest_p": 0.557452473519551
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 125,
+        "rec_delta_min": 0.0137,
+        "rec_delta_median": 0.0403,
+        "rec_delta_max": 0.047,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.0081,
+        "pub_delta_median": 0.0161,
+        "pub_delta_max": 0.0242,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1016/j.jmmm.2021.168445",
+            "n_records": 4,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.0137,
+            "pub_delta_without_group": 0.0081,
+            "abs_rec_shift": 0.0263
+          },
+          {
+            "group": "10.1016/j.ceramint.2022.02.098",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.047,
+            "pub_delta_without_group": 0.0242,
+            "abs_rec_shift": 0.00698
+          },
+          {
+            "group": "10.1016/j.ceramint.2022.09.022",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.047,
+            "pub_delta_without_group": 0.0242,
+            "abs_rec_shift": 0.00698
+          },
+          {
+            "group": "10.1016/j.corsci.2022.110714",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.047,
+            "pub_delta_without_group": 0.0242,
+            "abs_rec_shift": 0.00698
+          },
+          {
+            "group": "10.1016/j.elecom.2022.107249",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.047,
+            "pub_delta_without_group": 0.0242,
+            "abs_rec_shift": 0.00698
+          }
+        ]
+      }
+    }
+  ],
+  "cohort_C_uniform_220_doi_clusters": [
+    {
+      "comparison": "UniformTest220_ProcessFirst_D_vs_PrecursorFirst_Matched__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 217,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.6545,
+        "rate_B": 0.95,
+        "delta_B_minus_A": 0.2955,
+        "doi_clustered_bootstrap_95ci": [
+          0.2283,
+          0.3636
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.6544,
+        "rate_B": 0.9493,
+        "delta_B_minus_A": 0.2949,
+        "doi_clustered_bootstrap_95ci": [
+          0.2258,
+          0.3641
+        ],
+        "cluster_wilcoxon_p": 1.0080054620258566e-13,
+        "cluster_paired_ttest_p": 1.6344543643703566e-15
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 217,
+        "rec_delta_min": 0.289,
+        "rec_delta_median": 0.2968,
+        "rec_delta_max": 0.3014,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.2917,
+        "pub_delta_median": 0.2963,
+        "pub_delta_max": 0.3009,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1021/cm5035358",
+            "n_records": 2,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.289,
+            "pub_delta_without_group": 0.2917,
+            "abs_rec_shift": 0.00646
+          },
+          {
+            "group": "10.1063/1.4869797",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.3014,
+            "pub_delta_without_group": 0.3009,
+            "abs_rec_shift": 0.00592
+          },
+          {
+            "group": "10.1021/cm049230t",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.3014,
+            "pub_delta_without_group": 0.3009,
+            "abs_rec_shift": 0.00592
+          },
+          {
+            "group": "10.1039/c3ce41184b",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.3014,
+            "pub_delta_without_group": 0.3009,
+            "abs_rec_shift": 0.00592
+          },
+          {
+            "group": "10.1016/j.jpowsour.2017.11.018",
+            "n_records": 1,
+            "group_delta": -1.0,
+            "rec_delta_without_group": 0.3014,
+            "pub_delta_without_group": 0.3009,
+            "abs_rec_shift": 0.00592
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "UniformTest220_ProcessFirst_D_vs_MethodAgnostic__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 217,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.8091,
+        "rate_B": 0.95,
+        "delta_B_minus_A": 0.1409,
+        "doi_clustered_bootstrap_95ci": [
+          0.0987,
+          0.1872
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.8088,
+        "rate_B": 0.9493,
+        "delta_B_minus_A": 0.1406,
+        "doi_clustered_bootstrap_95ci": [
+          0.0968,
+          0.1866
+        ],
+        "cluster_wilcoxon_p": 4.066142456598816e-08,
+        "cluster_paired_ttest_p": 9.536729657378043e-09
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 217,
+        "rec_delta_min": 0.137,
+        "rec_delta_median": 0.1416,
+        "rec_delta_max": 0.1422,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.1366,
+        "pub_delta_median": 0.1412,
+        "pub_delta_max": 0.1412,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1007/s11663-012-9777-5",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.137,
+            "pub_delta_without_group": 0.1366,
+            "abs_rec_shift": 0.00392
+          },
+          {
+            "group": "10.1016/j.ceramint.2019.05.192",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.137,
+            "pub_delta_without_group": 0.1366,
+            "abs_rec_shift": 0.00392
+          },
+          {
+            "group": "10.1016/j.ssc.2009.05.043",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.137,
+            "pub_delta_without_group": 0.1366,
+            "abs_rec_shift": 0.00392
+          },
+          {
+            "group": "10.1016/j.saa.2017.03.051",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.137,
+            "pub_delta_without_group": 0.1366,
+            "abs_rec_shift": 0.00392
+          },
+          {
+            "group": "10.1016/j.ssi.2009.07.002",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.137,
+            "pub_delta_without_group": 0.1366,
+            "abs_rec_shift": 0.00392
+          }
+        ]
+      }
+    },
+    {
+      "comparison": "UniformTest220_ProcessFirst_D_vs_Stage2NoPhysics_B__admissible",
+      "n_records": 220,
+      "n_unique_clusters": 217,
+      "max_cluster_size": 2,
+      "multi_record_clusters_n": 3,
+      "record_weighted": {
+        "rate_A": 0.7864,
+        "rate_B": 0.95,
+        "delta_B_minus_A": 0.1636,
+        "doi_clustered_bootstrap_95ci": [
+          0.1171,
+          0.2136
+        ]
+      },
+      "publication_weighted": {
+        "rate_A": 0.7834,
+        "rate_B": 0.9493,
+        "delta_B_minus_A": 0.1659,
+        "doi_clustered_bootstrap_95ci": [
+          0.1198,
+          0.2166
+        ],
+        "cluster_wilcoxon_p": 1.973175290075389e-09,
+        "cluster_paired_ttest_p": 4.0403947267978306e-10
+      },
+      "leave_one_publication_out_sensitivity": {
+        "n_lopo_folds": 217,
+        "rec_delta_min": 0.1598,
+        "rec_delta_median": 0.1644,
+        "rec_delta_max": 0.1651,
+        "all_folds_strictly_positive_rec": true,
+        "pub_delta_min": 0.162,
+        "pub_delta_median": 0.1667,
+        "pub_delta_max": 0.1667,
+        "all_folds_strictly_positive_pub": true,
+        "top5_most_influential_groups": [
+          {
+            "group": "10.1007/s11663-012-9777-5",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1598,
+            "pub_delta_without_group": 0.162,
+            "abs_rec_shift": 0.00382
+          },
+          {
+            "group": "10.1016/j.ceramint.2019.05.192",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1598,
+            "pub_delta_without_group": 0.162,
+            "abs_rec_shift": 0.00382
+          },
+          {
+            "group": "10.1016/j.ssc.2009.05.043",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1598,
+            "pub_delta_without_group": 0.162,
+            "abs_rec_shift": 0.00382
+          },
+          {
+            "group": "10.1016/j.saa.2017.03.051",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1598,
+            "pub_delta_without_group": 0.162,
+            "abs_rec_shift": 0.00382
+          },
+          {
+            "group": "10.1016/j.cemconres.2016.04.008",
+            "n_records": 1,
+            "group_delta": 1.0,
+            "rec_delta_without_group": 0.1598,
+            "pub_delta_without_group": 0.162,
+            "abs_rec_shift": 0.00382
+          }
+        ]
+      }
+    }
+  ]
+}

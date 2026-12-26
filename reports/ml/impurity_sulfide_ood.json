@@ -1,0 +1,86 @@
+{
+  "split": "sulfide_ood",
+  "label": "impurity_phase_reported_in_text",
+  "counts": {
+    "train": 57247,
+    "val": 4276,
+    "test": 1937
+  },
+  "positive_rate": {
+    "train": 0.23641413523852778,
+    "val": 0.24275023386342376,
+    "test": 0.2503871966959215
+  },
+  "status": "ok",
+  "best_iteration": 667,
+  "roc_auc": 0.6238675413933146,
+  "pr_auc": 0.3616464131863226,
+  "pr_auc_base_rate": 0.2503871966959215,
+  "brier_raw": 0.18167462944984436,
+  "brier_calibrated": 0.18146972358226776,
+  "brier_base_rate_predictor": 0.1878886948731715,
+  "ece_raw": 0.03333248926550689,
+  "ece_calibrated": 0.039732748230031666,
+  "top_features_by_gain": [
+    [
+      "prec_mean_group_max",
+      16.26892852783203
+    ],
+    [
+      "n_heating_ops",
+      15.141246795654297
+    ],
+    [
+      "frac_B",
+      15.029404640197754
+    ],
+    [
+      "group_max",
+      14.080930709838867
+    ],
+    [
+      "mendeleev_no_max",
+      9.387909889221191
+    ],
+    [
+      "prec_mean_X_max",
+      9.191544532775879
+    ],
+    [
+      "n_precursors",
+      8.745833396911621
+    ],
+    [
+      "frac_Si",
+      8.583247184753418
+    ],
+    [
+      "frac_Pr",
+      8.120820045471191
+    ],
+    [
+      "frac_Mg",
+      7.91621732711792
+    ],
+    [
+      "family_oxysulfide_or_sulfate",
+      7.82719612121582
+    ],
+    [
+      "frac_Mn",
+      7.685881614685059
+    ],
+    [
+      "frac_Ti",
+      7.599201202392578
+    ],
+    [
+      "atomic_radius_min",
+      7.577142238616943
+    ],
+    [
+      "frac_O",
+      7.516121864318848
+    ]
+  ]
+}

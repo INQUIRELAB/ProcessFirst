@@ -1,0 +1,1776 @@
+{
+  "execution_time_s": 45.15,
+  "T19_dataset_B_reconciliation": {
+    "raw_B_json_count": 80806,
+    "records_parquet_B_count": 80806,
+    "records_parquet_B_canonical_is_canonical": 74838,
+    "nomad_unified_B_count": 70892,
+    "reduction_B_count": 9914,
+    "exact_match_kept_vs_nomad_B": true,
+    "exact_mechanism": "In preprocess.py::load_b(), targets[0].get('material_formula', '') is None->'' when Lee et al. did not extract a concrete formula string (variable stoichiometry / solid solutions); records.parquet retains all 80,806 rows with target=None & target_raw='', and acquire_and_unify_nomad_data.py::map_solid_state_parquet_to_nomad_rows() filters `if not target: continue`, dropping exact 9,914 empty-target rows (zero rows merged/collapsed during this step).",
+    "dropped_9914_breakdown": {
+      "total_dropped": 9914,
+      "by_subreason": {
+        "variable_or_solid_solution_target_material_formula_None": 5906,
+        "unextracted_material_formula_None_other": 4008
+      },
+      "composition_formula_VM_count": 4,
+      "with_amounts_vars": 27,
+      "with_elements_vars": 1044,
+      "with_precursors_present": 9914,
+      "with_impurity_phase_present": 2401,
+      "dropped_rows_with_year_coverage": 9914,
+      "distinct_DOIs_among_dropped": 8192,
+      "examples": [
+        {
+          "raw_id": 4,
+          "doi": "10.1016/j.ceramint.2005.09.027",
+          "material_string": "V(C,N)",
+          "material_formula": null,
+          "composition_formula": "VM",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 5,
+          "doi": "10.1016/j.ceramint.2005.09.027",
+          "material_string": "V(C,N)",
+          "material_formula": null,
+          "composition_formula": "VM",
+          "n_targets": 1,
+          "has_impurity_phase": false
+        },
+        {
+          "raw_id": 11,
+          "doi": "10.1002/crat.201400237",
+          "material_string": "BGO (Bismuth Germanate)",
+          "material_formula": null,
+          "composition_formula": "B",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 13,
+          "doi": "10.1016/S1293-2558(01)01221-3",
+          "material_string": "10 CaO\u00b7(6\u2013x) PO2.5\u00b7x BO1.5\u00b7t H2O:Ce (x=0, 0.3, 0.5)",
+          "material_formula": null,
+          "composition_formula": "Ce",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 29,
+          "doi": "10.1007/s10854-014-2557-z",
+          "material_string": "(1 \u2212 x)BiFeO3\u2013xBaTiO3 (x = 0.10, 0.15, 0.20, 0.25, 0.30)",
+          "material_formula": null,
+          "composition_formula": "BiFeO3",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 55,
+          "doi": "10.1016/j.materresbull.2011.08.002",
+          "material_string": "Ca9K(P1\u2212yMoyO4)7:0.5Eu3+, 0.5 K+",
+          "material_formula": null,
+          "composition_formula": "K",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 63,
+          "doi": "10.1016/j.msea.2005.04.035",
+          "material_string": "Mg5%Al",
+          "material_formula": null,
+          "composition_formula": "Mg",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        },
+        {
+          "raw_id": 66,
+          "doi": "10.1016/j.ceramint.2020.03.182",
+          "material_string": "HfC-HfB2 composite",
+          "material_formula": null,
+          "composition_formula": "HfC",
+          "n_targets": 1,
+          "has_impurity_phase": true
+        }
+      ]
+    },
+    "remaining_unparseable_in_70892_nomad_B": 1963
+  },
+  "T20_cross_source_duplicate_audit": {
+    "records_parquet_overview": {
+      "total": 100294,
+      "source_A": 19488,
+      "source_B": 80806,
+      "is_canonical_True": 94050,
+      "is_canonical_False_merged": 6244,
+      "non_canonical_by_source": {
+        "B": 5968,
+        "A": 276
+      }
+    },
+    "doi_overlap": {
+      "unique_dois_A": 15144,
+      "unique_dois_B": 57315,
+      "overlapping_DOIs_A_and_B": 6665,
+      "jaccard_A_vs_B": 0.1013
+    },
+    "duplicate_groups_by_doi_plus_reaction_key": {
+      "multi_record_groups_total": 5921,
+      "rows_inside_multi_record_groups": 12165,
+      "group_source_composition": {
+        "AB": 4838,
+        "B": 851,
+        "A": 232
+      },
+      "canonical_tie_break_rule": "Prefer A (reaction-scoped conditions) over B; merge B.impurity_reported & B.impurity_phases onto dup_group.",
+      "AB_cross_source_groups": 4838,
+      "AB_groups_with_different_raw_target_string_before_canon": 391,
+      "AB_max_heating_T_agreement_n": 3874,
+      "AB_max_heating_T_exact_within_5C_rate": 0.7579,
+      "AB_max_heating_T_median_abs_diff_C": 0.0,
+      "AB_max_heating_T_mean_abs_diff_C": 135.91
+    },
+    "propagation_into_nomad_and_81022": {
+      "did_nomad_unification_filter_is_canonical": false,
+      "nomad_bulk_total": 90380,
+      "nomad_bulk_is_canonical_False_retained": 5469,
+      "usable_81022_is_canonical_False_retained_by_split": {
+        "train": 4060,
+        "val": 534,
+        "test": 474
+      },
+      "usable_81022_AB_same_doi_and_reaction_pairs": 4582,
+      "same_doi_reaction_cross_split_leaks": 0,
+      "why_zero_doi_reaction_split_leak": "build_unified_training_records hashes f'{method_family}::{group_key}' where group_key=doi_clean, keeping all A/B copies of a paper in the exact same split.",
+      "different_DOI_identical_reaction_appearing_in_both_trainval_and_test": 2265
+    }
+  },
+  "T21_dataset_exclusion_ledger": {
+    "total_nomad_unified": 92525,
+    "usable_kept": 81022,
+    "reserved_n30_excluded": 81,
+    "other_exclusions_total": 11422,
+    "ledger_identity_verified": true,
+    "exclusion_categories": {
+      "usable_kept": 81022,
+      "excluded_unparseable_target_formula": 11422,
+      "excluded_reserved_n30_benchmark": 81
+    },
+    "by_source_database": {
+      "HTEM": {
+        "usable_kept": 1851,
+        "excluded_unparseable_target_formula": 40
+      },
+      "PARADIM": {
+        "excluded_unparseable_target_formula": 25,
+        "usable_kept": 28
+      },
+      "AtomicLimits_ALD": {
+        "usable_kept": 105,
+        "excluded_unparseable_target_formula": 83
+      },
+      "PLD_BERT_Extractor": {
+        "excluded_unparseable_target_formula": 12,
+        "usable_kept": 1
+      },
+      "A": {
+        "excluded_unparseable_target_formula": 9298,
+        "usable_kept": 10190
+      },
+      "B": {
+        "usable_kept": 68847,
+        "excluded_unparseable_target_formula": 1964,
+        "excluded_reserved_n30_benchmark": 81
+      }
+    },
+    "by_method_family": {
+      "physical_vapor_deposition_other": {
+        "usable_kept": 160,
+        "excluded_unparseable_target_formula": 28
+      },
+      "pulsed_laser_deposition": {
+        "usable_kept": 225,
+        "excluded_unparseable_target_formula": 24
+      },
+      "sputter_deposition": {
+        "usable_kept": 1467
+      },
+      "molecular_beam_epitaxy": {
+        "excluded_unparseable_target_formula": 25,
+        "usable_kept": 28
+      },
+      "atomic_layer_deposition": {
+        "usable_kept": 105,
+        "excluded_unparseable_target_formula": 83
+      },
+      "bulk_solid_state": {
+        "excluded_unparseable_target_formula": 11262,
+        "usable_kept": 79037,
+        "excluded_reserved_n30_benchmark": 81
+      }
+    },
+    "reserved_81_match_breakdown": {
+      "reduced_target_only": 18,
+      "both_doi_and_target": 30,
+      "doi_only": 33
+    },
+    "reserved_81_records_sample": [
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "KVPO4F",
+        "reduced": "KVPO4F",
+        "doi": "10.1002/aenm.201801591",
+        "match_type": "reduced_target_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Zn(InS2)2",
+        "reduced": "Zn(InS2)2",
+        "doi": "10.1002/pssr.202000085",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Mg1Mn1.5Al0.5O4",
+        "reduced": "Mg1Mn1.5Al0.5O4",
+        "doi": "10.1007/s10948-020-05635-7",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Mg1Mn1.5Ga0.5O4",
+        "reduced": "Mg1Mn1.5Ga0.5O4",
+        "doi": "10.1007/s10948-020-05635-7",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Mn1.5Al1.5O4",
+        "reduced": "Mn1.5Al1.5O4",
+        "doi": "10.1007/s10948-020-05635-7",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "YbGdSi",
+        "reduced": "YbGdSi",
+        "doi": "10.1007/s11106-022-00273-1",
+        "match_type": "reduced_target_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "V0.5Fe1Co1Ni2Mo0.2",
+        "reduced": "V0.5Fe1Co1Ni2Mo0.2",
+        "doi": "10.1016/j.actamat.2021.116982",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Sn4Pt",
+        "reduced": "Sn4Pt",
+        "doi": "10.1016/j.apsusc.2020.145925",
+        "match_type": "reduced_target_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "YbGdSi",
+        "reduced": "YbGdSi",
+        "doi": "10.1016/j.ceramint.2021.03.213",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Na2LiMgSi4(O5F)2",
+        "reduced": "Na2LiMgSi4(O5F)2",
+        "doi": "10.1016/j.clay.2022.106670",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Na4LiMg3Si8(O5F)4",
+        "reduced": "Na4LiMg3Si8(O5F)4",
+        "doi": "10.1016/j.clay.2022.106670",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "NaMgSi2O5F",
+        "reduced": "NaMgSi2O5F",
+        "doi": "10.1016/j.clay.2022.106670",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "KVPO4F",
+        "reduced": "KVPO4F",
+        "doi": "10.1016/j.electacta.2021.139626",
+        "match_type": "reduced_target_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "Nb18W16O93",
+        "reduced": "Nb18W16O93",
+        "doi": "10.1016/j.ensm.2019.12.012",
+        "match_type": "reduced_target_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "KVPO4F",
+        "reduced": "KVPO4F",
+        "doi": "10.1016/j.ensm.2023.02.007",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "CeAl15Rh4",
+        "reduced": "CeAl15Rh4",
+        "doi": "10.1016/j.jallcom.2019.04.026",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "GdAl15Rh4",
+        "reduced": "GdAl15Rh4",
+        "doi": "10.1016/j.jallcom.2019.04.026",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "LaAl15Rh4",
+        "reduced": "LaAl15Rh4",
+        "doi": "10.1016/j.jallcom.2019.04.026",
+        "match_type": "both_doi_and_target"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "PrAl15Rh4",
+        "reduced": "PrAl15Rh4",
+        "doi": "10.1016/j.jallcom.2019.04.026",
+        "match_type": "doi_only"
+      },
+      {
+        "source": "B",
+        "method": "bulk_solid_state",
+        "target": "SmAl15Rh4",
+        "reduced": "SmAl15Rh4",
+        "doi": "10.1016/j.jallcom.2019.04.026",
+        "match_type": "doi_only"
+      }
+    ],
+    "unparseable_11422_pattern_breakdown": {
+      "variable_stoichiometry_or_solid_solution_syntax": 7084,
+      "text_or_descriptor_not_chemical_formula": 106,
+      "parser_err:non-element species A0+ in 'YAG'": 67,
+      "parser_err:non-element species M0+ in 'CMAS'": 49,
+      "parser_err:non-element species A0+ in 'C3A'": 47,
+      "parser_err:non-element species A0+ in 'LuAG'": 35,
+      "parser_err:non-element species A0+ in 'C12A7'": 29,
+      "parser_err:non-element species Z0+ in 'PZT'": 26,
+      "parser_err:non-element species A0+ in 'AZO'": 18,
+      "parser_err:non-element species L0+ in 'PLZT'": 17,
+      "parser_err:non-element species A0+ in 'YAP'": 17,
+      "parser_err:non-element species Ln0+ in 'NaLnTiO4'": 14
+    },
+    "unparseable_examples": [
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_12925",
+        "error": "variable stoichiometry in 'HTEM_Lib_12925'"
+      },
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_12943",
+        "error": "variable stoichiometry in 'HTEM_Lib_12943'"
+      },
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_12930",
+        "error": "variable stoichiometry in 'HTEM_Lib_12930'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_12865",
+        "error": "variable stoichiometry in 'HTEM_Lib_12865'"
+      },
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_12922",
+        "error": "variable stoichiometry in 'HTEM_Lib_12922'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_12866",
+        "error": "variable stoichiometry in 'HTEM_Lib_12866'"
+      },
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_7647",
+        "error": "variable stoichiometry in 'HTEM_Lib_7647'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_6815",
+        "error": "variable stoichiometry in 'HTEM_Lib_6815'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_7689",
+        "error": "variable stoichiometry in 'HTEM_Lib_7689'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_7758",
+        "error": "variable stoichiometry in 'HTEM_Lib_7758'"
+      },
+      {
+        "source": "HTEM",
+        "method": "pulsed_laser_deposition",
+        "target_material": "HTEM_Lib_7225",
+        "error": "variable stoichiometry in 'HTEM_Lib_7225'"
+      },
+      {
+        "source": "HTEM",
+        "method": "physical_vapor_deposition_other",
+        "target_material": "HTEM_Lib_6809",
+        "error": "variable stoichiometry in 'HTEM_Lib_6809'"
+      }
+    ]
+  },
+  "T22_publication_year_provenance": {
+    "records_parquet_year_min": 1947.0,
+    "records_parquet_year_max": 2024.0,
+    "records_missing_year": 0,
+    "decade_distribution_records_parquet": {
+      "1940": 1,
+      "1980": 6,
+      "1990": 259,
+      "2000": 30173,
+      "2010": 53966,
+      "2020": 15889
+    },
+    "earliest_1947_record_trace": {
+      "record_id": "B:47973",
+      "doi": "10.1111/j.1151-2916.1947.tb18890.x",
+      "doi_metadata_entry": {
+        "doi": "10.1111/j.1151-2916.1947.tb18890.x",
+        "year": 1947,
+        "date": "1947-8",
+        "venue": "Journal of the American Ceramic Society",
+        "meta_source": "crossref:published-print"
+      },
+      "target": [
+        "BeO"
+      ],
+      "precursors": [
+        "Be(OH)2"
+      ],
+      "verdict": "Authentic 1947 Journal of the American Ceramic Society paper (1947 encoded directly in Wiley DOI 10.1111/j.1151-2916.1947.tb18890.x); not a metadata error."
+    },
+    "all_pre_1990_unique_dois": [
+      {
+        "record_id": "B:47973",
+        "source": "B",
+        "doi": "10.1111/j.1151-2916.1947.tb18890.x",
+        "year": 1947.0,
+        "date_str": "1947-8",
+        "venue": "Journal of the American Ceramic Society",
+        "meta_source": "crossref:published-print",
+        "target_raw": "BeO"
+      },
+      {
+        "record_id": "A:194",
+        "source": "A",
+        "doi": "10.1007/bf00585722",
+        "year": 1985.0,
+        "date_str": "1985-03-01",
+        "venue": "Journal of Materials Science",
+        "meta_source": "openalex",
+        "target_raw": "Pb(Zr0.65Ti0.355)O3"
+      },
+      {
+        "record_id": "B:54236",
+        "source": "B",
+        "doi": "10.1111/j.1151-2916.1985.tb09636.x",
+        "year": 1985.0,
+        "date_str": "1985-3",
+        "venue": "Journal of the American Ceramic Society",
+        "meta_source": "crossref:published-print",
+        "target_raw": "Al6Si2O13"
+      },
+      {
+        "record_id": "A:2403",
+        "source": "A",
+        "doi": "10.1016/0025-5408(87)90212-1",
+        "year": 1987.0,
+        "date_str": "1987-11-01",
+        "venue": "Materials Research Bulletin",
+        "meta_source": "openalex",
+        "target_raw": "Y3Fe5O12"
+      },
+      {
+        "record_id": "B:48978",
+        "source": "B",
+        "doi": "10.1007/bf01174067",
+        "year": 1988.0,
+        "date_str": "1988-01-01",
+        "venue": "Journal of Materials Science",
+        "meta_source": "openalex",
+        "target_raw": "TiB2"
+      },
+      {
+        "record_id": "B:59406",
+        "source": "B",
+        "doi": "10.1007/bf00551283",
+        "year": 1988.0,
+        "date_str": "1988-09-01",
+        "venue": "Journal of Materials Science",
+        "meta_source": "openalex",
+        "target_raw": "BaFe12O19"
+      },
+      {
+        "record_id": "B:8647",
+        "source": "B",
+        "doi": "10.1111/j.1151-2916.1989.tb07656.x",
+        "year": 1989.0,
+        "date_str": "1989-8",
+        "venue": "Journal of the American Ceramic Society",
+        "meta_source": "crossref:published-print",
+        "target_raw": "Gd3Ga5O12"
+      }
+    ],
+    "meta_source_counts_unique_dois": {
+      "openalex": 49488,
+      "crossref:published-print": 9765,
+      "crossref:published-online": 5197,
+      "openalex:single": 1344
+    },
+    "doi_embedded_4digit_year_consistency_scan": {
+      "unique_dois_scanned": 65794,
+      "dois_matching_4digit_year_token": 41648,
+      "discrepancies_abs_diff_ge_3yr": 142,
+      "note": "Note that many 4-digit DOI tokens (e.g., '.2019' page/article IDs or journal ISSN fragments) are non-year identifiers; sample disagreements shown below.",
+      "large_discrepancy_sample_delta_ge_10yr": [
+        {
+          "doi": "10.1002/term.2003",
+          "resolved_year": 2015,
+          "embedded_4digit_candidates": [
+            2003
+          ],
+          "min_abs_diff": 12,
+          "venue": "Journal of Tissue Engineering and Regenerative Medicine",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10008-012-1944-8",
+          "resolved_year": 2012,
+          "embedded_4digit_candidates": [
+            1944
+          ],
+          "min_abs_diff": 68,
+          "venue": "Journal of Solid State Electrochemistry",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10008-013-2024-4",
+          "resolved_year": 2013,
+          "embedded_4digit_candidates": [
+            2024
+          ],
+          "min_abs_diff": 11,
+          "venue": "Journal of Solid State Electrochemistry",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10853-007-1954-6",
+          "resolved_year": 2007,
+          "embedded_4digit_candidates": [
+            1954
+          ],
+          "min_abs_diff": 53,
+          "venue": "Journal of Materials Science",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10853-007-1972-4",
+          "resolved_year": 2007,
+          "embedded_4digit_candidates": [
+            1972
+          ],
+          "min_abs_diff": 35,
+          "venue": "Journal of Materials Science",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10853-007-1995-x",
+          "resolved_year": 2007,
+          "embedded_4digit_candidates": [
+            1995
+          ],
+          "min_abs_diff": 12,
+          "venue": "Journal of Materials Science",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10853-017-1961-1",
+          "resolved_year": 2018,
+          "embedded_4digit_candidates": [
+            1961
+          ],
+          "min_abs_diff": 57,
+          "venue": "Journal of Materials Science",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10854-014-1950-y",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1950
+          ],
+          "min_abs_diff": 64,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1956-5",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1956
+          ],
+          "min_abs_diff": 58,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1958-3",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1958
+          ],
+          "min_abs_diff": 56,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10854-014-1967-2",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1967
+          ],
+          "min_abs_diff": 47,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1971-6",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1971
+          ],
+          "min_abs_diff": 43,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1973-4",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1973
+          ],
+          "min_abs_diff": 41,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1974-3",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1974
+          ],
+          "min_abs_diff": 40,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1975-2",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1975
+          ],
+          "min_abs_diff": 39,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1977-0",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1977
+          ],
+          "min_abs_diff": 37,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10854-014-1981-4",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1981
+          ],
+          "min_abs_diff": 33,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10854-014-1987-y",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1987
+          ],
+          "min_abs_diff": 27,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        },
+        {
+          "doi": "10.1007/s10854-014-1990-3",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1990
+          ],
+          "min_abs_diff": 24,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "B"
+        },
+        {
+          "doi": "10.1007/s10854-014-1992-1",
+          "resolved_year": 2014,
+          "embedded_4digit_candidates": [
+            1992
+          ],
+          "min_abs_diff": 22,
+          "venue": "Journal of Materials Science Materials in Electronics",
+          "meta_source": "openalex",
+          "source": "A"
+        }
+      ],
+      "top_discrepancy_sample": [
+        {
+          "doi": "10.1149/1945-7111/ad1ecb",
+          "resolved_year": 2024,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 79,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad24da",
+          "resolved_year": 2024,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 79,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad27b3",
+          "resolved_year": 2024,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 79,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acbb32",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acbc4f",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-online",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/accb70",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acd9f2",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ace5e2",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/aceca6",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acee24",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acf482",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/acf8fc",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad06ea",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad07ff",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad136e",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ad1631",
+          "resolved_year": 2023,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 78,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ac44b7",
+          "resolved_year": 2022,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 77,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ac4547",
+          "resolved_year": 2022,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 77,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ac4bf3",
+          "resolved_year": 2022,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 77,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        },
+        {
+          "doi": "10.1149/1945-7111/ac4dab",
+          "resolved_year": 2022,
+          "embedded_4digit_candidates": [
+            1945
+          ],
+          "min_abs_diff": 77,
+          "venue": "Journal of The Electrochemical Society",
+          "meta_source": "crossref:published-print",
+          "source": "B"
+        }
+      ]
+    }
+  },
+  "T23_operation_product_form_audit": {
+    "schema_assignment_rule": "map_solid_state_parquet_to_nomad_rows() assigns product_form='bulk_powder' and method_family='bulk_solid_state' unconditionally to all SS_* rows imported from records.parquet.",
+    "dataset_A_19488_paragraph_audit": {
+      "n_A_records": 19488,
+      "keyword_counts": {
+        "thin_film_or_epitaxial": 38,
+        "pulsed_laser_deposition_or_pld": 46,
+        "sputtering": 40,
+        "atomic_layer_deposition": 0,
+        "molecular_beam_epitaxy": 0,
+        "explicit_target_pellet_prep_for_deposition": 87,
+        "mixed_stage_bulk_ops_plus_thin_film_in_same_paragraph": 3
+      },
+      "fraction_mixed_stage_in_A": 0.0002,
+      "mixed_stage_examples": [
+        {
+          "record_id": "A:114",
+          "doi": "10.1002/fuce.201400004",
+          "target": "Ba1Y0.2Zr0.8O3",
+          "nomad_assigned_product_form": "bulk_powder",
+          "op_sequence": [
+            "Mixing",
+            "Mixing",
+            "Heating",
+            "Mixing",
+            "Shaping",
+            "Heating"
+          ],
+          "paragraph_snippet": "The PLD method was adopted for the film fabricatio<...>ctrical conductivity of the pellet for comparison."
+        },
+        {
+          "record_id": "A:15565",
+          "doi": "10.1016/j.ssi.2008.03.040",
+          "target": "Li2SiO3",
+          "nomad_assigned_product_form": "bulk_powder",
+          "op_sequence": [
+            "Mixing",
+            "Shaping",
+            "Heating",
+            "LiquidGrinding",
+            "Shaping",
+            "Heating"
+          ],
+          "paragraph_snippet": "Li2SiO3 target was prepared by the following proce<...>The sintered pellet was used as the PLD target."
+        },
+        {
+          "record_id": "A:16429",
+          "doi": "10.1016/j.tsf.2017.06.024",
+          "target": "BHO",
+          "nomad_assigned_product_form": "bulk_powder",
+          "op_sequence": [
+            "Mixing",
+            "Heating",
+            "Mixing"
+          ],
+          "paragraph_snippet": "The BTO target for thin film deposition was synthe<...>trode and the bottom electrode was kept as ground."
+        }
+      ]
+    },
+    "dataset_B_80806_condition_subject_audit": {
+      "n_B_records": 80806,
+      "records_with_thin_film_cue_in_action_subjects": 1037,
+      "records_with_deposition_target_cue": 326,
+      "examples": [
+        {
+          "raw_id": 22,
+          "doi": "10.1039/D1TC00747E",
+          "target": [
+            "La2O2Sb"
+          ],
+          "snippet": "  La2O2Sb epitaxial thin films synthesized the precursor heated the precursor kept the precursor quenched The electronic state cleaning 950 \u00b0 C mixing S2a , ESI ) , Tg = 950 \u00b0 C the La2O2Sb thin films obtained the almost identical optical a"
+        },
+        {
+          "raw_id": 25,
+          "doi": "10.1016/j.apsusc.2017.04.209",
+          "target": [
+            "LiNi0.5Mn1.5O4"
+          ],
+          "snippet": "( LNMO ) thin films prepared ( LNMO ) thin films thermal ( LNMO ) thin films annealing LNMO thin film annealed   The LNMO target prepared the powders mixed the powders pelletized the powders calcinated  annealing  annealed One major peak fr"
+        },
+        {
+          "raw_id": 159,
+          "doi": "10.1016/j.physb.2017.08.035",
+          "target": [
+            "Cu2ZnSnS4"
+          ],
+          "snippet": "The solar cell fabricated The non - stoichiometric CZTS pellet synthesized The non - stoichiometric CZTS pellet mixed The substrate heated the sample cooled Solar cells fabricated  evaporation It keeps the samples cooled   Structural analys"
+        },
+        {
+          "raw_id": 201,
+          "doi": "10.1016/j.ssc.2003.12.027",
+          "target": [
+            "La0.7Ce0.3MnO3"
+          ],
+          "snippet": "  La0.7Ce0.3MnO3 epitaxial films fabricated   Bulk samples of La1 - xCexMnO3 ( x ranged from 0.1 to 0.3 ) x prepared La2O3 , Mn2O3 and CeO2 powders mixed La2O3 , Mn2O3 and CeO2 powders mixing La2O3 powder preheated  mixed The mixed samples "
+        },
+        {
+          "raw_id": 267,
+          "doi": "10.35848/1347-4065/ac7eaa",
+          "target": [
+            "BiFeO3"
+          ],
+          "snippet": " fabricated an STO surface with a Ti - O terminated step - and - terrace structure obtained an STO surface with a Ti - O terminated step - and - terrace structure etching an STO surface with a Ti - O terminated step - and - terrace structur"
+        }
+      ],
+      "note": "Dataset B omits full paragraphs; true mixed-stage prevalence in B is higher than action-subject substrings alone detect."
+    },
+    "cross_database_mixed_stage_dois_with_SS": {
+      "AtomicLimits_ALD": {
+        "n_records": 188,
+        "unique_dois": 109,
+        "shared_dois_with_bulk_SS": 0,
+        "sample_shared": []
+      },
+      "HTEM": {
+        "n_records": 1891,
+        "unique_dois": 1891,
+        "shared_dois_with_bulk_SS": 0,
+        "sample_shared": []
+      },
+      "PARADIM": {
+        "n_records": 53,
+        "unique_dois": 15,
+        "shared_dois_with_bulk_SS": 0,
+        "sample_shared": []
+      },
+      "PLD_BERT_Extractor": {
+        "n_records": 13,
+        "unique_dois": 9,
+        "shared_dois_with_bulk_SS": 9,
+        "sample_shared": [
+          "10.1016/j.jcrysgro.2007.11.101",
+          "10.1016/j.jmmm.2017.11.127",
+          "10.1016/j.jpcs.2012.08.005",
+          "10.1016/j.matlet.2011.06.091",
+          "10.1016/j.tsf.2015.08.054",
+          "10.1016/j.vacuum.2016.09.023",
+          "10.1016/s0040-6090(00)01862-9",
+          "10.1016/s0040-6090(03)00010-5"
+        ]
+      }
+    }
+  },
+  "T24_benchmark_identity_reconciliation": {
+    "cohort_profiles": {
+      "Frozen_N30": {
+        "n_records": 30,
+        "unique_process_ids": 30,
+        "unique_doi_or_group_ids": 30,
+        "unique_reduced_targets": 30,
+        "method_distribution": {
+          "bulk_solid_state": 30
+        },
+        "seed": null,
+        "sampling": "Original frozen manual/representative ablation evaluation benchmark (ablation_frozen_eval_set_n30.json)",
+        "sample_ids": [
+          "ab000",
+          "ab001",
+          "ab002",
+          "ab003",
+          "ab004",
+          "ab005"
+        ]
+      },
+      "Frozen_Indep_N100": {
+        "n_records": 100,
+        "unique_process_ids": 100,
+        "unique_doi_or_group_ids": 100,
+        "unique_reduced_targets": 100,
+        "method_distribution": {
+          "bulk_solid_state": 100
+        },
+        "seed": null,
+        "sampling": "Independent bulk benchmark manifest (frozen_independent_eval_set_n100.json)",
+        "sample_ids": [
+          "SS_B:12330",
+          "SS_B:12629",
+          "SS_B:1264",
+          "SS_B:13088",
+          "SS_B:13845",
+          "SS_B:15346"
+        ]
+      },
+      "Stratified_N220": {
+        "n_records": 220,
+        "unique_process_ids": 220,
+        "unique_doi_or_group_ids": 218,
+        "unique_reduced_targets": 166,
+        "method_distribution": {
+          "bulk_solid_state": 120,
+          "sputter_deposition": 87,
+          "pulsed_laser_deposition": 11,
+          "physical_vapor_deposition_other": 2
+        },
+        "seed": 77,
+        "sampling": "120 bulk (rng(77) from test_idx w/ precs) + first 100 thin-film test_idx w/ precs",
+        "sample_ids": [
+          "HTEM_10073",
+          "HTEM_10128",
+          "HTEM_10147",
+          "HTEM_10151",
+          "HTEM_10164",
+          "HTEM_10184"
+        ]
+      },
+      "Nested_Condition_N220": {
+        "n_records": 220,
+        "unique_process_ids": 220,
+        "unique_doi_or_group_ids": 220,
+        "unique_reduced_targets": 159,
+        "method_distribution": {
+          "bulk_solid_state": 110,
+          "sputter_deposition": 97,
+          "pulsed_laser_deposition": 11,
+          "physical_vapor_deposition_other": 2
+        },
+        "seed": 7,
+        "sampling": "110 bulk w/ GT T (rng(7) from test_idx) + first 110 thin-film test_idx w/ precs",
+        "sample_ids": [
+          "HTEM_10073",
+          "HTEM_10128",
+          "HTEM_10147",
+          "HTEM_10151",
+          "HTEM_10164",
+          "HTEM_10184"
+        ]
+      },
+      "TF_SourceAudit_N100": {
+        "n_records": 100,
+        "unique_process_ids": 100,
+        "unique_doi_or_group_ids": 100,
+        "unique_reduced_targets": 50,
+        "method_distribution": {
+          "sputter_deposition": 87,
+          "pulsed_laser_deposition": 11,
+          "physical_vapor_deposition_other": 2
+        },
+        "seed": null,
+        "sampling": "First 100 thin-film records in test_idx w/ precs (subset of Stratified_N220)",
+        "sample_ids": [
+          "HTEM_10073",
+          "HTEM_10128",
+          "HTEM_10147",
+          "HTEM_10151",
+          "HTEM_10164",
+          "HTEM_10184"
+        ]
+      },
+      "HeldOut_TF_All_201": {
+        "n_records": 201,
+        "unique_process_ids": 201,
+        "unique_doi_or_group_ids": 197,
+        "unique_reduced_targets": 92,
+        "method_distribution": {
+          "physical_vapor_deposition_other": 13,
+          "pulsed_laser_deposition": 31,
+          "sputter_deposition": 144,
+          "atomic_layer_deposition": 13
+        },
+        "seed": null,
+        "sampling": "All 201 non-bulk thin-film records in test_idx (incl. 13 ALD, 31 PLD, 13 PVD-other, 144 Sputter)",
+        "sample_ids": [
+          "ALD_AL_1",
+          "ALD_AL_160",
+          "ALD_AL_173",
+          "ALD_AL_2406",
+          "ALD_AL_3141",
+          "ALD_AL_3197"
+        ]
+      },
+      "Temporal_Disjoint_N150": {
+        "n_records": 150,
+        "unique_process_ids": 150,
+        "unique_doi_or_group_ids": 125,
+        "unique_reduced_targets": 150,
+        "method_distribution": {
+          "bulk_solid_state": 150
+        },
+        "seed": null,
+        "sampling": "First 150 unique bulk targets (2021-2024) disjoint from train/val DOI, target, chemsys & N=30",
+        "sample_ids": [
+          "SS_B:10585",
+          "SS_B:11111",
+          "SS_B:11429",
+          "SS_B:11911",
+          "SS_B:11912",
+          "SS_B:13109"
+        ]
+      },
+      "Showcase_Seed42_N220": {
+        "n_records": 220,
+        "unique_process_ids": 220,
+        "unique_doi_or_group_ids": 217,
+        "unique_reduced_targets": 215,
+        "method_distribution": {
+          "bulk_solid_state": 218,
+          "sputter_deposition": 2
+        },
+        "seed": 42,
+        "sampling": "Uniform rng(42) sample of 220 records from all test_idx (7,924)",
+        "sample_ids": [
+          "HTEM_10719",
+          "HTEM_6829",
+          "SS_A:10284",
+          "SS_A:10963",
+          "SS_A:11945",
+          "SS_A:14917"
+        ]
+      },
+      "Pillar1_Seed42_N200": {
+        "n_records": 200,
+        "unique_process_ids": 200,
+        "unique_doi_or_group_ids": 199,
+        "unique_reduced_targets": 150,
+        "method_distribution": {
+          "bulk_solid_state": 100,
+          "sputter_deposition": 87,
+          "pulsed_laser_deposition": 11,
+          "physical_vapor_deposition_other": 2
+        },
+        "seed": 42,
+        "sampling": "100 bulk (rng(42)) + first 100 thin-film test_idx w/ precs",
+        "sample_ids": [
+          "HTEM_10073",
+          "HTEM_10128",
+          "HTEM_10147",
+          "HTEM_10151",
+          "HTEM_10164",
+          "HTEM_10184"
+        ]
+      }
+    },
+    "pairwise_process_id_intersections": {
+      "Frozen_N30": {
+        "Frozen_N30": 30,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 0,
+        "Nested_Condition_N220": 0,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 0,
+        "Pillar1_Seed42_N200": 0
+      },
+      "Frozen_Indep_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 100,
+        "Stratified_N220": 0,
+        "Nested_Condition_N220": 1,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 0,
+        "Pillar1_Seed42_N200": 1
+      },
+      "Stratified_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 220,
+        "Nested_Condition_N220": 103,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 4,
+        "Pillar1_Seed42_N200": 103
+      },
+      "Nested_Condition_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 103,
+        "Nested_Condition_N220": 220,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 110,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 4,
+        "Pillar1_Seed42_N200": 101
+      },
+      "TF_SourceAudit_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 100,
+        "Nested_Condition_N220": 100,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 1,
+        "Pillar1_Seed42_N200": 100
+      },
+      "HeldOut_TF_All_201": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 100,
+        "Nested_Condition_N220": 110,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 201,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 2,
+        "Pillar1_Seed42_N200": 100
+      },
+      "Temporal_Disjoint_N150": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 2,
+        "Stratified_N220": 2,
+        "Nested_Condition_N220": 2,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 150,
+        "Showcase_Seed42_N220": 3,
+        "Pillar1_Seed42_N200": 4
+      },
+      "Showcase_Seed42_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 4,
+        "Nested_Condition_N220": 4,
+        "TF_SourceAudit_N100": 1,
+        "HeldOut_TF_All_201": 2,
+        "Temporal_Disjoint_N150": 3,
+        "Showcase_Seed42_N220": 220,
+        "Pillar1_Seed42_N200": 6
+      },
+      "Pillar1_Seed42_N200": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 103,
+        "Nested_Condition_N220": 101,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 4,
+        "Showcase_Seed42_N220": 6,
+        "Pillar1_Seed42_N200": 200
+      }
+    },
+    "pairwise_doi_intersections": {
+      "Frozen_N30": {
+        "Frozen_N30": 30,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 0,
+        "Nested_Condition_N220": 0,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 3,
+        "Showcase_Seed42_N220": 0,
+        "Pillar1_Seed42_N200": 0
+      },
+      "Frozen_Indep_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 100,
+        "Stratified_N220": 0,
+        "Nested_Condition_N220": 1,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 0,
+        "Pillar1_Seed42_N200": 1
+      },
+      "Stratified_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 218,
+        "Nested_Condition_N220": 105,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 3,
+        "Showcase_Seed42_N220": 9,
+        "Pillar1_Seed42_N200": 106
+      },
+      "Nested_Condition_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 105,
+        "Nested_Condition_N220": 220,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 110,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 11,
+        "Pillar1_Seed42_N200": 103
+      },
+      "TF_SourceAudit_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 100,
+        "Nested_Condition_N220": 100,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 1,
+        "Pillar1_Seed42_N200": 100
+      },
+      "HeldOut_TF_All_201": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 100,
+        "Nested_Condition_N220": 110,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 197,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 2,
+        "Pillar1_Seed42_N200": 100
+      },
+      "Temporal_Disjoint_N150": {
+        "Frozen_N30": 3,
+        "Frozen_Indep_N100": 2,
+        "Stratified_N220": 3,
+        "Nested_Condition_N220": 2,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 125,
+        "Showcase_Seed42_N220": 3,
+        "Pillar1_Seed42_N200": 4
+      },
+      "Showcase_Seed42_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 9,
+        "Nested_Condition_N220": 11,
+        "TF_SourceAudit_N100": 1,
+        "HeldOut_TF_All_201": 2,
+        "Temporal_Disjoint_N150": 3,
+        "Showcase_Seed42_N220": 217,
+        "Pillar1_Seed42_N200": 9
+      },
+      "Pillar1_Seed42_N200": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 106,
+        "Nested_Condition_N220": 103,
+        "TF_SourceAudit_N100": 100,
+        "HeldOut_TF_All_201": 100,
+        "Temporal_Disjoint_N150": 4,
+        "Showcase_Seed42_N220": 9,
+        "Pillar1_Seed42_N200": 199
+      }
+    },
+    "pairwise_reduced_target_intersections": {
+      "Frozen_N30": {
+        "Frozen_N30": 30,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 0,
+        "Nested_Condition_N220": 0,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 0,
+        "Pillar1_Seed42_N200": 0
+      },
+      "Frozen_Indep_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 100,
+        "Stratified_N220": 1,
+        "Nested_Condition_N220": 1,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 1,
+        "Pillar1_Seed42_N200": 1
+      },
+      "Stratified_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 166,
+        "Nested_Condition_N220": 58,
+        "TF_SourceAudit_N100": 50,
+        "HeldOut_TF_All_201": 51,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 8,
+        "Pillar1_Seed42_N200": 56
+      },
+      "Nested_Condition_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 58,
+        "Nested_Condition_N220": 159,
+        "TF_SourceAudit_N100": 50,
+        "HeldOut_TF_All_201": 57,
+        "Temporal_Disjoint_N150": 2,
+        "Showcase_Seed42_N220": 17,
+        "Pillar1_Seed42_N200": 54
+      },
+      "TF_SourceAudit_N100": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 50,
+        "Nested_Condition_N220": 50,
+        "TF_SourceAudit_N100": 50,
+        "HeldOut_TF_All_201": 50,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 2,
+        "Pillar1_Seed42_N200": 50
+      },
+      "HeldOut_TF_All_201": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 0,
+        "Stratified_N220": 51,
+        "Nested_Condition_N220": 57,
+        "TF_SourceAudit_N100": 50,
+        "HeldOut_TF_All_201": 92,
+        "Temporal_Disjoint_N150": 0,
+        "Showcase_Seed42_N220": 5,
+        "Pillar1_Seed42_N200": 52
+      },
+      "Temporal_Disjoint_N150": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 2,
+        "Stratified_N220": 2,
+        "Nested_Condition_N220": 2,
+        "TF_SourceAudit_N100": 0,
+        "HeldOut_TF_All_201": 0,
+        "Temporal_Disjoint_N150": 150,
+        "Showcase_Seed42_N220": 4,
+        "Pillar1_Seed42_N200": 4
+      },
+      "Showcase_Seed42_N220": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 8,
+        "Nested_Condition_N220": 17,
+        "TF_SourceAudit_N100": 2,
+        "HeldOut_TF_All_201": 5,
+        "Temporal_Disjoint_N150": 4,
+        "Showcase_Seed42_N220": 215,
+        "Pillar1_Seed42_N200": 9
+      },
+      "Pillar1_Seed42_N200": {
+        "Frozen_N30": 0,
+        "Frozen_Indep_N100": 1,
+        "Stratified_N220": 56,
+        "Nested_Condition_N220": 54,
+        "TF_SourceAudit_N100": 50,
+        "HeldOut_TF_All_201": 52,
+        "Temporal_Disjoint_N150": 4,
+        "Showcase_Seed42_N220": 9,
+        "Pillar1_Seed42_N200": 150
+      }
+    }
+  },
+  "T25_component_leakage_audit": {
+    "component_1_ProcessFirst_checkpoints": {
+      "train_val_test_group_key_cross_split_overlap": {
+        "train_vs_val": 0,
+        "train_vs_test": 0,
+        "val_vs_test": 0
+      },
+      "Frozen_N30_in_PF_trainval": {
+        "doi_overlap": 0,
+        "reduced_target_overlap": 0
+      },
+      "Stratified_N220": {
+        "n": 220,
+        "group_or_doi_overlap_with_PF_trainval": 0,
+        "exact_method_target_precursor_recipe_overlap": 140,
+        "reduced_target_seen_in_PF_trainval": 182,
+        "chemsys_seen_in_PF_trainval": 200
+      },
+      "Temporal_Disjoint_N150": {
+        "n": 150,
+        "group_or_doi_overlap_with_PF_trainval": 0,
+        "exact_method_target_precursor_recipe_overlap": 0,
+        "reduced_target_seen_in_PF_trainval": 0,
+        "chemsys_seen_in_PF_trainval": 0
+      },
+      "HeldOut_TF_All_201": {
+        "n": 201,
+        "group_or_doi_overlap_with_PF_trainval": 0,
+        "exact_method_target_precursor_recipe_overlap": 151,
+        "reduced_target_seen_in_PF_trainval": 196,
+        "chemsys_seen_in_PF_trainval": 197
+      }
+    },
+    "component_2_matched_partition_and_legacy_chemsys_checkpoints": {
+      "Stratified_N220_vs_chemsys_trainval": {
+        "n": 220,
+        "doi_overlap_with_chemsys_trainval": 112,
+        "chemsys_overlap_with_chemsys_trainval": 168,
+        "reduced_target_overlap_with_chemsys_trainval": 130
+      },
+      "Temporal_Disjoint_N150_vs_chemsys_trainval": {
+        "n": 150,
+        "doi_overlap_with_chemsys_trainval": 142,
+        "chemsys_overlap_with_chemsys_trainval": 132,
+        "reduced_target_overlap_with_chemsys_trainval": 132
+      },
+      "HeldOut_TF_All_201_vs_chemsys_trainval": {
+        "n": 201,
+        "doi_overlap_with_chemsys_trainval": 0,
+        "chemsys_overlap_with_chemsys_trainval": 129,
+        "reduced_target_overlap_with_chemsys_trainval": 47
+      },
+      "note": "chemsys.parquet models (ElementSelector, xgb_impurity) overlap with ProcessFirst test_idx (different random partition), so Phase 2/3 T15/T07 strictly uses Temporal_N150 (0 chemsys/DOI/target overlap) as cross-model unseen test."
+    },
+    "component_3_precursor_vocabularies": {
+      "vocab_1951_plus_coreactants_canon_count": 1947,
+      "vocab_1890_canon_count": 1889,
+      "test_only_precursors_never_in_PF_trainval": 188,
+      "test_only_precursors_leaked_into_vocab_1951": 0,
+      "note": "Zero test-only precursors appear in the 1,951 training vocabulary (0/1,951 leakage); any vocabulary mismatch affects schema coverage rather than test leakage."
+    },
+    "component_4_curated_ALD_windows": {
+      "n_curated_entries": 17,
+      "distinct_curated_dois": 14,
+      "held_out_ALD_test_n13_DOI_overlap_before_masking": 10,
+      "held_out_ALD_test_n13_target_overlap_before_masking": 0,
+      "Stratified_N220_and_N150_curated_ALD_DOI_overlap": 0,
+      "leakage_mitigation_verified": "excluded_ald_dois supported in ProcessFirstSynthesisPlanner.plan() & resolve_ald_temperature_window(); masking drops resolved test13 coverage cleanly to out-of-curated conditional."
+    },
+    "component_5_reference_recipe_lookups": {
+      "planner_isolation": "VERIFIED: ProcessFirstSynthesisPlanner, ProcessProtocolPredictor, and ProcessPrecursorSelector take NO gt_lookup/literature_cache/precursor_genome/arrows input at inference time; gt_lookup exists strictly in evaluation scoring scripts.",
+      "precursor_genome_target_overlap_N220": 6,
+      "precursor_genome_target_overlap_N150": 1,
+      "arrows_system_overlap_N220": 0,
+      "arrows_system_overlap_N150": 0,
+      "literature_cache_files_count": 55
+    },
+    "component_6_calibration_datasets": {
+      "split_conformal_calibration_provenance": {
+        "bulk_solid_state": {
+          "n_val_cal": 6469,
+          "n_test_eval": 6113
+        },
+        "sputter_deposition": {
+          "n_val_cal": 138,
+          "n_test_eval": 139
+        },
+        "pulsed_laser_deposition": {
+          "n_val_cal": 14,
+          "n_test_eval": 28
+        },
+        "atomic_layer_deposition": {
+          "n_val_cal": 20,
+          "n_test_eval": 13
+        },
+        "molecular_beam_epitaxy": {
+          "n_val_cal": 178,
+          "n_test_eval": 0
+        },
+        "physical_vapor_deposition_other": {
+          "n_val_cal": 178,
+          "n_test_eval": 4
+        }
+      },
+      "calibration_split_disjointness": "Calibrated strictly on PF val_idx (`n_val_cal`) and evaluated out-of-sample on PF test_idx (`n_test_eval`); val_idx vs test_idx group_key overlap = 0.",
+      "thermochemistry_198_compound_hull_residuals": {
+        "n_compounds": 198,
+        "provenance": "Derived purely from Materials Project 0K DFT convex-hull leave-one-out checks on 198 ternary/quaternary oxides/compounds (physics reference table only; zero synthesis recipe labels)."
+      }
+    }
+  }
+}

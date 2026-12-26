@@ -1,0 +1,476 @@
+{
+  "phase": "Frozen Implementation & Complete Physical Resource State (Phase 1 + R03/R04/R08)",
+  "frozen_at_utc": "2026-12-23T09:51:58.910188+00:00",
+  "execution_time_s": 10.53,
+  "vcs_status": "no_git_repository_present_source_locked_via_sha256",
+  "tasks_completed": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "R03",
+    "R04",
+    "R08"
+  ],
+  "physical_resource_state_r08": {
+    "mp_cache_sqlite_stats": {
+      "exists": true,
+      "materials_total_rows": 5290,
+      "materials_found_rows": 2157,
+      "chemsys_cached_rows": 0
+    },
+    "unified_dft_pool_unique_formulas": 2157,
+    "unified_dft_pool_entries": 2157,
+    "hull_residual_summary": {
+      "n_compounds": 229,
+      "residual_definition": "true_Ef_minus_loo_hull_Ef_eV_atom",
+      "mean_residual_eV_atom": -0.2039,
+      "mae_eV_atom": 0.2094,
+      "rmse_eV_atom": 0.3409,
+      "frac_negative": 0.8734,
+      "quantiles_eV_atom": {
+        "q05": -0.6778,
+        "q10": -0.5695,
+        "q25": -0.2708,
+        "q50": -0.124,
+        "q75": -0.0297,
+        "q90": 0.0057,
+        "q95": 0.0178
+      },
+      "is_symmetric_mae_valid": false
+    }
+  },
+  "phase1_verification_checks": {
+    "T01_T02_SrTiO3_PLD": {
+      "status": "CONDITIONAL_RECOMMENDATION",
+      "stage1_method": "pulsed_laser_deposition",
+      "stage1_T_C": 992.3,
+      "stage1_P_mtorr": 50.0,
+      "stage1_atm": "oxygen",
+      "best_precursors": [
+        "SrO",
+        "Ti"
+      ],
+      "source_compatibility_ok": true
+    },
+    "T01_T02_BaTiO3_PLD": {
+      "status": "CONDITIONAL_RECOMMENDATION",
+      "stage1_method": "pulsed_laser_deposition",
+      "stage1_raw_neural_method": "molecular_beam_epitaxy",
+      "stage1_T_C": 1040.3,
+      "stage1_P_mtorr": 50.0,
+      "best_precursors": [
+        "Ba",
+        "TiO2"
+      ],
+      "source_compatibility_ok": true
+    },
+    "T03_LiFePO4_inert": {
+      "canonical_balanced_equation": "1 FeH4(CO3)2 + 0.5 Li2CO3 + 1 PH6NO4 -> 1 LiFePO4 + 1.5 CO2 + 3.5 H2O + 1 NH3 + 1 CO",
+      "canonical_accepted": true,
+      "canonical_balanced_ok": true,
+      "planner_live_status": "RECOMMENDED",
+      "planner_live_precursors": [
+        "FeH4(CO3)2",
+        "Li2CO3",
+        "PH6NO4"
+      ],
+      "planner_live_accepted": true
+    },
+    "T04_open_system_flux": {
+      "missing_flux_reason": "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION:MISSING_FLUX(Se)",
+      "zero_flux_reason": "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION:ZERO_MEASURED_FLUX(Se)",
+      "sticking_incorporated_status": "quantitative_flux_conserved",
+      "sticking_incident_vs_incorporated": {
+        "incident": {
+          "As": 0.8333,
+          "Ga": 0.1667
+        },
+        "incorporated": {
+          "As": 0.5,
+          "Ga": 0.5
+        }
+      },
+      "adsorption_controlled_status": "adsorption_controlled_flux_conserved",
+      "excess_volatile_sources": {
+        "Se": 3.0
+      }
+    },
+    "T05_scale_invariance": {
+      "LiFePO4_x1_vs_x2_invariant": true,
+      "LiFePO4_dG_per_atom_kJ": 2.5714,
+      "LiFePO4_thermo_blocked": false,
+      "BaTiO3_vs_Ba2Ti2O6_invariant": true,
+      "BaTiO3_dG_per_atom_kJ": 4.0,
+      "BaTiO3_thermo_blocked": true
+    }
+  },
+  "code_module_hashes": [
+    {
+      "path": "synthesis_planner/chem/formula.py",
+      "exists": true,
+      "size_bytes": 20147,
+      "sha256": "f79e2f05e16cf77bbe4ee394b49793fe749c256fcde73d1e73d30929a77426bd"
+    },
+    {
+      "path": "synthesis_planner/models/process/process_predictor.py",
+      "exists": true,
+      "size_bytes": 26848,
+      "sha256": "b02fb944b8a81941eafbad308ab659bdfe2371f2f5ac85bc7c461af018994d0b"
+    },
+    {
+      "path": "synthesis_planner/models/process/process_precursor_selector.py",
+      "exists": true,
+      "size_bytes": 34267,
+      "sha256": "afdfaa663218f254961a2259a6dd83bb06ee40b407d5a09732f0a6acd943f08a"
+    },
+    {
+      "path": "synthesis_planner/agents/planner/process_first_planner.py",
+      "exists": true,
+      "size_bytes": 22587,
+      "sha256": "d942400a4ee564ee0720b547e1100ae9efb0dd5d86953e0d85e6edea991e960d"
+    },
+    {
+      "path": "synthesis_planner/physics/operating_domain.py",
+      "exists": true,
+      "size_bytes": 51012,
+      "sha256": "6b2a813839cd70c5c1cab0b1d7ba3b089949956f1c8da765bfc6b1d71bde6218"
+    },
+    {
+      "path": "synthesis_planner/physics/process_representations.py",
+      "exists": true,
+      "size_bytes": 58974,
+      "sha256": "879c19d66925796864f229bafa3a71583e8e313f4f39d8033ebfcb907a175413"
+    },
+    {
+      "path": "synthesis_planner/physics/process_graph.py",
+      "exists": true,
+      "size_bytes": 16887,
+      "sha256": "0396124dd8374cdb3e8e6d3a8679b52c09fb965780e3445fa8bf48b082f89fa4"
+    },
+    {
+      "path": "synthesis_planner/physics/thermodynamics/solution_thermo.py",
+      "exists": true,
+      "size_bytes": 32557,
+      "sha256": "00a65de71425e0d6703bf100a9e4a1f992403381f791689fc83ef304a4d7b7e8"
+    },
+    {
+      "path": "synthesis_planner/physics/thermodynamics/reactions.py",
+      "exists": true,
+      "size_bytes": 17625,
+      "sha256": "8f8ed9b618e7d93b63c5331f73577e4bbd450c9590c9a804020aa452eebcf9a6"
+    },
+    {
+      "path": "synthesis_planner/physics/kinetics/verification.py",
+      "exists": true,
+      "size_bytes": 8988,
+      "sha256": "19f86098b4504cf121e7e3c1d6cc145bed86d0caf0cafb37f4fb47ba89c4a5cf"
+    }
+  ],
+  "checkpoint_identifiers": [
+    {
+      "path": "checkpoints/process_first/process_predictor.pt",
+      "exists": true,
+      "size_bytes": 1144925,
+      "sha256": "342ee0420db1e5346efc4efbd31162448347cdc06ceb74866e59f98fb1c0bf77"
+    },
+    {
+      "path": "checkpoints/process_first/process_precursor_selector.pt",
+      "exists": true,
+      "size_bytes": 7260789,
+      "sha256": "668d05187089b6b17ee722918fe0ad6222e0a597e243007594a0b62843e0b70b"
+    },
+    {
+      "path": "checkpoints/process_first/agnostic_precursor_selector.pt",
+      "exists": true,
+      "size_bytes": 7260813,
+      "sha256": "8a139a9cae5501ca949e1c938f7852529bad81bbc17ab1ee7e398a12659576e2"
+    },
+    {
+      "path": "checkpoints/matched_partition/element_selector/element_selector.pt",
+      "exists": true,
+      "size_bytes": 6452496,
+      "sha256": "b49e5fb393659abc2e928f266121695b10402a6ab481113be9b3b27e0f809810"
+    },
+    {
+      "path": "checkpoints/matched_partition/conditions/xgb_T_C.json",
+      "exists": true,
+      "size_bytes": 59433630,
+      "sha256": "445e3444192d3a3053536bcb028fef07f03abf5163ddecc8c1b05d1da6e4fde2"
+    },
+    {
+      "path": "checkpoints/matched_partition/conditions/xgb_T_C.conformal.json",
+      "exists": true,
+      "size_bytes": 123,
+      "sha256": "86ac845065395e5f25966e811c731696263678dd6735ae7725f86eb79de2a22b"
+    },
+    {
+      "path": "checkpoints/matched_partition/conditions/xgb_atmosphere.json",
+      "exists": true,
+      "size_bytes": 7109703,
+      "sha256": "bb720d4311e8d77e2d5bf7c1a0cc224083465fef144ac9513530ba99b5a33d6b"
+    },
+    {
+      "path": "checkpoints/matched_partition/impurity/xgb_impurity_clean.json",
+      "exists": true,
+      "size_bytes": 1854088,
+      "sha256": "ab37ddcea007017d5029ecbf99bd2fc37b3d086c3f266fe3fd190b7934757dff"
+    },
+    {
+      "path": "checkpoints/matched_partition/impurity/isotonic_clean.pkl",
+      "exists": true,
+      "size_bytes": 912,
+      "sha256": "f5752b12fc6bb8c41444e584c8d68451bf9e54d3b36797669892da3bcc950c73"
+    }
+  ],
+  "physical_and_training_databases": [
+    {
+      "path": "data/processed/nomad_unified_processes.parquet",
+      "exists": true,
+      "size_bytes": 4536887,
+      "sha256": "1587fd3d27f8320fe421466f3a2d7c0bcd8b41af73cb26a0de5e0cb161b3764f"
+    },
+    {
+      "path": "data/processed/records.parquet",
+      "exists": true,
+      "size_bytes": 11216381,
+      "sha256": "0585583c12e76950f568987298a3ffa3fdccd7e3b001cf71fbd35b16227f428f"
+    },
+    {
+      "path": "data/processed/physics_reference/janaf_thermodynamics.parquet",
+      "exists": true,
+      "size_bytes": 2784194,
+      "sha256": "5b2632016b9a158d276bf667dae6a9471868d17ca5b8ed9a8ac9cb4e7ccc7fd4"
+    },
+    {
+      "path": "data/processed/physics_reference/nasa_cea_species.parquet",
+      "exists": true,
+      "size_bytes": 551685,
+      "sha256": "3ae2d8e01d5ade310ff152b01382b4044b0f55bdaff2ec5f1bce1d834b75326c"
+    },
+    {
+      "path": "data/processed/physics_reference/mp_phase_stability.parquet",
+      "exists": true,
+      "size_bytes": 129293,
+      "sha256": "23ca40d283aa6db621f7b30e926da436749f7cbba9bb50c7bf24ad2e3979096a"
+    },
+    {
+      "path": "data/processed/physics_reference/nist_diffusion_extracted.parquet",
+      "exists": true,
+      "size_bytes": 51339,
+      "sha256": "6a69f55822194d18fa9aab97c8dc9405b7231ab1c20b3fc3efce85b09610a284"
+    },
+    {
+      "path": "data/processed/physics_reference/hull_residual_distribution.json",
+      "exists": true,
+      "size_bytes": 6350,
+      "sha256": "7a23381cca61253061fe0031a0c8fdb337c8ed1b899c537562b24080b6489d62"
+    },
+    {
+      "path": "data/interim/mp_cache/mp_cache.sqlite",
+      "exists": true,
+      "size_bytes": 1531904,
+      "sha256": "655174e9e783699f1919bc515c31a748881606c50e03e8720f4ebb4e104bdbb2"
+    },
+    {
+      "path": "data/raw/materials_project/materials_summary.json",
+      "exists": true,
+      "size_bytes": 976935,
+      "sha256": "61f337347f5d4411c2e842ebcbf32186a8bea6c4e4c3896a5380f527d71ba5ec"
+    },
+    {
+      "path": "data/external/ald/ald_precursor_properties.json",
+      "exists": true,
+      "size_bytes": 6290,
+      "sha256": "13d0187e6b07b3c329d83a37d5f5a163e9f690074a4f9d6c0c9d8091827e8472"
+    }
+  ],
+  "frozen_configuration": {
+    "supported_in_domain_methods": [
+      "atomic_layer_deposition",
+      "bulk_solid_state",
+      "molecular_beam_epitaxy",
+      "physical_vapor_deposition_other",
+      "pulsed_laser_deposition",
+      "sputter_deposition"
+    ],
+    "thermo_block_threshold_kJ_per_mol_atom": 3.0,
+    "clamp_thermo_threshold_kJ_per_mol_atom": 2.0,
+    "default_score_weights": {
+      "thermo": 1.0,
+      "kinetics": 0.8,
+      "redox": 0.8,
+      "containment": 0.4,
+      "precursor_chem": 0.6
+    },
+    "gate_penalty_lambda": 5.0,
+    "method_condition_priors": {
+      "bulk_solid_state": {
+        "T_med": 1050.0,
+        "P_def": null,
+        "P_range": null,
+        "atm_oxide": "air",
+        "atm_nonox": "inert"
+      },
+      "pulsed_laser_deposition": {
+        "T_med": 800.0,
+        "P_def": 50.0,
+        "P_range": [
+          0.0001,
+          1000.0
+        ],
+        "atm_oxide": "oxygen",
+        "atm_nonox": "vacuum"
+      },
+      "sputter_deposition": {
+        "T_med": 275.0,
+        "P_def": 5.0,
+        "P_range": [
+          0.1,
+          200.0
+        ],
+        "atm_oxide": "oxygen",
+        "atm_nonox": "inert"
+      },
+      "atomic_layer_deposition": {
+        "T_med": 300.0,
+        "P_def": 1000.0,
+        "P_range": [
+          10.0,
+          10000.0
+        ],
+        "atm_oxide": "vacuum",
+        "atm_nonox": "vacuum"
+      },
+      "molecular_beam_epitaxy": {
+        "T_med": 650.0,
+        "P_def": 0.0001,
+        "P_range": [
+          1e-07,
+          0.1
+        ],
+        "atm_oxide": "oxygen",
+        "atm_nonox": "vacuum"
+      },
+      "physical_vapor_deposition_other": {
+        "T_med": 500.0,
+        "P_def": 10.0,
+        "P_range": [
+          0.0001,
+          500.0
+        ],
+        "atm_oxide": "vacuum",
+        "atm_nonox": "vacuum"
+      }
+    },
+    "method_domain_spec": {
+      "bulk_solid_state": {
+        "tier": "TIER_1_VERIFIED_RELIABLE",
+        "temp_calibrated": true,
+        "temp_range_C": [
+          50.0,
+          2250.0
+        ],
+        "pressure_mtorr_range": [
+          0.0001,
+          10000000.0
+        ],
+        "temp_conformal_q50_C": 132.74,
+        "temp_conformal_q80_C": 277.65,
+        "temp_conformal_q90_C": 398.627,
+        "duration_factor_q50": 2.225,
+        "duration_factor_q80": 5.678,
+        "gpc_calibrated": false,
+        "notes": "Calibrated split-conformal T (79.9% test cov @ q80; 90.8% @ q90)."
+      },
+      "pulsed_laser_deposition": {
+        "tier": "TIER_1_VERIFIED_RELIABLE",
+        "temp_calibrated": true,
+        "temp_range_C": [
+          20.0,
+          1250.0
+        ],
+        "pressure_mtorr_range": [
+          1e-06,
+          2000.0
+        ],
+        "temp_conformal_q50_C": 156.932,
+        "temp_conformal_q80_C": 402.899,
+        "temp_conformal_q90_C": 651.726,
+        "duration_factor_q50": 1.457,
+        "duration_factor_q80": 3.821,
+        "gpc_calibrated": false,
+        "notes": "Calibrated on held-out PLD test split (92.9% cov @ q80; 100% @ q90; -94.2 C bias)."
+      },
+      "sputter_deposition": {
+        "tier": "TIER_2_CONDITIONALLY_VALID",
+        "temp_calibrated": true,
+        "temp_range_C": [
+          20.0,
+          950.0
+        ],
+        "pressure_mtorr_range": [
+          0.05,
+          500.0
+        ],
+        "temp_conformal_q50_C": 150.0,
+        "temp_conformal_q80_C": 253.301,
+        "temp_conformal_q90_C": 319.115,
+        "duration_factor_q50": 1.605,
+        "duration_factor_q80": 2.438,
+        "gpc_calibrated": false,
+        "notes": "Conditional Tier 2: requires cation/flux triage, glow-discharge pressure [0.05, 500] mTorr & Q4 elemental-Tm guard."
+      },
+      "atomic_layer_deposition": {
+        "tier": "TIER_2_CONDITIONALLY_VALID",
+        "temp_calibrated": false,
+        "temp_range_C": [
+          40.0,
+          650.0
+        ],
+        "pressure_mtorr_range": [
+          1.0,
+          50000.0
+        ],
+        "temp_suppression_reason": "Stage 1 neural predictor exhibits +309.1 C bias / 317.4 C MAE (+343.5 C test bias; 38.5% cov @ q80) on ALD and must not be recommended unconstrained.",
+        "gpc_calibrated": true,
+        "gpc_conformal_q50_A": 0.26,
+        "gpc_conformal_q80_A": 0.516,
+        "gpc_conformal_q90_A": 0.74,
+        "notes": "Conditional Tier 2: requires curated ald_precursor_properties.json T window [40, 650] C & viscous pressure [1, 5e4] mTorr."
+      },
+      "molecular_beam_epitaxy": {
+        "tier": "TIER_3_EXPLORATORY_ONLY",
+        "temp_calibrated": false,
+        "temp_range_C": [
+          20.0,
+          1150.0
+        ],
+        "pressure_mtorr_range": [
+          1e-08,
+          1.0
+        ],
+        "temp_suppression_reason": "Zero held-out numeric T/duration test calibration records (n_test = 0); qualitative source/oxidant chemistry only.",
+        "gpc_calibrated": false,
+        "notes": "Exploratory Tier 3: numeric T and duration are abstained; requires UHV ballistic regime <= 1.0 mTorr."
+      },
+      "physical_vapor_deposition_other": {
+        "tier": "TIER_3_EXPLORATORY_ONLY",
+        "temp_calibrated": false,
+        "temp_range_C": [
+          20.0,
+          1200.0
+        ],
+        "pressure_mtorr_range": [
+          1e-06,
+          2000.0
+        ],
+        "temp_suppression_reason": "Empirical held-out q80 coverage is 50% (n=4, T MAE 242.8 C); exploratory proposal only.",
+        "gpc_calibrated": false,
+        "notes": "Exploratory Tier 3: small calibration support and under-covered T intervals."
+      }
+    }
+  }
+}

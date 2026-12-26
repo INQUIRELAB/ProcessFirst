@@ -1,0 +1,86 @@
+{
+  "split": "chemsys",
+  "label": "impurity_phase_reported_in_text",
+  "counts": {
+    "train": 53675,
+    "val": 4114,
+    "test": 4555
+  },
+  "positive_rate": {
+    "train": 0.2343921751280857,
+    "val": 0.2554691298006806,
+    "test": 0.26981339187705816
+  },
+  "status": "ok",
+  "best_iteration": 377,
+  "roc_auc": 0.6788187062799347,
+  "pr_auc": 0.43558891871976607,
+  "pr_auc_base_rate": 0.26981339187705816,
+  "brier_raw": 0.18279463052749634,
+  "brier_calibrated": 0.18236985802650452,
+  "brier_base_rate_predictor": 0.1982687880368329,
+  "ece_raw": 0.039109959089402686,
+  "ece_calibrated": 0.029034838522043253,
+  "top_features_by_gain": [
+    [
+      "frac_B",
+      21.33707046508789
+    ],
+    [
+      "n_heating_ops",
+      19.081146240234375
+    ],
+    [
+      "family_other",
+      16.46070098876953
+    ],
+    [
+      "prec_mean_group_max",
+      16.354297637939453
+    ],
+    [
+      "prec_mean_X_max",
+      11.95345401763916
+    ],
+    [
+      "atomic_radius_min",
+      10.0389404296875
+    ],
+    [
+      "frac_Mg",
+      9.869402885437012
+    ],
+    [
+      "mendeleev_no_max",
+      9.663742065429688
+    ],
+    [
+      "frac_Bi",
+      9.539732933044434
+    ],
+    [
+      "frac_Zr",
+      9.340288162231445
+    ],
+    [
+      "n_precursors",
+      9.12674331665039
+    ],
+    [
+      "frac_Si",
+      8.885509490966797
+    ],
+    [
+      "X_mean",
+      8.721163749694824
+    ],
+    [
+      "group_max",
+      8.48763370513916
+    ],
+    [
+      "frac_Pr",
+      8.4060640335083
+    ]
+  ]
+}

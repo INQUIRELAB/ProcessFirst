@@ -1,0 +1,2241 @@
+[
+ {
+  "qid": "q000",
+  "target": "CsTeMoO6",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "CsNO3",
+    "MoO3",
+    "TeO2"
+   ],
+   [
+    "CsNO3",
+    "MoO3",
+    "TeO3"
+   ]
+  ],
+  "truth_T_C": 700.0,
+  "query": {
+   "target": "CsTeMoO6",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jssc.2019.01.026",
+    "10.1016/j.jssc.2022.122939"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q001",
+  "target": "B2NO",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B(HO)3",
+    "Ba(NO3)2",
+    "NaNO3"
+   ]
+  ],
+  "truth_T_C": 680.0,
+  "query": {
+   "target": "B2NO",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-05,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1039/c9qm00072k"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q002",
+  "target": "Ti2AlC2",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Al",
+    "Ti",
+    "TiC"
+   ]
+  ],
+  "truth_T_C": 1350.0,
+  "query": {
+   "target": "Ti2AlC2",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 2.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jallcom.2022.166903"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q003",
+  "target": "SmCd4B3O10",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B(HO)3",
+    "CdCO3",
+    "Sm2O3"
+   ]
+  ],
+  "truth_T_C": 1170.0,
+  "query": {
+   "target": "SmCd4B3O10",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1039/d2ce00080f"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q004",
+  "target": "Mn0.1In0.01Cu0.01Sn0.92Bi0.01Te1",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Bi",
+    "Cu",
+    "In",
+    "Mn",
+    "Sn",
+    "Te"
+   ]
+  ],
+  "truth_T_C": 949.85,
+  "query": {
+   "target": "Mn0.1In0.01Cu0.01Sn0.92Bi0.01Te1",
+   "atmosphere": {
+    "kind": "vacuum",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-12,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 20.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1063/1.5116882"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q005",
+  "target": "Zn0.46Fe2Cu0.19Ni0.35O4",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "CuO",
+    "Fe2O3",
+    "NiO",
+    "ZnO"
+   ]
+  ],
+  "truth_T_C": 1100.0,
+  "query": {
+   "target": "Zn0.46Fe2Cu0.19Ni0.35O4",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-05,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jmmm.2019.166273"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q006",
+  "target": "Mo3S4",
+  "family": "sulfide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Cu",
+    "Mo",
+    "MoS2"
+   ],
+   [
+    "Cu",
+    "Mo",
+    "S"
+   ],
+   [
+    "CuS",
+    "KCl",
+    "Mo",
+    "MoS2"
+   ]
+  ],
+  "truth_T_C": 950.0,
+  "query": {
+   "target": "Mo3S4",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 10.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.cej.2022.136592",
+    "10.1016/j.ensm.2022.07.021",
+    "10.1016/j.jpowsour.2022.231724",
+    "10.1149/1945-7111/ac7e72"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q007",
+  "target": "Ba2YMoO6",
+  "family": "oxide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "BaCO3",
+    "Eu2O3",
+    "MoO3",
+    "Y2O3"
+   ]
+  ],
+  "truth_T_C": 899.85,
+  "query": {
+   "target": "Ba2YMoO6",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.materresbull.2021.111554"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q008",
+  "target": "Nb2BS",
+  "family": "sulfide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B",
+    "Nb",
+    "S"
+   ]
+  ],
+  "truth_T_C": 1650.0,
+  "query": {
+   "target": "Nb2BS",
+   "atmosphere": {
+    "kind": "vacuum",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-12,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 20.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jallcom.2021.160344"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q009",
+  "target": "LiInO2",
+  "family": "oxide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Cr2O3",
+    "In2O3",
+    "Li2CO3"
+   ],
+   [
+    "In2O3",
+    "Li2CO3",
+    "LiF"
+   ]
+  ],
+  "truth_T_C": 945.0,
+  "query": {
+   "target": "LiInO2",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.ceramint.2021.07.056",
+    "10.1039/d2tc01242a"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q010",
+  "target": "Cr3B4",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B",
+    "Cr"
+   ]
+  ],
+  "truth_T_C": 1600.0,
+  "query": {
+   "target": "Cr3B4",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 5.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": null,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.actamat.2022.118099"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q011",
+  "target": "Na0.03Sn0.97Se1",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Na",
+    "Se",
+    "Sn",
+    "Te"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Na0.03Sn0.97Se1",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1039/c8tc06545d"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q012",
+  "target": "Li0.33La0.557Ti1O3",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "La2O3",
+    "Li2CO3",
+    "TiO2"
+   ]
+  ],
+  "truth_T_C": 1000.0,
+  "query": {
+   "target": "Li0.33La0.557Ti1O3",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.memsci.2020.118265",
+    "10.1016/j.ssi.2019.01.020"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q013",
+  "target": "CsLi(Ga3S5)2",
+  "family": "sulfide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "CsCl",
+    "Ga",
+    "LiCl",
+    "S"
+   ]
+  ],
+  "truth_T_C": 949.85,
+  "query": {
+   "target": "CsLi(Ga3S5)2",
+   "atmosphere": {
+    "kind": "vacuum",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1039/d2qi01569b"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q014",
+  "target": "Cu2SnS3",
+  "family": "sulfide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Cu",
+    "NaF",
+    "S",
+    "Sn"
+   ],
+   [
+    "CuS",
+    "SnS"
+   ]
+  ],
+  "truth_T_C": 675.0,
+  "query": {
+   "target": "Cu2SnS3",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 20.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.ijleo.2022.169364",
+    "10.1016/j.jallcom.2020.154604"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q015",
+  "target": "Y3Al5O12",
+  "family": "oxide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Al2O3",
+    "B(HO)3",
+    "Er2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "B(HO)3",
+    "Tm2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "B2O3",
+    "PbF2",
+    "PbO",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Ce2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "CeH12(NO5)3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Cr2O3",
+    "MgO",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Gd2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Si3N4",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "SiO2",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Sm2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Tb2O3",
+    "Tm2O3",
+    "Y2O3"
+   ],
+   [
+    "Al2O3",
+    "Y2O3",
+    "Yb2O3"
+   ],
+   [
+    "AlF3",
+    "AlH5O4",
+    "B2O3",
+    "KH4O2F",
+    "Na2CO3",
+    "Nd2O3",
+    "SiO2",
+    "Y2O3"
+   ],
+   [
+    "Eu",
+    "Y3Al5O12"
+   ],
+   [
+    "Nd",
+    "Y3Al5O12"
+   ]
+  ],
+  "truth_T_C": 1650.0,
+  "query": {
+   "target": "Y3Al5O12",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 5.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1007/s11148-022-00682-0",
+    "10.1016/j.ceramint.2019.03.140",
+    "10.1016/j.ceramint.2022.10.257",
+    "10.1016/j.jallcom.2019.05.089",
+    "10.1016/j.jallcom.2021.163341",
+    "10.1016/j.jcrysgro.2021.126191",
+    "10.1016/j.jlumin.2022.119228",
+    "10.1016/j.jlumin.2022.119290",
+    "10.1016/j.jssc.2022.123577",
+    "10.1016/j.nanoso.2023.100955",
+    "10.1016/j.nimb.2020.06.046",
+    "10.1016/j.omx.2021.100131",
+    "10.1016/j.optmat.2019.109505",
+    "10.1039/d0ce01165g",
+    "10.1088/1674-1056/ac904c",
+    "10.1111/jace.16785"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q016",
+  "target": "Sn0.04Bi1.96Te2.7Se0.3",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Bi",
+    "Se",
+    "Sn",
+    "Te"
+   ]
+  ],
+  "truth_T_C": 400.0,
+  "query": {
+   "target": "Sn0.04Bi1.96Te2.7Se0.3",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 50.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.mssp.2020.105645"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q017",
+  "target": "NaLiCa2Al2F12",
+  "family": "halide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "AlF3",
+    "CaF2",
+    "LiF",
+    "NaF"
+   ]
+  ],
+  "truth_T_C": 450.0,
+  "query": {
+   "target": "NaLiCa2Al2F12",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jssc.2022.123825"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q018",
+  "target": "Ag4Bi2O5",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "AgNO3",
+    "BiH10N3O14",
+    "KSO4",
+    "NaHO"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Ag4Bi2O5",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 2.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": null,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.envres.2021.111130"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q019",
+  "target": "K7Li2Y2(BO2)15",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B2O3",
+    "K2CO3",
+    "Li2CO3",
+    "Y2O3"
+   ]
+  ],
+  "truth_T_C": 800.0,
+  "query": {
+   "target": "K7Li2Y2(BO2)15",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-05,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jssc.2021.122630"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q020",
+  "target": "NaLiGe4O9",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "GeO2",
+    "Li2CO3",
+    "MnO2",
+    "Na2CO3"
+   ]
+  ],
+  "truth_T_C": 550.0,
+  "query": {
+   "target": "NaLiGe4O9",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 1.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1111/jace.17006"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q021",
+  "target": "Ba0.053Zr0.531Ti0.469Pb0.947O3",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "BaTiO3",
+    "PbO",
+    "TiO2",
+    "ZrO2"
+   ]
+  ],
+  "truth_T_C": 1250.0,
+  "query": {
+   "target": "Ba0.053Zr0.531Ti0.469Pb0.947O3",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1007/s10853-023-08335-4"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q022",
+  "target": "Cr1Fe1Co1Cu1Ni1.5",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Co",
+    "Cr",
+    "Cu",
+    "Fe",
+    "Ni"
+   ]
+  ],
+  "truth_T_C": 480.0,
+  "query": {
+   "target": "Cr1Fe1Co1Cu1Ni1.5",
+   "atmosphere": {
+    "kind": "reducing_H2",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": 0.01,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jallcom.2021.162690",
+    "10.1016/j.jallcom.2021.163393",
+    "10.1016/j.jallcom.2022.167372",
+    "10.1016/j.msea.2020.140406"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q023",
+  "target": "SiAg7S5I",
+  "family": "sulfide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Ag",
+    "AgI",
+    "S",
+    "Si"
+   ],
+   [
+    "Ag",
+    "I",
+    "S",
+    "Si"
+   ]
+  ],
+  "truth_T_C": 978.35,
+  "query": {
+   "target": "SiAg7S5I",
+   "atmosphere": {
+    "kind": "sulfidizing_H2S",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": 1.0,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 10.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1007/s10854-022-08422-3",
+    "10.1016/j.jssc.2022.122961"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q024",
+  "target": "Ba(InTe2)2",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Ba",
+    "In",
+    "Te"
+   ]
+  ],
+  "truth_T_C": 899.85,
+  "query": {
+   "target": "Ba(InTe2)2",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 50.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": null,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jallcom.2019.06.036"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q025",
+  "target": "LiSmTa4O12",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Li2CO3",
+    "Sm2O3",
+    "Ta2O5"
+   ]
+  ],
+  "truth_T_C": 1525.0,
+  "query": {
+   "target": "LiSmTa4O12",
+   "atmosphere": {
+    "kind": "reducing_H2",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": 0.01,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 2.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.matlet.2020.128020"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q026",
+  "target": "CrAs",
+  "family": "other",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "As",
+    "Cr",
+    "Sn"
+   ]
+  ],
+  "truth_T_C": 1000.0,
+  "query": {
+   "target": "CrAs",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 5.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1209/0295-5075/125/57002"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q027",
+  "target": "YZrVBi2O9",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Bi2O3",
+    "V2O5",
+    "Y2O3",
+    "ZrO2"
+   ]
+  ],
+  "truth_T_C": 950.0,
+  "query": {
+   "target": "YZrVBi2O9",
+   "atmosphere": {
+    "kind": "reducing_H2",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": 0.01,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.materresbull.2019.110745"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q028",
+  "target": "Ba3EuBiB4PbO13",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B(HO)3",
+    "BaCO3",
+    "Bi2O3",
+    "Eu2O3",
+    "PbO"
+   ]
+  ],
+  "truth_T_C": 900.0,
+  "query": {
+   "target": "Ba3EuBiB4PbO13",
+   "atmosphere": {
+    "kind": "reducing_H2",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": 0.01,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1039/d2dt01063a"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q029",
+  "target": "Zn0.003Cd0.027In1.94Te2.94",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "In2Te3",
+    "Zn0.1Cd0.9Te1"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Zn0.003Cd0.027In1.94Te2.94",
+   "atmosphere": {
+    "kind": "sulfidizing_H2S",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": 0.05,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 10.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1063/1.5140478"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q030",
+  "target": "CrFeCoSiGe",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Co",
+    "Cr",
+    "Fe",
+    "Ge",
+    "Si"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "CrFeCoSiGe",
+   "atmosphere": {
+    "kind": "reducing_H2",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": 0.01,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1007/s10948-023-06610-8"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q031",
+  "target": "Ta2Ti47Ni51",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Ni",
+    "Ta",
+    "Ti"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Ta2Ti47Ni51",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.matlet.2020.129010"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q032",
+  "target": "Nb12Fe36Co36CuB15",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B",
+    "Co",
+    "Cu",
+    "Fe",
+    "Nb"
+   ]
+  ],
+  "truth_T_C": 749.85,
+  "query": {
+   "target": "Nb12Fe36Co36CuB15",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-05,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1088/1674-1056/acd525"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q033",
+  "target": "Co2NiSn",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Co",
+    "Ni",
+    "Sn"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Co2NiSn",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 2.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.intermet.2020.107060"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q034",
+  "target": "Li4PS4I",
+  "family": "sulfide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Li3PS4",
+    "LiI"
+   ]
+  ],
+  "truth_T_C": 220.0,
+  "query": {
+   "target": "Li4PS4I",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 5.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.apmt.2020.100918"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q035",
+  "target": "Sr0.9Ti1.05Fe0.1O3",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Fe2O3",
+    "SrCO3",
+    "TiO2"
+   ]
+  ],
+  "truth_T_C": 1275.0,
+  "query": {
+   "target": "Sr0.9Ti1.05Fe0.1O3",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 1.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.physleta.2020.126680"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q036",
+  "target": "Ag0.05Bi1.95Se3",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Ag",
+    "Bi",
+    "Se"
+   ]
+  ],
+  "truth_T_C": 850.0,
+  "query": {
+   "target": "Ag0.05Bi1.95Se3",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 20.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1063/5.0102131"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q037",
+  "target": "Mg3.2Bi1.498Sb0.5Te0.002",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Bi",
+    "Mg",
+    "Sb",
+    "Te"
+   ]
+  ],
+  "truth_T_C": 779.85,
+  "query": {
+   "target": "Mg3.2Bi1.498Sb0.5Te0.002",
+   "atmosphere": {
+    "kind": "vacuum",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-12,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "sealed_ampoule",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": 10.0,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.xcrp.2021.100412"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q038",
+  "target": "Ti25V60(CrFe4)3",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Ce",
+    "Cr",
+    "Fe",
+    "Ti",
+    "V"
+   ]
+  ],
+  "truth_T_C": 1399.85,
+  "query": {
+   "target": "Ti25V60(CrFe4)3",
+   "atmosphere": {
+    "kind": "oxygen",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jallcom.2020.154675"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q039",
+  "target": "NbPO5",
+  "family": "oxide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Nb2O5",
+    "PH6NO4"
+   ]
+  ],
+  "truth_T_C": 1299.85,
+  "query": {
+   "target": "NbPO5",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.electacta.2022.140579"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q040",
+  "target": "Y2MgTiO6",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B(HO)3",
+    "MgO",
+    "MnCO3",
+    "TiO2",
+    "Tm2O3",
+    "Y2O3"
+   ]
+  ],
+  "truth_T_C": 1400.0,
+  "query": {
+   "target": "Y2MgTiO6",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jlumin.2019.05.038"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q041",
+  "target": "As33S67",
+  "family": "sulfide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "As",
+    "S"
+   ]
+  ],
+  "truth_T_C": 180.0,
+  "query": {
+   "target": "As33S67",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.nocx.2022.100142"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q042",
+  "target": "Sm25Zr4Fe16.2Co49.2Cu5.6",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Co",
+    "Cu",
+    "Fe",
+    "Sm",
+    "Zr"
+   ]
+  ],
+  "truth_T_C": null,
+  "query": {
+   "target": "Sm25Zr4Fe16.2Co49.2Cu5.6",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 1.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 0.5,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.jmst.2020.04.018"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q043",
+  "target": "Sr10P6O25",
+  "family": "oxide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Bi2O3",
+    "PH6NO4",
+    "SrCO3"
+   ]
+  ],
+  "truth_T_C": 1300.0,
+  "query": {
+   "target": "Sr10P6O25",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 1.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.omx.2022.100136"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q044",
+  "target": "ZrTiNbMo",
+  "family": "other",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Mo",
+    "Nb",
+    "Ti",
+    "Zr"
+   ]
+  ],
+  "truth_T_C": 800.0,
+  "query": {
+   "target": "ZrTiNbMo",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "static_open",
+    "flow_sccm": null,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": 1.0
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 1.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.matlet.2021.129718"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q045",
+  "target": "SnS",
+  "family": "sulfide",
+  "novel_target": false,
+  "truth_sets": [
+   [
+    "Cu",
+    "S",
+    "Sn"
+   ]
+  ],
+  "truth_T_C": 1000.0,
+  "query": {
+   "target": "SnS",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 50.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.solidstatesciences.2022.106889"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q046",
+  "target": "LiGeBO4",
+  "family": "oxide",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "B(HO)3",
+    "GeO2",
+    "Li2CO3"
+   ],
+   [
+    "B2O3",
+    "GeO2",
+    "Li2CO3"
+   ],
+   [
+    "GeO2",
+    "LiBO2"
+   ]
+  ],
+  "truth_T_C": 900.0,
+  "query": {
+   "target": "LiGeBO4",
+   "atmosphere": {
+    "kind": "air",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": null,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 100.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 5.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.ceramint.2020.06.004",
+    "10.1039/c8qi01377b"
+   ],
+   "evaluation_max_year": 2016
+  }
+ },
+ {
+  "qid": "q047",
+  "target": "Cd0.02In0.01Sn0.97Te1",
+  "family": "selenide_telluride",
+  "novel_target": true,
+  "truth_sets": [
+   [
+    "Cd",
+    "In",
+    "Sn",
+    "Te"
+   ]
+  ],
+  "truth_T_C": 449.85,
+  "query": {
+   "target": "Cd0.02In0.01Sn0.97Te1",
+   "atmosphere": {
+    "kind": "inert",
+    "total_pressure_bar": 1.0,
+    "pO2_bar": 1e-06,
+    "pO2_bar_range": null,
+    "H2O_to_H2_ratio": null,
+    "H2S_to_H2_ratio": null,
+    "pS2_bar": null,
+    "custom_partial_pressures_bar": null
+   },
+   "containment": {
+    "kind": "open_flow",
+    "flow_sccm": 50.0,
+    "ampoule_volume_cm3": null,
+    "exposed_area_cm2": null
+   },
+   "max_T_C": null,
+   "available_precursors": null,
+   "excluded_precursors": [],
+   "sample_mass_g": 2.0,
+   "exposed_area_cm2": null,
+   "notes": "",
+   "evaluation_exclude_dois": [
+    "10.1016/j.mtphys.2022.100645"
+   ],
+   "evaluation_max_year": 2016
+  }
+ }
+]

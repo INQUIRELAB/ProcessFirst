@@ -1,0 +1,3401 @@
+[
+  {
+    "target": "Li0.75La3Zr1.75Nb0.25O12",
+    "temperature_C": 1051.0,
+    "temperature_K": 1324.15,
+    "balanced_reaction": {
+      "reactants": {
+        "La2O3": 1.5,
+        "LiNO3": 0.75,
+        "Nb2O5": 0.125,
+        "ZrO2": 1.75,
+        "O2": 0.5625
+      },
+      "products": {
+        "Li0.75La3Zr1.75Nb0.25O12": 1.0,
+        "N2": 0.375
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1051.0,
+      "evaluated_temperature_K": 1324.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Nb2O5",
+          "ZrO2",
+          "O2",
+          "N2"
+        ],
+        "cea_covered": [
+          "LiNO3",
+          "Nb2O5",
+          "ZrO2",
+          "O2",
+          "N2"
+        ],
+        "missing_all_sources": [
+          "La2O3",
+          "Li0.75La3Zr1.75Nb0.25O12"
+        ]
+      },
+      "missing_species": [
+        "La2O3",
+        "Li0.75La3Zr1.75Nb0.25O12"
+      ],
+      "janaf_missing_species": [
+        "La2O3",
+        "LiNO3",
+        "Li0.75La3Zr1.75Nb0.25O12"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La2O3, Li0.75La3Zr1.75Nb0.25O12",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Li0.75La3Zr1.75Nb0.25O12"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La2O3', 'Li0.75La3Zr1.75Nb0.25O12']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 1,
+    "original_benchmark_id": 1,
+    "family": "oxide",
+    "doi": "10.1016/j.cej.2022.138993",
+    "year": 2022,
+    "exact_match": false,
+    "precursor_recall": 0.75,
+    "pred_T_C": 1051.0,
+    "truth_T_C": 900.0,
+    "delta_T_C": 151.0,
+    "truth_precursors": "['La2O3' 'Li2CO3' 'Nb2O5' 'ZrO2']"
+  },
+  {
+    "target": "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19",
+    "temperature_C": 1336.0,
+    "temperature_K": 1609.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Al2O3": 0.5,
+        "CaCO3": 0.3,
+        "Co3O4": 0.049999999999999996,
+        "Fe2O3": 5.925,
+        "La2O3": 0.15,
+        "SrCO3": 0.4
+      },
+      "products": {
+        "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19": 1.0,
+        "O2": 0.8124999999999992,
+        "CO2": 0.7
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1336.0,
+      "evaluated_temperature_K": 1609.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Al2O3",
+          "Co3O4",
+          "Fe2O3",
+          "O2",
+          "CO2"
+        ],
+        "cea_covered": [
+          "Al2O3",
+          "CaCO3",
+          "Fe2O3",
+          "SrCO3",
+          "O2",
+          "CO2"
+        ],
+        "missing_all_sources": [
+          "La2O3",
+          "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19"
+        ]
+      },
+      "missing_species": [
+        "La2O3",
+        "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19"
+      ],
+      "janaf_missing_species": [
+        "CaCO3",
+        "La2O3",
+        "SrCO3",
+        "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La2O3, Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La2O3', 'Sr0.4Ca0.3La0.3Al1Fe11.85Co0.15O19']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 2,
+    "original_benchmark_id": 4,
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2021.168443",
+    "year": 2021,
+    "exact_match": false,
+    "precursor_recall": 0.8333333333333334,
+    "pred_T_C": 1336.0,
+    "truth_T_C": 1300.0,
+    "delta_T_C": 36.0,
+    "truth_precursors": "['Al2O3' 'CaCO3' 'Co2O3' 'Fe2O3' 'La2O3' 'SrCO3']"
+  },
+  {
+    "target": "La12Al5CuNi2",
+    "temperature_C": 929.0,
+    "temperature_K": 1202.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Al": 5.0,
+        "Cu": 1.0,
+        "La": 12.0,
+        "Ni": 2.0
+      },
+      "products": {
+        "La12Al5CuNi2": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 929.0,
+      "evaluated_temperature_K": 1202.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Al",
+          "Cu",
+          "Ni"
+        ],
+        "cea_covered": [
+          "Al",
+          "Cu",
+          "Ni"
+        ],
+        "missing_all_sources": [
+          "La",
+          "La12Al5CuNi2"
+        ]
+      },
+      "missing_species": [
+        "La",
+        "La12Al5CuNi2"
+      ],
+      "janaf_missing_species": [
+        "La",
+        "La12Al5CuNi2"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La, La12Al5CuNi2",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "La12Al5CuNi2"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La', 'La12Al5CuNi2']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 3,
+    "original_benchmark_id": 6,
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2020.156370",
+    "year": 2020,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 929.0,
+    "truth_T_C": 214.85000000000002,
+    "delta_T_C": 714.15,
+    "truth_precursors": "['Al' 'Cu' 'La' 'Ni']"
+  },
+  {
+    "target": "LaAs2",
+    "temperature_C": 1070.0,
+    "temperature_K": 1343.15,
+    "balanced_reaction": {
+      "reactants": {
+        "As": 2.0,
+        "La": 1.0
+      },
+      "products": {
+        "LaAs2": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1070.0,
+      "evaluated_temperature_K": 1343.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [],
+        "cea_covered": [],
+        "missing_all_sources": [
+          "As",
+          "La",
+          "LaAs2"
+        ]
+      },
+      "missing_species": [
+        "As",
+        "La",
+        "LaAs2"
+      ],
+      "janaf_missing_species": [
+        "As",
+        "La",
+        "LaAs2"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: As, La, LaAs2",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "stable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.0,
+      "target_is_stable_0k": true,
+      "material_id": "mp-1102055",
+      "crystal_system": "Monoclinic",
+      "space_group": "P2_1/c",
+      "dH_rxn_0k_kJ_mol_target": -359.86,
+      "dH_rxn_0k_kJ_mol_atom": -119.95,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K DFT ground state on convex hull (Ehull = 0.0000 eV/atom), \u0394rH(0 K DFT) = -359.9 kJ/mol target (-120.0 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2A (Materials Project 0 K Ground State Stable)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['As', 'La', 'LaAs2']",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 4,
+    "original_benchmark_id": 7,
+    "family": "other",
+    "doi": "10.1007/s10948-021-06073-9",
+    "year": 2021,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1070.0,
+    "truth_T_C": 1250.0,
+    "delta_T_C": 180.0,
+    "truth_precursors": "['As' 'La']"
+  },
+  {
+    "target": "Ho10Mo2O21",
+    "temperature_C": 1177.0,
+    "temperature_K": 1450.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Ho2O3": 5.0,
+        "MoO3": 2.0
+      },
+      "products": {
+        "Ho10Mo2O21": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1177.0,
+      "evaluated_temperature_K": 1450.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "MoO3"
+        ],
+        "cea_covered": [
+          "MoO3"
+        ],
+        "missing_all_sources": [
+          "Ho2O3",
+          "Ho10Mo2O21"
+        ]
+      },
+      "missing_species": [
+        "Ho2O3",
+        "Ho10Mo2O21"
+      ],
+      "janaf_missing_species": [
+        "Ho2O3",
+        "Ho10Mo2O21"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Ho2O3, Ho10Mo2O21",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Ho10Mo2O21"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Ho2O3', 'Ho10Mo2O21']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 5,
+    "original_benchmark_id": 8,
+    "family": "oxide",
+    "doi": "10.1016/j.ssi.2020.115229",
+    "year": 2020,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1177.0,
+    "truth_T_C": 1650.0,
+    "delta_T_C": 473.0,
+    "truth_precursors": "['Ho2O3' 'MoO3']"
+  },
+  {
+    "target": "Fe0.1Cu3Sb0.9S3",
+    "temperature_C": 701.0,
+    "temperature_K": 974.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Cu": 3.0,
+        "Fe": 0.1,
+        "S": 3.0,
+        "Sb": 0.9
+      },
+      "products": {
+        "Fe0.1Cu3Sb0.9S3": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 701.0,
+      "evaluated_temperature_K": 974.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Cu",
+          "Fe",
+          "S"
+        ],
+        "cea_covered": [
+          "Cu",
+          "Fe",
+          "S"
+        ],
+        "missing_all_sources": [
+          "Sb",
+          "Fe0.1Cu3Sb0.9S3"
+        ]
+      },
+      "missing_species": [
+        "Sb",
+        "Fe0.1Cu3Sb0.9S3"
+      ],
+      "janaf_missing_species": [
+        "Sb",
+        "Fe0.1Cu3Sb0.9S3"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Sb, Fe0.1Cu3Sb0.9S3",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Fe0.1Cu3Sb0.9S3"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Sb', 'Fe0.1Cu3Sb0.9S3']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 6,
+    "original_benchmark_id": 9,
+    "family": "sulfide",
+    "doi": "10.1007/s10854-021-05737-5",
+    "year": 2021,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 701.0,
+    "truth_T_C": 575.0,
+    "delta_T_C": 126.0,
+    "truth_precursors": "['Cu' 'Fe' 'S' 'Sb']"
+  },
+  {
+    "target": "Li7Sn3",
+    "temperature_C": 828.0,
+    "temperature_K": 1101.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Li": 7.0,
+        "Sn": 3.0
+      },
+      "products": {
+        "Li7Sn3": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 828.0,
+      "evaluated_temperature_K": 1101.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Li"
+        ],
+        "cea_covered": [
+          "Li",
+          "Sn"
+        ],
+        "missing_all_sources": [
+          "Li7Sn3"
+        ]
+      },
+      "missing_species": [
+        "Li7Sn3"
+      ],
+      "janaf_missing_species": [
+        "Sn",
+        "Li7Sn3"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Li7Sn3",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "stable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.001,
+      "target_is_stable_0k": false,
+      "material_id": "mp-30768",
+      "crystal_system": "Monoclinic",
+      "space_group": "P2_1/m",
+      "dH_rxn_0k_kJ_mol_target": -379.85,
+      "dH_rxn_0k_kJ_mol_atom": -37.98,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K DFT ground state on convex hull (Ehull = 0.0010 eV/atom), \u0394rH(0 K DFT) = -379.9 kJ/mol target (-38.0 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2A (Materials Project 0 K Ground State Stable)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Li7Sn3']",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 7,
+    "original_benchmark_id": 10,
+    "family": "other",
+    "doi": "10.1039/d2ta02339c",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 828.0,
+    "truth_T_C": 510.0,
+    "delta_T_C": 318.0,
+    "truth_precursors": "['Li' 'Sn']"
+  },
+  {
+    "target": "Mn28Zn1.5Ga20.5Ni50",
+    "temperature_C": 931.0,
+    "temperature_K": 1204.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Ga": 20.5,
+        "Mn": 28.0,
+        "Ni": 50.0,
+        "Zn": 1.5
+      },
+      "products": {
+        "Mn28Zn1.5Ga20.5Ni50": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 931.0,
+      "evaluated_temperature_K": 1204.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Ga",
+          "Mn",
+          "Ni",
+          "Zn"
+        ],
+        "cea_covered": [
+          "Ga",
+          "Mn",
+          "Ni",
+          "Zn"
+        ],
+        "missing_all_sources": [
+          "Mn28Zn1.5Ga20.5Ni50"
+        ]
+      },
+      "missing_species": [
+        "Mn28Zn1.5Ga20.5Ni50"
+      ],
+      "janaf_missing_species": [
+        "Mn28Zn1.5Ga20.5Ni50"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Mn28Zn1.5Ga20.5Ni50",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Mn28Zn1.5Ga20.5Ni50"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Mn28Zn1.5Ga20.5Ni50']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 8,
+    "original_benchmark_id": 12,
+    "family": "other",
+    "doi": "10.1016/j.intermet.2022.107491",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 931.0,
+    "truth_T_C": 899.85,
+    "delta_T_C": 31.149999999999977,
+    "truth_precursors": "['Ga' 'Mn' 'Ni' 'Zn']"
+  },
+  {
+    "target": "GdAl2Pd5",
+    "temperature_C": 1090.0,
+    "temperature_K": 1363.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Al": 2.0,
+        "Gd": 1.0,
+        "Pd": 5.0
+      },
+      "products": {
+        "GdAl2Pd5": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1090.0,
+      "evaluated_temperature_K": 1363.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Al"
+        ],
+        "cea_covered": [
+          "Al"
+        ],
+        "missing_all_sources": [
+          "Gd",
+          "Pd",
+          "GdAl2Pd5"
+        ]
+      },
+      "missing_species": [
+        "Gd",
+        "Pd",
+        "GdAl2Pd5"
+      ],
+      "janaf_missing_species": [
+        "Gd",
+        "Pd",
+        "GdAl2Pd5"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Gd, Pd, GdAl2Pd5",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "GdAl2Pd5"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Gd', 'Pd', 'GdAl2Pd5']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 9,
+    "original_benchmark_id": 14,
+    "family": "other",
+    "doi": "10.1016/j.jmmm.2019.165452",
+    "year": 2019,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1090.0,
+    "truth_T_C": 800.0,
+    "delta_T_C": 290.0,
+    "truth_precursors": "['Al' 'Gd' 'Pd']"
+  },
+  {
+    "target": "La0.9Ti0.1Al0.1Fe0.9O3",
+    "temperature_C": 1313.0,
+    "temperature_K": 1586.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Al2O3": 0.05,
+        "Fe2O3": 0.45,
+        "La2O3": 0.45,
+        "TiO2": 0.1
+      },
+      "products": {
+        "La0.9Ti0.1Al0.1Fe0.9O3": 1.0,
+        "O2": 0.02500000000000019
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1313.0,
+      "evaluated_temperature_K": 1586.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Al2O3",
+          "Fe2O3",
+          "TiO2",
+          "O2"
+        ],
+        "cea_covered": [
+          "Al2O3",
+          "Fe2O3",
+          "TiO2",
+          "O2"
+        ],
+        "missing_all_sources": [
+          "La2O3",
+          "La0.9Ti0.1Al0.1Fe0.9O3"
+        ]
+      },
+      "missing_species": [
+        "La2O3",
+        "La0.9Ti0.1Al0.1Fe0.9O3"
+      ],
+      "janaf_missing_species": [
+        "La2O3",
+        "La0.9Ti0.1Al0.1Fe0.9O3"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La2O3, La0.9Ti0.1Al0.1Fe0.9O3",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "La0.9Ti0.1Al0.1Fe0.9O3"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La2O3', 'La0.9Ti0.1Al0.1Fe0.9O3']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 10,
+    "original_benchmark_id": 15,
+    "family": "oxide",
+    "doi": "10.1016/j.apt.2020.04.013",
+    "year": 2020,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1313.0,
+    "truth_T_C": 1400.0,
+    "delta_T_C": 87.0,
+    "truth_precursors": "['Al2O3' 'Fe2O3' 'La2O3' 'TiO2']"
+  },
+  {
+    "target": "Na1Ti0.6Co0.1Ni0.3O2",
+    "temperature_C": 962.0,
+    "temperature_K": 1235.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Co3O4": 0.03333333333333333,
+        "Na2CO3": 0.5,
+        "NiO": 0.3,
+        "TiO2": 0.6
+      },
+      "products": {
+        "Na1Ti0.6Co0.1Ni0.3O2": 1.0,
+        "O2": 0.06666666666666667,
+        "CO2": 0.5
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 962.0,
+      "evaluated_temperature_K": 1235.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Co3O4",
+          "Na2CO3",
+          "TiO2",
+          "O2",
+          "CO2"
+        ],
+        "cea_covered": [
+          "Na2CO3",
+          "NiO",
+          "TiO2",
+          "O2",
+          "CO2"
+        ],
+        "missing_all_sources": [
+          "Na1Ti0.6Co0.1Ni0.3O2"
+        ]
+      },
+      "missing_species": [
+        "Na1Ti0.6Co0.1Ni0.3O2"
+      ],
+      "janaf_missing_species": [
+        "NiO",
+        "Na1Ti0.6Co0.1Ni0.3O2"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Na1Ti0.6Co0.1Ni0.3O2",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Na1Ti0.6Co0.1Ni0.3O2"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Na1Ti0.6Co0.1Ni0.3O2']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 11,
+    "original_benchmark_id": 16,
+    "family": "oxide",
+    "doi": "10.1016/j.jiec.2021.07.021",
+    "year": 2021,
+    "exact_match": false,
+    "precursor_recall": 0.75,
+    "pred_T_C": 962.0,
+    "truth_T_C": 900.0,
+    "delta_T_C": 62.0,
+    "truth_precursors": "['CoO' 'Na2CO3' 'NiO' 'TiO2']"
+  },
+  {
+    "target": "ZnPPt5",
+    "temperature_C": 806.0,
+    "temperature_K": 1079.15,
+    "balanced_reaction": {
+      "reactants": {
+        "P": 1.0,
+        "Pt": 5.0,
+        "Zn": 1.0
+      },
+      "products": {
+        "ZnPPt5": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 806.0,
+      "evaluated_temperature_K": 1079.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "P",
+          "Zn"
+        ],
+        "cea_covered": [
+          "P",
+          "Zn"
+        ],
+        "missing_all_sources": [
+          "Pt",
+          "ZnPPt5"
+        ]
+      },
+      "missing_species": [
+        "Pt",
+        "ZnPPt5"
+      ],
+      "janaf_missing_species": [
+        "Pt",
+        "ZnPPt5"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Pt, ZnPPt5",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "stable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.0,
+      "target_is_stable_0k": true,
+      "material_id": "mp-1025272",
+      "crystal_system": "Tetragonal",
+      "space_group": "P4/mmm",
+      "dH_rxn_0k_kJ_mol_target": -275.36,
+      "dH_rxn_0k_kJ_mol_atom": -39.34,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K DFT ground state on convex hull (Ehull = 0.0000 eV/atom), \u0394rH(0 K DFT) = -275.4 kJ/mol target (-39.3 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2A (Materials Project 0 K Ground State Stable)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Pt', 'ZnPPt5']",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 12,
+    "original_benchmark_id": 17,
+    "family": "other",
+    "doi": "10.1016/j.jssc.2019.05.009",
+    "year": 2019,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 806.0,
+    "truth_T_C": 599.85,
+    "delta_T_C": 206.14999999999998,
+    "truth_precursors": "['P' 'Pt' 'Zn']"
+  },
+  {
+    "target": "Nd3Rh2",
+    "temperature_C": 1030.0,
+    "temperature_K": 1303.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Nd": 3.0,
+        "Rh": 2.0
+      },
+      "products": {
+        "Nd3Rh2": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1030.0,
+      "evaluated_temperature_K": 1303.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [],
+        "cea_covered": [
+          "Nd"
+        ],
+        "missing_all_sources": [
+          "Rh",
+          "Nd3Rh2"
+        ]
+      },
+      "missing_species": [
+        "Rh",
+        "Nd3Rh2"
+      ],
+      "janaf_missing_species": [
+        "Nd",
+        "Rh",
+        "Nd3Rh2"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Rh, Nd3Rh2",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "stable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.0,
+      "target_is_stable_0k": true,
+      "material_id": "mp-1104743",
+      "crystal_system": "Trigonal",
+      "space_group": "R-3",
+      "dH_rxn_0k_kJ_mol_target": -296.96,
+      "dH_rxn_0k_kJ_mol_atom": -59.39,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K DFT ground state on convex hull (Ehull = 0.0000 eV/atom), \u0394rH(0 K DFT) = -297.0 kJ/mol target (-59.4 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2A (Materials Project 0 K Ground State Stable)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Rh', 'Nd3Rh2']",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 13,
+    "original_benchmark_id": 18,
+    "family": "other",
+    "doi": "10.1016/j.intermet.2020.106989",
+    "year": 2020,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1030.0,
+    "truth_T_C": 699.85,
+    "delta_T_C": 330.15,
+    "truth_precursors": "['Nd' 'Rh']"
+  },
+  {
+    "target": "Sm3Zn0.5Ge1S7",
+    "temperature_C": 1027.0,
+    "temperature_K": 1300.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Ge": 1.0,
+        "S": 7.0,
+        "Sm": 3.0,
+        "Zn": 0.5
+      },
+      "products": {
+        "Sm3Zn0.5Ge1S7": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1027.0,
+      "evaluated_temperature_K": 1300.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "S",
+          "Zn"
+        ],
+        "cea_covered": [
+          "Ge",
+          "S",
+          "Zn"
+        ],
+        "missing_all_sources": [
+          "Sm",
+          "Sm3Zn0.5Ge1S7"
+        ]
+      },
+      "missing_species": [
+        "Sm",
+        "Sm3Zn0.5Ge1S7"
+      ],
+      "janaf_missing_species": [
+        "Ge",
+        "Sm",
+        "Sm3Zn0.5Ge1S7"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Sm, Sm3Zn0.5Ge1S7",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Sm3Zn0.5Ge1S7"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Sm', 'Sm3Zn0.5Ge1S7']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 14,
+    "original_benchmark_id": 20,
+    "family": "sulfide",
+    "doi": "10.1016/j.jallcom.2021.163535",
+    "year": 2021,
+    "exact_match": false,
+    "precursor_recall": 0.0,
+    "pred_T_C": 1027.0,
+    "truth_T_C": 900.0,
+    "delta_T_C": 127.0,
+    "truth_precursors": "['GeS2' 'ZnS']"
+  },
+  {
+    "target": "EuTi2GaO7",
+    "temperature_C": 1254.0,
+    "temperature_K": 1527.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Eu2O3": 0.5,
+        "Ga2O3": 0.5,
+        "TiO2": 2.0
+      },
+      "products": {
+        "EuTi2GaO7": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1254.0,
+      "evaluated_temperature_K": 1527.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "TiO2"
+        ],
+        "cea_covered": [
+          "Ga2O3",
+          "TiO2"
+        ],
+        "missing_all_sources": [
+          "Eu2O3",
+          "EuTi2GaO7"
+        ]
+      },
+      "missing_species": [
+        "Eu2O3",
+        "EuTi2GaO7"
+      ],
+      "janaf_missing_species": [
+        "Eu2O3",
+        "Ga2O3",
+        "EuTi2GaO7"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Eu2O3, EuTi2GaO7",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "EuTi2GaO7"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Eu2O3', 'EuTi2GaO7']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 15,
+    "original_benchmark_id": 21,
+    "family": "oxide",
+    "doi": "10.1134/s0020168521070050",
+    "year": 2021,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1254.0,
+    "truth_T_C": 1299.85,
+    "delta_T_C": 45.84999999999991,
+    "truth_precursors": "['Eu2O3' 'Ga2O3' 'TiO2']"
+  },
+  {
+    "target": "Li6.4La3Zr2Ta0.6O12",
+    "temperature_C": 1103.0,
+    "temperature_K": 1376.15,
+    "balanced_reaction": {
+      "reactants": {
+        "La2O3": 1.5,
+        "Li2CO3": 3.2,
+        "Ta2O5": 0.3,
+        "ZrO2": 2.0
+      },
+      "products": {
+        "Li6.4La3Zr2Ta0.6O12": 1.0,
+        "O2": 0.6000000000000014,
+        "CO2": 3.2
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1103.0,
+      "evaluated_temperature_K": 1376.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Li2CO3",
+          "Ta2O5",
+          "ZrO2",
+          "O2",
+          "CO2"
+        ],
+        "cea_covered": [
+          "Li2CO3",
+          "Ta2O5",
+          "ZrO2",
+          "O2",
+          "CO2"
+        ],
+        "missing_all_sources": [
+          "La2O3",
+          "Li6.4La3Zr2Ta0.6O12"
+        ]
+      },
+      "missing_species": [
+        "La2O3",
+        "Li6.4La3Zr2Ta0.6O12"
+      ],
+      "janaf_missing_species": [
+        "La2O3",
+        "Li6.4La3Zr2Ta0.6O12"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La2O3, Li6.4La3Zr2Ta0.6O12",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Li6.4La3Zr2Ta0.6O12"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La2O3', 'Li6.4La3Zr2Ta0.6O12']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 16,
+    "original_benchmark_id": 22,
+    "family": "oxide",
+    "doi": "10.1016/j.jechem.2022.12.047",
+    "year": 2023,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1103.0,
+    "truth_T_C": 1000.0,
+    "delta_T_C": 103.0,
+    "truth_precursors": "['La2O3' 'Li2CO3' 'Ta2O5' 'ZrO2']"
+  },
+  {
+    "target": "Ti7Al2O15",
+    "temperature_C": 1288.0,
+    "temperature_K": 1561.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Al2O3": 1.0,
+        "TiO2": 7.0
+      },
+      "products": {
+        "Ti7Al2O15": 1.0,
+        "O2": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "known_disadvantage",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1288.0,
+      "evaluated_temperature_K": 1561.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Al2O3",
+          "TiO2",
+          "O2"
+        ],
+        "cea_covered": [
+          "Al2O3",
+          "TiO2",
+          "O2"
+        ],
+        "missing_all_sources": [
+          "Ti7Al2O15"
+        ]
+      },
+      "missing_species": [
+        "Ti7Al2O15"
+      ],
+      "janaf_missing_species": [
+        "Ti7Al2O15"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Ti7Al2O15 [Known 0 K thermodynamic disadvantage: \u0394rH = +900.3 kJ/mol]",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "near_hull_metastable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.0125,
+      "target_is_stable_0k": false,
+      "material_id": "mp-15397",
+      "crystal_system": "Monoclinic",
+      "space_group": "C2/m",
+      "dH_rxn_0k_kJ_mol_target": 900.3,
+      "dH_rxn_0k_kJ_mol_atom": 37.51,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": true,
+      "disadvantage_reason": "Severe 0 K reaction endothermicity (\u0394rH = +900.3 kJ/mol target) requiring unassisted gas evolution (['O2']) without a reducing agent in air.",
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K near-hull accessible metastable phase (Ehull = 0.0125 eV/atom), \u0394rH(0 K DFT) = 900.3 kJ/mol target (37.5 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2B (Materials Project 0 K Metastable Phase)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": true,
+      "open_risks": [
+        "Known thermodynamic disadvantage: Severe 0 K reaction endothermicity (\u0394rH = +900.3 kJ/mol target) requiring unassisted gas evolution (['O2']) without a reducing agent in air.",
+        "0 K DFT reaction endothermicity warning: Severe 0 K reaction endothermicity (\u0394rH = +900.3 kJ/mol target) requiring unassisted gas evolution (['O2']) without a reducing agent in air.",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 17,
+    "original_benchmark_id": 23,
+    "family": "oxide",
+    "doi": "10.1016/j.apsusc.2022.154776",
+    "year": 2022,
+    "exact_match": false,
+    "precursor_recall": 0.3333333333333333,
+    "pred_T_C": 1288.0,
+    "truth_T_C": 1050.0,
+    "delta_T_C": 238.0,
+    "truth_precursors": "['Al' 'Ti' 'TiO2']"
+  },
+  {
+    "target": "Ag0.05Bi1.95Se3",
+    "temperature_C": 726.0,
+    "temperature_K": 999.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Ag": 0.05,
+        "Bi": 1.95,
+        "Se": 3.0
+      },
+      "products": {
+        "Ag0.05Bi1.95Se3": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 726.0,
+      "evaluated_temperature_K": 999.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [],
+        "cea_covered": [
+          "Ag",
+          "Bi"
+        ],
+        "missing_all_sources": [
+          "Se",
+          "Ag0.05Bi1.95Se3"
+        ]
+      },
+      "missing_species": [
+        "Se",
+        "Ag0.05Bi1.95Se3"
+      ],
+      "janaf_missing_species": [
+        "Ag",
+        "Bi",
+        "Se",
+        "Ag0.05Bi1.95Se3"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Se, Ag0.05Bi1.95Se3",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Ag0.05Bi1.95Se3"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Se', 'Ag0.05Bi1.95Se3']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 18,
+    "original_benchmark_id": 25,
+    "family": "selenide_telluride",
+    "doi": "10.1063/5.0102131",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 726.0,
+    "truth_T_C": 850.0,
+    "delta_T_C": 124.0,
+    "truth_precursors": "['Ag' 'Bi' 'Se']"
+  },
+  {
+    "target": "La2TiZnO6",
+    "temperature_C": 1346.0,
+    "temperature_K": 1619.15,
+    "balanced_reaction": {
+      "reactants": {
+        "La2O3": 1.0,
+        "TiO2": 1.0,
+        "ZnO": 1.0
+      },
+      "products": {
+        "La2TiZnO6": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1346.0,
+      "evaluated_temperature_K": 1619.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "TiO2"
+        ],
+        "cea_covered": [
+          "TiO2"
+        ],
+        "missing_all_sources": [
+          "La2O3",
+          "ZnO",
+          "La2TiZnO6"
+        ]
+      },
+      "missing_species": [
+        "La2O3",
+        "ZnO",
+        "La2TiZnO6"
+      ],
+      "janaf_missing_species": [
+        "La2O3",
+        "ZnO",
+        "La2TiZnO6"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: La2O3, ZnO, La2TiZnO6",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "metastable",
+      "verdict": "warn",
+      "target_Ehull_eV_atom": 0.0431,
+      "target_is_stable_0k": false,
+      "material_id": "mp-558528",
+      "crystal_system": "Monoclinic",
+      "space_group": "P2_1/c",
+      "dH_rxn_0k_kJ_mol_target": -48.35,
+      "dH_rxn_0k_kJ_mol_atom": -4.83,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K metastable phase (Ehull = 0.0431 eV/atom; heuristic warning), \u0394rH(0 K DFT) = -48.4 kJ/mol target (-4.8 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2B (Materials Project 0 K Metastable Phase)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['La2O3', 'ZnO', 'La2TiZnO6']",
+        "Target is metastable at 0 K: Ehull = 0.0431 eV/atom (heuristic warning)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 19,
+    "original_benchmark_id": 26,
+    "family": "oxide",
+    "doi": "10.1016/j.jallcom.2019.06.199",
+    "year": 2019,
+    "exact_match": false,
+    "precursor_recall": 0.75,
+    "pred_T_C": 1346.0,
+    "truth_T_C": 1300.0,
+    "delta_T_C": 46.0,
+    "truth_precursors": "['La2O3' 'MnCO3' 'TiO2' 'ZnO']"
+  },
+  {
+    "target": "Ti2FeNiSb2",
+    "temperature_C": 1026.0,
+    "temperature_K": 1299.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Fe": 1.0,
+        "Ni": 1.0,
+        "Sb": 2.0,
+        "Ti": 2.0
+      },
+      "products": {
+        "Ti2FeNiSb2": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1026.0,
+      "evaluated_temperature_K": 1299.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Fe",
+          "Ni",
+          "Ti"
+        ],
+        "cea_covered": [
+          "Fe",
+          "Ni",
+          "Ti"
+        ],
+        "missing_all_sources": [
+          "Sb",
+          "Ti2FeNiSb2"
+        ]
+      },
+      "missing_species": [
+        "Sb",
+        "Ti2FeNiSb2"
+      ],
+      "janaf_missing_species": [
+        "Sb",
+        "Ti2FeNiSb2"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Sb, Ti2FeNiSb2",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": true,
+      "classification": "stable",
+      "verdict": "pass",
+      "target_Ehull_eV_atom": 0.0,
+      "target_is_stable_0k": true,
+      "material_id": "mp-1217120",
+      "crystal_system": "Trigonal",
+      "space_group": "R3m",
+      "dH_rxn_0k_kJ_mol_target": -373.1,
+      "dH_rxn_0k_kJ_mol_atom": -62.18,
+      "missing_species_0k": [],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target is 0 K DFT ground state on convex hull (Ehull = 0.0000 eV/atom), \u0394rH(0 K DFT) = -373.1 kJ/mol target (-62.2 kJ/mol-atom)",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 2A (Materials Project 0 K Ground State Stable)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Sb', 'Ti2FeNiSb2']",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 20,
+    "original_benchmark_id": 27,
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2022.168572",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1026.0,
+    "truth_T_C": 799.85,
+    "delta_T_C": 226.14999999999998,
+    "truth_precursors": "['Fe' 'Ni' 'Sb' 'Ti']"
+  },
+  {
+    "target": "Zr20Sc22Ti24(NbV)17",
+    "temperature_C": 928.0,
+    "temperature_K": 1201.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Nb": 17.0,
+        "Sc": 22.0,
+        "Ti": 24.0,
+        "V": 17.0,
+        "Zr": 20.0
+      },
+      "products": {
+        "Zr20Sc22Ti24(NbV)17": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 928.0,
+      "evaluated_temperature_K": 1201.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Nb",
+          "Ti",
+          "V",
+          "Zr"
+        ],
+        "cea_covered": [
+          "Nb",
+          "Sc",
+          "Ti",
+          "V",
+          "Zr"
+        ],
+        "missing_all_sources": [
+          "Zr20Sc22Ti24(NbV)17"
+        ]
+      },
+      "missing_species": [
+        "Zr20Sc22Ti24(NbV)17"
+      ],
+      "janaf_missing_species": [
+        "Sc",
+        "Zr20Sc22Ti24(NbV)17"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Zr20Sc22Ti24(NbV)17",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Zr20Sc22Ti24(NbV)17"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Zr20Sc22Ti24(NbV)17']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 21,
+    "original_benchmark_id": 28,
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2022.165295",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 928.0,
+    "truth_T_C": 999.85,
+    "delta_T_C": 71.85000000000002,
+    "truth_precursors": "['Nb' 'Sc' 'Ti' 'V' 'Zr']"
+  },
+  {
+    "target": "Fe4Ni",
+    "temperature_C": 1008.0,
+    "temperature_K": 1281.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Fe": 4.0,
+        "Ni": 1.0
+      },
+      "products": {
+        "Fe4Ni": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1008.0,
+      "evaluated_temperature_K": 1281.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Fe",
+          "Ni"
+        ],
+        "cea_covered": [
+          "Fe",
+          "Ni"
+        ],
+        "missing_all_sources": [
+          "Fe4Ni"
+        ]
+      },
+      "missing_species": [
+        "Fe4Ni"
+      ],
+      "janaf_missing_species": [
+        "Fe4Ni"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Fe4Ni",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Fe4Ni"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Fe4Ni']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 22,
+    "original_benchmark_id": 29,
+    "family": "other",
+    "doi": "10.1016/j.energy.2022.123410",
+    "year": 2022,
+    "exact_match": false,
+    "precursor_recall": 0.0,
+    "pred_T_C": 1008.0,
+    "truth_T_C": 950.0,
+    "delta_T_C": 58.0,
+    "truth_precursors": "['Fe2O3' 'NiO']"
+  },
+  {
+    "target": "Zn0.61Fe2Cu0.24Ni0.15O4",
+    "temperature_C": 814.0,
+    "temperature_K": 1087.15,
+    "balanced_reaction": {
+      "reactants": {
+        "CuO": 0.24,
+        "Fe2O3": 1.0,
+        "NiO": 0.15,
+        "ZnO": 0.61
+      },
+      "products": {
+        "Zn0.61Fe2Cu0.24Ni0.15O4": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 814.0,
+      "evaluated_temperature_K": 1087.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "CuO",
+          "Fe2O3"
+        ],
+        "cea_covered": [
+          "CuO",
+          "Fe2O3",
+          "NiO"
+        ],
+        "missing_all_sources": [
+          "ZnO",
+          "Zn0.61Fe2Cu0.24Ni0.15O4"
+        ]
+      },
+      "missing_species": [
+        "ZnO",
+        "Zn0.61Fe2Cu0.24Ni0.15O4"
+      ],
+      "janaf_missing_species": [
+        "NiO",
+        "ZnO",
+        "Zn0.61Fe2Cu0.24Ni0.15O4"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: ZnO, Zn0.61Fe2Cu0.24Ni0.15O4",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Zn0.61Fe2Cu0.24Ni0.15O4"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['ZnO', 'Zn0.61Fe2Cu0.24Ni0.15O4']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 23,
+    "original_benchmark_id": 30,
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2019.02.212",
+    "year": 2019,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 814.0,
+    "truth_T_C": 1050.0,
+    "delta_T_C": 236.0,
+    "truth_precursors": "['CuO' 'Fe2O3' 'NiO' 'ZnO']"
+  },
+  {
+    "target": "La1.25Gd0.25Mg0.5Ni7",
+    "temperature_C": 1066.0,
+    "temperature_K": 1339.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Gd": 0.25,
+        "La": 1.25,
+        "Mg": 0.5,
+        "Ni": 7.0
+      },
+      "products": {
+        "La1.25Gd0.25Mg0.5Ni7": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "inert"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1066.0,
+      "evaluated_temperature_K": 1339.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Mg",
+          "Ni"
+        ],
+        "cea_covered": [
+          "Mg",
+          "Ni"
+        ],
+        "missing_all_sources": [
+          "Gd",
+          "La",
+          "La1.25Gd0.25Mg0.5Ni7"
+        ]
+      },
+      "missing_species": [
+        "Gd",
+        "La",
+        "La1.25Gd0.25Mg0.5Ni7"
+      ],
+      "janaf_missing_species": [
+        "Gd",
+        "La",
+        "La1.25Gd0.25Mg0.5Ni7"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Gd, La, La1.25Gd0.25Mg0.5Ni7",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "La1.25Gd0.25Mg0.5Ni7"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Gd', 'La', 'La1.25Gd0.25Mg0.5Ni7']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 24,
+    "original_benchmark_id": 31,
+    "family": "other",
+    "doi": "10.1149/2.0391908jes",
+    "year": 2019,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1066.0,
+    "truth_T_C": 849.85,
+    "delta_T_C": 216.14999999999998,
+    "truth_precursors": "['Gd' 'La' 'Mg' 'Ni']"
+  },
+  {
+    "target": "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7",
+    "temperature_C": 1201.0,
+    "temperature_K": 1474.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Dy2O3": 1.0,
+        "GeO2": 0.4,
+        "HfO2": 0.4,
+        "SnO2": 0.4,
+        "TiO2": 0.4,
+        "ZrO2": 0.4
+      },
+      "products": {
+        "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7": 1.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1201.0,
+      "evaluated_temperature_K": 1474.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "TiO2",
+          "ZrO2"
+        ],
+        "cea_covered": [
+          "GeO2",
+          "SnO2",
+          "TiO2",
+          "ZrO2"
+        ],
+        "missing_all_sources": [
+          "Dy2O3",
+          "HfO2",
+          "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7"
+        ]
+      },
+      "missing_species": [
+        "Dy2O3",
+        "HfO2",
+        "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7"
+      ],
+      "janaf_missing_species": [
+        "Dy2O3",
+        "GeO2",
+        "HfO2",
+        "SnO2",
+        "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Dy2O3, HfO2, Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Dy2O3', 'HfO2', 'Dy2Hf0.4Zr0.4Ti0.4Sn0.4Ge0.4O7']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 25,
+    "original_benchmark_id": 32,
+    "family": "oxide",
+    "doi": "10.1016/j.jallcom.2021.160773",
+    "year": 2021,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1201.0,
+    "truth_T_C": 1400.0,
+    "delta_T_C": 199.0,
+    "truth_precursors": "['Dy2O3' 'GeO2' 'HfO2' 'SnO2' 'TiO2' 'ZrO2']"
+  },
+  {
+    "target": "Na0.5Eu0.005Ti1Bi0.495O3",
+    "temperature_C": 1107.0,
+    "temperature_K": 1380.15,
+    "balanced_reaction": {
+      "reactants": {
+        "Bi2O3": 0.2475,
+        "Eu2O3": 0.0025,
+        "Na2CO3": 0.25,
+        "TiO2": 1.0
+      },
+      "products": {
+        "Na0.5Eu0.005Ti1Bi0.495O3": 1.0,
+        "CO2": 0.25
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1107.0,
+      "evaluated_temperature_K": 1380.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Na2CO3",
+          "TiO2",
+          "CO2"
+        ],
+        "cea_covered": [
+          "Na2CO3",
+          "TiO2",
+          "CO2"
+        ],
+        "missing_all_sources": [
+          "Bi2O3",
+          "Eu2O3",
+          "Na0.5Eu0.005Ti1Bi0.495O3"
+        ]
+      },
+      "missing_species": [
+        "Bi2O3",
+        "Eu2O3",
+        "Na0.5Eu0.005Ti1Bi0.495O3"
+      ],
+      "janaf_missing_species": [
+        "Bi2O3",
+        "Eu2O3",
+        "Na0.5Eu0.005Ti1Bi0.495O3"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Bi2O3, Eu2O3, Na0.5Eu0.005Ti1Bi0.495O3",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Na0.5Eu0.005Ti1Bi0.495O3"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Bi2O3', 'Eu2O3', 'Na0.5Eu0.005Ti1Bi0.495O3']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 26,
+    "original_benchmark_id": 33,
+    "family": "oxide",
+    "doi": "10.1063/5.0031305",
+    "year": 2020,
+    "exact_match": false,
+    "precursor_recall": 0.5,
+    "pred_T_C": 1107.0,
+    "truth_T_C": 1180.0,
+    "delta_T_C": 73.0,
+    "truth_precursors": "['Eu2O3' 'Na0.5Ti1Bi0.5O3']"
+  },
+  {
+    "target": "Sr9Y(PO4)7",
+    "temperature_C": 1200.0,
+    "temperature_K": 1473.15,
+    "balanced_reaction": {
+      "reactants": {
+        "PH6NO4": 7.0,
+        "SrCO3": 9.0,
+        "Y2O3": 0.5
+      },
+      "products": {
+        "Sr9Y(PO4)7": 1.0,
+        "CO2": 9.0,
+        "H2O": 10.5,
+        "NH3": 7.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1200.0,
+      "evaluated_temperature_K": 1473.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "CO2",
+          "H2O",
+          "NH3"
+        ],
+        "cea_covered": [
+          "SrCO3",
+          "CO2",
+          "H2O",
+          "NH3"
+        ],
+        "missing_all_sources": [
+          "PH6NO4",
+          "Y2O3",
+          "Sr9Y(PO4)7"
+        ]
+      },
+      "missing_species": [
+        "PH6NO4",
+        "Y2O3",
+        "Sr9Y(PO4)7"
+      ],
+      "janaf_missing_species": [
+        "PH6NO4",
+        "SrCO3",
+        "Y2O3",
+        "Sr9Y(PO4)7"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: PH6NO4, Y2O3, Sr9Y(PO4)7",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Sr9Y(PO4)7"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['PH6NO4', 'Y2O3', 'Sr9Y(PO4)7']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 27,
+    "original_benchmark_id": 34,
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2021.09.011",
+    "year": 2021,
+    "exact_match": false,
+    "precursor_recall": 0.6,
+    "pred_T_C": 1200.0,
+    "truth_T_C": 1400.0,
+    "delta_T_C": 200.0,
+    "truth_precursors": "['Eu2O3' 'Gd2O3' 'PH6NO4' 'SrCO3' 'Y2O3']"
+  },
+  {
+    "target": "Ba2SrCoSb2O9",
+    "temperature_C": 1130.0,
+    "temperature_K": 1403.15,
+    "balanced_reaction": {
+      "reactants": {
+        "BaCO3": 2.0,
+        "Co3O4": 0.3333333333333333,
+        "Sb2O5": 1.0,
+        "SrCO3": 1.0
+      },
+      "products": {
+        "Ba2SrCoSb2O9": 1.0,
+        "O2": 0.16666666666666652,
+        "CO2": 3.0
+      }
+    },
+    "atmosphere": {
+      "kind": "air"
+    },
+    "finite_T_thermodynamics": {
+      "status": "unknown",
+      "verdict": "unknown",
+      "dG_kJ_mol_target": null,
+      "dG0_kJ_mol_target": null,
+      "log10_K": null,
+      "evaluated_temperature_C": 1130.0,
+      "evaluated_temperature_K": 1403.15,
+      "applicable_temperature_range": "298.15 K - 2000.00 K (NIST-JANAF) / 200 K - 6000 K (NASA CEA)",
+      "species_coverage": {
+        "janaf_covered": [
+          "Co3O4",
+          "O2",
+          "CO2"
+        ],
+        "cea_covered": [
+          "BaCO3",
+          "SrCO3",
+          "O2",
+          "CO2"
+        ],
+        "missing_all_sources": [
+          "Sb2O5",
+          "Ba2SrCoSb2O9"
+        ]
+      },
+      "missing_species": [
+        "Sb2O5",
+        "Ba2SrCoSb2O9"
+      ],
+      "janaf_missing_species": [
+        "BaCO3",
+        "Sb2O5",
+        "SrCO3",
+        "Ba2SrCoSb2O9"
+      ],
+      "data_sources": [
+        "NIST-JANAF Thermochemical Tables",
+        "NASA CEA Chemical Equilibrium Database"
+      ],
+      "summary": "missing tabulated \u0394fG\u00b0 for: Sb2O5, Ba2SrCoSb2O9",
+      "assumptions": [
+        "pure stoichiometric condensed phases (unit activity)",
+        "ideal gas partial pressures",
+        "no extrapolation beyond tabulated temperature bounds"
+      ]
+    },
+    "mp_0k_stability": {
+      "target_in_materials_project": false,
+      "classification": "unknown",
+      "verdict": "unknown",
+      "target_Ehull_eV_atom": null,
+      "target_is_stable_0k": null,
+      "material_id": null,
+      "crystal_system": null,
+      "space_group": null,
+      "dH_rxn_0k_kJ_mol_target": null,
+      "dH_rxn_0k_kJ_mol_atom": null,
+      "missing_species_0k": [
+        "Ba2SrCoSb2O9"
+      ],
+      "known_thermodynamic_disadvantage": false,
+      "disadvantage_reason": null,
+      "provenance": "Materials Project 0 K DFT Ground State (PBE/PBE+U)",
+      "summary": "Target phase unindexed in Materials Project 0 K DFT database",
+      "scientific_role": "0 K convex hull stability evidence only; NOT finite-temperature \u0394rG proof",
+      "heuristic_screening_parameters": {
+        "ground_state_tol_eV_atom": 0.001,
+        "near_hull_heuristic_eV_atom": 0.03,
+        "metastable_warn_heuristic_eV_atom": 0.08,
+        "note": "Configurable screening heuristics, not universal proofs of synthesis impossibility."
+      }
+    },
+    "volatility": {
+      "verdict": "unknown",
+      "summary": "volatility not evaluated",
+      "details": {}
+    },
+    "redox": {
+      "verdict": "unknown",
+      "summary": "redox not evaluated",
+      "details": {}
+    },
+    "overall_verification": {
+      "status": "ADMISSIBLE_REQUIRES_HUMAN_REVIEW",
+      "confidence_tier": "Tier 3 (Novel Phase Uncatalogued in Materials Project)",
+      "all_mandatory_checks_passed": false,
+      "known_thermodynamic_disadvantage": false,
+      "open_risks": [
+        "Finite-T reaction thermodynamics unknown: missing tabulated \u0394fG\u00b0 for ['Sb2O5', 'Ba2SrCoSb2O9']",
+        "Target phase unindexed in Materials Project 0 K DFT database (novel uncatalogued composition)",
+        "Volatility unquantified: high-temperature vapor species untabulated",
+        "Redox unquantified: cation predominance data incomplete"
+      ]
+    },
+    "record_id": 28,
+    "original_benchmark_id": 35,
+    "family": "oxide",
+    "doi": "10.1016/j.jssc.2022.123701",
+    "year": 2022,
+    "exact_match": true,
+    "precursor_recall": 1.0,
+    "pred_T_C": 1130.0,
+    "truth_T_C": 1350.0,
+    "delta_T_C": 220.0,
+    "truth_precursors": "['BaCO3' 'Co3O4' 'Sb2O5' 'SrCO3']"
+  }
+]

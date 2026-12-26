@@ -1,0 +1,2581 @@
+{
+  "execution_time_s": 1374.96,
+  "T33_paired_statistical_counts_and_holm": {
+    "family_1_Stratified_N220": {
+      "family_name": "Stratified_N220",
+      "m_tests_in_family": 8,
+      "binary_mcnemar_tests": [
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.4045,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.5818,
+          "bootstrap_95ci_delta": [
+            0.5182,
+            0.6455
+          ],
+          "concordant_n11_both_pass": 89,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 128,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 5.877471754111438e-39,
+          "p_holm_adjusted": 4.70197740328915e-38,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__strict",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.4045,
+          "rate_B": 0.6409,
+          "delta_B_minus_A": 0.2364,
+          "bootstrap_95ci_delta": [
+            0.1636,
+            0.3045
+          ],
+          "concordant_n11_both_pass": 77,
+          "concordant_n00_both_fail": 67,
+          "discordant_n10_B_wins": 64,
+          "discordant_n01_A_wins": 12,
+          "p_raw": 1.0023457813247953e-09,
+          "p_holm_adjusted": 4.009383125299181e-09,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_A_AgnosticNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "bootstrap_95ci_delta": [
+            0.1636,
+            0.2682
+          ],
+          "concordant_n11_both_pass": 170,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 47,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.4210854715202004e-14,
+          "p_holm_adjusted": 8.526512829121202e-14,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_C_CondNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "bootstrap_95ci_delta": [
+            0.1636,
+            0.2682
+          ],
+          "concordant_n11_both_pass": 170,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 47,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.4210854715202004e-14,
+          "p_holm_adjusted": 8.526512829121202e-14,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_B_AgnosticRerank__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.9818,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.0045,
+          "bootstrap_95ci_delta": [
+            0.0,
+            0.0136
+          ],
+          "concordant_n11_both_pass": 216,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 1,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.0,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__precursor_top1",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.6727,
+          "rate_B": 0.5864,
+          "delta_B_minus_A": -0.0864,
+          "bootstrap_95ci_delta": [
+            -0.1455,
+            -0.0273
+          ],
+          "concordant_n11_both_pass": 116,
+          "concordant_n00_both_fail": 59,
+          "discordant_n10_B_wins": 13,
+          "discordant_n01_A_wins": 32,
+          "p_raw": 0.006608822842281368,
+          "p_holm_adjusted": 0.013217645684562736,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Stratified_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__method_accuracy",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.5455,
+          "rate_B": 0.9409,
+          "delta_B_minus_A": 0.3955,
+          "bootstrap_95ci_delta": [
+            0.3318,
+            0.4591
+          ],
+          "concordant_n11_both_pass": 120,
+          "concordant_n00_both_fail": 13,
+          "discordant_n10_B_wins": 87,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.2924697071141057e-26,
+          "p_holm_adjusted": 9.04728794979874e-26,
+          "significant_holm_alpha05": true
+        }
+      ],
+      "continuous_temperature_wilcoxon": {
+        "comparison": "Stratified_N220__Continuous_Temp_MAE_D_vs_PF",
+        "test_type": "Exact/paired two-sided Wilcoxon signed-rank",
+        "n_paired_with_both_T": 185,
+        "pf_mae_C": 184.15,
+        "d_mae_C": 206.72,
+        "delta_D_minus_PF_C": 22.57,
+        "bootstrap_95ci_delta_C": [
+          -1.23,
+          45.53
+        ],
+        "p_raw": 0.000179647170341615,
+        "p_holm_adjusted": 0.0005389415110248451,
+        "significant_holm_alpha05": true
+      }
+    },
+    "family_2_Temporal_Disjoint_N150": {
+      "family_name": "Temporal_Disjoint_N150",
+      "m_tests_in_family": 7,
+      "binary_mcnemar_tests": [
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_PrecursorFirst_Matched__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.7267,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2267,
+          "bootstrap_95ci_delta": [
+            0.1533,
+            0.3067
+          ],
+          "concordant_n11_both_pass": 105,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 38,
+          "discordant_n01_A_wins": 4,
+          "p_raw": 5.65314621780999e-08,
+          "p_holm_adjusted": 2.826573108904995e-07,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_PrecursorFirst_Matched__strict",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.7267,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2267,
+          "bootstrap_95ci_delta": [
+            0.1533,
+            0.3067
+          ],
+          "concordant_n11_both_pass": 105,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 38,
+          "discordant_n01_A_wins": 4,
+          "p_raw": 5.65314621780999e-08,
+          "p_holm_adjusted": 2.826573108904995e-07,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_A_AgnosticNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.7267,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2267,
+          "bootstrap_95ci_delta": [
+            0.16,
+            0.2933
+          ],
+          "concordant_n11_both_pass": 109,
+          "concordant_n00_both_fail": 7,
+          "discordant_n10_B_wins": 34,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.1641532182693481e-10,
+          "p_holm_adjusted": 8.149072527885437e-10,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_C_CondNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.74,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2133,
+          "bootstrap_95ci_delta": [
+            0.1467,
+            0.28
+          ],
+          "concordant_n11_both_pass": 111,
+          "concordant_n00_both_fail": 7,
+          "discordant_n10_B_wins": 32,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 4.656612873077393e-10,
+          "p_holm_adjusted": 2.7939677238464355e-09,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_B_AgnosticRerank__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.94,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.0133,
+          "bootstrap_95ci_delta": [
+            0.0,
+            0.0333
+          ],
+          "concordant_n11_both_pass": 141,
+          "concordant_n00_both_fail": 7,
+          "discordant_n10_B_wins": 2,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 0.5,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        },
+        {
+          "comparison": "Temporal_Disjoint_N150__ProcessFirst_D_vs_PrecursorFirst_Matched__precursor_top1",
+          "test_type": "Exact two-sided McNemar",
+          "n": 150,
+          "rate_A": 0.5067,
+          "rate_B": 0.52,
+          "delta_B_minus_A": 0.0133,
+          "bootstrap_95ci_delta": [
+            -0.04,
+            0.0667
+          ],
+          "concordant_n11_both_pass": 68,
+          "concordant_n00_both_fail": 64,
+          "discordant_n10_B_wins": 10,
+          "discordant_n01_A_wins": 8,
+          "p_raw": 0.8145294189453125,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        }
+      ],
+      "continuous_temperature_wilcoxon": {
+        "comparison": "Temporal_Disjoint_N150__Continuous_Temp_MAE_D_vs_PF",
+        "test_type": "Exact/paired two-sided Wilcoxon signed-rank",
+        "n_paired_with_both_T": 115,
+        "pf_mae_C": 214.91,
+        "d_mae_C": 212.15,
+        "delta_D_minus_PF_C": -2.76,
+        "bootstrap_95ci_delta_C": [
+          -21.7,
+          15.47
+        ],
+        "p_raw": 0.8385683131456199,
+        "p_holm_adjusted": 1.0,
+        "significant_holm_alpha05": false
+      }
+    },
+    "family_3_Uniform_Seed42_N220": {
+      "family_name": "Uniform_Seed42_N220",
+      "m_tests_in_family": 8,
+      "binary_mcnemar_tests": [
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.6773,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.3136,
+          "bootstrap_95ci_delta": [
+            0.25,
+            0.3773
+          ],
+          "concordant_n11_both_pass": 148,
+          "concordant_n00_both_fail": 1,
+          "discordant_n10_B_wins": 70,
+          "discordant_n01_A_wins": 1,
+          "p_raw": 6.098637220230962e-20,
+          "p_holm_adjusted": 4.87890977618477e-19,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__strict",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.6773,
+          "rate_B": 0.9818,
+          "delta_B_minus_A": 0.3045,
+          "bootstrap_95ci_delta": [
+            0.2455,
+            0.3682
+          ],
+          "concordant_n11_both_pass": 148,
+          "concordant_n00_both_fail": 3,
+          "discordant_n10_B_wins": 68,
+          "discordant_n01_A_wins": 1,
+          "p_raw": 2.371692252312041e-19,
+          "p_holm_adjusted": 1.6601845766184287e-18,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_A_AgnosticNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.8091,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.1818,
+          "bootstrap_95ci_delta": [
+            0.1318,
+            0.2318
+          ],
+          "concordant_n11_both_pass": 178,
+          "concordant_n00_both_fail": 2,
+          "discordant_n10_B_wins": 40,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.8189894035458565e-12,
+          "p_holm_adjusted": 1.0913936421275139e-11,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_C_CondNoPhys__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.8136,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.1773,
+          "bootstrap_95ci_delta": [
+            0.1273,
+            0.2273
+          ],
+          "concordant_n11_both_pass": 179,
+          "concordant_n00_both_fail": 2,
+          "discordant_n10_B_wins": 39,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 3.637978807091713e-12,
+          "p_holm_adjusted": 1.8189894035458565e-11,
+          "significant_holm_alpha05": true
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_B_AgnosticRerank__admissible",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.9909,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.0,
+          "bootstrap_95ci_delta": [
+            0.0,
+            0.0
+          ],
+          "concordant_n11_both_pass": 218,
+          "concordant_n00_both_fail": 2,
+          "discordant_n10_B_wins": 0,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 1.0,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__precursor_top1",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.6136,
+          "rate_B": 0.5864,
+          "delta_B_minus_A": -0.0273,
+          "bootstrap_95ci_delta": [
+            -0.0773,
+            0.0227
+          ],
+          "concordant_n11_both_pass": 116,
+          "concordant_n00_both_fail": 72,
+          "discordant_n10_B_wins": 13,
+          "discordant_n01_A_wins": 19,
+          "p_raw": 0.37708558747544885,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        },
+        {
+          "comparison": "Uniform_Seed42_N220__ProcessFirst_D_vs_PrecursorFirst_Matched__method_accuracy",
+          "test_type": "Exact two-sided McNemar",
+          "n": 220,
+          "rate_A": 0.9909,
+          "rate_B": 1.0,
+          "delta_B_minus_A": 0.0091,
+          "bootstrap_95ci_delta": [
+            0.0,
+            0.0227
+          ],
+          "concordant_n11_both_pass": 218,
+          "concordant_n00_both_fail": 0,
+          "discordant_n10_B_wins": 2,
+          "discordant_n01_A_wins": 0,
+          "p_raw": 0.5,
+          "p_holm_adjusted": 1.0,
+          "significant_holm_alpha05": false
+        }
+      ],
+      "continuous_temperature_wilcoxon": {
+        "comparison": "Uniform_Seed42_N220__Continuous_Temp_MAE_D_vs_PF",
+        "test_type": "Exact/paired two-sided Wilcoxon signed-rank",
+        "n_paired_with_both_T": 186,
+        "pf_mae_C": 183.52,
+        "d_mae_C": 187.87,
+        "delta_D_minus_PF_C": 4.35,
+        "bootstrap_95ci_delta_C": [
+          -13.09,
+          20.79
+        ],
+        "p_raw": 0.04362010058577649,
+        "p_holm_adjusted": 0.17448040234310597,
+        "significant_holm_alpha05": false
+      }
+    }
+  },
+  "T34_publication_clustered_and_lopo_post_phase1": {
+    "bootstrap_resamples": 10000,
+    "cohort_A1_Stratified_220_DOI_clusters": [
+      {
+        "comparison": "D_vs_PF_Matched__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 218,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.4045,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.5818,
+          "doi_clustered_bootstrap_95ci": [
+            0.516,
+            0.6471
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.4037,
+          "rate_B": 0.9862,
+          "delta_B_minus_A": 0.5826,
+          "doi_clustered_bootstrap_95ci": [
+            0.5183,
+            0.6468
+          ],
+          "cluster_wilcoxon_p": 1.8577351435735865e-29,
+          "cluster_paired_ttest_p": 4.814909469599018e-43
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 218,
+          "rec_delta_min": 0.578,
+          "rec_delta_median": 0.5799,
+          "rec_delta_max": 0.5872,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.5806,
+          "pub_delta_median": 0.5806,
+          "pub_delta_max": 0.5853,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1016/j.jeurceramsoc.2005.03.137",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5872,
+              "pub_delta_without_group": 0.5853,
+              "abs_rec_shift": 0.00534
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.578,
+              "pub_delta_without_group": 0.5806,
+              "abs_rec_shift": 0.00384
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5845,
+              "pub_delta_without_group": 0.5853,
+              "abs_rec_shift": 0.00266
+            },
+            {
+              "group": "10.1016/j.ssc.2008.05.010",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5845,
+              "pub_delta_without_group": 0.5853,
+              "abs_rec_shift": 0.00266
+            },
+            {
+              "group": "10.1103/physrevb.95.144108",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5845,
+              "pub_delta_without_group": 0.5853,
+              "abs_rec_shift": 0.00266
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_A_AgnosticNoPhys__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 218,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "doi_clustered_bootstrap_95ci": [
+            0.1598,
+            0.2694
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.7752,
+          "rate_B": 0.9862,
+          "delta_B_minus_A": 0.211,
+          "doi_clustered_bootstrap_95ci": [
+            0.156,
+            0.2661
+          ],
+          "cluster_wilcoxon_p": 1.1825298845719069e-11,
+          "cluster_paired_ttest_p": 7.874826932147457e-13
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 218,
+          "rec_delta_min": 0.2064,
+          "rec_delta_median": 0.2146,
+          "rec_delta_max": 0.2156,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2074,
+          "pub_delta_median": 0.212,
+          "pub_delta_max": 0.212,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2064,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00721
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10948-021-06019-1",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10854-018-8782-0",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_B_AgnosticRerank__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 218,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.9818,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.0045,
+          "doi_clustered_bootstrap_95ci": [
+            0.0,
+            0.0138
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.9817,
+          "rate_B": 0.9862,
+          "delta_B_minus_A": 0.0046,
+          "doi_clustered_bootstrap_95ci": [
+            0.0,
+            0.0138
+          ],
+          "cluster_wilcoxon_p": 0.31731050786291415,
+          "cluster_paired_ttest_p": 0.31842429469486705
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 218,
+          "rec_delta_min": 0.0,
+          "rec_delta_median": 0.0046,
+          "rec_delta_max": 0.0046,
+          "all_folds_strictly_positive_rec": false,
+          "pub_delta_min": 0.0,
+          "pub_delta_median": 0.0046,
+          "pub_delta_max": 0.0046,
+          "all_folds_strictly_positive_pub": false,
+          "top5_most_influential_groups": [
+            {
+              "group": "https://htem.nlr.gov/library/7486",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.0,
+              "pub_delta_without_group": 0.0,
+              "abs_rec_shift": 0.00455
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0046,
+              "abs_rec_shift": 4e-05
+            },
+            {
+              "group": "10.1016/j.jeurceramsoc.2005.03.137",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0046,
+              "abs_rec_shift": 4e-05
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0046,
+              "abs_rec_shift": 2e-05
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0046,
+              "abs_rec_shift": 2e-05
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_C_CondNoPhys__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 218,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "doi_clustered_bootstrap_95ci": [
+            0.1598,
+            0.2703
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.7752,
+          "rate_B": 0.9862,
+          "delta_B_minus_A": 0.211,
+          "doi_clustered_bootstrap_95ci": [
+            0.1606,
+            0.2661
+          ],
+          "cluster_wilcoxon_p": 1.1825298845719069e-11,
+          "cluster_paired_ttest_p": 7.874826932147457e-13
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 218,
+          "rec_delta_min": 0.2064,
+          "rec_delta_median": 0.2146,
+          "rec_delta_max": 0.2156,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2074,
+          "pub_delta_median": 0.212,
+          "pub_delta_max": 0.212,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2064,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00721
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10948-021-06019-1",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10854-018-8782-0",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1063/1.2800840",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2074,
+              "abs_rec_shift": 0.00359
+            }
+          ]
+        }
+      }
+    ],
+    "cohort_A2_Stratified_220_HTEM_macro_facility_collapsed": [
+      {
+        "comparison": "D_vs_PF_Matched__admissible__HTEM_COLLAPSED",
+        "n_records": 220,
+        "n_unique_clusters": 119,
+        "max_cluster_size": 100,
+        "record_weighted": {
+          "rate_A": 0.4045,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.5818,
+          "doi_clustered_bootstrap_95ci": [
+            0.3025,
+            0.7194
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.6064,
+          "rate_B": 0.9748,
+          "delta_B_minus_A": 0.3684,
+          "doi_clustered_bootstrap_95ci": [
+            0.2844,
+            0.4538
+          ],
+          "cluster_wilcoxon_p": 5.2409704151961906e-11,
+          "cluster_paired_ttest_p": 1.7998031404474276e-13
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 119,
+          "rec_delta_min": 0.3667,
+          "rec_delta_median": 0.5845,
+          "rec_delta_max": 0.5872,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.3631,
+          "pub_delta_median": 0.3715,
+          "pub_delta_max": 0.3715,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "HTEM_FACILITY_ALL_100",
+              "n_records": 100,
+              "group_delta": 0.84,
+              "rec_delta_without_group": 0.3667,
+              "pub_delta_without_group": 0.3644,
+              "abs_rec_shift": 0.21515
+            },
+            {
+              "group": "10.1016/j.jeurceramsoc.2005.03.137",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5872,
+              "pub_delta_without_group": 0.3715,
+              "abs_rec_shift": 0.00534
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.578,
+              "pub_delta_without_group": 0.3631,
+              "abs_rec_shift": 0.00384
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5845,
+              "pub_delta_without_group": 0.3715,
+              "abs_rec_shift": 0.00266
+            },
+            {
+              "group": "10.1016/j.ssc.2008.05.010",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.5845,
+              "pub_delta_without_group": 0.3715,
+              "abs_rec_shift": 0.00266
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_A_AgnosticNoPhys__admissible__HTEM_COLLAPSED",
+        "n_records": 220,
+        "n_unique_clusters": 119,
+        "max_cluster_size": 100,
+        "record_weighted": {
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "doi_clustered_bootstrap_95ci": [
+            0.1681,
+            0.2927
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.7463,
+          "rate_B": 0.9748,
+          "delta_B_minus_A": 0.2285,
+          "doi_clustered_bootstrap_95ci": [
+            0.1545,
+            0.3041
+          ],
+          "cluster_wilcoxon_p": 1.903182129217052e-07,
+          "cluster_paired_ttest_p": 3.041074302046599e-08
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 119,
+          "rec_delta_min": 0.2064,
+          "rec_delta_median": 0.2146,
+          "rec_delta_max": 0.2333,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2219,
+          "pub_delta_median": 0.2304,
+          "pub_delta_max": 0.2304,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "HTEM_FACILITY_ALL_100",
+              "n_records": 100,
+              "group_delta": 0.19,
+              "rec_delta_without_group": 0.2333,
+              "pub_delta_without_group": 0.2288,
+              "abs_rec_shift": 0.0197
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2064,
+              "pub_delta_without_group": 0.2219,
+              "abs_rec_shift": 0.00721
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2219,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2219,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10948-021-06019-1",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2219,
+              "abs_rec_shift": 0.00359
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_B_AgnosticRerank__admissible__HTEM_COLLAPSED",
+        "n_records": 220,
+        "n_unique_clusters": 119,
+        "max_cluster_size": 100,
+        "record_weighted": {
+          "rate_A": 0.9818,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.0045,
+          "doi_clustered_bootstrap_95ci": [
+            0.0,
+            0.0072
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.9747,
+          "rate_B": 0.9748,
+          "delta_B_minus_A": 0.0001,
+          "doi_clustered_bootstrap_95ci": [
+            0.0,
+            0.0003
+          ],
+          "cluster_wilcoxon_p": 0.31731050786291415,
+          "cluster_paired_ttest_p": 0.3193567566100476
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 119,
+          "rec_delta_min": 0.0,
+          "rec_delta_median": 0.0046,
+          "rec_delta_max": 0.0046,
+          "all_folds_strictly_positive_rec": false,
+          "pub_delta_min": 0.0,
+          "pub_delta_median": 0.0001,
+          "pub_delta_max": 0.0001,
+          "all_folds_strictly_positive_pub": false,
+          "top5_most_influential_groups": [
+            {
+              "group": "HTEM_FACILITY_ALL_100",
+              "n_records": 100,
+              "group_delta": 0.01,
+              "rec_delta_without_group": 0.0,
+              "pub_delta_without_group": 0.0,
+              "abs_rec_shift": 0.00455
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0001,
+              "abs_rec_shift": 4e-05
+            },
+            {
+              "group": "10.1016/j.jeurceramsoc.2005.03.137",
+              "n_records": 2,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0001,
+              "abs_rec_shift": 4e-05
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2010.10.021",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0001,
+              "abs_rec_shift": 2e-05
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.0046,
+              "pub_delta_without_group": 0.0001,
+              "abs_rec_shift": 2e-05
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "D_vs_C_CondNoPhys__admissible__HTEM_COLLAPSED",
+        "n_records": 220,
+        "n_unique_clusters": 119,
+        "max_cluster_size": 100,
+        "record_weighted": {
+          "rate_A": 0.7727,
+          "rate_B": 0.9864,
+          "delta_B_minus_A": 0.2136,
+          "doi_clustered_bootstrap_95ci": [
+            0.1719,
+            0.3115
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.7297,
+          "rate_B": 0.9748,
+          "delta_B_minus_A": 0.2451,
+          "doi_clustered_bootstrap_95ci": [
+            0.1695,
+            0.3222
+          ],
+          "cluster_wilcoxon_p": 6.79884997479191e-08,
+          "cluster_paired_ttest_p": 8.184536029960236e-09
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 119,
+          "rec_delta_min": 0.2064,
+          "rec_delta_median": 0.2146,
+          "rec_delta_max": 0.25,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2387,
+          "pub_delta_median": 0.2472,
+          "pub_delta_max": 0.2472,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "HTEM_FACILITY_ALL_100",
+              "n_records": 100,
+              "group_delta": 0.17,
+              "rec_delta_without_group": 0.25,
+              "pub_delta_without_group": 0.2458,
+              "abs_rec_shift": 0.03636
+            },
+            {
+              "group": "10.1039/b921017m",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2064,
+              "pub_delta_without_group": 0.2387,
+              "abs_rec_shift": 0.00721
+            },
+            {
+              "group": "10.1016/j.jallcom.2009.11.103",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2387,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10948-021-06019-1",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2387,
+              "abs_rec_shift": 0.00359
+            },
+            {
+              "group": "10.1007/s10854-018-8782-0",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.21,
+              "pub_delta_without_group": 0.2387,
+              "abs_rec_shift": 0.00359
+            }
+          ]
+        }
+      }
+    ],
+    "cohort_B_Temporal_150_DOI_clusters": [
+      {
+        "comparison": "Temporal150_D_vs_PF_Matched__strict",
+        "n_records": 150,
+        "n_unique_clusters": 125,
+        "max_cluster_size": 4,
+        "record_weighted": {
+          "rate_A": 0.7267,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2267,
+          "doi_clustered_bootstrap_95ci": [
+            0.1458,
+            0.3113
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.714,
+          "rate_B": 0.948,
+          "delta_B_minus_A": 0.234,
+          "doi_clustered_bootstrap_95ci": [
+            0.148,
+            0.32
+          ],
+          "cluster_wilcoxon_p": 3.5378516923146623e-06,
+          "cluster_paired_ttest_p": 3.794975638541561e-07
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 125,
+          "rec_delta_min": 0.2123,
+          "rec_delta_median": 0.2282,
+          "rec_delta_max": 0.2349,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2278,
+          "pub_delta_median": 0.2359,
+          "pub_delta_max": 0.244,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1016/j.jmmm.2021.168445",
+              "n_records": 4,
+              "group_delta": 0.75,
+              "rec_delta_without_group": 0.2123,
+              "pub_delta_without_group": 0.2298,
+              "abs_rec_shift": 0.01434
+            },
+            {
+              "group": "10.1088/1361-648x/acc15d",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2162,
+              "pub_delta_without_group": 0.2278,
+              "abs_rec_shift": 0.01045
+            },
+            {
+              "group": "10.1016/j.jallcom.2021.160828",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.2349,
+              "pub_delta_without_group": 0.244,
+              "abs_rec_shift": 0.00823
+            },
+            {
+              "group": "10.1016/j.msea.2021.141135",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.2349,
+              "pub_delta_without_group": 0.244,
+              "abs_rec_shift": 0.00823
+            },
+            {
+              "group": "10.1088/2399-6528/ac6d44",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.2349,
+              "pub_delta_without_group": 0.244,
+              "abs_rec_shift": 0.00823
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "Temporal150_D_vs_A__strict",
+        "n_records": 150,
+        "n_unique_clusters": 125,
+        "max_cluster_size": 4,
+        "record_weighted": {
+          "rate_A": 0.7267,
+          "rate_B": 0.9533,
+          "delta_B_minus_A": 0.2267,
+          "doi_clustered_bootstrap_95ci": [
+            0.1486,
+            0.3113
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.732,
+          "rate_B": 0.948,
+          "delta_B_minus_A": 0.216,
+          "doi_clustered_bootstrap_95ci": [
+            0.1479,
+            0.292
+          ],
+          "cluster_wilcoxon_p": 2.819518706501468e-07,
+          "cluster_paired_ttest_p": 3.012035094014126e-08
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 125,
+          "rec_delta_min": 0.2055,
+          "rec_delta_median": 0.2282,
+          "rec_delta_max": 0.2329,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.2097,
+          "pub_delta_median": 0.2177,
+          "pub_delta_max": 0.2177,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1016/j.jmmm.2021.168445",
+              "n_records": 4,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2055,
+              "pub_delta_without_group": 0.2097,
+              "abs_rec_shift": 0.02119
+            },
+            {
+              "group": "10.1016/j.clay.2022.106670",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2162,
+              "pub_delta_without_group": 0.2097,
+              "abs_rec_shift": 0.01045
+            },
+            {
+              "group": "10.1016/j.jssc.2021.122832",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2162,
+              "pub_delta_without_group": 0.2097,
+              "abs_rec_shift": 0.01045
+            },
+            {
+              "group": "10.1088/1361-648x/acf74e",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.2162,
+              "pub_delta_without_group": 0.2097,
+              "abs_rec_shift": 0.01045
+            },
+            {
+              "group": "10.1016/j.jallcom.2023.169475",
+              "n_records": 4,
+              "group_delta": 0.0,
+              "rec_delta_without_group": 0.2329,
+              "pub_delta_without_group": 0.2177,
+              "abs_rec_shift": 0.00621
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "Temporal150_D_vs_PF_Matched__top1",
+        "n_records": 150,
+        "n_unique_clusters": 125,
+        "max_cluster_size": 4,
+        "record_weighted": {
+          "rate_A": 0.5067,
+          "rate_B": 0.52,
+          "delta_B_minus_A": 0.0133,
+          "doi_clustered_bootstrap_95ci": [
+            -0.053,
+            0.0878
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.504,
+          "rate_B": 0.492,
+          "delta_B_minus_A": -0.012,
+          "doi_clustered_bootstrap_95ci": [
+            -0.068,
+            0.044
+          ],
+          "cluster_wilcoxon_p": 0.6074350388616556,
+          "cluster_paired_ttest_p": 0.6761626622902386
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 125,
+          "rec_delta_min": -0.0137,
+          "rec_delta_median": 0.0134,
+          "rec_delta_max": 0.0203,
+          "all_folds_strictly_positive_rec": false,
+          "pub_delta_min": -0.0202,
+          "pub_delta_median": -0.0121,
+          "pub_delta_max": -0.004,
+          "all_folds_strictly_positive_pub": false,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1016/j.jmmm.2021.168445",
+              "n_records": 4,
+              "group_delta": 1.0,
+              "rec_delta_without_group": -0.0137,
+              "pub_delta_without_group": -0.0202,
+              "abs_rec_shift": 0.02703
+            },
+            {
+              "group": "10.1016/j.solidstatesciences.2021.106779",
+              "n_records": 2,
+              "group_delta": -0.5,
+              "rec_delta_without_group": 0.0203,
+              "pub_delta_without_group": -0.0081,
+              "abs_rec_shift": 0.00694
+            },
+            {
+              "group": "10.1016/j.ceramint.2021.12.326",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.0201,
+              "pub_delta_without_group": -0.004,
+              "abs_rec_shift": 0.0068
+            },
+            {
+              "group": "10.1016/j.ceramint.2022.02.098",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.0201,
+              "pub_delta_without_group": -0.004,
+              "abs_rec_shift": 0.0068
+            },
+            {
+              "group": "10.1016/j.ceramint.2022.09.022",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.0201,
+              "pub_delta_without_group": -0.004,
+              "abs_rec_shift": 0.0068
+            }
+          ]
+        }
+      }
+    ],
+    "cohort_C_Uniform_220_DOI_clusters": [
+      {
+        "comparison": "Uniform220_D_vs_PF_Matched__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 217,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.6773,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.3136,
+          "doi_clustered_bootstrap_95ci": [
+            0.25,
+            0.3784
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.6774,
+          "rate_B": 0.9908,
+          "delta_B_minus_A": 0.3134,
+          "doi_clustered_bootstrap_95ci": [
+            0.2488,
+            0.3779
+          ],
+          "cluster_wilcoxon_p": 4.380375421331063e-16,
+          "cluster_paired_ttest_p": 9.165298814054635e-19
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 217,
+          "rec_delta_min": 0.3073,
+          "rec_delta_median": 0.3151,
+          "rec_delta_max": 0.3196,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.3102,
+          "pub_delta_median": 0.3148,
+          "pub_delta_max": 0.3194,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1021/cm5035358",
+              "n_records": 2,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.3073,
+              "pub_delta_without_group": 0.3102,
+              "abs_rec_shift": 0.0063
+            },
+            {
+              "group": "10.1063/1.4869797",
+              "n_records": 1,
+              "group_delta": -1.0,
+              "rec_delta_without_group": 0.3196,
+              "pub_delta_without_group": 0.3194,
+              "abs_rec_shift": 0.006
+            },
+            {
+              "group": "10.1016/s0167-2738(00)00731-1",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.3105,
+              "pub_delta_without_group": 0.3102,
+              "abs_rec_shift": 0.00313
+            },
+            {
+              "group": "10.1016/j.matlet.2011.10.107",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.3105,
+              "pub_delta_without_group": 0.3102,
+              "abs_rec_shift": 0.00313
+            },
+            {
+              "group": "10.1007/s11663-012-9777-5",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.3105,
+              "pub_delta_without_group": 0.3102,
+              "abs_rec_shift": 0.00313
+            }
+          ]
+        }
+      },
+      {
+        "comparison": "Uniform220_D_vs_A__admissible",
+        "n_records": 220,
+        "n_unique_clusters": 217,
+        "max_cluster_size": 2,
+        "record_weighted": {
+          "rate_A": 0.8091,
+          "rate_B": 0.9909,
+          "delta_B_minus_A": 0.1818,
+          "doi_clustered_bootstrap_95ci": [
+            0.1324,
+            0.2342
+          ]
+        },
+        "publication_weighted": {
+          "rate_A": 0.8088,
+          "rate_B": 0.9908,
+          "delta_B_minus_A": 0.182,
+          "doi_clustered_bootstrap_95ci": [
+            0.1336,
+            0.235
+          ],
+          "cluster_wilcoxon_p": 4.040854277244357e-10,
+          "cluster_paired_ttest_p": 4.0135819082755795e-11
+        },
+        "leave_one_publication_out_sensitivity": {
+          "n_lopo_folds": 217,
+          "rec_delta_min": 0.1781,
+          "rec_delta_median": 0.1826,
+          "rec_delta_max": 0.1835,
+          "all_folds_strictly_positive_rec": true,
+          "pub_delta_min": 0.1782,
+          "pub_delta_median": 0.1829,
+          "pub_delta_max": 0.1829,
+          "all_folds_strictly_positive_pub": true,
+          "top5_most_influential_groups": [
+            {
+              "group": "10.1007/s11663-012-9777-5",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.1781,
+              "pub_delta_without_group": 0.1782,
+              "abs_rec_shift": 0.00374
+            },
+            {
+              "group": "10.1016/j.ssc.2009.05.043",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.1781,
+              "pub_delta_without_group": 0.1782,
+              "abs_rec_shift": 0.00374
+            },
+            {
+              "group": "10.1016/j.saa.2017.03.051",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.1781,
+              "pub_delta_without_group": 0.1782,
+              "abs_rec_shift": 0.00374
+            },
+            {
+              "group": "10.1016/j.cemconres.2016.04.008",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.1781,
+              "pub_delta_without_group": 0.1782,
+              "abs_rec_shift": 0.00374
+            },
+            {
+              "group": "10.1016/j.jeurceramsoc.2020.08.015",
+              "n_records": 1,
+              "group_delta": 1.0,
+              "rec_delta_without_group": 0.1781,
+              "pub_delta_without_group": 0.1782,
+              "abs_rec_shift": 0.00374
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "T35_temperature_denominator_reconciliation_185_vs_186": {
+    "reconciliation_summary": "The 185-case and 186-case denominators come from two distinct N=220 test samples and different inclusion rules: (1) The 185-case paired comparison operates on Stratified_N220 (rng=77, 120 bulk + 100 thin film), where 190/220 carry GT temperatures and 5 thin-film targets lose ProcessFirst numeric T due to Tier-3 / exploratory abstention, leaving exactly n=185 paired targets. (2) The 186-case internal conformal audit operates on Uniform_Seed42_N220 (rng=42, 218 bulk + 2 sputter), where 186/220 carry GT temperatures and all 186/186 have calibrated Tier-1/2 conformal intervals.",
+    "cohort_185_Stratified_N220": {
+      "n_total": 220,
+      "n_with_gt_T": 190,
+      "n_missing_gt_T": 30,
+      "n_excluded_after_abstained_or_missing_pred": 5,
+      "n_paired_evaluated": 185,
+      "excluded_records": [
+        {
+          "process_id": "HTEM_9892",
+          "target": "ZnOSnIn",
+          "method_true": "sputter_deposition",
+          "pred_method": "physical_vapor_deposition_other",
+          "reason_excluded": "Tier-3 exploratory numeric T abstained (PVD-other)"
+        },
+        {
+          "process_id": "HTEM_8567",
+          "target": "TaSnCo",
+          "method_true": "sputter_deposition",
+          "pred_method": "physical_vapor_deposition_other",
+          "reason_excluded": "Tier-3 exploratory numeric T abstained (PVD-other)"
+        },
+        {
+          "process_id": "HTEM_7844",
+          "target": "TaSnCo",
+          "method_true": "sputter_deposition",
+          "pred_method": "physical_vapor_deposition_other",
+          "reason_excluded": "Tier-3 exploratory numeric T abstained (PVD-other)"
+        },
+        {
+          "process_id": "HTEM_7412",
+          "target": "TaSnCo",
+          "method_true": "sputter_deposition",
+          "pred_method": "physical_vapor_deposition_other",
+          "reason_excluded": "Tier-3 exploratory numeric T abstained (PVD-other)"
+        },
+        {
+          "process_id": "HTEM_8860",
+          "target": "InSeCuGa",
+          "method_true": "sputter_deposition",
+          "pred_method": "physical_vapor_deposition_other",
+          "reason_excluded": "Tier-3 exploratory numeric T abstained (PVD-other)"
+        }
+      ]
+    },
+    "cohort_186_Uniform_Seed42_N220": {
+      "n_total": 220,
+      "n_with_gt_T": 186,
+      "n_missing_gt_T": 34,
+      "n_with_conformal_intervals": 186
+    }
+  },
+  "T36_same_case_ald_temperature_comparisons": {
+    "test13_same_case_persistence": {
+      "n_total": 13,
+      "persisted_resolved_in_both": [],
+      "disappeared_after_doi_masking": [
+        2,
+        3
+      ],
+      "entered_after_doi_masking": [],
+      "identical_resolved_subset_n": 2,
+      "resolved_subset_curated_mae_C": 0.0,
+      "resolved_subset_stage1_neural_mae_C": 397.0,
+      "abstained_subset_n": 11,
+      "abstained_subset_stage1_neural_mae_C": 348.5
+    },
+    "full_atomiclimits_same_case_lodo": {
+      "pool_label": "All_Clean_AtomicLimits",
+      "n_total": 141,
+      "persisted_in_both_count": 10,
+      "disappeared_after_masking_count": 15,
+      "entered_after_masking_count": 0,
+      "mae_on_identical_persisted_subset_unmasked_C": 104.5,
+      "mae_on_identical_persisted_subset_masked_C": 104.5,
+      "mae_on_disappeared_self_doi_subset_unmasked_C": 1.6
+    },
+    "strictly_out_of_trainval_same_case_lodo": {
+      "pool_label": "Out_Of_TrainVal_AtomicLimits",
+      "n_total": 44,
+      "persisted_in_both_count": 5,
+      "disappeared_after_masking_count": 10,
+      "entered_after_masking_count": 0,
+      "mae_on_identical_persisted_subset_unmasked_C": 142.5,
+      "mae_on_identical_persisted_subset_masked_C": 142.5,
+      "mae_on_disappeared_self_doi_subset_unmasked_C": 0.0
+    }
+  },
+  "T37_all_13_ald_test_queries_trace": {
+    "n_test_ald": 13,
+    "queries": [
+      {
+        "query_idx": 0,
+        "process_id": "ALD_AL_50",
+        "target": "Al2O3",
+        "doi": "10.1016/j.matlet.2007.04.009",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 325.0,
+        "gt_precursors": [
+          "Al(NiPr2)3",
+          "H2O"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 862.4,
+        "unmasked_selected_precursors": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "CONDITIONAL_RECOMMENDATION",
+        "doi_masked_selected_precursors": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 1,
+        "process_id": "ALD_AL_48",
+        "target": "Al2O3",
+        "doi": "10.1016/j.matlet.2007.04.009",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 325.0,
+        "gt_precursors": [
+          "Al(NEt2)3",
+          "H2O"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 862.4,
+        "unmasked_selected_precursors": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "CONDITIONAL_RECOMMENDATION",
+        "doi_masked_selected_precursors": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 2,
+        "process_id": "ALD_AL_160",
+        "target": "TiO2",
+        "doi": "10.1116/1.2359728",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 160.0,
+        "gt_precursors": [
+          "TiCl4",
+          "H2O"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 557.0,
+        "unmasked_selected_precursors": [
+          "O2 plasma",
+          "TiCl4"
+        ],
+        "unmasked_curated_matched_precursors": [
+          "TiCl4"
+        ],
+        "unmasked_T_C": 160.0,
+        "unmasked_T_abstained": false,
+        "unmasked_status": "RECOMMENDED",
+        "doi_masked_selected_precursors": [
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 3,
+        "process_id": "ALD_AL_173",
+        "target": "TiO2",
+        "doi": "10.1116/1.2359728",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 160.0,
+        "gt_precursors": [
+          "Ti(OiPr)4",
+          "H2O"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 557.0,
+        "unmasked_selected_precursors": [
+          "O2 plasma",
+          "TiCl4"
+        ],
+        "unmasked_curated_matched_precursors": [
+          "TiCl4"
+        ],
+        "unmasked_T_C": 160.0,
+        "unmasked_T_abstained": false,
+        "unmasked_status": "RECOMMENDED",
+        "doi_masked_selected_precursors": [
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 4,
+        "process_id": "ALD_AL_506",
+        "target": "CdTe",
+        "doi": "10.1103/physrevb.69.165303",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 570.0,
+        "gt_precursors": [
+          "Cd",
+          "Te"
+        ],
+        "flexible_pred_method": "physical_vapor_deposition_other",
+        "stage1_raw_neural_T_C": 125.3,
+        "unmasked_selected_precursors": [
+          "Cd",
+          "Te"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "Cd",
+          "Te"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": true
+      },
+      {
+        "query_idx": 5,
+        "process_id": "ALD_AL_650",
+        "target": "HfO2",
+        "doi": "10.1116/1.2753846",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 350.0,
+        "gt_precursors": [
+          "Hf(NEtMe)4",
+          "O2 plasma"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 780.6,
+        "unmasked_selected_precursors": [
+          "Hf(NMe2)4",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "CONDITIONAL_RECOMMENDATION",
+        "doi_masked_selected_precursors": [
+          "Hf(NMe2)4",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 6,
+        "process_id": "ALD_AL_841",
+        "target": "Li2CO3",
+        "doi": "10.1039/c7ra07722j",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 300.0,
+        "gt_precursors": [
+          "Li(OtBu)",
+          "H2O",
+          "CO2"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 123.4,
+        "unmasked_selected_precursors": [
+          "Li2CN2",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "Li2CN2",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 7,
+        "process_id": "ALD_AL_1",
+        "target": "LiOH",
+        "doi": "10.1039/c7ra07722j",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 300.0,
+        "gt_precursors": [
+          "Li(OtBu)",
+          "H2O"
+        ],
+        "flexible_pred_method": "molecular_beam_epitaxy",
+        "stage1_raw_neural_T_C": 211.2,
+        "unmasked_selected_precursors": [
+          "LiH",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "LiH",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 8,
+        "process_id": "ALD_AL_2406",
+        "target": "Cu",
+        "doi": "10.1021/cm400215q",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 157.5,
+        "gt_precursors": [
+          "Cu(iPr2NHC)(N(SiMe3)2)",
+          "H2 plasma"
+        ],
+        "flexible_pred_method": "physical_vapor_deposition_other",
+        "stage1_raw_neural_T_C": 343.4,
+        "unmasked_selected_precursors": [
+          "CuH6N2O9"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "CuH6N2O9"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 9,
+        "process_id": "ALD_AL_3141",
+        "target": "B2O3",
+        "doi": "10.1116/1.4917552",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 100.0,
+        "gt_precursors": [
+          "B(NMe2)3",
+          "O2 plasma"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 637.9,
+        "unmasked_selected_precursors": [
+          "BH3",
+          "O2 plasma"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "CONDITIONAL_RECOMMENDATION",
+        "doi_masked_selected_precursors": [
+          "BH3",
+          "O2 plasma"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 10,
+        "process_id": "ALD_AL_3197",
+        "target": "Li4Ti5O12",
+        "doi": "10.1002/smll.202102635",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 320.0,
+        "gt_precursors": [
+          "LiN(SiMe3)2",
+          "Ti(NMe2)4",
+          "H2O"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 614.2,
+        "unmasked_selected_precursors": [
+          "LiHO",
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "CONDITIONAL_RECOMMENDATION",
+        "doi_masked_selected_precursors": [
+          "LiHO",
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "CONDITIONAL_RECOMMENDATION",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 11,
+        "process_id": "ALD_AL_3275",
+        "target": "CsI",
+        "doi": "10.1021/acs.chemmater.2c01202",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 350.0,
+        "gt_precursors": [
+          "Cs(N(SiMe3)2)",
+          "SnI4"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 50.0,
+        "unmasked_selected_precursors": [
+          "CsH",
+          "I"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "CsH",
+          "I"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": false
+      },
+      {
+        "query_idx": 12,
+        "process_id": "ALD_AL_3276",
+        "target": "CsPbI3",
+        "doi": "10.1021/acs.chemmater.2c01202",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 350.0,
+        "gt_precursors": [
+          "Cs(N(SiMe3)2)",
+          "Pb(N(SiMe3)2)2",
+          "SnI4"
+        ],
+        "flexible_pred_method": "atomic_layer_deposition",
+        "stage1_raw_neural_T_C": 50.0,
+        "unmasked_selected_precursors": [
+          "CsI",
+          "PbI2"
+        ],
+        "unmasked_curated_matched_precursors": null,
+        "unmasked_T_C": null,
+        "unmasked_T_abstained": true,
+        "unmasked_status": "GUARD_BLOCKED_UNBALANCED",
+        "doi_masked_selected_precursors": [
+          "CsI",
+          "PbI2"
+        ],
+        "doi_masked_curated_matched_precursors": null,
+        "doi_masked_T_C": null,
+        "doi_masked_T_abstained": true,
+        "doi_masked_status": "GUARD_BLOCKED_UNBALANCED",
+        "precursor_exact_match": false
+      }
+    ]
+  },
+  "T38_uncertainty_aware_bound_decisions": {
+    "Stratified_N220": {
+      "cohort": "Stratified_N220",
+      "n_total": 220,
+      "n_calibrated_with_conformal_T": 215,
+      "counts": {
+        "strict_at_T_pred": 141,
+        "strict_robust_across_full_q80": 131,
+        "admissible_at_T_pred": 212,
+        "admissible_robust_across_full_q80": 200,
+        "strict_robust_across_full_q90": 112,
+        "strict_lost_at_q80_bound": 10,
+        "strict_lost_at_T_low80": 10,
+        "skipped_uncalibrated_or_abstained_T": 5
+      },
+      "strict_robustness_fraction_given_strict_at_Tpred": 0.9291,
+      "admissible_robustness_fraction_given_adm_at_Tpred": 0.9434,
+      "bound_failure_reasons": {
+        "T_low80::SUB_TAMMANN_DIFFUSION_INFEASIBLE": 5,
+        "T_low80::THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG": 5,
+        "T_low80::ATMOSPHERE_REDOX_CONFLICT": 1
+      },
+      "flip_examples": [
+        {
+          "target": "Mg88Fe0.6Ni11.4",
+          "method": "bulk_solid_state",
+          "T_low80": 250.5,
+          "T_pred": 528.2,
+          "T_high80": 805.8,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Ti3SnC2",
+          "method": "bulk_solid_state",
+          "T_low80": 1028.4,
+          "T_pred": 1306.0,
+          "T_high80": 1583.7,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Fe2CoO4",
+          "method": "bulk_solid_state",
+          "T_low80": 794.7,
+          "T_pred": 1072.4,
+          "T_high80": 1350.0,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Ni73B13Mo14",
+          "method": "bulk_solid_state",
+          "T_low80": 710.7,
+          "T_pred": 988.3,
+          "T_high80": 1266.0,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Sb7Mo3",
+          "method": "bulk_solid_state",
+          "T_low80": 591.5,
+          "T_pred": 869.1,
+          "T_high80": 1146.8,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Li3Sc(BO3)2",
+          "method": "bulk_solid_state",
+          "T_low80": 555.5,
+          "T_pred": 833.1,
+          "T_high80": 1110.8,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Sr3MnFeO7",
+          "method": "bulk_solid_state",
+          "T_low80": 968.6,
+          "T_pred": 1246.3,
+          "T_high80": 1523.9,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG",
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ],
+          "hi80_reasons": [
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ]
+        },
+        {
+          "target": "Ba1Ce0.9Sm0.1O2.95",
+          "method": "bulk_solid_state",
+          "T_low80": 1055.3,
+          "T_pred": 1333.0,
+          "T_high80": 1610.6,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Ba1Ce0.85Y0.15O2.925",
+          "method": "bulk_solid_state",
+          "T_low80": 1064.4,
+          "T_pred": 1342.1,
+          "T_high80": 1619.7,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "V2O3",
+          "method": "bulk_solid_state",
+          "T_low80": 582.4,
+          "T_pred": 860.1,
+          "T_high80": 1137.7,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        }
+      ]
+    },
+    "Temporal_Disjoint_N150": {
+      "cohort": "Temporal_Disjoint_N150",
+      "n_total": 150,
+      "n_calibrated_with_conformal_T": 150,
+      "counts": {
+        "strict_at_T_pred": 143,
+        "strict_robust_across_full_q80": 118,
+        "strict_robust_across_full_q90": 89,
+        "admissible_at_T_pred": 143,
+        "admissible_robust_across_full_q80": 118,
+        "strict_lost_at_q80_bound": 25,
+        "strict_lost_at_T_low80": 25
+      },
+      "strict_robustness_fraction_given_strict_at_Tpred": 0.8252,
+      "admissible_robustness_fraction_given_adm_at_Tpred": 0.8252,
+      "bound_failure_reasons": {
+        "T_low80::SUB_TAMMANN_DIFFUSION_INFEASIBLE": 20,
+        "T_low80::THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG": 6
+      },
+      "flip_examples": [
+        {
+          "target": "Ca3Bi2WO9",
+          "method": "bulk_solid_state",
+          "T_low80": 799.2,
+          "T_pred": 1076.8,
+          "T_high80": 1354.5,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Sr1Nb0.15Ir1O3.03",
+          "method": "bulk_solid_state",
+          "T_low80": 910.8,
+          "T_pred": 1188.5,
+          "T_high80": 1466.1,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "La1.18Ce2.18Pr0.21Nd10.08Fe80.32B6.03",
+          "method": "bulk_solid_state",
+          "T_low80": 487.0,
+          "T_pred": 764.7,
+          "T_high80": 1042.3,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "HCNO",
+          "method": "bulk_solid_state",
+          "T_low80": 703.9,
+          "T_pred": 981.5,
+          "T_high80": 1259.2,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "TiNbVFeCu",
+          "method": "bulk_solid_state",
+          "T_low80": 606.3,
+          "T_pred": 883.9,
+          "T_high80": 1161.6,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Ba3Eu1Al2O7.5",
+          "method": "bulk_solid_state",
+          "T_low80": 967.7,
+          "T_pred": 1245.3,
+          "T_high80": 1523.0,
+          "lo80_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Dy(AlC)3",
+          "method": "bulk_solid_state",
+          "T_low80": 893.6,
+          "T_pred": 1171.2,
+          "T_high80": 1448.9,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Gd(AlC)3",
+          "method": "bulk_solid_state",
+          "T_low80": 951.9,
+          "T_pred": 1229.6,
+          "T_high80": 1507.2,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Tb(AlC)3",
+          "method": "bulk_solid_state",
+          "T_low80": 935.8,
+          "T_pred": 1213.4,
+          "T_high80": 1491.1,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        },
+        {
+          "target": "Tm(AlC)3",
+          "method": "bulk_solid_state",
+          "T_low80": 1043.4,
+          "T_pred": 1321.1,
+          "T_high80": 1598.7,
+          "lo80_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "hi80_reasons": []
+        }
+      ]
+    }
+  },
+  "T39_physical_threshold_sensitivity": {
+    "thermodynamic_blocking_threshold_sweep": [
+      {
+        "threshold_kJ_per_mol_atom": 1.0,
+        "is_baseline": false,
+        "N220_strict_rate": 0.6318,
+        "N220_additional_false_rejects_on_strict": 2,
+        "endothermic_probe_false_accepts_out_of_12": 0,
+        "endothermic_false_accept_rate": 0.0
+      },
+      {
+        "threshold_kJ_per_mol_atom": 2.0,
+        "is_baseline": false,
+        "N220_strict_rate": 0.6364,
+        "N220_additional_false_rejects_on_strict": 1,
+        "endothermic_probe_false_accepts_out_of_12": 0,
+        "endothermic_false_accept_rate": 0.0
+      },
+      {
+        "threshold_kJ_per_mol_atom": 3.0,
+        "is_baseline": true,
+        "N220_strict_rate": 0.6409,
+        "N220_additional_false_rejects_on_strict": 0,
+        "endothermic_probe_false_accepts_out_of_12": 0,
+        "endothermic_false_accept_rate": 0.0
+      },
+      {
+        "threshold_kJ_per_mol_atom": 5.0,
+        "is_baseline": false,
+        "N220_strict_rate": 0.6409,
+        "N220_additional_false_rejects_on_strict": 0,
+        "endothermic_probe_false_accepts_out_of_12": 0,
+        "endothermic_false_accept_rate": 0.0
+      },
+      {
+        "threshold_kJ_per_mol_atom": 10.0,
+        "is_baseline": false,
+        "N220_strict_rate": 0.6409,
+        "N220_additional_false_rejects_on_strict": 0,
+        "endothermic_probe_false_accepts_out_of_12": 1,
+        "endothermic_false_accept_rate": 0.0833
+      }
+    ],
+    "redox_nonoxide_T_cutoff_sweep": [
+      {
+        "nonoxide_air_cutoff_C": 350.0,
+        "is_baseline": false,
+        "nonoxide_probe_false_accepts_out_of_12": 0,
+        "nonoxide_false_accept_rate": 0.0
+      },
+      {
+        "nonoxide_air_cutoff_C": 500.0,
+        "is_baseline": true,
+        "nonoxide_probe_false_accepts_out_of_12": 3,
+        "nonoxide_false_accept_rate": 0.25
+      },
+      {
+        "nonoxide_air_cutoff_C": 650.0,
+        "is_baseline": false,
+        "nonoxide_probe_false_accepts_out_of_12": 6,
+        "nonoxide_false_accept_rate": 0.5
+      },
+      {
+        "nonoxide_air_cutoff_C": 800.0,
+        "is_baseline": false,
+        "nonoxide_probe_false_accepts_out_of_12": 9,
+        "nonoxide_false_accept_rate": 0.75
+      }
+    ],
+    "redox_h2_valence_gap_sweep": [
+      {
+        "h2_valence_gap_threshold": 0.4,
+        "is_baseline": false,
+        "h2_oxide_reduction_blocked_out_of_6": 6,
+        "false_accept_out_of_6": 0
+      },
+      {
+        "h2_valence_gap_threshold": 0.8,
+        "is_baseline": true,
+        "h2_oxide_reduction_blocked_out_of_6": 6,
+        "false_accept_out_of_6": 0
+      },
+      {
+        "h2_valence_gap_threshold": 1.2,
+        "is_baseline": false,
+        "h2_oxide_reduction_blocked_out_of_6": 6,
+        "false_accept_out_of_6": 0
+      },
+      {
+        "h2_valence_gap_threshold": 1.6,
+        "is_baseline": false,
+        "h2_oxide_reduction_blocked_out_of_6": 6,
+        "false_accept_out_of_6": 0
+      }
+    ],
+    "tammann_diffusion_threshold_sweep": [
+      {
+        "T_over_Tm_severe_block": 0.25,
+        "is_baseline": false,
+        "N220_bulk_valid_strict_preserved": 117,
+        "N220_bulk_false_reject_count": 0,
+        "sub_tammann_180C_false_accepts_out_of_20": 6
+      },
+      {
+        "T_over_Tm_severe_block": 0.35,
+        "is_baseline": true,
+        "N220_bulk_valid_strict_preserved": 117,
+        "N220_bulk_false_reject_count": 0,
+        "sub_tammann_180C_false_accepts_out_of_20": 1
+      },
+      {
+        "T_over_Tm_severe_block": 0.45,
+        "is_baseline": false,
+        "N220_bulk_valid_strict_preserved": 111,
+        "N220_bulk_false_reject_count": 6,
+        "sub_tammann_180C_false_accepts_out_of_20": 0
+      },
+      {
+        "T_over_Tm_severe_block": 0.5,
+        "is_baseline": false,
+        "N220_bulk_valid_strict_preserved": 98,
+        "N220_bulk_false_reject_count": 19,
+        "sub_tammann_180C_false_accepts_out_of_20": 0
+      }
+    ],
+    "flux_stoichiometry_tolerance_sweep": [
+      {
+        "abs_err_tol": 0.02,
+        "rel_err_tol": 0.1,
+        "is_baseline": false,
+        "positive_false_rejects_out_of_4": 0,
+        "negative_false_accepts_out_of_4": 0
+      },
+      {
+        "abs_err_tol": 0.05,
+        "rel_err_tol": 0.25,
+        "is_baseline": true,
+        "positive_false_rejects_out_of_4": 0,
+        "negative_false_accepts_out_of_4": 0
+      },
+      {
+        "abs_err_tol": 0.1,
+        "rel_err_tol": 0.35,
+        "is_baseline": false,
+        "positive_false_rejects_out_of_4": 0,
+        "negative_false_accepts_out_of_4": 2
+      },
+      {
+        "abs_err_tol": 0.15,
+        "rel_err_tol": 0.5,
+        "is_baseline": false,
+        "positive_false_rejects_out_of_4": 0,
+        "negative_false_accepts_out_of_4": 3
+      }
+    ]
+  },
+  "T40_direct_impurity_score_comparison": {
+    "class_counts": {
+      "n_pure_unseen_ge2018": 120,
+      "n_impure_unseen_ge2018": 120,
+      "total": 240
+    },
+    "atmosphere_missingness": {
+      "pure_missing_atm": 120,
+      "impure_missing_atm": 120,
+      "missing_atm_rate_pct": 100.0,
+      "note": "Dataset B (lee2025_impurity) sets atmosphere_at_max_T=None on 100% of records (`conditions_scope='paper'`)."
+    },
+    "orientation_IMPURE_y1": [
+      {
+        "model": "ImpurityClassifier_Clean_LeakageFree_178d",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.6044,
+        "roc_auc_95ci": [
+          0.5331,
+          0.6749
+        ],
+        "pr_auc": 0.5802,
+        "mean_pos": 0.3108,
+        "mean_neg": 0.2659,
+        "mann_whitney_p": 0.005095903831547672
+      },
+      {
+        "model": "Legacy_Chemsys_ImpurityClassifier_178d",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.7912,
+        "roc_auc_95ci": [
+          0.7321,
+          0.8463
+        ],
+        "pr_auc": 0.7841,
+        "mean_pos": 0.421,
+        "mean_neg": 0.2489,
+        "mann_whitney_p": 5.323712087483029e-15
+      },
+      {
+        "model": "Target_MP_EaboveHull_Alone",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.4879,
+        "roc_auc_95ci": [
+          0.455,
+          0.5196
+        ],
+        "pr_auc": 0.5053,
+        "mean_pos": 0.0044,
+        "mean_neg": 0.0024,
+        "mann_whitney_p": 0.4419079773412854
+      },
+      {
+        "model": "Negated_physics_score_air_fallback",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.4973,
+        "roc_auc_95ci": [
+          0.4231,
+          0.5694
+        ],
+        "pr_auc": 0.4845,
+        "mean_pos": 1.6685,
+        "mean_neg": 2.018,
+        "mann_whitney_p": 0.9436668579366205
+      },
+      {
+        "model": "Negated_physics_score_element_cond_atm",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.4382,
+        "roc_auc_95ci": [
+          0.3665,
+          0.5081
+        ],
+        "pr_auc": 0.4541,
+        "mean_pos": 0.3768,
+        "mean_neg": 1.1709,
+        "mann_whitney_p": 0.0979291396857765
+      },
+      {
+        "model": "Negated_physics_score_inert_fallback",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.4315,
+        "roc_auc_95ci": [
+          0.3604,
+          0.5023
+        ],
+        "pr_auc": 0.4488,
+        "mean_pos": 0.7573,
+        "mean_neg": 1.5272,
+        "mann_whitney_p": 0.06672690976544873
+      }
+    ],
+    "orientation_PURE_y1": [
+      {
+        "model": "1_minus_ImpurityClassifier_Clean",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.6044,
+        "roc_auc_95ci": [
+          0.5355,
+          0.6785
+        ],
+        "pr_auc": 0.5975,
+        "mean_pos": 0.7341,
+        "mean_neg": 0.6892,
+        "mann_whitney_p": 0.005095903831547672
+      },
+      {
+        "model": "physics_score_air_fallback",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.4973,
+        "roc_auc_95ci": [
+          0.4248,
+          0.5685
+        ],
+        "pr_auc": 0.5053,
+        "mean_pos": -2.018,
+        "mean_neg": -1.6685,
+        "mann_whitney_p": 0.9436668579366205
+      },
+      {
+        "model": "physics_score_element_cond_atm",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.4382,
+        "roc_auc_95ci": [
+          0.3658,
+          0.5149
+        ],
+        "pr_auc": 0.4555,
+        "mean_pos": -1.1709,
+        "mean_neg": -0.3768,
+        "mann_whitney_p": 0.0979291396857765
+      }
+    ],
+    "missing_atmosphere_ablation_on_B_240_and_A_200": {
+      "DatasetB_240_all_missing_atm": {
+        "air_fallback": {
+          "pure_mean_physics_score": -2.018,
+          "impure_mean_physics_score": -1.6685,
+          "pure_acceptance_rate": 0.5917,
+          "impure_acceptance_rate": 0.625
+        },
+        "inert_fallback": {
+          "pure_mean_physics_score": -1.5272,
+          "impure_mean_physics_score": -0.7573,
+          "pure_acceptance_rate": 0.6083,
+          "impure_acceptance_rate": 0.6833
+        },
+        "element_conditional_fallback": {
+          "pure_mean_physics_score": -1.1709,
+          "impure_mean_physics_score": -0.3768,
+          "pure_acceptance_rate": 0.6833,
+          "impure_acceptance_rate": 0.7917
+        }
+      },
+      "DatasetA_200_explicit_labeled_atm_vs_air_mask": {
+        "n": 200,
+        "explicit_atm_strict_acc_rate": 0.75,
+        "masked_to_air_strict_acc_rate": 0.8,
+        "records_with_score_change": 44,
+        "mean_abs_physics_score_shift": 0.5568
+      },
+      "interpretation": "When atmosphere is missing (all Dataset B records), blindly defaulting non-oxides to air falsely penalizes valid pure alloys/nitrides (dropping pure_acceptance_rate vs element-conditional inert fallback); physical admissibility scores evaluate reaction feasibility rather than multi-phase kinetic impurity probability."
+    }
+  }
+}

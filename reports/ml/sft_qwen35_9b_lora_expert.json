@@ -1,0 +1,86 @@
+{
+  "config": {
+    "run_name": "qwen35_9b_lora_expert",
+    "repo_id": "Qwen/Qwen3.5-9B",
+    "load_in_4bit": false,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "in_proj_qkv",
+      "in_proj_z",
+      "out_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "warmup_frac": 0.05,
+    "epochs": 2,
+    "grad_accum": 8,
+    "max_tokens": 16384,
+    "seed": 20261027,
+    "reload_check_examples": 8,
+    "reload_rel_tol": 0.01
+  },
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "adapter_dir": "checkpoints/llm/qwen35_9b_lora_expert",
+  "provenance": "trained on SYNTHETIC_TEACHER_POLICY_WITH_REAL_TOOL_OBSERVATIONS trajectories",
+  "data": {
+    "train": {
+      "trajectories": 400,
+      "dropped_format": 0,
+      "dropped_too_long": 3,
+      "format_errors": [],
+      "kept": 397,
+      "label_tokens": 526415,
+      "tokens": 4039721,
+      "max_len": 16355,
+      "median_len": 9626
+    },
+    "val": {
+      "trajectories": 40,
+      "dropped_format": 0,
+      "dropped_too_long": 2,
+      "format_errors": [],
+      "kept": 38,
+      "label_tokens": 48592,
+      "tokens": 370206,
+      "max_len": 15788,
+      "median_len": 9198
+    }
+  },
+  "trainable_params": 40108032,
+  "total_params": 8993911296,
+  "history": {
+    "val_loss_base": 1.1335190718685046,
+    "epochs": [
+      {
+        "epoch": 0,
+        "train_loss": 0.2490040192169679,
+        "val_loss": 0.016380149418482624
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.010243636046384126,
+        "val_loss": 0.01182113128113519
+      }
+    ]
+  },
+  "best_val_loss": 0.01182113128113519,
+  "train_seconds": 18985.2883810997,
+  "resumed_at_steps": [],
+  "reload_check": {
+    "expected_val_loss_subset": 0.012589875282185014,
+    "reloaded_val_loss_subset": 0.012589875282185014,
+    "relative_difference": 0.0,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  "status": "TRAINED"
+}

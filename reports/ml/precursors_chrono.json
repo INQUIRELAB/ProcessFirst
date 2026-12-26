@@ -1,0 +1,82 @@
+{
+  "split": "chrono",
+  "n_train_records": 46654,
+  "n_val_records": 5277,
+  "n_test_records": 11335,
+  "n_test_targets": 8194,
+  "vocab_size": 1632,
+  "train_seconds": 80.2894937992096,
+  "checkpoint": "checkpoints/precursors/element_selector_chrono",
+  "element_selector": {
+    "model": "element_selector_baseline_v1",
+    "n_targets": 8194,
+    "top1": 0.5023187698315841,
+    "top5": 0.5976324139614352,
+    "top10": 0.6217964364168904,
+    "top1_precursor_recall": 0.7470806120763407,
+    "top1_balanceable": 0.9677813033927264,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.05638271906272883,
+    "eval_seconds": 209.33087873458862
+  },
+  "frequency": {
+    "model": "elementwise_frequency_baseline",
+    "n_targets": 8194,
+    "top1": 0.1519404442274835,
+    "top5": 0.3813766170368562,
+    "top10": 0.47864290944593607,
+    "top1_precursor_recall": 0.520331391075228,
+    "top1_balanceable": 0.9945081767146693,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.05638271906272883,
+    "eval_seconds": 18.74379563331604
+  },
+  "knn": {
+    "model": "composition_knn_baseline",
+    "n_targets": 8194,
+    "top1": 0.2132047839882841,
+    "top5": 0.25945814010251406,
+    "top10": 0.26531608494020015,
+    "top1_precursor_recall": 0.3727476744501397,
+    "top1_balanceable": 0.5672443251159385,
+    "no_prediction": 0.4173785696851355,
+    "targets_all_truth_sets_oov": 0.05638271906272883,
+    "eval_seconds": 76.08924579620361
+  },
+  "element_selector_novel_targets": {
+    "model": "element_selector_baseline_v1[novel targets]",
+    "n_targets": 6631,
+    "top1": 0.5931232091690545,
+    "top5": 0.6852661740310662,
+    "top10": 0.7060775147036646,
+    "top1_precursor_recall": 0.7946360594113573,
+    "top1_balanceable": 0.9648620117629317,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.0553461016437943,
+    "eval_seconds": 178.68172669410706
+  },
+  "knn_novel_targets": {
+    "model": "knn[novel targets]",
+    "n_targets": 6631,
+    "top1": 0.2593877243251395,
+    "top5": 0.2969386216256975,
+    "top10": 0.3004071784044639,
+    "top1_precursor_recall": 0.3572410611054858,
+    "top1_balanceable": 0.4819785854320615,
+    "no_prediction": 0.5029407329211281,
+    "targets_all_truth_sets_oov": 0.0553461016437943,
+    "eval_seconds": 68.8554949760437
+  },
+  "element_selector_sulfide_subset": {
+    "model": "element_selector_baseline_v1[sulfides]",
+    "n_targets": 398,
+    "top1": 0.3241206030150754,
+    "top5": 0.4723618090452261,
+    "top10": 0.507537688442211,
+    "top1_precursor_recall": 0.5841289782244556,
+    "top1_balanceable": 0.9221105527638191,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.10552763819095477,
+    "eval_seconds": 9.665032863616943
+  }
+}

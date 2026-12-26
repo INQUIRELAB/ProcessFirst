@@ -1,0 +1,710 @@
+{
+  "generated_at_utc": "2026-12-23T09:52:36Z",
+  "end_to_end_demonstrations": [
+    {
+      "demo_id": "DEMO_1_BaTiO3_Bulk_Powder",
+      "query": {
+        "target": "BaTiO3",
+        "desired_product_form": "bulk_powder"
+      },
+      "result": {
+        "target": "BaTiO3",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "bulk_solid_state",
+        "stage1_T_C": 1228.8,
+        "best_method": "bulk_solid_state",
+        "best_precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "best_T_C": 1228.8,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": "air",
+        "best_containment": "open_flow",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "delta_G_eff_kJ_mol": -61.4,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "intermediate_regrind",
+          "pellet_shaping",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ]
+      }
+    },
+    {
+      "demo_id": "DEMO_2_LiFePO4_Inert_Olivine",
+      "query": {
+        "target": "LiFePO4",
+        "desired_product_form": "bulk_powder",
+        "atmosphere_kind": "inert"
+      },
+      "result": {
+        "target": "LiFePO4",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "bulk_solid_state",
+        "stage1_T_C": 715.0,
+        "best_method": "bulk_solid_state",
+        "best_precursors": [
+          "FeH4(CO3)2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "best_T_C": 715.0,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": "inert",
+        "best_containment": "open_flow",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "delta_G_eff_kJ_mol": -587.44,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "intermediate_regrind",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ]
+      }
+    },
+    {
+      "demo_id": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+      "query": {
+        "target": "SrTiO3",
+        "desired_product_form": "epitaxial_thin_film",
+        "override_method_family": "pulsed_laser_deposition",
+        "substrate_material": "Al2O3",
+        "pressure_mtorr": 50.0
+      },
+      "result": {
+        "target": "SrTiO3",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "pulsed_laser_deposition",
+        "stage1_T_C": 992.3,
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "SrO",
+          "Ti"
+        ],
+        "best_T_C": 992.3,
+        "best_pressure_mtorr": 50.0,
+        "best_atmosphere": "oxygen",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": false,
+        "conditionally_accepted": true,
+        "conservation_status": "source_available_flux_unconstrained",
+        "delta_G_eff_kJ_mol": -854.23,
+        "rejection_reasons": [
+          "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+        ],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "pulsed_laser_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ]
+      }
+    },
+    {
+      "demo_id": "DEMO_4_TiO2_Hydrothermal_OOD_Abstention",
+      "query": {
+        "target": "TiO2",
+        "desired_product_form": "hydrothermal"
+      },
+      "result": {
+        "target": "TiO2",
+        "status": "OUT_OF_DOMAIN_ABSTAINED",
+        "abstained": true,
+        "abstention_reasons": [
+          "Aqueous pressurized hydrothermal autoclaving and solubility equilibria are out of domain."
+        ],
+        "stage1_method": null,
+        "stage1_T_C": null,
+        "best_method": null,
+        "best_precursors": null,
+        "best_T_C": null,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": null,
+        "best_containment": null,
+        "accepted": null,
+        "conditionally_accepted": null,
+        "conservation_status": null,
+        "delta_G_eff_kJ_mol": null,
+        "rejection_reasons": [],
+        "dag_valid": null,
+        "dag_operations": []
+      }
+    }
+  ],
+  "same_composition_different_method_comparison": {
+    "ZnO": [
+      {
+        "target": "ZnO",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "bulk_solid_state",
+        "stage1_T_C": 1020.4,
+        "best_method": "bulk_solid_state",
+        "best_precursors": [
+          "ZnH10(C2O3)2"
+        ],
+        "best_T_C": 1020.4,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": "air",
+        "best_containment": "open_flow",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "delta_G_eff_kJ_mol": -2458.31,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "mechanical_mixing",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "mode_label": "bulk_solid_state"
+      },
+      {
+        "target": "ZnO",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "pulsed_laser_deposition",
+        "stage1_T_C": 548.5,
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "ZnO"
+        ],
+        "best_T_C": 548.5,
+        "best_pressure_mtorr": 0.0228,
+        "best_atmosphere": "vacuum",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": 0.0,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "pulsed_laser_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "pulsed_laser_deposition"
+      },
+      {
+        "target": "ZnO",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "sputter_deposition",
+        "stage1_T_C": 146.9,
+        "best_method": "sputter_deposition",
+        "best_precursors": [
+          "ZnO"
+        ],
+        "best_T_C": 146.9,
+        "best_pressure_mtorr": 5.0,
+        "best_atmosphere": "vacuum",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": 0.0,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "target_pre_sputter_conditioning",
+          "sputter_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "sputter_deposition"
+      },
+      {
+        "target": "ZnO",
+        "status": "EXPLORATORY_PROPOSAL_ONLY",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "molecular_beam_epitaxy",
+        "stage1_T_C": 523.4,
+        "best_method": "molecular_beam_epitaxy",
+        "best_precursors": [
+          "O3",
+          "ZnEt2"
+        ],
+        "best_T_C": null,
+        "best_pressure_mtorr": 0.022,
+        "best_atmosphere": "vacuum",
+        "best_containment": "mbe_uhv_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": -272.78,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "molecular_beam_epitaxy_deposition",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "molecular_beam_epitaxy"
+      },
+      {
+        "target": "ZnO",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "atomic_layer_deposition",
+        "stage1_T_C": 171.9,
+        "best_method": "atomic_layer_deposition",
+        "best_precursors": [
+          "H2O",
+          "ZnEt2"
+        ],
+        "best_T_C": 195.0,
+        "best_pressure_mtorr": 1000.0,
+        "best_atmosphere": "vacuum",
+        "best_containment": "ald_reactor",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "ald_chemisorption_conserved",
+        "delta_G_eff_kJ_mol": -50.77,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "reactor_pumpdown_and_purge",
+          "ald_self_limiting_pulsed_cycles",
+          "post_deposition_anneal",
+          "chamber_cooldown"
+        ],
+        "mode_label": "atomic_layer_deposition"
+      },
+      {
+        "target": "ZnO",
+        "status": "OUT_OF_DOMAIN_ABSTAINED",
+        "abstained": true,
+        "abstention_reasons": [
+          "Aqueous pressurized hydrothermal autoclaving and solubility equilibria are out of domain."
+        ],
+        "stage1_method": null,
+        "stage1_T_C": null,
+        "best_method": null,
+        "best_precursors": null,
+        "best_T_C": null,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": null,
+        "best_containment": null,
+        "accepted": null,
+        "conditionally_accepted": null,
+        "conservation_status": null,
+        "delta_G_eff_kJ_mol": null,
+        "rejection_reasons": [],
+        "dag_valid": null,
+        "dag_operations": [],
+        "mode_label": "hydrothermal_OOD"
+      }
+    ],
+    "TiO2": [
+      {
+        "target": "TiO2",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "bulk_solid_state",
+        "stage1_T_C": 1036.0,
+        "best_method": "bulk_solid_state",
+        "best_precursors": [
+          "Ti"
+        ],
+        "best_T_C": 1036.0,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": "air",
+        "best_containment": "open_flow",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "delta_G_eff_kJ_mol": -690.77,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "mechanical_mixing",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "mode_label": "bulk_solid_state"
+      },
+      {
+        "target": "TiO2",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "pulsed_laser_deposition",
+        "stage1_T_C": 927.4,
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "TiO2"
+        ],
+        "best_T_C": 927.4,
+        "best_pressure_mtorr": 0.0093,
+        "best_atmosphere": "vacuum",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": 0.0,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "pulsed_laser_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "pulsed_laser_deposition"
+      },
+      {
+        "target": "TiO2",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "sputter_deposition",
+        "stage1_T_C": 401.4,
+        "best_method": "sputter_deposition",
+        "best_precursors": [
+          "TiO2"
+        ],
+        "best_T_C": 401.4,
+        "best_pressure_mtorr": 5.0,
+        "best_atmosphere": "vacuum",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": 0.0,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "target_pre_sputter_conditioning",
+          "sputter_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "sputter_deposition"
+      },
+      {
+        "target": "TiO2",
+        "status": "EXPLORATORY_PROPOSAL_ONLY",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "molecular_beam_epitaxy",
+        "stage1_T_C": 777.0,
+        "best_method": "molecular_beam_epitaxy",
+        "best_precursors": [
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "best_T_C": null,
+        "best_pressure_mtorr": 0.009,
+        "best_atmosphere": "vacuum",
+        "best_containment": "mbe_uhv_chamber",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "delta_G_eff_kJ_mol": -636.58,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "molecular_beam_epitaxy_deposition",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "molecular_beam_epitaxy"
+      },
+      {
+        "target": "TiO2",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "atomic_layer_deposition",
+        "stage1_T_C": 552.8,
+        "best_method": "atomic_layer_deposition",
+        "best_precursors": [
+          "O2 plasma",
+          "TiCl4"
+        ],
+        "best_T_C": 160.0,
+        "best_pressure_mtorr": 1000.0,
+        "best_atmosphere": "vacuum",
+        "best_containment": "ald_reactor",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "ald_chemisorption_conserved",
+        "delta_G_eff_kJ_mol": -162.26,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "reactor_pumpdown_and_purge",
+          "ald_self_limiting_pulsed_cycles",
+          "post_deposition_anneal",
+          "chamber_cooldown"
+        ],
+        "mode_label": "atomic_layer_deposition"
+      },
+      {
+        "target": "TiO2",
+        "status": "OUT_OF_DOMAIN_ABSTAINED",
+        "abstained": true,
+        "abstention_reasons": [
+          "Aqueous pressurized hydrothermal autoclaving and solubility equilibria are out of domain."
+        ],
+        "stage1_method": null,
+        "stage1_T_C": null,
+        "best_method": null,
+        "best_precursors": null,
+        "best_T_C": null,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": null,
+        "best_containment": null,
+        "accepted": null,
+        "conditionally_accepted": null,
+        "conservation_status": null,
+        "delta_G_eff_kJ_mol": null,
+        "rejection_reasons": [],
+        "dag_valid": null,
+        "dag_operations": [],
+        "mode_label": "hydrothermal_OOD"
+      }
+    ],
+    "BaTiO3": [
+      {
+        "target": "BaTiO3",
+        "status": "RECOMMENDED",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "bulk_solid_state",
+        "stage1_T_C": 1228.8,
+        "best_method": "bulk_solid_state",
+        "best_precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "best_T_C": 1228.8,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": "air",
+        "best_containment": "open_flow",
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "delta_G_eff_kJ_mol": -61.4,
+        "rejection_reasons": [],
+        "dag_valid": true,
+        "dag_operations": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "intermediate_regrind",
+          "pellet_shaping",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "mode_label": "bulk_solid_state"
+      },
+      {
+        "target": "BaTiO3",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "pulsed_laser_deposition",
+        "stage1_T_C": 1040.3,
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "Ba",
+          "TiO2"
+        ],
+        "best_T_C": 1040.3,
+        "best_pressure_mtorr": 50.0,
+        "best_atmosphere": "oxygen",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": false,
+        "conditionally_accepted": true,
+        "conservation_status": "source_available_flux_unconstrained",
+        "delta_G_eff_kJ_mol": -525.26,
+        "rejection_reasons": [
+          "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+        ],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "pulsed_laser_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "pulsed_laser_deposition"
+      },
+      {
+        "target": "BaTiO3",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "sputter_deposition",
+        "stage1_T_C": 514.6,
+        "best_method": "sputter_deposition",
+        "best_precursors": [
+          "BaS",
+          "TiO2"
+        ],
+        "best_T_C": 514.6,
+        "best_pressure_mtorr": 5.0,
+        "best_atmosphere": "oxygen",
+        "best_containment": "pvd_vacuum_chamber",
+        "accepted": false,
+        "conditionally_accepted": true,
+        "conservation_status": "source_available_flux_unconstrained",
+        "delta_G_eff_kJ_mol": -418.75,
+        "rejection_reasons": [
+          "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+        ],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "target_pre_sputter_conditioning",
+          "sputter_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "sputter_deposition"
+      },
+      {
+        "target": "BaTiO3",
+        "status": "EXPLORATORY_PROPOSAL_ONLY",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "molecular_beam_epitaxy",
+        "stage1_T_C": 1130.0,
+        "best_method": "molecular_beam_epitaxy",
+        "best_precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "best_T_C": null,
+        "best_pressure_mtorr": 0.0001,
+        "best_atmosphere": "oxygen",
+        "best_containment": "mbe_uhv_chamber",
+        "accepted": false,
+        "conditionally_accepted": true,
+        "conservation_status": "source_available_flux_unconstrained",
+        "delta_G_eff_kJ_mol": -1090.05,
+        "rejection_reasons": [
+          "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+        ],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "molecular_beam_epitaxy_deposition",
+          "in_situ_cooldown"
+        ],
+        "mode_label": "molecular_beam_epitaxy"
+      },
+      {
+        "target": "BaTiO3",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "abstained": false,
+        "abstention_reasons": [],
+        "stage1_method": "atomic_layer_deposition",
+        "stage1_T_C": 539.6,
+        "best_method": "atomic_layer_deposition",
+        "best_precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "best_T_C": null,
+        "best_pressure_mtorr": 1000.0,
+        "best_atmosphere": "oxygen",
+        "best_containment": "ald_reactor",
+        "accepted": false,
+        "conditionally_accepted": true,
+        "conservation_status": "ald_chemisorption_conserved",
+        "delta_G_eff_kJ_mol": -1234.03,
+        "rejection_reasons": [
+          "ALD_NEURAL_TEMPERATURE_ABSTAINED_NO_CURATED_WINDOW"
+        ],
+        "dag_valid": true,
+        "dag_operations": [
+          "substrate_clean_and_load",
+          "reactor_pumpdown_and_purge",
+          "ald_self_limiting_pulsed_cycles",
+          "post_deposition_anneal",
+          "chamber_cooldown"
+        ],
+        "mode_label": "atomic_layer_deposition"
+      },
+      {
+        "target": "BaTiO3",
+        "status": "OUT_OF_DOMAIN_ABSTAINED",
+        "abstained": true,
+        "abstention_reasons": [
+          "Aqueous pressurized hydrothermal autoclaving and solubility equilibria are out of domain."
+        ],
+        "stage1_method": null,
+        "stage1_T_C": null,
+        "best_method": null,
+        "best_precursors": null,
+        "best_T_C": null,
+        "best_pressure_mtorr": null,
+        "best_atmosphere": null,
+        "best_containment": null,
+        "accepted": null,
+        "conditionally_accepted": null,
+        "conservation_status": null,
+        "delta_G_eff_kJ_mol": null,
+        "rejection_reasons": [],
+        "dag_valid": null,
+        "dag_operations": [],
+        "mode_label": "hydrothermal_OOD"
+      }
+    ]
+  }
+}

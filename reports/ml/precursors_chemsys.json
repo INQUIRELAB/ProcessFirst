@@ -1,0 +1,58 @@
+{
+  "split": "chemsys",
+  "n_train_records": 57782,
+  "n_val_records": 4463,
+  "n_test_records": 4988,
+  "n_test_targets": 2063,
+  "vocab_size": 1785,
+  "train_seconds": 112.40097641944885,
+  "checkpoint": "checkpoints/precursors/element_selector_chemsys",
+  "element_selector": {
+    "model": "element_selector_baseline_v1",
+    "n_targets": 2063,
+    "top1": 0.6068831798351915,
+    "top5": 0.7149781871061561,
+    "top10": 0.739214735821619,
+    "top1_precursor_recall": 0.7947666366595111,
+    "top1_balanceable": 0.9772176442074648,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.055259331071255455,
+    "eval_seconds": 23.696514129638672
+  },
+  "frequency": {
+    "model": "elementwise_frequency_baseline",
+    "n_targets": 2063,
+    "top1": 0.22055259331071256,
+    "top5": 0.538536112457586,
+    "top10": 0.619001454192923,
+    "top1_precursor_recall": 0.5668490178427164,
+    "top1_balanceable": 0.9961221522055259,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.055259331071255455,
+    "eval_seconds": 3.98960280418396
+  },
+  "knn": {
+    "model": "composition_knn_baseline",
+    "n_targets": 2063,
+    "top1": 0.06737760542898691,
+    "top5": 0.10518662142510907,
+    "top10": 0.10761027629665536,
+    "top1_precursor_recall": 0.2010762181751033,
+    "top1_balanceable": 0.3679108095007271,
+    "no_prediction": 0.5719825496849249,
+    "targets_all_truth_sets_oov": 0.055259331071255455,
+    "eval_seconds": 17.3412184715271
+  },
+  "element_selector_sulfide_subset": {
+    "model": "element_selector_baseline_v1[sulfides]",
+    "n_targets": 76,
+    "top1": 0.3026315789473684,
+    "top5": 0.5131578947368421,
+    "top10": 0.5526315789473685,
+    "top1_precursor_recall": 0.5846491228070176,
+    "top1_balanceable": 0.9473684210526315,
+    "no_prediction": 0.0,
+    "targets_all_truth_sets_oov": 0.06578947368421052,
+    "eval_seconds": 0.9277446269989014
+  }
+}

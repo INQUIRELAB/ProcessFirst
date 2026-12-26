@@ -1,0 +1,1267 @@
+{
+  "execution_time_s": 58.76,
+  "pillar_1_reaction_stoichiometry": {
+    "showcase_routes_checked": 18,
+    "showcase_agreement_with_planner": "17/18",
+    "showcase_checks": [
+      {
+        "route": "DEMO_1_BaTiO3_Bulk_Powder",
+        "target": "BaTiO3",
+        "method": "bulk_solid_state",
+        "precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 BaCO3 + 1.0 TiO2 -> 1.0 BaTiO3 + 1.0 CO2"
+      },
+      {
+        "route": "DEMO_2_LiFePO4_Inert_Olivine",
+        "target": "LiFePO4",
+        "method": "bulk_solid_state",
+        "precursors": [
+          "FeH4(CO3)2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "planner_balanced_flag": false,
+        "independent_simplex_balanced": true,
+        "agreement": false,
+        "max_residual": 8.881784197001252e-16,
+        "independent_equation": "1.0 FeH4(CO3)2 + 0.5 Li2CO3 + 1.0 PH6NO4 -> 1.0 LiFePO4 + 3.3333 O2 + 0.8333 H2O + 0.1667 C3H8 + 1.0 HNMe2"
+      },
+      {
+        "route": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+        "target": "SrTiO3",
+        "method": "pulsed_laser_deposition",
+        "precursors": [
+          "Sr(H9O5)2",
+          "Ti(NMe2)4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 Sr(H9O5)2 + 1.0 Ti(NMe2)4 -> 1.0 SrTiO3 + 7.0 H2O + 4.0 HNMe2"
+      },
+      {
+        "route": "ZnO__bulk_solid_state",
+        "target": "ZnO",
+        "method": "bulk_solid_state",
+        "precursors": [
+          "ZnH10(C2O3)2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 ZnH10(C2O3)2 -> 1.0 ZnO + 2.25 O2 + 0.25 CO2 + 1.25 C3H8"
+      },
+      {
+        "route": "ZnO__pulsed_laser_deposition",
+        "target": "ZnO",
+        "method": "pulsed_laser_deposition",
+        "precursors": [
+          "ZnO"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 ZnO -> 1.0 ZnO"
+      },
+      {
+        "route": "ZnO__sputter_deposition",
+        "target": "ZnO",
+        "method": "sputter_deposition",
+        "precursors": [
+          "ZnO"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 ZnO -> 1.0 ZnO"
+      },
+      {
+        "route": "ZnO__molecular_beam_epitaxy",
+        "target": "ZnO",
+        "method": "molecular_beam_epitaxy",
+        "precursors": [
+          "O3",
+          "ZnEt2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "0.3333 O3 + 1.0 ZnEt2 -> 1.0 ZnO + 1.0 C3H8 + 0.3333 C3H6"
+      },
+      {
+        "route": "ZnO__atomic_layer_deposition",
+        "target": "ZnO",
+        "method": "atomic_layer_deposition",
+        "precursors": [
+          "H2O",
+          "ZnEt2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 1.3322676295501878e-15,
+        "independent_equation": "0.6 H2O + 1.0 ZnEt2 + 0.2 CO2 -> 1.0 ZnO + 1.4 C3H8"
+      },
+      {
+        "route": "TiO2__bulk_solid_state",
+        "target": "TiO2",
+        "method": "bulk_solid_state",
+        "precursors": [
+          "Ti"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 Ti + 1.0 O2 -> 1.0 TiO2"
+      },
+      {
+        "route": "TiO2__pulsed_laser_deposition",
+        "target": "TiO2",
+        "method": "pulsed_laser_deposition",
+        "precursors": [
+          "TiO2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 TiO2 -> 1.0 TiO2"
+      },
+      {
+        "route": "TiO2__sputter_deposition",
+        "target": "TiO2",
+        "method": "sputter_deposition",
+        "precursors": [
+          "TiO2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 TiO2 -> 1.0 TiO2"
+      },
+      {
+        "route": "TiO2__molecular_beam_epitaxy",
+        "target": "TiO2",
+        "method": "molecular_beam_epitaxy",
+        "precursors": [
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 1.7763568394002505e-15,
+        "independent_equation": "0.6667 O3 + 1.0 Ti(NMe2)4 -> 1.0 TiO2 + 0.6667 N2 + 2.6667 HNMe2 + 0.8889 C3H6"
+      },
+      {
+        "route": "TiO2__atomic_layer_deposition",
+        "target": "TiO2",
+        "method": "atomic_layer_deposition",
+        "precursors": [
+          "O2 plasma",
+          "TiCl4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 O2 plasma + 1.0 TiCl4 -> 1.0 TiO2 + 2.0 Cl2"
+      },
+      {
+        "route": "BaTiO3__bulk_solid_state",
+        "target": "BaTiO3",
+        "method": "bulk_solid_state",
+        "precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 BaCO3 + 1.0 TiO2 -> 1.0 BaTiO3 + 1.0 CO2"
+      },
+      {
+        "route": "BaTiO3__pulsed_laser_deposition",
+        "target": "BaTiO3",
+        "method": "pulsed_laser_deposition",
+        "precursors": [
+          "Ba",
+          "Ti(NMe2)4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 1.7763568394002505e-15,
+        "independent_equation": "1.0 Ba + 1.0 Ti(NMe2)4 + 1.5 O2 -> 1.0 BaTiO3 + 0.6667 N2 + 2.6667 HNMe2 + 0.8889 C3H6"
+      },
+      {
+        "route": "BaTiO3__sputter_deposition",
+        "target": "BaTiO3",
+        "method": "sputter_deposition",
+        "precursors": [
+          "Ba",
+          "TiO2"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 Ba + 1.0 TiO2 + 0.5 O2 -> 1.0 BaTiO3"
+      },
+      {
+        "route": "BaTiO3__molecular_beam_epitaxy",
+        "target": "BaTiO3",
+        "method": "molecular_beam_epitaxy",
+        "precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 Ba + 1.0 O3 + 1.0 Ti(NMe2)4 -> 1.0 BaTiO3 + 0.6667 N2 + 2.6667 HNMe2 + 0.8889 C3H6"
+      },
+      {
+        "route": "BaTiO3__atomic_layer_deposition",
+        "target": "BaTiO3",
+        "method": "atomic_layer_deposition",
+        "precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "planner_balanced_flag": true,
+        "independent_simplex_balanced": true,
+        "agreement": true,
+        "max_residual": 0.0,
+        "independent_equation": "1.0 Ba + 1.0 O3 + 1.0 Ti(NMe2)4 -> 1.0 BaTiO3 + 0.6667 N2 + 2.6667 HNMe2 + 0.8889 C3H6"
+      }
+    ],
+    "unseen_cohort_n220": {
+      "n_evaluated": 220,
+      "independent_simplex_balanced_count": 211,
+      "independent_simplex_balanced_rate": 0.9591,
+      "exact_agreement_with_planner_admissibility": "177/220",
+      "max_elemental_residual_linf": 1.7763568394002505e-15,
+      "disagreement_samples": [
+        {
+          "target": "Ti3.87Fe0.4Ni1.73C0.3",
+          "method": "bulk_solid_state",
+          "precursors": [
+            "C",
+            "Fe",
+            "Ni",
+            "Ti"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "Ag",
+          "method": "atomic_layer_deposition",
+          "precursors": [
+            "Ag(hfac)(cod)"
+          ],
+          "planner_admissible": true,
+          "planner_reasons": [],
+          "ind_balanced": false,
+          "ind_reason": "UNPARSEABLE_PRECURSOR:Ag(hfac)(cod)"
+        },
+        {
+          "target": "Zr5Fe21Ni14(BC)5",
+          "method": "bulk_solid_state",
+          "precursors": [
+            "B",
+            "C",
+            "Fe",
+            "Ni",
+            "Zr"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "PH2C",
+          "method": "bulk_solid_state",
+          "precursors": [
+            "PHC"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "ELEMENTAL_CONSERVATION_VIOLATION"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "Ba2LiAlSi7N12",
+          "method": "bulk_solid_state",
+          "precursors": [
+            "AlN",
+            "BaO",
+            "Li3N",
+            "Si3N4"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "ELEMENTAL_CONSERVATION_VIOLATION"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "V2O3",
+          "method": "bulk_solid_state",
+          "precursors": [
+            "V2O5"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "ZnSnN",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Sn",
+            "Zn"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "UNBACKED_CHAMBER_ANIONS(N)"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "ZnGeN",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Ge",
+            "Zn"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "UNBACKED_CHAMBER_ANIONS(N)"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        },
+        {
+          "target": "HfOBaYZr",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "BaCO3",
+            "BaZr7Y3O3",
+            "HfO2"
+          ],
+          "planner_admissible": true,
+          "planner_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ],
+          "ind_balanced": false,
+          "ind_reason": "SIMPLEX_INFEASIBLE"
+        },
+        {
+          "target": "ZnSnN",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Sn",
+            "Zn"
+          ],
+          "planner_admissible": false,
+          "planner_reasons": [
+            "UNBACKED_CHAMBER_ANIONS(N)"
+          ],
+          "ind_balanced": true,
+          "ind_reason": null
+        }
+      ]
+    }
+  },
+  "pillar_2_reaction_thermodynamics": {
+    "selected_route_thermodynamics": [
+      {
+        "route": "DEMO_1_BaTiO3_Bulk (BaCO3 + TiO2 -> BaTiO3 + CO2)",
+        "T_C": 1228.8,
+        "T_K": 1501.95,
+        "independent_tier": "Hybrid NIST-JANAF Gas + MP 0K DFT Condensed",
+        "independent_dG0_kJ_mol": 228.62,
+        "independent_dG_eff_kJ_mol": 130.91,
+        "planner_dG_eff_kJ_mol": -61.4,
+        "sign_agreement_exergonic": false,
+        "species_provenance": [
+          "BaCO3:MP(mp-5504)",
+          "TiO2:MP(mp-390)",
+          "BaTiO3:MP(mp-5777)",
+          "CO2:JANAF(C-095)"
+        ]
+      },
+      {
+        "route": "TiO2_Bulk (Ti + O2 -> TiO2)",
+        "T_C": 1036.0,
+        "T_K": 1309.15,
+        "independent_tier": "Hybrid NIST-JANAF Gas + MP 0K DFT Condensed",
+        "independent_dG0_kJ_mol": -1015.43,
+        "independent_dG_eff_kJ_mol": -998.44,
+        "planner_dG_eff_kJ_mol": -690.77,
+        "sign_agreement_exergonic": true,
+        "species_provenance": [
+          "Ti:JANAF(Ti-005)",
+          "O2:JANAF(O-029)",
+          "TiO2:MP(mp-390)"
+        ]
+      },
+      {
+        "route": "TiO2_ALD (TiCl4 + O2 -> TiO2 + 2 Cl2)",
+        "status": "missing_data",
+        "missing": [
+          "TiCl4"
+        ]
+      },
+      {
+        "route": "ZnO_MBE_O3 (ZnEt2 + 7 O2 -> ZnO + 4 CO2 + 5 H2O)",
+        "T_C": 546.7,
+        "T_K": 819.85,
+        "independent_tier": "Hybrid NIST-JANAF Gas + MP 0K DFT Condensed",
+        "independent_dG0_kJ_mol": -544.99,
+        "independent_dG_eff_kJ_mol": -670.56,
+        "planner_dG_eff_kJ_mol": -270.65,
+        "sign_agreement_exergonic": true,
+        "species_provenance": [
+          "Zn:JANAF(Zn-004)",
+          "O3:JANAF(O-056)",
+          "ZnO:MP(mp-2133)",
+          "O2:JANAF(O-029)"
+        ]
+      },
+      {
+        "route": "SrTiO3_PLD (SrO + TiO2 -> SrTiO3)",
+        "T_C": 1275.8,
+        "T_K": 1548.95,
+        "independent_tier": "Hybrid NIST-JANAF Gas + MP 0K DFT Condensed",
+        "independent_dG0_kJ_mol": -104.48,
+        "independent_dG_eff_kJ_mol": -104.48,
+        "planner_dG_eff_kJ_mol": null,
+        "sign_agreement_exergonic": true,
+        "species_provenance": [
+          "SrO:MP(mp-2472)",
+          "TiO2:MP(mp-390)",
+          "SrTiO3:MP(mp-4651)"
+        ]
+      }
+    ],
+    "independent_BaCO3_decomposition_Teq_C": {
+      "pCO2_1bar": null,
+      "pCO2_4e4bar_air": null
+    }
+  },
+  "pillar_3_precursor_compatibility": {
+    "n_non_ood_showcase_routes": 18,
+    "exact_target_method_precursor_match_count": 8,
+    "all_tokens_attested_in_same_method_count": 10,
+    "route_precedent_details": [
+      {
+        "route": "DEMO_1_BaTiO3_Bulk_Powder",
+        "target": "BaTiO3",
+        "method": "bulk_solid_state",
+        "proposed_precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "lit_same_target_method_records": 685,
+        "exact_precursor_set_lit_matches": 343,
+        "sample_exact_dois": [
+          "https://doi.org/10.1002/cctc.201700068",
+          "https://doi.org/10.1002/ente.201700756",
+          "https://doi.org/10.1002/pc.23651"
+        ],
+        "method_level_token_lit_counts": {
+          "TiO2": 9331,
+          "BaCO3": 6838
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "DEMO_2_LiFePO4_Inert_Olivine",
+        "target": "LiFePO4",
+        "method": "bulk_solid_state",
+        "proposed_precursors": [
+          "FeH4(CO3)2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "lit_same_target_method_records": 348,
+        "exact_precursor_set_lit_matches": 83,
+        "sample_exact_dois": [
+          "https://doi.org/10.1002/adma.201003856",
+          "https://doi.org/10.1007/s10008-008-0516-4",
+          "https://doi.org/10.1007/s10008-011-1621-3"
+        ],
+        "method_level_token_lit_counts": {
+          "FeH4(CO3)2": 393,
+          "PH6NO4": 2171,
+          "Li2CO3": 5524
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+        "target": "SrTiO3",
+        "method": "pulsed_laser_deposition",
+        "proposed_precursors": [
+          "Sr(H9O5)2",
+          "Ti(NMe2)4"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "TiH24(C2N)4": 0,
+          "Sr(H9O5)2": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "ZnO__bulk_solid_state",
+        "target": "ZnO",
+        "method": "bulk_solid_state",
+        "proposed_precursors": [
+          "ZnH10(C2O3)2"
+        ],
+        "lit_same_target_method_records": 590,
+        "exact_precursor_set_lit_matches": 10,
+        "sample_exact_dois": [
+          "https://doi.org/10.1007/s10854-016-5225-7",
+          "https://doi.org/10.1007/s11051-016-3502-2",
+          "https://doi.org/10.1016/j.cap.2012.12.031"
+        ],
+        "method_level_token_lit_counts": {
+          "ZnH10(C2O3)2": 56
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "ZnO__pulsed_laser_deposition",
+        "target": "ZnO",
+        "method": "pulsed_laser_deposition",
+        "proposed_precursors": [
+          "ZnO"
+        ],
+        "lit_same_target_method_records": 4,
+        "exact_precursor_set_lit_matches": 1,
+        "sample_exact_dois": [
+          "https://htem.nlr.gov/library/12591"
+        ],
+        "method_level_token_lit_counts": {
+          "ZnO": 1
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "ZnO__sputter_deposition",
+        "target": "ZnO",
+        "method": "sputter_deposition",
+        "proposed_precursors": [
+          "ZnO"
+        ],
+        "lit_same_target_method_records": 4,
+        "exact_precursor_set_lit_matches": 1,
+        "sample_exact_dois": [
+          "https://htem.nlr.gov/library/8513"
+        ],
+        "method_level_token_lit_counts": {
+          "ZnO": 262
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "ZnO__molecular_beam_epitaxy",
+        "target": "ZnO",
+        "method": "molecular_beam_epitaxy",
+        "proposed_precursors": [
+          "O3",
+          "ZnEt2"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "Zn(H5C2)2": 0,
+          "O2": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "ZnO__atomic_layer_deposition",
+        "target": "ZnO",
+        "method": "atomic_layer_deposition",
+        "proposed_precursors": [
+          "H2O",
+          "ZnEt2"
+        ],
+        "lit_same_target_method_records": 2,
+        "exact_precursor_set_lit_matches": 2,
+        "sample_exact_dois": [
+          "10.1063/1.2745226",
+          "https://doi.org/10.1063/1.2745226"
+        ],
+        "method_level_token_lit_counts": {
+          "Zn(H5C2)2": 2,
+          "H2O": 69
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "TiO2__bulk_solid_state",
+        "target": "TiO2",
+        "method": "bulk_solid_state",
+        "proposed_precursors": [
+          "Ti"
+        ],
+        "lit_same_target_method_records": 216,
+        "exact_precursor_set_lit_matches": 1,
+        "sample_exact_dois": [
+          "https://doi.org/10.1016/j.materresbull.2015.06.008"
+        ],
+        "method_level_token_lit_counts": {
+          "Ti": 2814
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "TiO2__pulsed_laser_deposition",
+        "target": "TiO2",
+        "method": "pulsed_laser_deposition",
+        "proposed_precursors": [
+          "TiO2"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "TiO2": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "TiO2__sputter_deposition",
+        "target": "TiO2",
+        "method": "sputter_deposition",
+        "proposed_precursors": [
+          "TiO2"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "TiO2": 36
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "TiO2__molecular_beam_epitaxy",
+        "target": "TiO2",
+        "method": "molecular_beam_epitaxy",
+        "proposed_precursors": [
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "TiH24(C2N)4": 0,
+          "O2": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "TiO2__atomic_layer_deposition",
+        "target": "TiO2",
+        "method": "atomic_layer_deposition",
+        "proposed_precursors": [
+          "O2 plasma",
+          "TiCl4"
+        ],
+        "lit_same_target_method_records": 16,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "TiCl4": 9,
+          "O2": 89
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "BaTiO3__bulk_solid_state",
+        "target": "BaTiO3",
+        "method": "bulk_solid_state",
+        "proposed_precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "lit_same_target_method_records": 685,
+        "exact_precursor_set_lit_matches": 343,
+        "sample_exact_dois": [
+          "https://doi.org/10.1002/cctc.201700068",
+          "https://doi.org/10.1002/ente.201700756",
+          "https://doi.org/10.1002/pc.23651"
+        ],
+        "method_level_token_lit_counts": {
+          "TiO2": 9331,
+          "BaCO3": 6838
+        },
+        "publication_supported_exact": true,
+        "all_tokens_attested_in_method": true
+      },
+      {
+        "route": "BaTiO3__pulsed_laser_deposition",
+        "target": "BaTiO3",
+        "method": "pulsed_laser_deposition",
+        "proposed_precursors": [
+          "Ba",
+          "Ti(NMe2)4"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "Ba": 0,
+          "TiH24(C2N)4": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "BaTiO3__sputter_deposition",
+        "target": "BaTiO3",
+        "method": "sputter_deposition",
+        "proposed_precursors": [
+          "Ba",
+          "TiO2"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "Ba": 0,
+          "TiO2": 36
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "BaTiO3__molecular_beam_epitaxy",
+        "target": "BaTiO3",
+        "method": "molecular_beam_epitaxy",
+        "proposed_precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "lit_same_target_method_records": 1,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "Ba": 23,
+          "TiH24(C2N)4": 0,
+          "O2": 0
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      },
+      {
+        "route": "BaTiO3__atomic_layer_deposition",
+        "target": "BaTiO3",
+        "method": "atomic_layer_deposition",
+        "proposed_precursors": [
+          "Ba",
+          "O3",
+          "Ti(NMe2)4"
+        ],
+        "lit_same_target_method_records": 0,
+        "exact_precursor_set_lit_matches": 0,
+        "sample_exact_dois": [],
+        "method_level_token_lit_counts": {
+          "Ba": 0,
+          "TiH24(C2N)4": 6,
+          "O2": 89
+        },
+        "publication_supported_exact": false,
+        "all_tokens_attested_in_method": false
+      }
+    ]
+  },
+  "pillar_4_bulk_reaction_pathways": {
+    "Ba_Ti_O_network": {
+      "chemical_system": "Ba-O-Ti",
+      "target_formula": "BaTiO3",
+      "target_e_above_hull_eV_atom": 0.0,
+      "target_convex_hull_decomposition": {
+        "BaTiO3": 1.0
+      },
+      "competing_stable_phases": [
+        {
+          "formula": "TiO2",
+          "name": "TiO2 (mp-390)",
+          "Ef_eV_atom": -3.5081
+        },
+        {
+          "formula": "BaTiO3",
+          "name": "BaTiO3 (mp-5777)",
+          "Ef_eV_atom": -3.4794
+        },
+        {
+          "formula": "BaO",
+          "name": "BaO (mp-1342)",
+          "Ef_eV_atom": -2.7915
+        }
+      ],
+      "reaction_network_pathways": [
+        {
+          "pathway": "Target direct: BaO + TiO2 -> BaTiO3",
+          "dH_0K_kJ_per_mol_product": -124.46,
+          "equation": "1.0 BaO + 1.0 TiO2 -> 1.0 BaTiO3"
+        },
+        {
+          "pathway": "Competing Ba-rich intermediate: 2 BaO + TiO2 -> Ba2TiO4",
+          "status": "missing_pd_phase",
+          "equation": "2.0 BaO + 1.0 TiO2 -> 1.0 Ba2TiO4"
+        },
+        {
+          "pathway": "Competing Ti-rich phase: BaO + 2 TiO2 -> BaTi2O5",
+          "status": "missing_pd_phase",
+          "equation": "1.0 BaO + 2.0 TiO2 -> 1.0 BaTi2O5"
+        },
+        {
+          "pathway": "Target follow-on: 0.5 Ba2TiO4 + 0.5 TiO2 -> BaTiO3",
+          "status": "missing_pd_phase",
+          "equation": "0.5 Ba2TiO4 + 0.5 TiO2 -> 1.0 BaTiO3"
+        }
+      ]
+    },
+    "Sr_Ti_O_network": {
+      "chemical_system": "O-Sr-Ti",
+      "target_formula": "SrTiO3",
+      "target_e_above_hull_eV_atom": 0.0,
+      "target_convex_hull_decomposition": {
+        "SrTiO3": 1.0
+      },
+      "competing_stable_phases": [
+        {
+          "formula": "TiO2",
+          "name": "TiO2 (mp-390)",
+          "Ef_eV_atom": -3.5081
+        },
+        {
+          "formula": "SrTiO3",
+          "name": "SrTiO3 (mp-4651)",
+          "Ef_eV_atom": -3.5517
+        },
+        {
+          "formula": "SrO",
+          "name": "SrO (mp-2472)",
+          "Ef_eV_atom": -3.0756
+        }
+      ],
+      "reaction_network_pathways": [
+        {
+          "pathway": "Target direct: SrO + TiO2 -> SrTiO3",
+          "dH_0K_kJ_per_mol_product": -104.48,
+          "equation": "1.0 SrO + 1.0 TiO2 -> 1.0 SrTiO3"
+        },
+        {
+          "pathway": "Competing Ruddlesden-Popper RP-1: 2 SrO + TiO2 -> Sr2TiO4",
+          "status": "missing_pd_phase",
+          "equation": "2.0 SrO + 1.0 TiO2 -> 1.0 Sr2TiO4"
+        },
+        {
+          "pathway": "Competing RP-2: 3 SrO + 2 TiO2 -> Sr3Ti2O7",
+          "status": "missing_pd_phase",
+          "equation": "3.0 SrO + 2.0 TiO2 -> 1.0 Sr3Ti2O7"
+        }
+      ]
+    },
+    "Li_Fe_P_O_network": {
+      "chemical_system": "Fe-Li-O-P",
+      "target_formula": "LiFePO4",
+      "target_e_above_hull_eV_atom": 0.0,
+      "target_convex_hull_decomposition": {
+        "LiFePO4": 1.0
+      },
+      "competing_stable_phases": [
+        {
+          "formula": "Fe2O3",
+          "name": "Fe2O3 (mp-19770)",
+          "Ef_eV_atom": -1.7071
+        },
+        {
+          "formula": "FePO4",
+          "name": "FePO4 (mp-753395)",
+          "Ef_eV_atom": -2.3516
+        },
+        {
+          "formula": "LiFePO4",
+          "name": "LiFePO4 (mp-19017)",
+          "Ef_eV_atom": -2.4799
+        },
+        {
+          "formula": "Li3PO4",
+          "name": "Li3PO4 (mp-13725)",
+          "Ef_eV_atom": -2.7532
+        },
+        {
+          "formula": "Li2O",
+          "name": "Li2O (mp-1960)",
+          "Ef_eV_atom": -2.0616
+        },
+        {
+          "formula": "FeO",
+          "name": "FeO (mp-1274279)",
+          "Ef_eV_atom": -1.4815
+        }
+      ],
+      "reaction_network_pathways": [
+        {
+          "pathway": "Target Fe2+ direct (if FeO+P2O5+Li2O): -> LiFePO4",
+          "status": "missing_pd_phase",
+          "equation": "0.5 Li2O + 1.0 FeO + 0.5 P2O5 -> 1.0 LiFePO4"
+        },
+        {
+          "pathway": "Competing Fe3+ Nasicon phase: -> Li3Fe2(PO4)3",
+          "status": "missing_pd_phase",
+          "equation": "1.5 Li2O + 1.0 Fe2O3 + 1.5 P2O5 -> 1.0 Li3Fe2(PO4)3"
+        },
+        {
+          "pathway": "Competing FePO4: -> FePO4",
+          "status": "missing_pd_phase",
+          "equation": "0.5 Fe2O3 + 0.5 P2O5 -> 1.0 FePO4"
+        }
+      ]
+    },
+    "empirical_competing_phase_context": {
+      "precursor_genome_total_experiments": 1035,
+      "precursor_genome_multi_phase_byproduct_rate": 0.9546,
+      "precursor_genome_mean_n_phases": 2.67,
+      "arrows_in_situ_trajectories_count": 278,
+      "arrows_systems": [
+        "LTOPO",
+        "NTMO",
+        "YBCO",
+        "root"
+      ]
+    }
+  },
+  "pillar_5_thin_film_source_suitability": {
+    "showcase_thin_film_audit": {
+      "n_routes": 13,
+      "suitable_count": 11,
+      "suitable_rate": 0.8462,
+      "routes": [
+        {
+          "route": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "Sr(H9O5)2",
+            "Ti(NMe2)4"
+          ],
+          "planner_status": "CONDITIONAL_RECOMMENDATION",
+          "source_suitable": false,
+          "source_classes": {
+            "Sr(H9O5)2": "hydrated_or_oxyanion_decomposing_salt",
+            "Ti(NMe2)4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": [
+            "Sr(H9O5)2: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source",
+            "Ti(NMe2)4: volatile/liquid metalorganic or halide inappropriate as solid PLD/sputter ablation target"
+          ]
+        },
+        {
+          "route": "ZnO__pulsed_laser_deposition",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "ZnO"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "ZnO": "condensed_ceramic_oxide_or_refractory_metal"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "ZnO__sputter_deposition",
+          "method": "sputter_deposition",
+          "precursors": [
+            "ZnO"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "ZnO": "condensed_ceramic_oxide_or_refractory_metal"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "ZnO__molecular_beam_epitaxy",
+          "method": "molecular_beam_epitaxy",
+          "precursors": [
+            "O3",
+            "ZnEt2"
+          ],
+          "planner_status": "EXPLORATORY_PROPOSAL_ONLY",
+          "source_suitable": true,
+          "source_classes": {
+            "O3": "reactive_gas_or_oxidant",
+            "ZnEt2": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "ZnO__atomic_layer_deposition",
+          "method": "atomic_layer_deposition",
+          "precursors": [
+            "H2O",
+            "ZnEt2"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "H2O": "reactive_gas_or_oxidant",
+            "ZnEt2": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "TiO2__pulsed_laser_deposition",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "TiO2"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "TiO2": "condensed_ceramic_oxide_or_refractory_metal"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "TiO2__sputter_deposition",
+          "method": "sputter_deposition",
+          "precursors": [
+            "TiO2"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "TiO2": "condensed_ceramic_oxide_or_refractory_metal"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "TiO2__molecular_beam_epitaxy",
+          "method": "molecular_beam_epitaxy",
+          "precursors": [
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "planner_status": "EXPLORATORY_PROPOSAL_ONLY",
+          "source_suitable": true,
+          "source_classes": {
+            "O3": "reactive_gas_or_oxidant",
+            "Ti(NMe2)4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "TiO2__atomic_layer_deposition",
+          "method": "atomic_layer_deposition",
+          "precursors": [
+            "O2 plasma",
+            "TiCl4"
+          ],
+          "planner_status": "RECOMMENDED",
+          "source_suitable": true,
+          "source_classes": {
+            "O2 plasma": "reactive_gas_or_oxidant",
+            "TiCl4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "BaTiO3__pulsed_laser_deposition",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "Ba",
+            "Ti(NMe2)4"
+          ],
+          "planner_status": "CONDITIONAL_RECOMMENDATION",
+          "source_suitable": false,
+          "source_classes": {
+            "Ba": "reactive_alkali_alkaline_metal",
+            "Ti(NMe2)4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": [
+            "Ba: unpassivated alkali/alkaline-earth metal incompatible with high-pressure O2 PLD target",
+            "Ti(NMe2)4: volatile/liquid metalorganic or halide inappropriate as solid PLD/sputter ablation target"
+          ]
+        },
+        {
+          "route": "BaTiO3__sputter_deposition",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Ba",
+            "TiO2"
+          ],
+          "planner_status": "CONDITIONAL_RECOMMENDATION",
+          "source_suitable": true,
+          "source_classes": {
+            "Ba": "reactive_alkali_alkaline_metal",
+            "TiO2": "condensed_ceramic_oxide_or_refractory_metal"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "BaTiO3__molecular_beam_epitaxy",
+          "method": "molecular_beam_epitaxy",
+          "precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "planner_status": "EXPLORATORY_PROPOSAL_ONLY",
+          "source_suitable": true,
+          "source_classes": {
+            "Ba": "reactive_alkali_alkaline_metal",
+            "O3": "reactive_gas_or_oxidant",
+            "Ti(NMe2)4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        },
+        {
+          "route": "BaTiO3__atomic_layer_deposition",
+          "method": "atomic_layer_deposition",
+          "precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "planner_status": "CONDITIONAL_RECOMMENDATION",
+          "source_suitable": true,
+          "source_classes": {
+            "Ba": "reactive_alkali_alkaline_metal",
+            "O3": "reactive_gas_or_oxidant",
+            "Ti(NMe2)4": "volatile_metalorganic_or_halide"
+          },
+          "suitability_issues": []
+        }
+      ]
+    },
+    "unseen_thin_film_test_cohort_n100": {
+      "n_evaluated": 100,
+      "suitable_count": 97,
+      "suitable_rate": 0.97,
+      "by_predicted_method": {
+        "sputter_deposition": {
+          "n": 76,
+          "suitable": 74,
+          "rate": 0.9737,
+          "issue_types": {
+            "hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source": 2
+          }
+        },
+        "pulsed_laser_deposition": {
+          "n": 19,
+          "suitable": 18,
+          "rate": 0.9474,
+          "issue_types": {
+            "hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source": 1
+          }
+        },
+        "physical_vapor_deposition_other": {
+          "n": 5,
+          "suitable": 5,
+          "rate": 1.0,
+          "issue_types": {}
+        }
+      },
+      "sample_unsuitable_cases": [
+        {
+          "target": "HfOBaYZr",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "BaCO3",
+            "BaZr7Y3O3",
+            "HfO2"
+          ],
+          "issues": [
+            "BaCO3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        },
+        {
+          "target": "ScN",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Sc(NO3)3"
+          ],
+          "issues": [
+            "Sc(NO3)3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        },
+        {
+          "target": "TiOZnH",
+          "method": "sputter_deposition",
+          "precursors": [
+            "TiH2O3",
+            "ZnO"
+          ],
+          "issues": [
+            "TiH2O3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        }
+      ]
+    }
+  }
+}

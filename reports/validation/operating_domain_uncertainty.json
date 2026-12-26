@@ -1,0 +1,366 @@
+{
+  "execution_time_s": 59.64,
+  "architecture_status": "FROZEN",
+  "per_process_operating_domain": {
+    "bulk_solid_state": {
+      "train_support_n": 63149,
+      "test_support_n": 7723,
+      "stage1_method_accuracy": {
+        "form_conditioned": 0.9946,
+        "blind_composition_only": 0.9433
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 289,
+        "top1_exact": 0.692,
+        "top5_exact": 0.7993
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 289,
+        "stoichiometric_closure_rate": 0.7024,
+        "thermo_dG_coverage_rate": 0.7024
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 6469,
+        "n_test_eval": 6113,
+        "test_mae_C": 182.5,
+        "test_signed_bias_C": 9.0,
+        "conformal_q50_C": 132.74,
+        "conformal_q80_C": 277.65,
+        "conformal_q90_C": 398.627,
+        "empirical_test_cov_at_q80": 0.799,
+        "empirical_test_cov_at_q90": 0.9081
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 4886,
+        "n_test_eval": 4621,
+        "conformal_factor_q50": 2.225,
+        "conformal_factor_q80": 5.678
+      }
+    },
+    "sputter_deposition": {
+      "train_support_n": 1174,
+      "test_support_n": 144,
+      "stage1_method_accuracy": {
+        "form_conditioned": 0.8958,
+        "blind_composition_only": 0.8403
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 144,
+        "top1_exact": 0.9236,
+        "top5_exact": 0.9653
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 144,
+        "stoichiometric_closure_rate": 0.2917,
+        "thermo_dG_coverage_rate": 0.2917
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 138,
+        "n_test_eval": 139,
+        "test_mae_C": 187.8,
+        "test_signed_bias_C": -91.9,
+        "conformal_q50_C": 150.0,
+        "conformal_q80_C": 253.301,
+        "conformal_q90_C": 319.115,
+        "empirical_test_cov_at_q80": 0.7194,
+        "empirical_test_cov_at_q90": 0.8561
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 135,
+        "n_test_eval": 135,
+        "conformal_factor_q50": 1.605,
+        "conformal_factor_q80": 2.438
+      }
+    },
+    "pulsed_laser_deposition": {
+      "train_support_n": 172,
+      "test_support_n": 31,
+      "stage1_method_accuracy": {
+        "form_conditioned": 1.0,
+        "blind_composition_only": 1.0
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 14,
+        "top1_exact": 0.9286,
+        "top5_exact": 1.0
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 14,
+        "stoichiometric_closure_rate": 1.0,
+        "thermo_dG_coverage_rate": 1.0
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 14,
+        "n_test_eval": 28,
+        "test_mae_C": 193.1,
+        "test_signed_bias_C": -94.2,
+        "conformal_q50_C": 156.932,
+        "conformal_q80_C": 402.899,
+        "conformal_q90_C": 651.726,
+        "empirical_test_cov_at_q80": 0.9286,
+        "empirical_test_cov_at_q90": 1.0
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 12,
+        "n_test_eval": 23,
+        "conformal_factor_q50": 1.457,
+        "conformal_factor_q80": 3.821
+      }
+    },
+    "atomic_layer_deposition": {
+      "train_support_n": 71,
+      "test_support_n": 13,
+      "stage1_method_accuracy": {
+        "form_conditioned": 0.5385,
+        "blind_composition_only": 0.3846
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 13,
+        "top1_exact": 0.4615,
+        "top5_exact": 0.4615
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 13,
+        "stoichiometric_closure_rate": 0.3846,
+        "thermo_dG_coverage_rate": 0.3846
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 20,
+        "n_test_eval": 13,
+        "test_mae_C": 343.5,
+        "test_signed_bias_C": 343.5,
+        "conformal_q50_C": 273.44,
+        "conformal_q80_C": 396.354,
+        "conformal_q90_C": 840.653,
+        "empirical_test_cov_at_q80": 0.3846,
+        "empirical_test_cov_at_q90": 1.0
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 0,
+        "n_test_eval": 0,
+        "conformal_factor_q50": null,
+        "conformal_factor_q80": null
+      }
+    },
+    "molecular_beam_epitaxy": {
+      "train_support_n": 28,
+      "test_support_n": 0,
+      "stage1_method_accuracy": {
+        "form_conditioned": null,
+        "blind_composition_only": null
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 0,
+        "top1_exact": null,
+        "top5_exact": null
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 0,
+        "stoichiometric_closure_rate": null,
+        "thermo_dG_coverage_rate": null
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 178,
+        "n_test_eval": 0,
+        "test_mae_C": null,
+        "test_signed_bias_C": null,
+        "conformal_q50_C": 158.523,
+        "conformal_q80_C": 280.0,
+        "conformal_q90_C": 340.128,
+        "empirical_test_cov_at_q80": null,
+        "empirical_test_cov_at_q90": null
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 0,
+        "n_test_eval": 0,
+        "conformal_factor_q50": null,
+        "conformal_factor_q80": null
+      }
+    },
+    "physical_vapor_deposition_other": {
+      "train_support_n": 130,
+      "test_support_n": 13,
+      "stage1_method_accuracy": {
+        "form_conditioned": 0.4615,
+        "blind_composition_only": 0.4615
+      },
+      "stage2_precursor_given_method": {
+        "n_tested": 4,
+        "top1_exact": 0.75,
+        "top5_exact": 0.75
+      },
+      "stage3_physics_on_true_routes": {
+        "n_tested": 4,
+        "stoichiometric_closure_rate": 0.5,
+        "thermo_dG_coverage_rate": 0.5
+      },
+      "temperature_uncertainty_C": {
+        "n_val_cal": 178,
+        "n_test_eval": 4,
+        "test_mae_C": 242.8,
+        "test_signed_bias_C": -4.7,
+        "conformal_q50_C": 158.523,
+        "conformal_q80_C": 280.0,
+        "conformal_q90_C": 340.128,
+        "empirical_test_cov_at_q80": 0.5,
+        "empirical_test_cov_at_q90": 0.75
+      },
+      "duration_factor_uncertainty": {
+        "n_val_cal": 2,
+        "n_test_eval": 3,
+        "conformal_factor_q50": 6.883,
+        "conformal_factor_q80": 6.883
+      }
+    }
+  },
+  "ald_extra_quantiles": {
+    "n_gpc": 64,
+    "gpc_mae_A": 0.325,
+    "gpc_q50_A": 0.26,
+    "gpc_q80_A": 0.516,
+    "gpc_q90_A": 0.74,
+    "ald_all_temp_bias_C": 309.1,
+    "ald_all_temp_mae_C": 317.4
+  },
+  "n30_subregime_breakdown": {
+    "non_ceramic_or_unknown (arc_or_induction_melting)": {
+      "n": 3,
+      "top1_exact": 1.0,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 218.2,
+      "temp_q80_C": 321.2
+    },
+    "bulk_solid_state_documented": {
+      "n": 20,
+      "top1_exact": 0.55,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 156.9,
+      "temp_q80_C": 345.95
+    },
+    "non_ceramic_or_unknown (unknown)": {
+      "n": 3,
+      "top1_exact": 0.6667,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 141.6,
+      "temp_q80_C": 210.2
+    },
+    "non_ceramic_or_unknown (molten_flux_growth)": {
+      "n": 2,
+      "top1_exact": 1.0,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 200.8,
+      "temp_q80_C": 239.0
+    },
+    "non_ceramic_or_unknown (melt_quenching)": {
+      "n": 1,
+      "top1_exact": 1.0,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 140.7,
+      "temp_q80_C": 140.7
+    },
+    "non_ceramic_or_unknown (chemical_vapor_transport)": {
+      "n": 1,
+      "top1_exact": 1.0,
+      "accepted_rate": 1.0,
+      "temp_mae_C": 48.8,
+      "temp_q80_C": 48.8
+    }
+  },
+  "thermochemistry_uncertainty_anchor": {
+    "n_held_out_ternaries_quaternaries": 198,
+    "mae_eV_atom": 0.2122,
+    "mae_kJ_mol_atom": 20.48,
+    "rmse_eV_atom": 0.3336,
+    "mean_signed_bias_eV_atom": 0.2076,
+    "pearson_r": 0.9732,
+    "pearson_p_value": 4.32325968478741e-127,
+    "r2_score": 0.9471,
+    "interpretation": "Signed bias > 0 confirms convex-hull projection gives a systematic, well-correlated upper bound to true multi-element DFT stabilization enthalpy (R^2=0.9471).",
+    "sample_examples": [
+      {
+        "formula": "AlPO4",
+        "true_ef_eV_atom": -3.1272,
+        "loo_hull_ef_eV_atom": -2.8563,
+        "abs_err_eV_atom": 0.2708,
+        "n_sub_phases": 5
+      },
+      {
+        "formula": "Ba2YCu3O7",
+        "true_ef_eV_atom": -2.167,
+        "loo_hull_ef_eV_atom": -2.1378,
+        "abs_err_eV_atom": 0.0292,
+        "n_sub_phases": 11
+      },
+      {
+        "formula": "BaCO3",
+        "true_ef_eV_atom": -2.6699,
+        "loo_hull_ef_eV_atom": -2.1778,
+        "abs_err_eV_atom": 0.4921,
+        "n_sub_phases": 4
+      },
+      {
+        "formula": "BaTiO3",
+        "true_ef_eV_atom": -3.4794,
+        "loo_hull_ef_eV_atom": -3.2938,
+        "abs_err_eV_atom": 0.1857,
+        "n_sub_phases": 9
+      },
+      {
+        "formula": "Ca3(PO4)2",
+        "true_ef_eV_atom": -3.3257,
+        "loo_hull_ef_eV_atom": -3.2784,
+        "abs_err_eV_atom": 0.0473,
+        "n_sub_phases": 6
+      },
+      {
+        "formula": "CaCO3",
+        "true_ef_eV_atom": -2.6875,
+        "loo_hull_ef_eV_atom": -2.3836,
+        "abs_err_eV_atom": 0.3039,
+        "n_sub_phases": 3
+      },
+      {
+        "formula": "CaTiO3",
+        "true_ef_eV_atom": -3.5561,
+        "loo_hull_ef_eV_atom": -3.4272,
+        "abs_err_eV_atom": 0.1288,
+        "n_sub_phases": 7
+      },
+      {
+        "formula": "Fe2CoO4",
+        "true_ef_eV_atom": -1.5725,
+        "loo_hull_ef_eV_atom": -1.5827,
+        "abs_err_eV_atom": 0.0102,
+        "n_sub_phases": 9
+      },
+      {
+        "formula": "Fe2NiO4",
+        "true_ef_eV_atom": -1.591,
+        "loo_hull_ef_eV_atom": -1.5674,
+        "abs_err_eV_atom": 0.0237,
+        "n_sub_phases": 9
+      },
+      {
+        "formula": "FeBiO3",
+        "true_ef_eV_atom": -1.6728,
+        "loo_hull_ef_eV_atom": -1.6744,
+        "abs_err_eV_atom": 0.0016,
+        "n_sub_phases": 8
+      },
+      {
+        "formula": "FePO4",
+        "true_ef_eV_atom": -2.3516,
+        "loo_hull_ef_eV_atom": -2.1399,
+        "abs_err_eV_atom": 0.2117,
+        "n_sub_phases": 7
+      },
+      {
+        "formula": "K2CO3",
+        "true_ef_eV_atom": -2.1097,
+        "loo_hull_ef_eV_atom": -1.5013,
+        "abs_err_eV_atom": 0.6084,
+        "n_sub_phases": 4
+      }
+    ]
+  }
+}

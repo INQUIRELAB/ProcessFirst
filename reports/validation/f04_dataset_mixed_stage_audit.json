@@ -1,0 +1,694 @@
+{
+  "execution_time_s": 15.71,
+  "reproducibility_seed": 2026,
+  "evidentiary_strength_note": "All four categories represent AUTOMATED rule-based textual cues (`_classify_text`), NOT manual full-paper adjudications. Accordingly, prior over-strong labels (`1_CONFIRMED`, etc.) are replaced with honest automated evidentiary labels (`1_STRONG_AUTOMATED_THIN_FILM_CUE`, `2_WEAK_OR_PARTIAL_THIN_FILM_CUE`, `3_COOCCURRING_BULK_AND_THIN_FILM_CUES`, `4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION`). Dataset A inspects full paragraph text (N=19,488); Dataset B inspects action/subject condition tuples from SS_rxns_80806.json.gz (N=80,806) because full paragraphs are absent in B.",
+  "detection_summary": {
+    "Dataset_A": {
+      "total_records": 19488,
+      "text_field_inspected": "records.parquet::paragraph",
+      "any_thin_film_keyword": 189,
+      "mixed_stage_tf_and_bulk_kw": 24,
+      "thin_film_without_bulk_kw": 165
+    },
+    "Dataset_B": {
+      "total_records": 80806,
+      "text_field_inspected": "SS_rxns_80806.json.gz::conditions_forDOI (act_token, subject, environment)",
+      "any_thin_film_keyword": 1741,
+      "mixed_stage_tf_and_bulk_kw": 1341,
+      "thin_film_without_bulk_kw": 400
+    }
+  },
+  "audited_cohorts": {
+    "Dataset_A_Mixed_Stage": {
+      "cohort": "Dataset_A_Mixed_Stage",
+      "total_flagged_records": 24,
+      "audited_sample_n": 24,
+      "sampling_mode": "census_all_flagged (<100)",
+      "audited_sample_counts": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 2,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 8,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 0,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 14
+      },
+      "audited_sample_proportions": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 0.0833,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 0.3333,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 0.0,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 0.5833
+      },
+      "examples_by_class": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": [
+          {
+            "id": "A:16320",
+            "source_identifier": "A:16320",
+            "doi": "10.1016/j.tsf.2007.05.017",
+            "target": "LiVNiO4",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "LiNiVO4 thin films were grown on both stainless st<...> was formed by sintering at 873 K for another 8 h."
+          },
+          {
+            "id": "A:2426",
+            "source_identifier": "A:2426",
+            "doi": "10.1016/s0013-4686(01)00417-0",
+            "target": "",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "Indium-zinc oxide thin films were deposited on a 1<...>e Zn/(Zn+In) (at.) ratio of the precursor pellets."
+          }
+        ],
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": [
+          {
+            "id": "A:1295",
+            "source_identifier": "A:1295",
+            "doi": "10.1007/s10854-013-1462-1",
+            "target": "SrRuO3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "Strontium ruthenium oxide thin films have been gro<...>after, the pellet was sintered for 6 h at 1500 \u00b0C."
+          },
+          {
+            "id": "A:8741",
+            "source_identifier": "A:8741",
+            "doi": "10.1016/j.jpowsour.2005.03.117",
+            "target": "LiFePO4",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "The target of LiFePO4 for PLD was prepared by a so<...>en sintered at 1073K for 24h under argon gas flow."
+          },
+          {
+            "id": "A:12823",
+            "source_identifier": "A:12823",
+            "doi": "10.1016/j.mseb.2005.03.006",
+            "target": "Bi2MoO6",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "Sintered Bi2MoO6 was prepared by solid state react<...>magnetron sputtering, on each face of the pellets."
+          },
+          {
+            "id": "A:16294",
+            "source_identifier": "A:16294",
+            "doi": "10.1016/j.tsf.2004.08.016",
+            "target": "TiNb(BiO3)3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "BTN targets used in PLD were prepared by a convent<...>Thus we acquired the dense yellowish pellets."
+          }
+        ],
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": [],
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": [
+          {
+            "id": "A:114",
+            "source_identifier": "A:114",
+            "doi": "10.1002/fuce.201400004",
+            "target": "Ba1Y0.2Zr0.8O3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The PLD method was adopted for the film fabricatio<...>ctrical conductivity of the pellet for comparison."
+          },
+          {
+            "id": "A:4127",
+            "source_identifier": "A:4127",
+            "doi": "10.1016/j.apsusc.2009.10.089",
+            "target": "La0.75Ti3Bi3.25O12",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The BLT ceramics used as PLD targets were prepared<...>disks were at last sintered at 1050 \u00b0C for 200min."
+          },
+          {
+            "id": "A:6018",
+            "source_identifier": "A:6018",
+            "doi": "10.1016/j.jcrysgro.2013.02.028",
+            "target": "Li0.64La0.49Ti1O3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "Four targets for PLD were fabricated by solid stat<...>t at 2tcm-2 and sintered at 1400 \u00b0C for 5h in air."
+          },
+          {
+            "id": "A:12118",
+            "source_identifier": "A:12118",
+            "doi": "10.1016/j.matlet.2009.12.010",
+            "target": "La0.45Ti1Nb1Bi2.55O9",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "BLTN-0.45 pellets used as PLD targets were prepare<...>wish pellets were acquired through this procedure."
+          }
+        ]
+      }
+    },
+    "Dataset_A_ThinFilm_Without_BulkOps": {
+      "cohort": "Dataset_A_ThinFilm_Without_BulkOps",
+      "total_flagged_records": 165,
+      "audited_sample_n": 100,
+      "sampling_mode": "random_sample_n100_seed_2026",
+      "audited_sample_counts": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 28,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 50,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 1,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 21
+      },
+      "audited_sample_proportions": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 0.28,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 0.5,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 0.01,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 0.21
+      },
+      "examples_by_class": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": [
+          {
+            "id": "A:944",
+            "source_identifier": "A:944",
+            "doi": "10.1007/s10854-007-9360-z",
+            "target": "Ba0.6Sr0.4Ti1O3",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "LSCO and BST thin films were deposited by Pulsed l<...>by direct current sputtering though a shadow mask."
+          },
+          {
+            "id": "A:5721",
+            "source_identifier": "A:5721",
+            "doi": "10.1016/j.jallcom.2014.04.099",
+            "target": "FeBiO3",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "BFO thin films were deposited using in-house devel<...>by X-ray diffraction (XRD) and Raman measurements."
+          },
+          {
+            "id": "A:5950",
+            "source_identifier": "A:5950",
+            "doi": "10.1016/j.jcrysgro.2008.05.038",
+            "target": "Sr2RuO4",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "The films were grown by PLD, using a Sr2RuO4 targe<...>RuO2, small amounts of Sr3Ru2O7 could be detected."
+          },
+          {
+            "id": "A:6046",
+            "source_identifier": "A:6046",
+            "doi": "10.1016/j.jcrysgro.2015.12.014",
+            "target": "NbAgO3",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "AgNbO3 thin films were deposited on Nb-doped SrTiO<...>d by an RT66A test system (Radiant Technologies,)."
+          }
+        ],
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": [
+          {
+            "id": "A:16",
+            "source_identifier": "A:16",
+            "doi": "10.1002/adma.201004306",
+            "target": "Ba1Ti0.95Co0.05O3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "Synthesis: The polycrystalline BaTi0.95Co0.05O3 (B<...>ted by rf magnetron sputtering with a shadow mask."
+          },
+          {
+            "id": "A:1861",
+            "source_identifier": "A:1861",
+            "doi": "10.1007/s10854-016-4787-8",
+            "target": "Ba0.6Sr0.4Ti1O3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "The stoichiometric Bi1.5Mg1.0Nb1.5O7 and Ba0.6Sr0.<...>tilayer thin films were determined by step device."
+          },
+          {
+            "id": "A:1860",
+            "source_identifier": "A:1860",
+            "doi": "10.1007/s10854-016-4787-8",
+            "target": "Mg1Nb1.5Bi1.5O7",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "The stoichiometric Bi1.5Mg1.0Nb1.5O7 and Ba0.6Sr0.<...>tilayer thin films were determined by step device."
+          },
+          {
+            "id": "A:3883",
+            "source_identifier": "A:3883",
+            "doi": "10.1016/j.actamat.2009.11.011",
+            "target": "FeBiO3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "The BFO thin films of varying degrees of (111) ori<...>ior to the investigation of electrical properties."
+          }
+        ],
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": [
+          {
+            "id": "A:19362",
+            "source_identifier": "A:19362",
+            "doi": "10.1149/2.0311704jes",
+            "target": "NaV3O8",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "The NaV3O8 sputtering target used for depositing t<...>in films were annealed at 400 \u00b0C for 4 hrs in air."
+          }
+        ],
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": [
+          {
+            "id": "A:484",
+            "source_identifier": "A:484",
+            "doi": "10.1007/s10832-008-9423-4",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The ZnO-TiO2 ceramic target for thin film was prep<...>h as capacitance, dielectric loss and resistivity."
+          },
+          {
+            "id": "A:4109",
+            "source_identifier": "A:4109",
+            "doi": "10.1016/j.apsusc.2008.05.318",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The PLD targets of (ZnO)1-x(MnO2)x (x = 0.00, 0.03<...>akeshore 7400 vibrating sample magnetometer (VSM)."
+          },
+          {
+            "id": "A:4117",
+            "source_identifier": "A:4117",
+            "doi": "10.1016/j.apsusc.2009.01.042",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The targets used for PLD were bulk glasses with st<...>e slope intercept method from measured DTA curves."
+          },
+          {
+            "id": "A:4269",
+            "source_identifier": "A:4269",
+            "doi": "10.1016/j.carbon.2013.08.023",
+            "target": "Sr0.33La0.67Mn1O3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "The PLD target made of LSMO was prepared by a soli<...> for 4h in a covered crucible with alumina powder."
+          }
+        ]
+      }
+    },
+    "Dataset_B_Mixed_Stage": {
+      "cohort": "Dataset_B_Mixed_Stage",
+      "total_flagged_records": 1341,
+      "audited_sample_n": 100,
+      "sampling_mode": "random_sample_n100_seed_2026",
+      "audited_sample_counts": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 38,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 9,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 33,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 20
+      },
+      "audited_sample_proportions": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 0.38,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 0.09,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 0.33,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 0.2
+      },
+      "examples_by_class": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": [
+          {
+            "id": "B_raw:159",
+            "source_identifier": "B:159",
+            "doi": "10.1016/j.physb.2017.08.035",
+            "target": "Cu2ZnSnS4",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "fabricated:The solar cell[None] | synthesized:The non - stoichiometric CZTS pellet[None] | mixed:The non - stoichiometric CZTS pellet[None] | heated:The substrate[None] | cooled:the sample[None] | fabricated:Solar cells[None] | evaporation:[None] | keeps:It[None] | cooled:the samples[None] | out:  S"
+          },
+          {
+            "id": "B_raw:6686",
+            "source_identifier": "B:6686",
+            "doi": "10.1016/j.tsf.2010.05.005",
+            "target": "ZnTiO3",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "prepared:  Zinc titanate ( ZnTiO3 ) films[None] | annealing:[None] | performed:Subsequent annealing of the as - deposited films[None] | annealing:that[None] | annealed:The phase transformation for the as - deposited films and[None] | fabricated:  Zinc   Zinc titanate thin films[None] | synthesized:A"
+          },
+          {
+            "id": "B_raw:6887",
+            "source_identifier": "B:6887",
+            "doi": "10.1016/j.jcrysgro.2010.06.012",
+            "target": "LiCoO2",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "prepared:  Thin films of LiCoO2[None] | out:The electrochemical measurements[None] | grown:  LiCoO2 films[None] | maintained:  LiCoO2 films[None] | prepared:LiCoO2 target[None] | sintering:LiCoO2 target[None] | adding:LiCoO2 target i.e. Li / Co>1.0[None] | crushed:The mixture[None] | pressed:The mix"
+          },
+          {
+            "id": "B_raw:7498",
+            "source_identifier": "B:7498",
+            "doi": "10.1111/j.1551-2916.2007.02066.x",
+            "target": "",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "sintered:emphasis[None] | filtered:[None] | prepared:  ZnO with additions of Fe3 +[None] | Sintered:[None] | prepared:i ) Sintered material[None] | mixed:that[None] | pressed:[None] | sintered:[None] | evaporation:[None] | prepared:( ii ) Diffusion couples of either coarse - grained bulk ZnO or of Z"
+          }
+        ],
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": [
+          {
+            "id": "B_raw:841",
+            "source_identifier": "B:841",
+            "doi": "10.1016/j.apsusc.2014.03.134",
+            "target": "LaNi0.75Mn0.25O3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "synthesized:  The double perovskites with a total elemental content of LaNi0.5Mn0.5O3 and LaNi0.75Mn0.25O3[None] | synthesized:  LaNixMn1 - xO3 samples[None] | combining:  LaNixMn1 - xO3 samples[None] | ground:The reactant powders[None] | pressed:the mixture[None] | annealed:The pellets , approximat"
+          },
+          {
+            "id": "B_raw:31001",
+            "source_identifier": "B:31001",
+            "doi": "10.1016/j.mtcomm.2020.101529",
+            "target": "CuAl",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "annealed:the ORs of dilute CuAl alloys with 0.2 - 2.0 wt.% Al pre -[None] | obtained:  Cu - xAl ( x : 0.2 , 0.5 , 1.0 and 2.0 wt.% alloys[None] | cut:The ingots[None] | cleaning:The ingots[None] | rolled:The bulks[None] | ground:The sheets[None] | grit:The sheets[None] | polished:The sheets[None] | "
+          },
+          {
+            "id": "B_raw:34072",
+            "source_identifier": "B:34072",
+            "doi": "10.1016/j.elecom.2006.10.011",
+            "target": "LiNiVO4",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "formed:The stoichiometric and non - stoichiometric thin films[None] | prepared:The LiNiVO4 powder[None] | formed:The target[None] | pressing:The target[None] | sintering:The target[None] | annealed:The XRD diagrams of[None] | annealed:The LiNiVO4 amorphous films[None]"
+          },
+          {
+            "id": "B_raw:43719",
+            "source_identifier": "B:43719",
+            "doi": "10.1016/j.matchemphys.2018.09.069",
+            "target": "Ca3Co4O9",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "synthesised:The Ca3Co4O9 target[None] | mixed:Stoichiometric amounts of the precursors[None] | heated:The resulting powder[None] | cooled:The resulting powder[None] | Sintering:[None] | synthesised:[None] | raised:the temperature[None] | cooled:the sample[None] | irradiated:The as - prepared target "
+          }
+        ],
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": [
+          {
+            "id": "B_raw:8579",
+            "source_identifier": "B:8579",
+            "doi": "10.1016/S0022-3697(03)00198-7",
+            "target": "CaGa2S4",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "prepared:  Ce - doped CaGa2S4 and SrGa2S4 thin films[None] | annealing:The films[None] | annealed:Eu powder together with photoluminescence property comparison between CaGa2S4 : Eu and CaGa2S4 : Ce powders , the[None] | prepared:Eu powder together with photoluminescence property comparison between C"
+          },
+          {
+            "id": "B_raw:10715",
+            "source_identifier": "B:10715",
+            "doi": "10.1038/srep22282",
+            "target": "Nd2Ir2O7",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "annealing:  Epitaxial films of the pyrochlore Nd2Ir2O7[None] | mixed:  Nd2O3 and IrO2 powders[None] | ground:  Nd2O3 and IrO2 powders[None] | pressed:The samples[None] | sealing:[None] | heated:samples[None] | heated:the samples[None] | annealing:an 800 nm Nd2Ir2O7 film[None] | annealed:Figure 2(a )"
+          },
+          {
+            "id": "B_raw:16996",
+            "source_identifier": "B:16996",
+            "doi": "10.1063/1.1897827",
+            "target": "Zn0.94Mn0.06O",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "grown:  ZnMnO / Sapphire(0001 ) epitaxial films[None] | mixed:Stoichiometric amount of ZnO and MnO2 both 99.99 % purity ) powders[None] | calcined:Stoichiometric amount of ZnO and MnO2 both 99.99 % purity ) powders[None] | pressing:Stoichiometric amount of ZnO and MnO2 both 99.99 % purity ) powders["
+          },
+          {
+            "id": "B_raw:21471",
+            "source_identifier": "B:21471",
+            "doi": "10.1016/j.mejo.2004.11.005",
+            "target": "ZnO",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "fabricated:  The high purity ZnO ceramic target and the ( MgO)0.1(ZnO)0.9 target[None] | sintered:The wurtzite - phase ZnO thin film and ternary MgxZn1 - xO thin film[None] | fabricated:The ZnO targets[None] | pressed:The grinded ZnO power[None] | sintered:The samples[None] | prepared:The ( MgO)0.1("
+          }
+        ],
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": [
+          {
+            "id": "B_raw:2136",
+            "source_identifier": "B:2136",
+            "doi": "10.1016/j.susc.2018.10.006",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "Mixed:[None] | prepared:  Targets for pulsed laser deposition[None] | calcined:Powders[None] | milled:Powders[None] | pressed:Powders[None] | sintered:Powders[None] | fabricated:we[None]"
+          },
+          {
+            "id": "B_raw:9777",
+            "source_identifier": "B:9777",
+            "doi": "10.1016/j.tsf.2013.09.068",
+            "target": "Ce0.1Fe0.7Co3.3Sb12",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "prepared:  Multi - layered Ce0.09Fe0.67Co3.33Sb12 / FeSb2.1Te structures composed of thin equidistant layers of different thickness[None] | prepared:The structures[None] | synthesized:  PLD targets of FeSb2Te and Ce0.1Fe0.7Co3.3Sb12 composition[None] | heated:Sb ( 99.999 % ) , Te ( 99.999 % ) and Ce"
+          },
+          {
+            "id": "B_raw:15772",
+            "source_identifier": "B:15772",
+            "doi": "10.1016/j.jmmm.2017.01.080",
+            "target": "Gd0.6Ca0.4MnO3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "prepared:( SCMO ) targets for pulsed laser deposition[None] | calcined:Gd2O3 and Sm2O3 oxides[None] | dried:CaCO3 and MnO2[None] | ground:stoichiometric amounts[None] | pressed:stoichiometric amounts[None] | calcined:stoichiometric amounts[None] | ground:the pellets[None] | sintered:the pellets[None"
+          },
+          {
+            "id": "B_raw:19611",
+            "source_identifier": "B:19611",
+            "doi": "10.1016/j.jallcom.2015.02.096",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "fabricated:  Cu(In , Ga)Se2 ( CIGS ) quaternary ceramic targets for sputtering use[None] | sintering:  Cu(In , Ga)Se2 ( CIGS ) quaternary ceramic targets for sputtering use[None] | mixed:  Cu(In , Ga)Se2 ( CIGS ) quaternary ceramic targets for sputtering use[None] | sintered:The targets[None] | pres"
+          }
+        ]
+      }
+    },
+    "Dataset_B_ThinFilm_Without_BulkOps": {
+      "cohort": "Dataset_B_ThinFilm_Without_BulkOps",
+      "total_flagged_records": 400,
+      "audited_sample_n": 100,
+      "sampling_mode": "random_sample_n100_seed_2026",
+      "audited_sample_counts": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 47,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 20,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 23,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 10
+      },
+      "audited_sample_proportions": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": 0.47,
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": 0.2,
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": 0.23,
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": 0.1
+      },
+      "examples_by_class": {
+        "1_STRONG_AUTOMATED_THIN_FILM_CUE": [
+          {
+            "id": "B_raw:794",
+            "source_identifier": "B:794",
+            "doi": "10.1063/1.3470090",
+            "target": "Zn0.92Co0.08O",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "prepared:  Two kinds of thin films ( 350 nm thickness ) with compositions of Zn0.92Co0.08O and Zn0.87Co0.08Cr0.05O[None] | prepared:Targets[None] | mixing:Targets[None] | prepared:All of these films[None]"
+          },
+          {
+            "id": "B_raw:1338",
+            "source_identifier": "B:1338",
+            "doi": "10.1016/j.jcrysgro.2006.12.024",
+            "target": "SrTiO3",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "cleaned:the Si ( 0 0 1 ) wafer[None] | heated:The wafer[None] | held:The wafer[None] | grown:Epitaxial STO layers[None] | ramped:The temperature of the amorphous film[None] | held:The temperature of the amorphous film[None] | cooled:[None] | prepared:  To analyze the detailed surface / interfacial m"
+          },
+          {
+            "id": "B_raw:7801",
+            "source_identifier": "B:7801",
+            "doi": "10.1016/j.jpowsour.2005.12.050",
+            "target": "",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "annealing:The electrical conductivities ,[None] | prepared:Impervious and highly dense bilayer thin films of SDC and ScSZ[None] | annealed:The X - ray diffraction patterns of RF magnetron sputtered LSGM and SDC thin films[None] | annealing:single phase[None] | annealed:The content of a secondary pha"
+          },
+          {
+            "id": "B_raw:14345",
+            "source_identifier": "B:14345",
+            "doi": "10.1088/2053-1591/ab00cd",
+            "target": "NiSb",
+            "automated_classification": "1_STRONG_AUTOMATED_THIN_FILM_CUE",
+            "snippet": "prepared:M = Fe , Ni , Co ) thin films[None] | prepared:[None] | mixed:M = Fe , Ni , Co ) thin films[None] | prepared:The electrochemical performance[None] | prepared:The homemade target MSb ( M = Fe , Ni , Co )[None] | ball:The homemade target MSb ( M = Fe , Ni , Co )[None] | annealed:the mixture m"
+          }
+        ],
+        "2_WEAK_OR_PARTIAL_THIN_FILM_CUE": [
+          {
+            "id": "B_raw:2848",
+            "source_identifier": "B:2848",
+            "doi": "10.1016/j.apsusc.2021.150111",
+            "target": "Cu2ZnSnS4",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "synthesized:  The target[None] | cleaned:the FTO substrates[None] | maintained:The substrate temperature for thin film growth[None] | treatment:[None] | performed:an in - situ annealing treatment[None] | Combining:[None]"
+          },
+          {
+            "id": "B_raw:11402",
+            "source_identifier": "B:11402",
+            "doi": "10.1016/j.materresbull.2014.10.008",
+            "target": "Ni50Mn30Ga20",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "annealed:The phase structure and magnetic behavior of sputter[None] | annealing:[None] | recovered:[None] | annealed:At low film thickness ( < 300 nm[None] | prepared:12 mm thickness[None] | addition:[None] | annealing:[None] | annealed:The presence of both austenite and martensite phases at room te"
+          },
+          {
+            "id": "B_raw:23994",
+            "source_identifier": "B:23994",
+            "doi": "10.1016/j.mssp.2019.104618",
+            "target": "K0.35Na0.65NbO3",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "fabricated:a metal - ferroelectric KNN- metal ( MFM ) structure[None] | prepared:  Ceramic disc of K0.35Na0.65NbO3 ( KNN ) of 1 - inch in diameter[None] | added:An additional 1 % of both K and Na based raw powders[None] | ball:An additional 1 % of both K and Na based raw powders[None] | kept:the rep"
+          },
+          {
+            "id": "B_raw:24802",
+            "source_identifier": "B:24802",
+            "doi": "10.1016/j.memsci.2021.120062",
+            "target": "Nb30Ti35Co35",
+            "automated_classification": "2_WEAK_OR_PARTIAL_THIN_FILM_CUE",
+            "snippet": "conducted:The long - term hydrogen permeation tests of Pd / HfN / Nb30Ti35Co35 / HfN / Pd composite membranes[None] | prepared:  Nb30Ti35Co35 alloy[None] | melted:The metals Nb , Ti and Co with the purity of 99.9 % ,[None] | cut:The samples with a diameter of 16 and a thickness of 0.8 mm[None] | gro"
+          }
+        ],
+        "3_COOCCURRING_BULK_AND_THIN_FILM_CUES": [
+          {
+            "id": "B_raw:10321",
+            "source_identifier": "B:10321",
+            "doi": "10.1016/j.surfcoat.2012.10.035",
+            "target": "Bi0.9Nd0.1FeO3",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "synthesized:  Perovskite Bi0.9Nd0.1FeO3 ( BNFO ) thin films[None] | annealing:[None] | prepared:  The ceramic target for magnetron sputtering[None] | added:[None] | maintained:The substrate temperature[None] | annealed:the films[None] | annealed:  The X - ray diffraction ( XRD ) patterns of BNFO thi"
+          },
+          {
+            "id": "B_raw:11570",
+            "source_identifier": "B:11570",
+            "doi": "10.1016/j.jallcom.2013.07.143",
+            "target": "CuAlO2",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "prepared:  CuAlO2 ( CAO ) thin films with Al volume fraction of 1 - 5 %[None] | annealed:  CuAlO2 ( CAO ) thin films with Al volume fraction of 1 - 5 %[None] | annealed:The estimated direct band gaps of CAO films[None] | prepared:  CAO films[None] | prepared:The sputter target[None] | cleaned:the su"
+          },
+          {
+            "id": "B_raw:12826",
+            "source_identifier": "B:12826",
+            "doi": "10.1039/C8CE01246F",
+            "target": "BiVO4",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "fabricated:phase - pure monoclinic BiVO4 epitaxial films[None] | made:  Ceramic targets[None] | obtained:The polycrystalline film grown on quartz ( QZ )[None] | annealing:The polycrystalline film grown on quartz ( QZ )[None]"
+          },
+          {
+            "id": "B_raw:20468",
+            "source_identifier": "B:20468",
+            "doi": "10.1016/j.ssi.2016.10.013",
+            "target": "AZO",
+            "automated_classification": "3_COOCCURRING_BULK_AND_THIN_FILM_CUES",
+            "snippet": "prepared:The PLD target for the AZO thin films[None] | mixed:The PLD target for the AZO thin films[None] | prepared:PLD - targets for the layers of GDC-20[None] | prepared:The PLD targets for the doped STO titanate thin films[None] | mixed:The PLD targets for the doped STO titanate thin films[None] "
+          }
+        ],
+        "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION": [
+          {
+            "id": "B_raw:10447",
+            "source_identifier": "B:10447",
+            "doi": "10.1063/1.3554749",
+            "target": "",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "postannealing:  RVO4 films[None] | synthesized:Four polycrystalline PLD targets , YVO4 : Eu ( 10 mol% ) , and EuVO4[None]"
+          },
+          {
+            "id": "B_raw:16525",
+            "source_identifier": "B:16525",
+            "doi": "10.1016/j.optmat.2020.109911",
+            "target": "YbFeO3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "prepared:The two - inch sputtering targets , YbFeO3 and YbFe1 - xOsxO3 ( YbFOO ) ( x = 0.01 and 0.05 ) ,[None] | synthesized:The undoped and Os doped YbFO powders[None] | drops:\u03b5[None] | drops:\u03b5 \" increases and forms a minor peak close to 2.5 eV and[None]"
+          },
+          {
+            "id": "B_raw:28553",
+            "source_identifier": "B:28553",
+            "doi": "10.1016/j.apsusc.2010.12.005",
+            "target": "La5Ca9Cu24O41",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "prepared:  PLD targets of pristine and Ni - doped LCCO[None]"
+          },
+          {
+            "id": "B_raw:41043",
+            "source_identifier": "B:41043",
+            "doi": "10.1007/s10854-022-08453-w",
+            "target": "La0.7Sr0.3MnO3",
+            "automated_classification": "4_PROBABLE_TARGET_PREP_OR_INCIDENTAL_MENTION",
+            "snippet": "accomplished:This[None] | made:PLD targets[None] | synthesized:( 1 ) LSMO[None] | annealing:( 1 ) LSMO[None] | annealing:GdBCO[None] | maintained:The thickness of GdBCO[None]"
+          }
+        ]
+      }
+    }
+  },
+  "final_corpus_mapping": {
+    "final_usable_corpus_sizes": {
+      "usable_total": 81022,
+      "train": 64724,
+      "val": 8374,
+      "test": 7924
+    },
+    "cohorts": {
+      "Dataset_A_Mixed_Stage": {
+        "total_flagged_raw": 24,
+        "not_in_nomad_unified_e_g_no_target": 0,
+        "in_nomad_unified_but_excluded_pre_split": 2,
+        "mapped_to_usable_81022_raw_ids": 22,
+        "mapped_usable_corpus_records": 22,
+        "split_distribution": {
+          "train": 18,
+          "val": 3,
+          "test": 1
+        },
+        "assigned_method_family_in_corpus": {
+          "bulk_solid_state": 22
+        },
+        "assigned_product_form_in_corpus": {
+          "bulk_powder": 22
+        },
+        "benchmark_overlap": {
+          "Stratified_N220": 0,
+          "Natural_Uniform_N220": 0
+        },
+        "paper_doi_reach_in_usable_corpus": {
+          "train": 33,
+          "val": 3,
+          "test": 2
+        }
+      },
+      "Dataset_A_ThinFilm_Without_BulkOps": {
+        "total_flagged_raw": 165,
+        "not_in_nomad_unified_e_g_no_target": 0,
+        "in_nomad_unified_but_excluded_pre_split": 38,
+        "mapped_to_usable_81022_raw_ids": 127,
+        "mapped_usable_corpus_records": 128,
+        "split_distribution": {
+          "train": 104,
+          "val": 13,
+          "test": 11
+        },
+        "assigned_method_family_in_corpus": {
+          "bulk_solid_state": 127,
+          "pulsed_laser_deposition": 1
+        },
+        "assigned_product_form_in_corpus": {
+          "bulk_powder": 127,
+          "thin_film": 1
+        },
+        "benchmark_overlap": {
+          "Stratified_N220": 0,
+          "Natural_Uniform_N220": 1
+        },
+        "paper_doi_reach_in_usable_corpus": {
+          "train": 184,
+          "val": 24,
+          "test": 19
+        }
+      },
+      "Dataset_B_Mixed_Stage": {
+        "total_flagged_raw": 1341,
+        "not_in_nomad_unified_e_g_no_target": 130,
+        "in_nomad_unified_but_excluded_pre_split": 49,
+        "mapped_to_usable_81022_raw_ids": 1162,
+        "mapped_usable_corpus_records": 1162,
+        "split_distribution": {
+          "train": 941,
+          "val": 113,
+          "test": 108
+        },
+        "assigned_method_family_in_corpus": {
+          "bulk_solid_state": 1162
+        },
+        "assigned_product_form_in_corpus": {
+          "bulk_powder": 1162
+        },
+        "benchmark_overlap": {
+          "Stratified_N220": 1,
+          "Natural_Uniform_N220": 2
+        },
+        "paper_doi_reach_in_usable_corpus": {
+          "train": 1127,
+          "val": 128,
+          "test": 126
+        }
+      },
+      "Dataset_B_ThinFilm_Without_BulkOps": {
+        "total_flagged_raw": 400,
+        "not_in_nomad_unified_e_g_no_target": 29,
+        "in_nomad_unified_but_excluded_pre_split": 9,
+        "mapped_to_usable_81022_raw_ids": 362,
+        "mapped_usable_corpus_records": 362,
+        "split_distribution": {
+          "train": 293,
+          "val": 35,
+          "test": 34
+        },
+        "assigned_method_family_in_corpus": {
+          "bulk_solid_state": 362
+        },
+        "assigned_product_form_in_corpus": {
+          "bulk_powder": 362
+        },
+        "benchmark_overlap": {
+          "Stratified_N220": 1,
+          "Natural_Uniform_N220": 1
+        },
+        "paper_doi_reach_in_usable_corpus": {
+          "train": 309,
+          "val": 36,
+          "test": 35
+        }
+      }
+    }
+  }
+}

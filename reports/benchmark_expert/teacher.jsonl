@@ -1,0 +1,48 @@
+{"qid": "q000", "outcome": "abstain", "precursors": null}
+{"qid": "q001", "outcome": "abstain", "precursors": null}
+{"qid": "q002", "outcome": "abstain", "precursors": null}
+{"qid": "q003", "outcome": "recommendation", "precursors": ["B(HO)3", "CdO", "Sm2O3"]}
+{"qid": "q004", "outcome": "recommendation", "precursors": ["Bi", "Cu", "In", "Mn", "Sn", "Te"]}
+{"qid": "q005", "outcome": "recommendation", "precursors": ["CuO", "Fe2O3", "NiO", "ZnO"]}
+{"qid": "q006", "outcome": "abstain", "precursors": null}
+{"qid": "q007", "outcome": "recommendation", "precursors": ["BaCO3", "MoO3", "Y2O3"]}
+{"qid": "q008", "outcome": "abstain", "precursors": null}
+{"qid": "q009", "outcome": "recommendation", "precursors": ["In2O3", "Li2CO3"]}
+{"qid": "q010", "outcome": "request_missing_information", "precursors": null}
+{"qid": "q011", "outcome": "recommendation", "precursors": ["Na", "Se", "Sn"]}
+{"qid": "q012", "outcome": "recommendation", "precursors": ["La2O3", "Li2CO3", "TiO2"]}
+{"qid": "q013", "outcome": "request_missing_information", "precursors": null}
+{"qid": "q014", "outcome": "recommendation", "precursors": ["Cu", "S", "Sn"]}
+{"qid": "q015", "outcome": "recommendation", "precursors": ["Al2O3", "Y2O3"]}
+{"qid": "q016", "outcome": "recommendation", "precursors": ["Bi", "Se", "Sn", "Te"]}
+{"qid": "q017", "outcome": "recommendation", "precursors": ["AlF3", "CaF2", "LiF", "NaF"]}
+{"qid": "q018", "outcome": "recommendation", "precursors": ["Ag2O", "Bi2O3"]}
+{"qid": "q019", "outcome": "recommendation", "precursors": ["B(HO)3", "K2CO3", "Li2CO3", "Y2O3"]}
+{"qid": "q020", "outcome": "recommendation", "precursors": ["GeO2", "Li2CO3", "Na2CO3"]}
+{"qid": "q021", "outcome": "recommendation", "precursors": ["BaCO3", "PbO", "TiO2", "ZrO2"]}
+{"qid": "q022", "outcome": "recommendation", "precursors": ["Co", "Cr", "Cu", "Fe", "Ni"]}
+{"qid": "q023", "outcome": "abstain", "precursors": null}
+{"qid": "q024", "outcome": "recommendation", "precursors": ["Ba", "In", "Te"]}
+{"qid": "q025", "outcome": "recommendation", "precursors": ["Li2CO3", "Sm2O3", "Ta2O5"]}
+{"qid": "q026", "outcome": "recommendation", "precursors": ["As", "Cr"]}
+{"qid": "q027", "outcome": "recommendation", "precursors": ["Bi2O3", "V2O5", "Y2O3", "ZrO2"]}
+{"qid": "q028", "outcome": "recommendation", "precursors": ["B(HO)3", "BaCO3", "Bi2O3", "Eu2O3", "PbO"]}
+{"qid": "q029", "outcome": "recommendation", "precursors": ["Cd", "In", "Te", "Zn"]}
+{"qid": "q030", "outcome": "recommendation", "precursors": ["Co", "Cr", "Fe", "Ge", "Si"]}
+{"qid": "q031", "outcome": "recommendation", "precursors": ["Ni", "Ta", "Ti"]}
+{"qid": "q032", "outcome": "recommendation", "precursors": ["B", "Co", "Cu", "Fe", "Nb"]}
+{"qid": "q033", "outcome": "recommendation", "precursors": ["Co", "Ni", "Sn"]}
+{"qid": "q034", "outcome": "abstain", "precursors": null}
+{"qid": "q035", "outcome": "recommendation", "precursors": ["Fe2O3", "SrCO3", "TiO2"]}
+{"qid": "q036", "outcome": "request_missing_information", "precursors": null}
+{"qid": "q037", "outcome": "recommendation", "precursors": ["Bi", "Mg", "Sb", "Te"]}
+{"qid": "q038", "outcome": "recommendation", "precursors": ["Cr", "Fe", "Ti", "V"]}
+{"qid": "q039", "outcome": "recommendation", "precursors": ["Nb2O5", "PH6NO4"]}
+{"qid": "q040", "outcome": "recommendation", "precursors": ["MgO", "TiO2", "Y2O3"]}
+{"qid": "q041", "outcome": "recommendation", "precursors": ["As", "S"]}
+{"qid": "q042", "outcome": "recommendation", "precursors": ["Co", "Cu", "Fe", "Sm", "Zr"]}
+{"qid": "q043", "outcome": "recommendation", "precursors": ["PH6NO4", "SrCO3"]}
+{"qid": "q044", "outcome": "recommendation", "precursors": ["Mo", "Nb", "Ti", "Zr"]}
+{"qid": "q045", "outcome": "recommendation", "precursors": ["S", "Sn"]}
+{"qid": "q046", "outcome": "recommendation", "precursors": ["B(HO)3", "GeO2", "Li2CO3"]}
+{"qid": "q047", "outcome": "recommendation", "precursors": ["Cd", "In", "Sn", "Te"]}

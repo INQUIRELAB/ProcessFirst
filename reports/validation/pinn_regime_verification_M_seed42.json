@@ -1,0 +1,83 @@
+{
+  "regime": "M",
+  "seed": 42,
+  "verdict": "VALIDATED",
+  "benchmark_results": [
+    {
+      "Da": 10.0,
+      "l2_rel": 0.006771622593437758,
+      "l2_rel_full": 0.0067863062324253565,
+      "linf": 0.00567001153094869,
+      "pde_residual_rms_raw": 0.1524338275194168,
+      "neumann_bc_rms": 3.8404301960781595e-09,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.006598224877857467,
+      "conservation_err_exact_same_quadrature": 3.2321906581617155e-06,
+      "interface_flux_max_rel_err": 0.019546114942404578,
+      "inference_s_201x100": 0.0017367039999953704
+    },
+    {
+      "Da": 30.0,
+      "l2_rel": 0.006777296379527906,
+      "l2_rel_full": 0.0074227630923824565,
+      "linf": 0.0073072317674282156,
+      "pde_residual_rms_raw": 0.2725502550601959,
+      "neumann_bc_rms": 4.831899880208823e-10,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.003208317903986818,
+      "conservation_err_exact_same_quadrature": 1.985058419836684e-05,
+      "interface_flux_max_rel_err": 0.032484576806423374,
+      "inference_s_201x100": 0.0018854260001717194
+    }
+  ],
+  "intermediate_results": [
+    {
+      "Da": 15.0,
+      "l2_rel": 0.004758263643280968,
+      "l2_rel_full": 0.004885911514682608,
+      "linf": 0.005479133658179501,
+      "pde_residual_rms_raw": 0.12183282524347305,
+      "neumann_bc_rms": 2.0793256005902094e-09,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.003916706565308625,
+      "conservation_err_exact_same_quadrature": 6.545534315748058e-06,
+      "interface_flux_max_rel_err": 0.010693213769128965,
+      "inference_s_201x100": 0.007306770000013785
+    },
+    {
+      "Da": 20.0,
+      "l2_rel": 0.003767693871039299,
+      "l2_rel_full": 0.004168624047335507,
+      "linf": 0.004449686779769979,
+      "pde_residual_rms_raw": 0.14522382616996765,
+      "neumann_bc_rms": 1.1999126137141047e-09,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.001994707609558749,
+      "conservation_err_exact_same_quadrature": 1.0473423228234136e-05,
+      "interface_flux_max_rel_err": 0.007139741889809704,
+      "inference_s_201x100": 0.0022494950003419945
+    },
+    {
+      "Da": 25.0,
+      "l2_rel": 0.0041750569108455525,
+      "l2_rel_full": 0.004689774980062411,
+      "linf": 0.006435347516687451,
+      "pde_residual_rms_raw": 0.20675425231456757,
+      "neumann_bc_rms": 7.289733816584487e-10,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.0028656279050243982,
+      "conservation_err_exact_same_quadrature": 1.4928574335146272e-05,
+      "interface_flux_max_rel_err": 0.02136484664270565,
+      "inference_s_201x100": 0.0017865999998321058
+    }
+  ],
+  "max_l2_rel": 0.006777296379527906,
+  "max_conservation_err": 0.006598224877857467,
+  "max_neumann_bc": 3.8404301960781595e-09,
+  "max_ic_rms": 0.0
+}

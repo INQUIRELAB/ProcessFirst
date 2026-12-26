@@ -1,0 +1,86 @@
+{
+  "split": "chrono",
+  "label": "impurity_phase_reported_in_text",
+  "counts": {
+    "train": 41825,
+    "val": 5040,
+    "test": 11335
+  },
+  "positive_rate": {
+    "train": 0.23696353855349672,
+    "val": 0.24563492063492062,
+    "test": 0.2411116012351125
+  },
+  "status": "ok",
+  "best_iteration": 263,
+  "roc_auc": 0.6500801854043422,
+  "pr_auc": 0.378488005365195,
+  "pr_auc_base_rate": 0.2411116012351125,
+  "brier_raw": 0.1727783977985382,
+  "brier_calibrated": 0.1735372245311737,
+  "brier_base_rate_predictor": 0.1829940034089632,
+  "ece_raw": 0.011372090921456673,
+  "ece_calibrated": 0.01725179540674541,
+  "top_features_by_gain": [
+    [
+      "n_heating_ops",
+      20.115055084228516
+    ],
+    [
+      "family_other",
+      16.31784439086914
+    ],
+    [
+      "prec_mean_group_max",
+      15.825610160827637
+    ],
+    [
+      "frac_Mg",
+      13.901747703552246
+    ],
+    [
+      "prec_mean_X_max",
+      13.72828197479248
+    ],
+    [
+      "atomic_mass_min",
+      11.655033111572266
+    ],
+    [
+      "frac_B",
+      11.62114143371582
+    ],
+    [
+      "frac_C",
+      11.252023696899414
+    ],
+    [
+      "n_precursors",
+      9.540078163146973
+    ],
+    [
+      "atomic_radius_min",
+      9.388259887695312
+    ],
+    [
+      "frac_O",
+      9.330411911010742
+    ],
+    [
+      "frac_Pr",
+      9.156572341918945
+    ],
+    [
+      "group_min",
+      9.0575532913208
+    ],
+    [
+      "frac_Zr",
+      8.98969554901123
+    ],
+    [
+      "frac_Mn",
+      8.952265739440918
+    ]
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "n_queries": 48,
+  "seed": 20261028,
+  "evidence_max_year": 2016,
+  "adapter": "checkpoints/llm/qwen35_9b_lora_expert",
+  "model": "Qwen/Qwen3.5-9B",
+  "configs": {
+    "E_full": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 7,
+        "recommendation": 38,
+        "request_missing_information": 3
+      },
+      "rate_recommendation": {
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.6666666666666666,
+          0.8958333333333334
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.14583333333333334,
+        "ci95": [
+          0.0625,
+          0.25
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0625,
+        "ci95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "admissible_over_all_queries": 0.7916666666666666,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5789473684210527,
+        "ci95": [
+          0.42105263157894735,
+          0.7368421052631579
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.4583333333333333,
+      "precursor_recall_mean": 0.836842105263158,
+      "abs_T_error_C_median": 207.0,
+      "n_with_literature_T": 31,
+      "valid_call_rate": 1.0,
+      "mean_steps": 7.520833333333333,
+      "guard_blocks_per_query": 0.10416666666666667,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "numeric_grounding_mean": 1.0,
+      "n_with_numbers": 40,
+      "teacher_decision_agreement": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "median_seconds": 49.129525899887085,
+      "n_novel_targets": 39
+    },
+    "E_no_guard_counterfactual": {
+      "n": 48,
+      "queries_with_blocked_recommendation": 5,
+      "rate_unsupported_recommendation_without_guard": 0.10416666666666667,
+      "guard_reasons": {
+        "failed check - volatility": 2,
+        "inventory after guaranteed losses cannot form the target": 2,
+        "the balanced reaction consumes ['N2'] but the atmosphere/containment supplies on": 1,
+        "the balanced reaction consumes ['SO2', 'H2S'] but the atmosphere/containment sup": 1,
+        "the balanced reaction consumes ['H2O'] but the atmosphere/containment supplies o": 1
+      }
+    },
+    "ref_knn_recipe": {
+      "n": 48,
+      "outcomes": {
+        "no_prediction": 19,
+        "recommendation": 29
+      },
+      "rate_recommendation": {
+        "mean": 0.6041666666666666,
+        "ci95": [
+          0.4583333333333333,
+          0.7291666666666666
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.5172413793103449,
+        "ci95": [
+          0.3448275862068966,
+          0.6896551724137931
+        ]
+      },
+      "admissible_over_all_queries": 0.3125,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.3448275862068966,
+        "ci95": [
+          0.1724137931034483,
+          0.5172413793103449
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.20833333333333334,
+      "precursor_recall_mean": 0.6425287356321839,
+      "abs_T_error_C_median": 225.0,
+      "n_with_literature_T": 20,
+      "teacher_decision_agreement": {
+        "mean": 0.4583333333333333,
+        "ci95": [
+          0.3125,
+          0.6041666666666666
+        ]
+      },
+      "median_seconds": 0.00773465633392334,
+      "n_novel_targets": 39
+    },
+    "ref_ml_pipeline": {
+      "n": 48,
+      "outcomes": {
+        "recommendation": 48
+      },
+      "rate_recommendation": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.7291666666666666,
+          0.9166666666666666
+        ]
+      },
+      "admissible_over_all_queries": 0.8333333333333334,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5208333333333334,
+        "ci95": [
+          0.3958333333333333,
+          0.6666666666666666
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.5208333333333334,
+      "precursor_recall_mean": 0.7770833333333332,
+      "abs_T_error_C_median": 185.0,
+      "n_with_literature_T": 41,
+      "teacher_decision_agreement": {
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.6666666666666666,
+          0.8958333333333334
+        ]
+      },
+      "median_seconds": 0.03628265857696533,
+      "n_novel_targets": 39
+    }
+  },
+  "teacher_outcomes": {
+    "abstain": 7,
+    "recommendation": 38,
+    "request_missing_information": 3
+  }
+}

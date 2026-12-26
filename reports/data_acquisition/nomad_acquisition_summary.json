@@ -1,0 +1,114 @@
+{
+  "execution_time_s": 23.71,
+  "unified_parquet_path": "data/processed/nomad_unified_processes.parquet",
+  "total_unified_records": 92525,
+  "by_source_database": {
+    "B": 70892,
+    "A": 19488,
+    "HTEM": 1891,
+    "AtomicLimits_ALD": 188,
+    "PARADIM": 53,
+    "PLD_BERT_Extractor": 13
+  },
+  "by_method_family": {
+    "bulk_solid_state": 90380,
+    "sputter_deposition": 1467,
+    "pulsed_laser_deposition": 249,
+    "physical_vapor_deposition_other": 188,
+    "atomic_layer_deposition": 188,
+    "molecular_beam_epitaxy": 53
+  },
+  "by_product_form": {
+    "bulk_powder": 90380,
+    "thin_film": 2145
+  },
+  "by_synthesis_outcome": {
+    "reported_literature": 90581,
+    "success": 1840,
+    "unknown": 104
+  },
+  "htem_details": {
+    "total_libraries": 1891,
+    "methods": {
+      "physical_vapor_deposition_other": 188,
+      "pulsed_laser_deposition": 236,
+      "sputter_deposition": 1467
+    },
+    "with_temperature": 1607,
+    "with_xrd": 1510,
+    "with_xrf": 1259
+  },
+  "paradim_details": {
+    "total_entries": 53,
+    "mbe_collections_indexed": 15,
+    "molly_cmd_recipes_parsed": 38
+  },
+  "ald_details": {
+    "total_ald_processes": 188,
+    "precursor_property_entries": 17,
+    "with_gpc": 106,
+    "with_temperature": 140
+  },
+  "pld_bert_details": {
+    "ornl_artifacts_downloaded": [
+      "data/external/pld_bert/PLD-Oxides.ipynb",
+      "data/external/pld_bert/DataMatls.patch"
+    ],
+    "figshare_dataset_meta": {
+      "title": "Annotated data sets used for fine-tuning the model",
+      "doi": "10.6084/m9.figshare.24770916.v1",
+      "files": [
+        {
+          "name": "test.txt",
+          "size": 130637,
+          "download_url": "https://ndownloader.figshare.com/files/43534668"
+        },
+        {
+          "name": "train.txt",
+          "size": 389193,
+          "download_url": "https://ndownloader.figshare.com/files/43534671"
+        },
+        {
+          "name": "dev.txt",
+          "size": 128425,
+          "download_url": "https://ndownloader.figshare.com/files/43534674"
+        }
+      ]
+    },
+    "figshare_model_meta": {
+      "title": "PLD-BERT",
+      "doi": "10.6084/m9.figshare.24770895.v1",
+      "files": [
+        {
+          "name": "checkpoint-1680-20231015T090727Z-001.zip",
+          "size": 1051926236,
+          "download_url": "https://ndownloader.figshare.com/files/43534353"
+        }
+      ]
+    },
+    "local_conll_files_parsed": [],
+    "mined_pld_records": 13,
+    "figshare_note": "Figshare api.figshare.com metadata accessible (200 OK); ndownloader CDN returns HTTP 202 anti-bot gate for headless clients."
+  },
+  "list_2dcc_and_grresq_status": {
+    "penn_state_2dcc_list_info": {
+      "url": "https://www.mip.psu.edu/2d-crystal-consortium/user-facilities/data-management-list",
+      "http_status": 200,
+      "reachable": true
+    },
+    "penn_state_2dcc_data_portal": {
+      "url": "https://data.2dccmip.org/",
+      "http_status": 200,
+      "reachable": true
+    },
+    "uiuc_gr_resq_portal": {
+      "url": "https://graphene.illinois.edu/gr-resq/",
+      "http_status": 200,
+      "reachable": true
+    },
+    "access_policy": {
+      "penn_state_2dcc_list": "Requires formal Data Request via https://www.mip.psu.edu/ or 2dcc-datamanagement@psu.edu for broader multi-process experimental logs including unsuccessful growths.",
+      "gr_resq": "Hosted via Materials Data Facility (MDF) / Globus transfer; API endpoint timed out during automated probe."
+    }
+  }
+}

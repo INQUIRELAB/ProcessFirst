@@ -1,0 +1,102 @@
+[
+  {
+    "blinded_id": "T01_ArmA",
+    "target": "BaTiO3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T01_ArmB",
+    "target": "BaTiO3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T02_ArmA",
+    "target": "SrTiO3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T02_ArmB",
+    "target": "SrTiO3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T03_ArmA",
+    "target": "ZnO",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T03_ArmB",
+    "target": "ZnO",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T04_ArmA",
+    "target": "TiO2",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T04_ArmB",
+    "target": "TiO2",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T05_ArmA",
+    "target": "LiCoO2",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T05_ArmB",
+    "target": "LiCoO2",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T06_ArmA",
+    "target": "Ho(AlC)3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T06_ArmB",
+    "target": "Ho(AlC)3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T07_ArmA",
+    "target": "La0.7Sr0.3MnO3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T07_ArmB",
+    "target": "La0.7Sr0.3MnO3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T08_ArmA",
+    "target": "Na0.5Bi0.5TiO3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T08_ArmB",
+    "target": "Na0.5Bi0.5TiO3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T09_ArmA",
+    "target": "BiFeO3",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  },
+  {
+    "blinded_id": "T09_ArmB",
+    "target": "BiFeO3",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T10_ArmA",
+    "target": "YBa2Cu3O7",
+    "true_system": "ProcessFirst_Integrated"
+  },
+  {
+    "blinded_id": "T10_ArmB",
+    "target": "YBa2Cu3O7",
+    "true_system": "PrecursorFirst_ElemSel_XGB"
+  }
+]

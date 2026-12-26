@@ -1,0 +1,34 @@
+{
+  "device_total_gb": 34.162016256,
+  "label_fraction": 0.065,
+  "rows": [
+    {
+      "tokens": 12288,
+      "peak_allocated_gb": 27.619695104,
+      "peak_reserved_gb": 27.877441536,
+      "fraction_of_device": 0.8160361884701048,
+      "status": "ok"
+    },
+    {
+      "tokens": 14336,
+      "peak_allocated_gb": 29.207927296,
+      "peak_reserved_gb": 29.565648896,
+      "fraction_of_device": 0.8654538618108432,
+      "status": "ok"
+    },
+    {
+      "tokens": 16384,
+      "peak_allocated_gb": 30.796159488,
+      "peak_reserved_gb": 31.148998656,
+      "fraction_of_device": 0.9118021144471877,
+      "status": "ok"
+    },
+    {
+      "tokens": 18432,
+      "peak_allocated_gb": 32.38439168,
+      "peak_reserved_gb": 32.780582912,
+      "fraction_of_device": 0.9595623006075534,
+      "status": "ok"
+    }
+  ]
+}

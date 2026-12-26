@@ -1,0 +1,2711 @@
+{
+  "execution_time_s": 405.88,
+  "T13_paired_status_transition_matrices": {
+    "Stratified_N220_architecture_transitions": {
+      "agnostic_reranked_B__to__ProcessFirst_D": {
+        "n": 220,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 141,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 70,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 5,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 1,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 3
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 70,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 4
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 71,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 3
+        },
+        "summary": {
+          "upgraded_count": 1,
+          "downgraded_count": 0,
+          "unchanged_count": 219,
+          "blocked_to_recommended": 0,
+          "blocked_to_conditional": 1,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      },
+      "agnostic_raw_A__to__ProcessFirst_D": {
+        "n": 220,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 108,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 2,
+            "CONDITIONAL_RECOMMENDATION": 56,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 5,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 31,
+            "CONDITIONAL_RECOMMENDATION": 15,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 3
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 108,
+          "CONDITIONAL_RECOMMENDATION": 58,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 49
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 71,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 3
+        },
+        "summary": {
+          "upgraded_count": 48,
+          "downgraded_count": 0,
+          "unchanged_count": 172,
+          "blocked_to_recommended": 31,
+          "blocked_to_conditional": 15,
+          "conditional_to_recommended": 2,
+          "recommended_to_blocked": 0
+        }
+      },
+      "no_physics_C__to__ProcessFirst_D": {
+        "n": 220,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 108,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 2,
+            "CONDITIONAL_RECOMMENDATION": 56,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 5,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 31,
+            "CONDITIONAL_RECOMMENDATION": 15,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 3
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 108,
+          "CONDITIONAL_RECOMMENDATION": 58,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 49
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 71,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 3
+        },
+        "summary": {
+          "upgraded_count": 48,
+          "downgraded_count": 0,
+          "unchanged_count": 172,
+          "blocked_to_recommended": 31,
+          "blocked_to_conditional": 15,
+          "conditional_to_recommended": 2,
+          "recommended_to_blocked": 0
+        }
+      }
+    },
+    "Temporal_N150_architecture_transitions": {
+      "agnostic_reranked_B__to__ProcessFirst_D": {
+        "n": 150,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 141,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 2,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 7
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 9
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 143,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 7
+        },
+        "summary": {
+          "upgraded_count": 2,
+          "downgraded_count": 0,
+          "unchanged_count": 148,
+          "blocked_to_recommended": 2,
+          "blocked_to_conditional": 0,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      },
+      "agnostic_raw_A__to__ProcessFirst_D": {
+        "n": 150,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 109,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 34,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 7
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 109,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 41
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 143,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 7
+        },
+        "summary": {
+          "upgraded_count": 34,
+          "downgraded_count": 0,
+          "unchanged_count": 116,
+          "blocked_to_recommended": 34,
+          "blocked_to_conditional": 0,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      },
+      "no_physics_C__to__ProcessFirst_D": {
+        "n": 150,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 111,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 32,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 7
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 111,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 39
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 143,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 7
+        },
+        "summary": {
+          "upgraded_count": 32,
+          "downgraded_count": 0,
+          "unchanged_count": 118,
+          "blocked_to_recommended": 32,
+          "blocked_to_conditional": 0,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      }
+    },
+    "Nested_Condition_N220_summary_rates": {
+      "L0": {
+        "strict": 0.5727,
+        "admissible": 0.7545,
+        "top1": 0.6727
+      },
+      "L1": {
+        "strict": 0.5727,
+        "admissible": 0.9045,
+        "top1": 0.6818
+      },
+      "L2a": {
+        "strict": 0.55,
+        "admissible": 0.9,
+        "top1": 0.6455
+      },
+      "L2b": {
+        "strict": 0.55,
+        "admissible": 0.9,
+        "top1": 0.6455
+      }
+    },
+    "L0_to_L1_transition": {
+      "n": 220,
+      "matrix": {
+        "RECOMMENDED": {
+          "RECOMMENDED": 126,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 0
+        },
+        "CONDITIONAL_RECOMMENDATION": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 35,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 0
+        },
+        "EXPLORATORY_PROPOSAL_ONLY": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 0
+        },
+        "GUARD_BLOCKED": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 33,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 21
+        }
+      },
+      "row_totals_before": {
+        "RECOMMENDED": 126,
+        "CONDITIONAL_RECOMMENDATION": 35,
+        "EXPLORATORY_PROPOSAL_ONLY": 5,
+        "GUARD_BLOCKED": 54
+      },
+      "col_totals_after": {
+        "RECOMMENDED": 126,
+        "CONDITIONAL_RECOMMENDATION": 68,
+        "EXPLORATORY_PROPOSAL_ONLY": 5,
+        "GUARD_BLOCKED": 21
+      },
+      "summary": {
+        "upgraded_count": 33,
+        "downgraded_count": 0,
+        "unchanged_count": 187,
+        "blocked_to_recommended": 0,
+        "blocked_to_conditional": 33,
+        "conditional_to_recommended": 0,
+        "recommended_to_blocked": 0
+      }
+    },
+    "L1_to_L2a_transition": {
+      "n": 220,
+      "matrix": {
+        "RECOMMENDED": {
+          "RECOMMENDED": 115,
+          "CONDITIONAL_RECOMMENDATION": 5,
+          "EXPLORATORY_PROPOSAL_ONLY": 1,
+          "GUARD_BLOCKED": 5
+        },
+        "CONDITIONAL_RECOMMENDATION": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 67,
+          "EXPLORATORY_PROPOSAL_ONLY": 1,
+          "GUARD_BLOCKED": 0
+        },
+        "EXPLORATORY_PROPOSAL_ONLY": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 4,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 1
+        },
+        "GUARD_BLOCKED": {
+          "RECOMMENDED": 5,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 16
+        }
+      },
+      "row_totals_before": {
+        "RECOMMENDED": 126,
+        "CONDITIONAL_RECOMMENDATION": 68,
+        "EXPLORATORY_PROPOSAL_ONLY": 5,
+        "GUARD_BLOCKED": 21
+      },
+      "col_totals_after": {
+        "RECOMMENDED": 120,
+        "CONDITIONAL_RECOMMENDATION": 76,
+        "EXPLORATORY_PROPOSAL_ONLY": 2,
+        "GUARD_BLOCKED": 22
+      },
+      "summary": {
+        "upgraded_count": 9,
+        "downgraded_count": 13,
+        "unchanged_count": 198,
+        "blocked_to_recommended": 5,
+        "blocked_to_conditional": 0,
+        "conditional_to_recommended": 0,
+        "recommended_to_blocked": 5
+      }
+    },
+    "L1_to_L2b_transition": {
+      "n": 220,
+      "matrix": {
+        "RECOMMENDED": {
+          "RECOMMENDED": 115,
+          "CONDITIONAL_RECOMMENDATION": 5,
+          "EXPLORATORY_PROPOSAL_ONLY": 1,
+          "GUARD_BLOCKED": 5
+        },
+        "CONDITIONAL_RECOMMENDATION": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 67,
+          "EXPLORATORY_PROPOSAL_ONLY": 1,
+          "GUARD_BLOCKED": 0
+        },
+        "EXPLORATORY_PROPOSAL_ONLY": {
+          "RECOMMENDED": 0,
+          "CONDITIONAL_RECOMMENDATION": 4,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 1
+        },
+        "GUARD_BLOCKED": {
+          "RECOMMENDED": 5,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 16
+        }
+      },
+      "row_totals_before": {
+        "RECOMMENDED": 126,
+        "CONDITIONAL_RECOMMENDATION": 68,
+        "EXPLORATORY_PROPOSAL_ONLY": 5,
+        "GUARD_BLOCKED": 21
+      },
+      "col_totals_after": {
+        "RECOMMENDED": 120,
+        "CONDITIONAL_RECOMMENDATION": 76,
+        "EXPLORATORY_PROPOSAL_ONLY": 2,
+        "GUARD_BLOCKED": 22
+      },
+      "summary": {
+        "upgraded_count": 9,
+        "downgraded_count": 13,
+        "unchanged_count": 198,
+        "blocked_to_recommended": 5,
+        "blocked_to_conditional": 0,
+        "conditional_to_recommended": 0,
+        "recommended_to_blocked": 5
+      }
+    }
+  },
+  "T14_unresolved_conditional_requirements": {
+    "Stratified_N220_D_ProcessFirst_conditionals": {
+      "n_conditional_routes": 71,
+      "by_reason_tag": {
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED": 71
+      },
+      "by_method_family": {
+        "sputter_deposition": 69,
+        "pulsed_laser_deposition": 2
+      },
+      "by_method_and_reason": {
+        "sputter_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 69,
+        "pulsed_laser_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 2
+      },
+      "by_missing_experimental_input": {
+        "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)": 71
+      },
+      "reactive_chamber_gas_split": {
+        "sputter_deposition__reactive_gas=False": 69,
+        "pulsed_laser_deposition__reactive_gas=False": 2
+      },
+      "sample_records": [
+        {
+          "target": "CuSSr",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnGeN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "HfOBaYZr",
+          "method_family": "pulsed_laser_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWMoN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "MoMgN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        }
+      ]
+    },
+    "Temporal_N150_D_ProcessFirst_conditionals": {
+      "n_conditional_routes": 0,
+      "by_reason_tag": {},
+      "by_method_family": {},
+      "by_method_and_reason": {},
+      "by_missing_experimental_input": {},
+      "reactive_chamber_gas_split": {},
+      "sample_records": []
+    },
+    "Nested_L0_conditionals": {
+      "n_conditional_routes": 35,
+      "by_reason_tag": {
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED": 35
+      },
+      "by_method_family": {
+        "sputter_deposition": 33,
+        "pulsed_laser_deposition": 2
+      },
+      "by_method_and_reason": {
+        "sputter_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 33,
+        "pulsed_laser_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 2
+      },
+      "by_missing_experimental_input": {
+        "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)": 35
+      },
+      "reactive_chamber_gas_split": {
+        "sputter_deposition__reactive_gas=False": 33,
+        "pulsed_laser_deposition__reactive_gas=False": 2
+      },
+      "sample_records": [
+        {
+          "target": "CuSSr",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "HfOBaYZr",
+          "method_family": "pulsed_laser_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "CuSe",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "BaSCu",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnOCo",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "VSnCo",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "CS",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ScAlN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        }
+      ]
+    },
+    "Nested_L1_conditionals": {
+      "n_conditional_routes": 68,
+      "by_reason_tag": {
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED": 68
+      },
+      "by_method_family": {
+        "sputter_deposition": 66,
+        "pulsed_laser_deposition": 2
+      },
+      "by_method_and_reason": {
+        "sputter_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 66,
+        "pulsed_laser_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 2
+      },
+      "by_missing_experimental_input": {
+        "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)": 68
+      },
+      "reactive_chamber_gas_split": {
+        "sputter_deposition__reactive_gas=False": 66,
+        "pulsed_laser_deposition__reactive_gas=False": 2
+      },
+      "sample_records": [
+        {
+          "target": "CuSSr",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnGeN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "HfOBaYZr",
+          "method_family": "pulsed_laser_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWMoN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "MoMgN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        }
+      ]
+    },
+    "Nested_L2b_conditionals": {
+      "n_conditional_routes": 76,
+      "by_reason_tag": {
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED": 76
+      },
+      "by_method_family": {
+        "sputter_deposition": 75,
+        "pulsed_laser_deposition": 1
+      },
+      "by_method_and_reason": {
+        "sputter_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 75,
+        "pulsed_laser_deposition::OPEN_SYSTEM_FLUX_UNCONSTRAINED": 1
+      },
+      "by_missing_experimental_input": {
+        "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)": 76
+      },
+      "reactive_chamber_gas_split": {
+        "sputter_deposition__reactive_gas=False": 75,
+        "pulsed_laser_deposition__reactive_gas=False": 1
+      },
+      "sample_records": [
+        {
+          "target": "CuSSr",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnGeN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnSnN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWMoN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "ZnWN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "MoMgN",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        },
+        {
+          "target": "CuSe",
+          "method_family": "sputter_deposition",
+          "conservation_status": "source_available_flux_unconstrained",
+          "reason_tags": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED"
+          ],
+          "missing_experimental_inputs": [
+            "quantitative_source_fluxes_&_incorporation_efficiencies (or verified adsorption_controlled=True)"
+          ],
+          "has_reactive_chamber_gas": false,
+          "missing_flux_elements": []
+        }
+      ]
+    }
+  },
+  "T15_fixed_vs_flexible_method_planning": {
+    "Stratified_N220": {
+      "summary": {
+        "overall": {
+          "flexible": {
+            "n": 220,
+            "strict": 0.6409,
+            "admissible": 0.9864,
+            "method_match": 0.9409,
+            "top1_exact": 0.5864,
+            "source_suitable": 0.9955
+          },
+          "fixed_gt_method": {
+            "n": 220,
+            "strict": 0.6409,
+            "admissible": 0.9864,
+            "method_match": 1.0,
+            "top1_exact": 0.5864,
+            "source_suitable": 0.9955
+          }
+        },
+        "bulk_solid_state": {
+          "flexible": {
+            "n": 120,
+            "strict": 0.975,
+            "admissible": 0.975,
+            "method_match": 1.0,
+            "top1_exact": 0.4917,
+            "source_suitable": 1.0
+          },
+          "fixed_gt_method": {
+            "n": 120,
+            "strict": 0.975,
+            "admissible": 0.975,
+            "method_match": 1.0,
+            "top1_exact": 0.4917,
+            "source_suitable": 1.0
+          }
+        },
+        "thin_film": {
+          "flexible": {
+            "n": 100,
+            "strict": 0.24,
+            "admissible": 1.0,
+            "method_match": 0.87,
+            "top1_exact": 0.7,
+            "source_suitable": 0.99
+          },
+          "fixed_gt_method": {
+            "n": 100,
+            "strict": 0.24,
+            "admissible": 1.0,
+            "method_match": 1.0,
+            "top1_exact": 0.7,
+            "source_suitable": 0.99
+          }
+        }
+      },
+      "flexible_to_fixed_transition": {
+        "n": 220,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 140,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 1,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 70,
+            "EXPLORATORY_PROPOSAL_ONLY": 1,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 5,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 0
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 3
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 141,
+          "CONDITIONAL_RECOMMENDATION": 71,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 3
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 140,
+          "CONDITIONAL_RECOMMENDATION": 75,
+          "EXPLORATORY_PROPOSAL_ONLY": 2,
+          "GUARD_BLOCKED": 3
+        },
+        "summary": {
+          "upgraded_count": 5,
+          "downgraded_count": 2,
+          "unchanged_count": 213,
+          "blocked_to_recommended": 0,
+          "blocked_to_conditional": 0,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      }
+    },
+    "All_HeldOut_ThinFilm_201_Plus_Bulk_120": {
+      "summary": {
+        "overall": {
+          "flexible": {
+            "n": 321,
+            "strict": 0.5607,
+            "admissible": 0.9782,
+            "method_match": 0.9221,
+            "top1_exact": 0.5202,
+            "source_suitable": 0.9813
+          },
+          "fixed_gt_method": {
+            "n": 321,
+            "strict": 0.5545,
+            "admissible": 0.9782,
+            "method_match": 1.0,
+            "top1_exact": 0.5171,
+            "source_suitable": 0.9751
+          }
+        },
+        "bulk_solid_state": {
+          "flexible": {
+            "n": 120,
+            "strict": 0.975,
+            "admissible": 0.975,
+            "method_match": 1.0,
+            "top1_exact": 0.4917,
+            "source_suitable": 1.0
+          },
+          "fixed_gt_method": {
+            "n": 120,
+            "strict": 0.975,
+            "admissible": 0.975,
+            "method_match": 1.0,
+            "top1_exact": 0.4917,
+            "source_suitable": 1.0
+          }
+        },
+        "thin_film": {
+          "flexible": {
+            "n": 201,
+            "strict": 0.3134,
+            "admissible": 0.9801,
+            "method_match": 0.8756,
+            "top1_exact": 0.5373,
+            "source_suitable": 0.9701
+          },
+          "fixed_gt_method": {
+            "n": 201,
+            "strict": 0.3035,
+            "admissible": 0.9801,
+            "method_match": 1.0,
+            "top1_exact": 0.5323,
+            "source_suitable": 0.9602
+          }
+        }
+      },
+      "flexible_to_fixed_transition": {
+        "n": 321,
+        "matrix": {
+          "RECOMMENDED": {
+            "RECOMMENDED": 174,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 3,
+            "GUARD_BLOCKED": 0
+          },
+          "CONDITIONAL_RECOMMENDATION": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 119,
+            "EXPLORATORY_PROPOSAL_ONLY": 4,
+            "GUARD_BLOCKED": 0
+          },
+          "EXPLORATORY_PROPOSAL_ONLY": {
+            "RECOMMENDED": 1,
+            "CONDITIONAL_RECOMMENDATION": 7,
+            "EXPLORATORY_PROPOSAL_ONLY": 6,
+            "GUARD_BLOCKED": 1
+          },
+          "GUARD_BLOCKED": {
+            "RECOMMENDED": 0,
+            "CONDITIONAL_RECOMMENDATION": 0,
+            "EXPLORATORY_PROPOSAL_ONLY": 0,
+            "GUARD_BLOCKED": 6
+          }
+        },
+        "row_totals_before": {
+          "RECOMMENDED": 177,
+          "CONDITIONAL_RECOMMENDATION": 123,
+          "EXPLORATORY_PROPOSAL_ONLY": 15,
+          "GUARD_BLOCKED": 6
+        },
+        "col_totals_after": {
+          "RECOMMENDED": 175,
+          "CONDITIONAL_RECOMMENDATION": 126,
+          "EXPLORATORY_PROPOSAL_ONLY": 13,
+          "GUARD_BLOCKED": 7
+        },
+        "summary": {
+          "upgraded_count": 8,
+          "downgraded_count": 8,
+          "unchanged_count": 305,
+          "blocked_to_recommended": 0,
+          "blocked_to_conditional": 0,
+          "conditional_to_recommended": 0,
+          "recommended_to_blocked": 0
+        }
+      }
+    },
+    "thermal_budget_250C_equipment_switching_probes": [
+      {
+        "target": "ZnO",
+        "constraint": "desired_product_form=thin_film, max_temperature_C=250.0",
+        "flexible": {
+          "method": "atomic_layer_deposition",
+          "status": "RECOMMENDED",
+          "T_C": 195.0,
+          "precursors": [
+            "H2O",
+            "ZnEt2"
+          ]
+        },
+        "fixed_pld": {
+          "method": "pulsed_laser_deposition",
+          "status": "GROWTH_INFEASIBLE",
+          "T_C": 250.0,
+          "precursors": [
+            "ZnO"
+          ],
+          "rejections": [
+            "GROWTH_INFEASIBLE_AFTER_CLAMP"
+          ]
+        },
+        "fixed_ald": {
+          "method": "atomic_layer_deposition",
+          "status": "RECOMMENDED",
+          "T_C": 195.0,
+          "precursors": [
+            "H2O",
+            "ZnEt2"
+          ]
+        }
+      },
+      {
+        "target": "Al2O3",
+        "constraint": "desired_product_form=thin_film, max_temperature_C=250.0",
+        "flexible": {
+          "method": "atomic_layer_deposition",
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "T_C": null,
+          "precursors": [
+            "AlMe3",
+            "O2 plasma"
+          ]
+        },
+        "fixed_pld": {
+          "method": "pulsed_laser_deposition",
+          "status": "GROWTH_INFEASIBLE",
+          "T_C": 250.0,
+          "precursors": [
+            "Al2O3"
+          ],
+          "rejections": [
+            "GROWTH_INFEASIBLE_AFTER_CLAMP"
+          ]
+        },
+        "fixed_ald": {
+          "method": "atomic_layer_deposition",
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "T_C": null,
+          "precursors": [
+            "AlMe3",
+            "O2 plasma"
+          ]
+        }
+      },
+      {
+        "target": "TiO2",
+        "constraint": "desired_product_form=thin_film, max_temperature_C=250.0",
+        "flexible": {
+          "method": "atomic_layer_deposition",
+          "status": "RECOMMENDED",
+          "T_C": 160.0,
+          "precursors": [
+            "O2 plasma",
+            "TiCl4"
+          ]
+        },
+        "fixed_pld": {
+          "method": "pulsed_laser_deposition",
+          "status": "GROWTH_INFEASIBLE",
+          "T_C": 250.0,
+          "precursors": [
+            "TiO2"
+          ],
+          "rejections": [
+            "GROWTH_INFEASIBLE_AFTER_CLAMP"
+          ]
+        },
+        "fixed_ald": {
+          "method": "atomic_layer_deposition",
+          "status": "RECOMMENDED",
+          "T_C": 160.0,
+          "precursors": [
+            "O2 plasma",
+            "TiCl4"
+          ]
+        }
+      }
+    ]
+  },
+  "T16_complete_method_confusion_matrix": {
+    "Stratified_N220_full_pipeline_confusion": {
+      "bulk_solid_state": {
+        "n_ref": 120,
+        "has_GT_T_C": 93,
+        "temp_label_availability": 0.775,
+        "predicted_counts": {
+          "bulk_solid_state": 120
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 117,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 3
+        },
+        "by_pred_cell": {
+          "bulk_solid_state": {
+            "RECOMMENDED": 117,
+            "has_GT_T_C": 93,
+            "GUARD_BLOCKED": 3
+          }
+        }
+      },
+      "physical_vapor_deposition_other": {
+        "n_ref": 2,
+        "has_GT_T_C": 2,
+        "temp_label_availability": 1.0,
+        "predicted_counts": {
+          "pulsed_laser_deposition": 2
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 1,
+          "CONDITIONAL_RECOMMENDATION": 1,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 0
+        },
+        "by_pred_cell": {
+          "pulsed_laser_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 1,
+            "has_GT_T_C": 2,
+            "RECOMMENDED": 1
+          }
+        }
+      },
+      "pulsed_laser_deposition": {
+        "n_ref": 11,
+        "has_GT_T_C": 11,
+        "temp_label_availability": 1.0,
+        "predicted_counts": {
+          "pulsed_laser_deposition": 11
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 10,
+          "CONDITIONAL_RECOMMENDATION": 1,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 0
+        },
+        "by_pred_cell": {
+          "pulsed_laser_deposition": {
+            "RECOMMENDED": 10,
+            "has_GT_T_C": 11,
+            "CONDITIONAL_RECOMMENDATION": 1
+          }
+        }
+      },
+      "sputter_deposition": {
+        "n_ref": 87,
+        "has_GT_T_C": 84,
+        "temp_label_availability": 0.9655,
+        "predicted_counts": {
+          "physical_vapor_deposition_other": 5,
+          "pulsed_laser_deposition": 6,
+          "sputter_deposition": 76
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 13,
+          "CONDITIONAL_RECOMMENDATION": 69,
+          "EXPLORATORY_PROPOSAL_ONLY": 5,
+          "GUARD_BLOCKED": 0
+        },
+        "by_pred_cell": {
+          "physical_vapor_deposition_other": {
+            "EXPLORATORY_PROPOSAL_ONLY": 5,
+            "has_GT_T_C": 5
+          },
+          "pulsed_laser_deposition": {
+            "RECOMMENDED": 6,
+            "has_GT_T_C": 4
+          },
+          "sputter_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 69,
+            "has_GT_T_C": 75,
+            "RECOMMENDED": 7
+          }
+        }
+      }
+    },
+    "All_HeldOut_ThinFilm_201_Plus_Bulk_120_full_pipeline_confusion": {
+      "atomic_layer_deposition": {
+        "n_ref": 13,
+        "has_GT_T_C": 13,
+        "temp_label_availability": 1.0,
+        "predicted_counts": {
+          "atomic_layer_deposition": 10,
+          "molecular_beam_epitaxy": 1,
+          "physical_vapor_deposition_other": 2
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 3,
+          "CONDITIONAL_RECOMMENDATION": 5,
+          "EXPLORATORY_PROPOSAL_ONLY": 3,
+          "GUARD_BLOCKED": 2
+        },
+        "by_pred_cell": {
+          "atomic_layer_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 5,
+            "has_GT_T_C": 10,
+            "RECOMMENDED": 3,
+            "GUARD_BLOCKED": 2
+          },
+          "molecular_beam_epitaxy": {
+            "EXPLORATORY_PROPOSAL_ONLY": 1,
+            "has_GT_T_C": 1
+          },
+          "physical_vapor_deposition_other": {
+            "EXPLORATORY_PROPOSAL_ONLY": 2,
+            "has_GT_T_C": 2
+          }
+        }
+      },
+      "bulk_solid_state": {
+        "n_ref": 120,
+        "has_GT_T_C": 93,
+        "temp_label_availability": 0.775,
+        "predicted_counts": {
+          "bulk_solid_state": 120
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 117,
+          "CONDITIONAL_RECOMMENDATION": 0,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 3
+        },
+        "by_pred_cell": {
+          "bulk_solid_state": {
+            "RECOMMENDED": 117,
+            "has_GT_T_C": 93,
+            "GUARD_BLOCKED": 3
+          }
+        }
+      },
+      "physical_vapor_deposition_other": {
+        "n_ref": 13,
+        "has_GT_T_C": 4,
+        "temp_label_availability": 0.3077,
+        "predicted_counts": {
+          "physical_vapor_deposition_other": 6,
+          "pulsed_laser_deposition": 5,
+          "sputter_deposition": 2
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 3,
+          "CONDITIONAL_RECOMMENDATION": 4,
+          "EXPLORATORY_PROPOSAL_ONLY": 6,
+          "GUARD_BLOCKED": 0
+        },
+        "by_pred_cell": {
+          "physical_vapor_deposition_other": {
+            "EXPLORATORY_PROPOSAL_ONLY": 6
+          },
+          "pulsed_laser_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 2,
+            "has_GT_T_C": 3,
+            "RECOMMENDED": 3
+          },
+          "sputter_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 2,
+            "has_GT_T_C": 1
+          }
+        }
+      },
+      "pulsed_laser_deposition": {
+        "n_ref": 31,
+        "has_GT_T_C": 28,
+        "temp_label_availability": 0.9032,
+        "predicted_counts": {
+          "pulsed_laser_deposition": 31
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 27,
+          "CONDITIONAL_RECOMMENDATION": 4,
+          "EXPLORATORY_PROPOSAL_ONLY": 0,
+          "GUARD_BLOCKED": 0
+        },
+        "by_pred_cell": {
+          "pulsed_laser_deposition": {
+            "RECOMMENDED": 27,
+            "has_GT_T_C": 28,
+            "CONDITIONAL_RECOMMENDATION": 4
+          }
+        }
+      },
+      "sputter_deposition": {
+        "n_ref": 144,
+        "has_GT_T_C": 139,
+        "temp_label_availability": 0.9653,
+        "predicted_counts": {
+          "physical_vapor_deposition_other": 6,
+          "pulsed_laser_deposition": 9,
+          "sputter_deposition": 129
+        },
+        "status_breakdown": {
+          "RECOMMENDED": 27,
+          "CONDITIONAL_RECOMMENDATION": 110,
+          "EXPLORATORY_PROPOSAL_ONLY": 6,
+          "GUARD_BLOCKED": 1
+        },
+        "by_pred_cell": {
+          "physical_vapor_deposition_other": {
+            "EXPLORATORY_PROPOSAL_ONLY": 6,
+            "has_GT_T_C": 6
+          },
+          "pulsed_laser_deposition": {
+            "RECOMMENDED": 9,
+            "has_GT_T_C": 7
+          },
+          "sputter_deposition": {
+            "CONDITIONAL_RECOMMENDATION": 110,
+            "has_GT_T_C": 126,
+            "RECOMMENDED": 18,
+            "GUARD_BLOCKED": 1
+          }
+        }
+      }
+    },
+    "Full_HeldOut_Test_N7924_stage1_confusion": {
+      "n_total": 7924,
+      "overall_method_accuracy": 0.9912,
+      "by_reference_method": {
+        "atomic_layer_deposition": {
+          "n_ref": 13,
+          "has_GT_T_C": 13,
+          "temp_label_availability": 1.0,
+          "predicted_counts": {
+            "atomic_layer_deposition": 7,
+            "bulk_solid_state": 4,
+            "molecular_beam_epitaxy": 1,
+            "physical_vapor_deposition_other": 1
+          },
+          "recall": 0.5385
+        },
+        "bulk_solid_state": {
+          "n_ref": 7723,
+          "has_GT_T_C": 6113,
+          "temp_label_availability": 0.7915,
+          "predicted_counts": {
+            "bulk_solid_state": 7681,
+            "atomic_layer_deposition": 23,
+            "physical_vapor_deposition_other": 14,
+            "molecular_beam_epitaxy": 2,
+            "sputter_deposition": 2,
+            "pulsed_laser_deposition": 1
+          },
+          "recall": 0.9946
+        },
+        "physical_vapor_deposition_other": {
+          "n_ref": 13,
+          "has_GT_T_C": 4,
+          "temp_label_availability": 0.3077,
+          "predicted_counts": {
+            "physical_vapor_deposition_other": 6,
+            "pulsed_laser_deposition": 5,
+            "sputter_deposition": 2
+          },
+          "recall": 0.4615
+        },
+        "pulsed_laser_deposition": {
+          "n_ref": 31,
+          "has_GT_T_C": 28,
+          "temp_label_availability": 0.9032,
+          "predicted_counts": {
+            "pulsed_laser_deposition": 31
+          },
+          "recall": 1.0
+        },
+        "sputter_deposition": {
+          "n_ref": 144,
+          "has_GT_T_C": 139,
+          "temp_label_availability": 0.9653,
+          "predicted_counts": {
+            "sputter_deposition": 129,
+            "physical_vapor_deposition_other": 6,
+            "pulsed_laser_deposition": 9
+          },
+          "recall": 0.8958
+        }
+      }
+    }
+  },
+  "T17_18case_same_composition_comparison": {
+    "n_combinations": 18,
+    "stage1_override_propagation_count": "15/15",
+    "thin_film_source_suitability_12_routes": {
+      "before_phase1": "11/12",
+      "after_phase1": "12/12"
+    },
+    "18_case_comparison_matrix": [
+      {
+        "target": "ZnO",
+        "mode_label": "bulk_solid_state",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1020.4,
+          "stage1_atm": "air",
+          "best_precursors": [
+            "ZnH10(C2O3)2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1020.4,
+          "stage1_P_mtorr": null,
+          "stage1_atm": "air",
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "ZnH10(C2O3)2"
+          ],
+          "best_T_C": 1020.4,
+          "best_atmosphere": "air",
+          "best_pressure_mtorr": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "ZnO",
+        "mode_label": "pulsed_laser_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 548.5,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "ZnO"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 548.5,
+          "stage1_P_mtorr": 0.0228,
+          "stage1_atm": "vacuum",
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "ZnO"
+          ],
+          "best_T_C": 548.5,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 0.0228,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "ZnO",
+        "mode_label": "sputter_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 543.7,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "ZnO"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "sputter_deposition",
+          "stage1_T_C": 146.9,
+          "stage1_P_mtorr": 5.0,
+          "stage1_atm": "vacuum",
+          "best_method": "sputter_deposition",
+          "best_precursors": [
+            "ZnO"
+          ],
+          "best_T_C": 146.9,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 5.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "ZnO",
+        "mode_label": "molecular_beam_epitaxy",
+        "before_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 546.7,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "O3",
+            "ZnEt2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 523.4,
+          "stage1_P_mtorr": 0.022,
+          "stage1_atm": "vacuum",
+          "best_method": "molecular_beam_epitaxy",
+          "best_precursors": [
+            "O3",
+            "ZnEt2"
+          ],
+          "best_T_C": null,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 0.022,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "ZnO",
+        "mode_label": "atomic_layer_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 543.7,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "H2O",
+            "ZnEt2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 171.9,
+          "stage1_P_mtorr": 1000.0,
+          "stage1_atm": "vacuum",
+          "best_method": "atomic_layer_deposition",
+          "best_precursors": [
+            "H2O",
+            "ZnEt2"
+          ],
+          "best_T_C": 195.0,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 1000.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "ZnO",
+        "mode_label": "hydrothermal_OOD",
+        "before_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_atm": null,
+          "best_precursors": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_P_mtorr": null,
+          "stage1_atm": null,
+          "best_method": null,
+          "best_precursors": null,
+          "best_T_C": null,
+          "best_atmosphere": null,
+          "best_pressure_mtorr": null,
+          "rejection_reasons": null,
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "bulk_solid_state",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1036.0,
+          "stage1_atm": "air",
+          "best_precursors": [
+            "Ti"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1036.0,
+          "stage1_P_mtorr": null,
+          "stage1_atm": "air",
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "Ti"
+          ],
+          "best_T_C": 1036.0,
+          "best_atmosphere": "air",
+          "best_pressure_mtorr": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "pulsed_laser_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 554.8,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "TiO2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 927.4,
+          "stage1_P_mtorr": 0.0093,
+          "stage1_atm": "vacuum",
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "TiO2"
+          ],
+          "best_T_C": 927.4,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 0.0093,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "sputter_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 552.8,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "TiO2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "sputter_deposition",
+          "stage1_T_C": 401.4,
+          "stage1_P_mtorr": 5.0,
+          "stage1_atm": "vacuum",
+          "best_method": "sputter_deposition",
+          "best_precursors": [
+            "TiO2"
+          ],
+          "best_T_C": 401.4,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 5.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "molecular_beam_epitaxy",
+        "before_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 554.0,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 777.0,
+          "stage1_P_mtorr": 0.009,
+          "stage1_atm": "vacuum",
+          "best_method": "molecular_beam_epitaxy",
+          "best_precursors": [
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "best_T_C": null,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 0.009,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "atomic_layer_deposition",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 552.8,
+          "stage1_atm": "vacuum",
+          "best_precursors": [
+            "O2 plasma",
+            "TiCl4"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 552.8,
+          "stage1_P_mtorr": 1000.0,
+          "stage1_atm": "vacuum",
+          "best_method": "atomic_layer_deposition",
+          "best_precursors": [
+            "O2 plasma",
+            "TiCl4"
+          ],
+          "best_T_C": 160.0,
+          "best_atmosphere": "vacuum",
+          "best_pressure_mtorr": 1000.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "TiO2",
+        "mode_label": "hydrothermal_OOD",
+        "before_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_atm": null,
+          "best_precursors": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_P_mtorr": null,
+          "stage1_atm": null,
+          "best_method": null,
+          "best_precursors": null,
+          "best_T_C": null,
+          "best_atmosphere": null,
+          "best_pressure_mtorr": null,
+          "rejection_reasons": null,
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "bulk_solid_state",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1228.8,
+          "stage1_atm": "air",
+          "best_precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1228.8,
+          "stage1_P_mtorr": null,
+          "stage1_atm": "air",
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "best_T_C": 1228.8,
+          "best_atmosphere": "air",
+          "best_pressure_mtorr": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "pulsed_laser_deposition",
+        "before_phase1": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 1130.5,
+          "stage1_atm": "oxygen",
+          "best_precursors": [
+            "Ba",
+            "Ti(NMe2)4"
+          ],
+          "rejection_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ],
+          "independent_source_suitable": false
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 1040.3,
+          "stage1_P_mtorr": 50.0,
+          "stage1_atm": "oxygen",
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "BaTiO3"
+          ],
+          "best_T_C": 1040.3,
+          "best_atmosphere": "oxygen",
+          "best_pressure_mtorr": 50.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "sputter_deposition",
+        "before_phase1": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 900.0,
+          "stage1_atm": "oxygen",
+          "best_precursors": [
+            "Ba",
+            "TiO2"
+          ],
+          "rejection_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "sputter_deposition",
+          "stage1_T_C": 514.6,
+          "stage1_P_mtorr": 5.0,
+          "stage1_atm": "oxygen",
+          "best_method": "sputter_deposition",
+          "best_precursors": [
+            "BaTiO3"
+          ],
+          "best_T_C": 514.6,
+          "best_atmosphere": "oxygen",
+          "best_pressure_mtorr": 5.0,
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "molecular_beam_epitaxy",
+        "before_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 1130.0,
+          "stage1_atm": "oxygen",
+          "best_precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "rejection_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "EXPLORATORY_PROPOSAL_ONLY",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 1130.0,
+          "stage1_P_mtorr": 0.0001,
+          "stage1_atm": "oxygen",
+          "best_method": "molecular_beam_epitaxy",
+          "best_precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "best_T_C": null,
+          "best_atmosphere": "oxygen",
+          "best_pressure_mtorr": 0.0001,
+          "rejection_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "atomic_layer_deposition",
+        "before_phase1": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "stage1_method": "molecular_beam_epitaxy",
+          "stage1_T_C": 900.0,
+          "stage1_atm": "oxygen",
+          "best_precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "rejection_reasons": [
+            "ALD_NEURAL_TEMPERATURE_ABSTAINED_NO_CURATED_WINDOW"
+          ],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "stage1_method": "atomic_layer_deposition",
+          "stage1_T_C": 539.6,
+          "stage1_P_mtorr": 1000.0,
+          "stage1_atm": "oxygen",
+          "best_method": "atomic_layer_deposition",
+          "best_precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "best_T_C": null,
+          "best_atmosphere": "oxygen",
+          "best_pressure_mtorr": 1000.0,
+          "rejection_reasons": [
+            "ALD_NEURAL_TEMPERATURE_ABSTAINED_NO_CURATED_WINDOW"
+          ],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": {
+            "method_family": "atomic_layer_deposition",
+            "conservation_status": "ald_chemisorption_conserved",
+            "reason_tags": [
+              "ALD_TEMPERATURE_WINDOW_ABSTAINED"
+            ],
+            "missing_experimental_inputs": [
+              "curated_or_measured_ALD_self_limiting_temperature_window_C"
+            ],
+            "has_reactive_chamber_gas": false,
+            "missing_flux_elements": []
+          }
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "mode_label": "hydrothermal_OOD",
+        "before_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_atm": null,
+          "best_precursors": null,
+          "rejection_reasons": [],
+          "independent_source_suitable": true
+        },
+        "after_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_P_mtorr": null,
+          "stage1_atm": null,
+          "best_method": null,
+          "best_precursors": null,
+          "best_T_C": null,
+          "best_atmosphere": null,
+          "best_pressure_mtorr": null,
+          "rejection_reasons": null,
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      }
+    ],
+    "showcase_4_demos_before_vs_after": [
+      {
+        "demo_id": "DEMO_1_BaTiO3_Bulk_Powder",
+        "before_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_T_C": 1228.8,
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "rejection_reasons": []
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 1228.8,
+          "stage1_P_mtorr": null,
+          "stage1_atm": "air",
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "best_T_C": 1228.8,
+          "best_atmosphere": "air",
+          "best_pressure_mtorr": null,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "demo_id": "DEMO_2_LiFePO4_Inert_Olivine",
+        "before_phase1": {
+          "status": "GUARD_BLOCKED_UNBALANCED",
+          "stage1_T_C": 715.0,
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "FeH4(CO3)2",
+            "Li2CO3",
+            "PH6NO4"
+          ],
+          "rejection_reasons": [
+            "ELEMENTAL_CONSERVATION_VIOLATION"
+          ]
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "bulk_solid_state",
+          "stage1_T_C": 715.0,
+          "stage1_P_mtorr": null,
+          "stage1_atm": "inert",
+          "best_method": "bulk_solid_state",
+          "best_precursors": [
+            "FeH4(CO3)2",
+            "Li2CO3",
+            "PH6NO4"
+          ],
+          "best_T_C": 715.0,
+          "best_atmosphere": "inert",
+          "best_pressure_mtorr": null,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "demo_id": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+        "before_phase1": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "stage1_T_C": 1275.8,
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "Sr(H9O5)2",
+            "Ti(NMe2)4"
+          ],
+          "rejection_reasons": [
+            "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+          ]
+        },
+        "after_phase1": {
+          "status": "RECOMMENDED",
+          "stage1_method": "pulsed_laser_deposition",
+          "stage1_T_C": 992.3,
+          "stage1_P_mtorr": 50.0,
+          "stage1_atm": "oxygen",
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "SrTiO3"
+          ],
+          "best_T_C": 992.3,
+          "best_atmosphere": "oxygen",
+          "best_pressure_mtorr": 50.0,
+          "conservation_status": "quantitative_flux_conserved",
+          "rejection_reasons": [],
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      },
+      {
+        "demo_id": "DEMO_4_TiO2_Hydrothermal_OOD_Abstention",
+        "before_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_T_C": null,
+          "best_method": null,
+          "best_precursors": null,
+          "rejection_reasons": []
+        },
+        "after_phase1": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "stage1_method": null,
+          "stage1_T_C": null,
+          "stage1_P_mtorr": null,
+          "stage1_atm": null,
+          "best_method": null,
+          "best_precursors": null,
+          "best_T_C": null,
+          "best_atmosphere": null,
+          "best_pressure_mtorr": null,
+          "conservation_status": null,
+          "rejection_reasons": null,
+          "independent_source_suitable": true,
+          "independent_suitability_issues": [],
+          "conditional_blockers": null
+        }
+      }
+    ]
+  },
+  "T18_100case_thin_film_source_state_audit": {
+    "baseline_pre_phase1": {
+      "unseen_100_suitable_count": 97,
+      "unseen_100_suitable_rate": 0.97,
+      "unseen_100_previous_failures": [
+        {
+          "target": "HfOBaYZr",
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "BaCO3",
+            "BaZr7Y3O3",
+            "HfO2"
+          ],
+          "issues": [
+            "BaCO3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        },
+        {
+          "target": "ScN",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Sc(NO3)3"
+          ],
+          "issues": [
+            "Sc(NO3)3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        },
+        {
+          "target": "TiOZnH",
+          "method": "sputter_deposition",
+          "precursors": [
+            "TiH2O3",
+            "ZnO"
+          ],
+          "issues": [
+            "TiH2O3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+          ]
+        }
+      ],
+      "showcase_thin_film_suitable_count": 11,
+      "showcase_thin_film_suitable_rate": 0.8462
+    },
+    "post_phase1_k5_matched_to_baseline": {
+      "top_k_precursors": 5,
+      "n_evaluated": 100,
+      "suitable_count": 100,
+      "suitable_rate": 1.0,
+      "by_predicted_method": {
+        "sputter_deposition": {
+          "n": 76,
+          "suitable": 76,
+          "strict": 6,
+          "conditional": 30,
+          "blocked": 40,
+          "rate": 1.0,
+          "issue_types": {}
+        },
+        "pulsed_laser_deposition": {
+          "n": 19,
+          "suitable": 19,
+          "strict": 17,
+          "conditional": 2,
+          "blocked": 0,
+          "rate": 1.0,
+          "issue_types": {}
+        },
+        "physical_vapor_deposition_other": {
+          "n": 5,
+          "suitable": 5,
+          "strict": 0,
+          "conditional": 5,
+          "blocked": 0,
+          "rate": 1.0,
+          "issue_types": {}
+        }
+      },
+      "previously_identified_failures_post_correction": [
+        {
+          "target": "HfOBaYZr",
+          "before_phase1": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "BaCO3",
+              "BaZr7Y3O3",
+              "HfO2"
+            ],
+            "issues": [
+              "BaCO3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "Ba",
+              "BaZr7Y3O3",
+              "HfO2"
+            ],
+            "planner_status": "CONDITIONAL_RECOMMENDATION",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        },
+        {
+          "target": "ScN",
+          "before_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "Sc(NO3)3"
+            ],
+            "issues": [
+              "Sc(NO3)3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "Sc"
+            ],
+            "planner_status": "GUARD_BLOCKED_UNBALANCED",
+            "rejection_reasons": [
+              "UNBACKED_CHAMBER_ANIONS(N)"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        },
+        {
+          "target": "TiOZnH",
+          "before_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "TiH2O3",
+              "ZnO"
+            ],
+            "issues": [
+              "TiH2O3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "TiO2",
+              "ZnO"
+            ],
+            "planner_status": "GUARD_BLOCKED_UNBALANCED",
+            "rejection_reasons": [
+              "UNBACKED_CHAMBER_ANIONS(H)"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        }
+      ],
+      "post_correction_failures": []
+    },
+    "post_phase1_k32_full_budget": {
+      "top_k_precursors": 32,
+      "n_evaluated": 100,
+      "suitable_count": 99,
+      "suitable_rate": 0.99,
+      "by_predicted_method": {
+        "sputter_deposition": {
+          "n": 76,
+          "suitable": 75,
+          "strict": 7,
+          "conditional": 39,
+          "blocked": 30,
+          "rate": 0.9868,
+          "issue_types": {
+            "volatile/liquid metalorganic or halide inappropriate as solid PLD/sputter ablation target": 1
+          }
+        },
+        "pulsed_laser_deposition": {
+          "n": 19,
+          "suitable": 19,
+          "strict": 17,
+          "conditional": 2,
+          "blocked": 0,
+          "rate": 1.0,
+          "issue_types": {}
+        },
+        "physical_vapor_deposition_other": {
+          "n": 5,
+          "suitable": 5,
+          "strict": 0,
+          "conditional": 5,
+          "blocked": 0,
+          "rate": 1.0,
+          "issue_types": {}
+        }
+      },
+      "previously_identified_failures_post_correction": [
+        {
+          "target": "HfOBaYZr",
+          "before_phase1": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "BaCO3",
+              "BaZr7Y3O3",
+              "HfO2"
+            ],
+            "issues": [
+              "BaCO3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "Ba",
+              "BaZr7Y3O3",
+              "HfO2"
+            ],
+            "planner_status": "CONDITIONAL_RECOMMENDATION",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        },
+        {
+          "target": "ScN",
+          "before_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "Sc(NO3)3"
+            ],
+            "issues": [
+              "Sc(NO3)3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "Sc"
+            ],
+            "planner_status": "GUARD_BLOCKED_UNBALANCED",
+            "rejection_reasons": [
+              "UNBACKED_CHAMBER_ANIONS(N)"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        },
+        {
+          "target": "TiOZnH",
+          "before_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "TiH2O3",
+              "ZnO"
+            ],
+            "issues": [
+              "TiH2O3: hydrated/oxyanion salt undergoes vacuum outgassing or decomposition; unsuitable as thin-film vapor/ablation source"
+            ]
+          },
+          "after_phase1": {
+            "method": "sputter_deposition",
+            "precursors": [
+              "TiH2",
+              "ZnO"
+            ],
+            "planner_status": "CONDITIONAL_RECOMMENDATION",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "independent_source_suitable": true,
+            "issues": []
+          }
+        }
+      ],
+      "post_correction_failures": [
+        {
+          "target": "MnOCrMg",
+          "method": "sputter_deposition",
+          "precursors": [
+            "Cr2O3",
+            "MgF2",
+            "Mn2O3"
+          ],
+          "planner_status": "CONDITIONAL_RECOMMENDATION",
+          "issues": [
+            "MgF2: volatile/liquid metalorganic or halide inappropriate as solid PLD/sputter ablation target"
+          ]
+        }
+      ]
+    },
+    "showcase_previous_failure_DEMO3_SrTiO3_PLD": {
+      "demo_id": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+      "before_phase1": {
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "stage1_T_C": 1275.8,
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "Sr(H9O5)2",
+          "Ti(NMe2)4"
+        ],
+        "rejection_reasons": [
+          "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+        ]
+      },
+      "after_phase1": {
+        "status": "RECOMMENDED",
+        "stage1_method": "pulsed_laser_deposition",
+        "stage1_T_C": 992.3,
+        "stage1_P_mtorr": 50.0,
+        "stage1_atm": "oxygen",
+        "best_method": "pulsed_laser_deposition",
+        "best_precursors": [
+          "SrTiO3"
+        ],
+        "best_T_C": 992.3,
+        "best_atmosphere": "oxygen",
+        "best_pressure_mtorr": 50.0,
+        "conservation_status": "quantitative_flux_conserved",
+        "rejection_reasons": [],
+        "independent_source_suitable": true,
+        "independent_suitability_issues": [],
+        "conditional_blockers": null
+      }
+    }
+  }
+}

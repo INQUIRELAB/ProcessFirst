@@ -1,0 +1,364 @@
+{
+  "execution_time_s": 15.44,
+  "dataset_imbalance_and_root_causes": {
+    "total_train": 64724,
+    "counts_by_method": {
+      "pulsed_laser_deposition": 172,
+      "physical_vapor_deposition_other": 130,
+      "sputter_deposition": 1174,
+      "molecular_beam_epitaxy": 28,
+      "atomic_layer_deposition": 71,
+      "bulk_solid_state": 63149
+    },
+    "bulk_share": 0.9757,
+    "ald_share": 0.0011,
+    "bulk_to_ald_ratio": 889.4,
+    "frozen_global_cond_mean_T_C": 1023.94,
+    "frozen_global_cond_std_T_C": 363.4,
+    "root_causes_identified": [
+      "1. Method imbalance: bulk_solid_state is 97.57% of training set vs atomic_layer_deposition at 0.11% (889:1 ratio).",
+      "2. Loss mismatch in process_predictor.py: method_criterion used class weights (counts^0.78), whereas condition Huber loss had ZERO class weighting.",
+      "3. Global standardization + shared linear cond_head: T was standardized with bulk-dominated mean=1023.9 C, std=363.4 C, and a single linear head predicted all methods simultaneously.",
+      "4. Label parsing & missing context in ald_connector.py: _extract_numeric_temp_C missed lower bounds of '25-400\u00b0C' ranges (+55.4 C upper-bound skew across 103/182 entries), 0/188 pressures were parsed, 0/188 substrates extracted, and Stage 1 had no precursor/co-reactant inputs."
+    ]
+  },
+  "ald_chemistry_and_parsing_audit": {
+    "n_clean_ald": 141,
+    "clean_mean_C": 247.5,
+    "clean_std_C": 84.8,
+    "mean_old_parsing_inflation_C": 61.9,
+    "ligand_class_dependence": {
+      "eta_squared": 0.1059,
+      "group_stats": {
+        "alkylamide_or_amidinate": {
+          "n": 41,
+          "mean_C": 230.4,
+          "std_C": 72.1
+        },
+        "cyclopentadienyl": {
+          "n": 27,
+          "mean_C": 259.6,
+          "std_C": 43.8
+        },
+        "metal_alkyl": {
+          "n": 27,
+          "mean_C": 235.9,
+          "std_C": 88.2
+        },
+        "halide": {
+          "n": 17,
+          "mean_C": 310.4,
+          "std_C": 116.0
+        },
+        "other_organometallic": {
+          "n": 15,
+          "mean_C": 235.2,
+          "std_C": 97.4
+        },
+        "beta_diketonate": {
+          "n": 10,
+          "mean_C": 254.9,
+          "std_C": 77.4
+        },
+        "alkoxide": {
+          "n": 4,
+          "mean_C": 180.6,
+          "std_C": 19.4
+        }
+      }
+    },
+    "coreactant_class_dependence": {
+      "eta_squared": 0.0877,
+      "group_stats": {
+        "H2O": {
+          "n": 41,
+          "mean_C": 244.0,
+          "std_C": 58.7
+        },
+        "O2_plasma": {
+          "n": 30,
+          "mean_C": 224.8,
+          "std_C": 78.5
+        },
+        "N_plasma": {
+          "n": 17,
+          "mean_C": 301.3,
+          "std_C": 66.0
+        },
+        "H2S": {
+          "n": 15,
+          "mean_C": 249.5,
+          "std_C": 148.2
+        },
+        "other": {
+          "n": 12,
+          "mean_C": 227.6,
+          "std_C": 90.9
+        },
+        "O3": {
+          "n": 10,
+          "mean_C": 252.9,
+          "std_C": 57.4
+        },
+        "O2": {
+          "n": 8,
+          "mean_C": 251.9,
+          "std_C": 56.8
+        },
+        "H2_plasma": {
+          "n": 4,
+          "mean_C": 204.4,
+          "std_C": 97.6
+        },
+        "S_plasma": {
+          "n": 2,
+          "mean_C": 300.0,
+          "std_C": 0.0
+        },
+        "NH3": {
+          "n": 2,
+          "mean_C": 300.0,
+          "std_C": 0.0
+        }
+      }
+    },
+    "substrate_class_dependence": {
+      "eta_squared": 0.028,
+      "group_stats": {
+        "unspecified": {
+          "n": 77,
+          "mean_C": 251.8,
+          "std_C": 68.8
+        },
+        "crystalline_oxide": {
+          "n": 37,
+          "mean_C": 239.8,
+          "std_C": 80.8
+        },
+        "silicon_or_sio2": {
+          "n": 18,
+          "mean_C": 264.6,
+          "std_C": 134.1
+        },
+        "glass": {
+          "n": 7,
+          "mean_C": 222.9,
+          "std_C": 90.0
+        },
+        "polymer": {
+          "n": 2,
+          "mean_C": 160.0,
+          "std_C": 0.0
+        }
+      }
+    },
+    "pressure_parsed_count": 97,
+    "pressure_log10_pearson_r": -0.0815
+  },
+  "heldout_test_split_n13_before_vs_method_head": {
+    "n_test_ald": 13,
+    "before_frozen_shared_head_on_raw_labels": {
+      "mae_C": 343.5,
+      "signed_bias_C": 343.5
+    },
+    "after_method_specific_head_on_raw_labels": {
+      "mae_C": 110.1,
+      "signed_bias_C": 1.3
+    },
+    "after_method_specific_head_clean_relabeled": {
+      "mae_C": 81.5,
+      "signed_bias_C": 26.2
+    },
+    "curated_only_on_test13": {
+      "n_matched": 10,
+      "coverage": 0.7692,
+      "mae_C": 0.0,
+      "signed_bias_C": 0.0
+    },
+    "hybrid_curated_plus_frozen_neural_fallback_on_test13": {
+      "mae_C": 92.2
+    },
+    "hybrid_curated_plus_method_head_clean_on_test13": {
+      "mae_C": 39.8
+    }
+  },
+  "strict_out_of_train_ald_subset": {
+    "n_out_of_train_ald": 66,
+    "1_frozen_shared_neural": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 448.7,
+      "rmse_C": 495.1,
+      "signed_bias_C": 447.9,
+      "within_50C_rate": 0.0303
+    },
+    "2a_method_specific_comp_only_raw_labels": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 77.0,
+      "rmse_C": 94.9,
+      "signed_bias_C": 50.8,
+      "within_50C_rate": 0.3485
+    },
+    "2b_method_specific_comp_only_clean_labels": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 60.3,
+      "rmse_C": 79.2,
+      "signed_bias_C": 38.6,
+      "within_50C_rate": 0.5
+    },
+    "3_constant_ald_mean_baseline": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 58.8,
+      "rmse_C": 75.1,
+      "signed_bias_C": 14.7,
+      "within_50C_rate": 0.5303
+    },
+    "4b_compact_chem_neural_regularized": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 65.5,
+      "rmse_C": 80.5,
+      "signed_bias_C": 19.6,
+      "within_50C_rate": 0.4848
+    },
+    "5_compact_chem_gbdt": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 67.4,
+      "rmse_C": 80.0,
+      "signed_bias_C": 23.8,
+      "within_50C_rate": 0.4091
+    },
+    "6_curated_only_matched_subset": {
+      "n": 19,
+      "coverage": 0.2879,
+      "mae_C": 44.7,
+      "rmse_C": 80.5,
+      "signed_bias_C": -43.7,
+      "within_50C_rate": 0.6316
+    },
+    "7_hybrid_curated_plus_method_comp_clean": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 53.9,
+      "rmse_C": 76.8,
+      "signed_bias_C": 9.0,
+      "within_50C_rate": 0.5455
+    },
+    "8_hybrid_curated_plus_compact_chem_neural": {
+      "n": 66,
+      "coverage": 1.0,
+      "mae_C": 57.8,
+      "rmse_C": 79.7,
+      "signed_bias_C": -2.6,
+      "within_50C_rate": 0.5303
+    }
+  },
+  "five_fold_doi_cv_clean_ald": {
+    "1_frozen_shared_neural_comp_only": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 404.8,
+      "rmse_C": 446.3,
+      "signed_bias_C": 403.0,
+      "within_50C_rate": 0.0142
+    },
+    "3_constant_ald_mean_baseline": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 62.2,
+      "rmse_C": 85.3,
+      "signed_bias_C": -0.9,
+      "within_50C_rate": 0.4965
+    },
+    "4a_wide_164d_mlp_overfit_neural": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 77.7,
+      "rmse_C": 100.1,
+      "signed_bias_C": -3.8,
+      "within_50C_rate": 0.3617
+    },
+    "4b_compact_chem_neural_regularized": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 68.9,
+      "rmse_C": 90.6,
+      "signed_bias_C": -1.7,
+      "within_50C_rate": 0.4894
+    },
+    "4c_compact_chem_ridge": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 65.4,
+      "rmse_C": 85.5,
+      "signed_bias_C": 0.9,
+      "within_50C_rate": 0.4681
+    },
+    "5_compact_chem_gbdt": {
+      "n": 141,
+      "coverage": 1.0,
+      "mae_C": 63.7,
+      "rmse_C": 81.6,
+      "signed_bias_C": 6.8,
+      "within_50C_rate": 0.4326
+    },
+    "6_curated_only_matched_subset": {
+      "n": 25,
+      "coverage": 0.1773,
+      "mae_C": 42.7,
+      "rmse_C": 79.9,
+      "signed_bias_C": -41.0,
+      "within_50C_rate": 0.68
+    },
+    "8_hybrid_curated_plus_compact_chem_neural": {
+      "overall": {
+        "n": 141,
+        "coverage": 1.0,
+        "mae_C": 63.4,
+        "rmse_C": 89.2,
+        "signed_bias_C": -13.1,
+        "within_50C_rate": 0.5319
+      },
+      "on_curated_matched_subset": {
+        "n": 25,
+        "coverage": 0.1773,
+        "mae_C": 42.7,
+        "rmse_C": 79.9,
+        "signed_bias_C": -41.0,
+        "within_50C_rate": 0.68
+      },
+      "on_uncurated_subset_only": {
+        "n": 116,
+        "coverage": 0.8227,
+        "mae_C": 67.8,
+        "rmse_C": 91.1,
+        "signed_bias_C": -7.0,
+        "within_50C_rate": 0.5
+      },
+      "uncurated_conformal_q80_mean_halfwidth_C": 109.5,
+      "uncurated_conformal_q80_empirical_coverage": 0.819
+    },
+    "9_hybrid_curated_plus_compact_chem_gbdt": {
+      "overall": {
+        "n": 141,
+        "coverage": 1.0,
+        "mae_C": 57.7,
+        "rmse_C": 79.8,
+        "signed_bias_C": -5.9,
+        "within_50C_rate": 0.4965
+      },
+      "on_uncurated_subset_only": {
+        "n": 116,
+        "coverage": 0.8227,
+        "mae_C": 60.9,
+        "rmse_C": 79.7,
+        "signed_bias_C": 1.6,
+        "within_50C_rate": 0.4569
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "1234": {
+    "seed": 1234,
+    "boundary_Da_10": {
+      "l2_relative_diff_L_vs_M": 0.008741923951444375,
+      "linf_max_diff_L_vs_M": 0.012703746557235718,
+      "flux_max_rel_diff_L_vs_M": 0.016882805543145665,
+      "PINN_L": {
+        "l2_rel_vs_exact": 0.003552677212394343,
+        "conservation_err": 0.008146466066406677,
+        "flux_rel_err_vs_exact": 0.005786993839359813
+      },
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.007580321330560042,
+        "conservation_err": 0.007502430145905209,
+        "flux_rel_err_vs_exact": 0.014962386874271592
+      }
+    },
+    "boundary_Da_30": {
+      "l2_relative_diff_M_vs_H": 0.013601269807510133,
+      "linf_max_diff_M_vs_H": 0.013830631971359253,
+      "flux_max_rel_diff_M_vs_H": 0.025476440343348256,
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.011592403927066673,
+        "conservation_err": 0.009041187149104984,
+        "flux_rel_err_vs_exact": 0.019293321866413124
+      },
+      "PINN_H": {
+        "l2_rel_vs_exact": 0.012779156013348482,
+        "conservation_err": 0.009759342014796779,
+        "flux_rel_err_vs_exact": 0.021365229808109922
+      }
+    }
+  },
+  "98765": {
+    "seed": 98765,
+    "boundary_Da_10": {
+      "l2_relative_diff_L_vs_M": 0.007414512549014145,
+      "linf_max_diff_L_vs_M": 0.00778430700302124,
+      "flux_max_rel_diff_L_vs_M": 0.01649375762392328,
+      "PINN_L": {
+        "l2_rel_vs_exact": 0.007206579917058782,
+        "conservation_err": 0.009886366562141896,
+        "flux_rel_err_vs_exact": 0.009578294402857696
+      },
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.009536587919774147,
+        "conservation_err": 0.0031319777201798127,
+        "flux_rel_err_vs_exact": 0.024210152446837038
+      }
+    },
+    "boundary_Da_30": {
+      "l2_relative_diff_M_vs_H": 0.01789338721363145,
+      "linf_max_diff_M_vs_H": 0.02596461772918701,
+      "flux_max_rel_diff_M_vs_H": 0.02967443853392874,
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.012992942874017473,
+        "conservation_err": 0.008912976033430026,
+        "flux_rel_err_vs_exact": 0.011704535886081545
+      },
+      "PINN_H": {
+        "l2_rel_vs_exact": 0.017055148711663127,
+        "conservation_err": 0.014125874448474518,
+        "flux_rel_err_vs_exact": 0.03551266665302143
+      }
+    }
+  },
+  "42": {
+    "seed": 42,
+    "boundary_Da_10": {
+      "l2_relative_diff_L_vs_M": 0.0071882440255646,
+      "linf_max_diff_L_vs_M": 0.00767730176448822,
+      "flux_max_rel_diff_L_vs_M": 0.02523348194693912,
+      "PINN_L": {
+        "l2_rel_vs_exact": 0.004261509255699224,
+        "conservation_err": 0.0096293107533158,
+        "flux_rel_err_vs_exact": 0.008128680165446163
+      },
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.006771622593437758,
+        "conservation_err": 0.006598224877857467,
+        "flux_rel_err_vs_exact": 0.019546114942404578
+      }
+    },
+    "boundary_Da_30": {
+      "l2_relative_diff_M_vs_H": 0.011329284182062884,
+      "linf_max_diff_M_vs_H": 0.01778377592563629,
+      "flux_max_rel_diff_M_vs_H": 0.006266578563902905,
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.006777296379527906,
+        "conservation_err": 0.003208317903986818,
+        "flux_rel_err_vs_exact": 0.032484576806423374
+      },
+      "PINN_H": {
+        "l2_rel_vs_exact": 0.006421452846017488,
+        "conservation_err": 0.003556923629411929,
+        "flux_rel_err_vs_exact": 0.03665501539916625
+      }
+    }
+  },
+  "2024": {
+    "seed": 2024,
+    "boundary_Da_10": {
+      "l2_relative_diff_L_vs_M": 0.010536529428149604,
+      "linf_max_diff_L_vs_M": 0.016105830669403076,
+      "flux_max_rel_diff_L_vs_M": 0.02727592300209319,
+      "PINN_L": {
+        "l2_rel_vs_exact": 0.004950300546990024,
+        "conservation_err": 0.007450608102093942,
+        "flux_rel_err_vs_exact": 0.00992334789493782
+      },
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.007458084256033754,
+        "conservation_err": 0.011264351394155492,
+        "flux_rel_err_vs_exact": 0.01996579596490308
+      }
+    },
+    "boundary_Da_30": {
+      "l2_relative_diff_M_vs_H": 0.021234160405278268,
+      "linf_max_diff_M_vs_H": 0.024483859539031982,
+      "flux_max_rel_diff_M_vs_H": 0.030030890171870706,
+      "PINN_M": {
+        "l2_rel_vs_exact": 0.01235150201495144,
+        "conservation_err": 0.009677546998310138,
+        "flux_rel_err_vs_exact": 0.01487392278745025
+      },
+      "PINN_H": {
+        "l2_rel_vs_exact": 0.012481314114491954,
+        "conservation_err": 0.009866992108264666,
+        "flux_rel_err_vs_exact": 0.032358645052812274
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "n_targets": 10,
+  "seed": 20261104,
+  "recommendations": 7,
+  "abstains": 3,
+  "errors": 0,
+  "recommendation_rate": 0.7,
+  "exact_match_among_recommendations": 0.8571428571428571,
+  "exact_match_over_all_targets": 0.6,
+  "mean_precursor_recall": 0.9761904761904762,
+  "median_abs_T_error_C": 180.0,
+  "mean_steps": 7.1,
+  "total_guard_blocks": 1
+}

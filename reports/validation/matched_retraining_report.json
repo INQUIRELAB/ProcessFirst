@@ -1,0 +1,27 @@
+{
+  "execution_time_s": 68.15,
+  "partition_assertions": {
+    "process_first_train_size": 64724,
+    "process_first_val_size": 8374,
+    "process_first_test_size": 7924,
+    "zero_doi_overlap_with_test_idx": true,
+    "zero_n30_overlap": true
+  },
+  "retrained_element_selector": {
+    "n_train_records": 64360,
+    "n_val_records": 8315,
+    "vocab_size": 1890,
+    "best_val_loss": 0.5662
+  },
+  "retrained_condition_xgb": {
+    "n_train": 50836,
+    "n_val": 6570,
+    "conformal_offset_C": 21.78
+  },
+  "retrained_impurity_clean": {
+    "n_train": 29599,
+    "n_val": 4247,
+    "excluded_test_n30_or_ge2018_rows": 20458,
+    "val_pos_rate": 0.2588
+  }
+}

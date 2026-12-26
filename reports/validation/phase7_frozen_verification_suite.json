@@ -1,0 +1,545 @@
+{
+  "suite_name": "Phase7_Fresh_Frozen_Positive_Negative_Verification_Suite",
+  "frozen_at_utc": "2026-12-23T09:52:28Z",
+  "spec_sha256": "3c40c4be0e1584ac8e571fba59ab457cf4c8b6241b16ae48f1c08996011d4d53",
+  "n_pairs": 16,
+  "n_cases": 32,
+  "pair_pass_count": 16,
+  "pair_pass_rate": 1.0,
+  "case_accuracy_count": 32,
+  "case_accuracy_rate": 1.0,
+  "false_positives": [],
+  "false_negatives": [],
+  "pairs": [
+    {
+      "pair_id": "P01_PLD_source_compatibility",
+      "mechanism": "T01_method_specific_precursor_compatibility",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P01_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P01_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "unresolved_composition_feasibility",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "INCOMPATIBLE_DECOMPOSING_SALT_FOR_DEPOSITION(Sr(H9O5)2:target_feedstock_only)",
+            "INCOMPATIBLE_VOLATILE_MO_FOR_SOLID_TARGET_PVD(Ti(NMe2)4)",
+            "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION:MISSING_FLUX(Ti)"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P02_sputter_hydrate_rejection",
+      "mechanism": "T01_hydrate_outgassing_in_vacuum",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P02_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P02_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "INCOMPATIBLE_DECOMPOSING_SALT_FOR_DEPOSITION(Zn(NO3)2:target_feedstock_only)"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P03_LiFePO4_byproduct_conservation",
+      "mechanism": "T03_LiFePO4_gas_byproduct_coverage",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P03_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P03_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "conservation_violated",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ELEMENTAL_CONSERVATION_VIOLATION"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P04_nonoxide_carbide_conservation",
+      "mechanism": "non_oxide_carbon_stoichiometry",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P04_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P04_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "conservation_violated",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ELEMENTAL_CONSERVATION_VIOLATION"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P05_pvd_flux_present_vs_zero",
+      "mechanism": "T04_zero_vs_calibrated_flux",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P05_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P05_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "unresolved_composition_feasibility",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION:ZERO_MEASURED_FLUX(Se)"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P06_mbe_adsorption_vs_skewed_cation_flux",
+      "mechanism": "T04_adsorption_controlled_vs_cation_imbalance",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P06_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "adsorption_controlled_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P06_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "unresolved_composition_feasibility",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "FLUX_STOICHIOMETRY_MISMATCH(max_abs_frac_err=0.400)"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P07_mbe_incorporation_efficiency",
+      "mechanism": "T04_incident_vs_incorporated_flux",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P07_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P07_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "unresolved_composition_feasibility",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "FLUX_STOICHIOMETRY_MISMATCH(max_abs_frac_err=0.333)"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P08_normalized_thermo_threshold",
+      "mechanism": "T05_normalized_per_atom_thermo_gate",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P08_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P08_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P09_redox_oxidizing_vs_reducing",
+      "mechanism": "redox_atmosphere_compatibility",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P09_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P09_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P10_fractional_tm_redox_check",
+      "mechanism": "fractional_formula_redox_resolution",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P10_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ]
+        }
+      },
+      "negative": {
+        "case_id": "P10_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P11_nonoxide_nitride_atm",
+      "mechanism": "non_oxide_oxidation_in_air",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P11_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P11_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "ATMOSPHERE_REDOX_CONFLICT"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P12_substrate_budget_and_growth",
+      "mechanism": "substrate_thermal_ceiling_growth_feasibility",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P12_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P12_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": false,
+          "rejection_reasons": [
+            "SUBSTRATE_THERMAL_BUDGET_EXCEEDED",
+            "GROWTH_INFEASIBLE_AFTER_CLAMP"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P13_tammann_diffusion_threshold",
+      "mechanism": "sub_tammann_diffusion_block",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P13_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P13_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P14_trivial_identity_pld_vs_bulk",
+      "mechanism": "process_specific_self_identity",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P14_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "accepted": true,
+          "conditionally_accepted": false,
+          "conservation_status": "quantitative_flux_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": []
+        }
+      },
+      "negative": {
+        "case_id": "P14_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "accepted": false,
+          "conditionally_accepted": false,
+          "conservation_status": "bulk_stoichiometric_conserved",
+          "growth_feasible": true,
+          "rejection_reasons": [
+            "TRIVIAL_SELF_IDENTITY_PRECURSOR"
+          ]
+        }
+      }
+    },
+    {
+      "pair_id": "P15_method_override_and_ood_abstention",
+      "mechanism": "T02_method_override_and_tier4_abstention",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P15_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "status": "CONDITIONAL_RECOMMENDATION",
+          "abstained": false,
+          "best_method": "pulsed_laser_deposition",
+          "best_precursors": [
+            "Ba",
+            "TiO2"
+          ],
+          "stage1_T_C": 1040.3
+        }
+      },
+      "negative": {
+        "case_id": "P15_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "status": "OUT_OF_DOMAIN_ABSTAINED",
+          "abstained": true,
+          "best_method": null,
+          "best_precursors": null,
+          "stage1_T_C": null
+        }
+      }
+    },
+    {
+      "pair_id": "P16_thermo_scaling_invariance",
+      "mechanism": "T05_scale_invariant_energy_basis",
+      "pair_passed": true,
+      "positive": {
+        "case_id": "P16_pos",
+        "expected_valid": true,
+        "observed_valid": true,
+        "passed": true,
+        "detail": {
+          "1x_dG_per_atom": 2.1429,
+          "2x_dG_per_atom": 2.1429,
+          "thermo_blocked": false,
+          "scale_invariant": true
+        }
+      },
+      "negative": {
+        "case_id": "P16_neg",
+        "expected_valid": false,
+        "observed_valid": false,
+        "passed": true,
+        "detail": {
+          "1x_dG_per_atom": 4.0,
+          "2x_dG_per_atom": 4.0,
+          "thermo_blocked": true,
+          "scale_invariant": true
+        }
+      }
+    }
+  ]
+}

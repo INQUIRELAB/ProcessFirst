@@ -1,0 +1,4045 @@
+{
+  "material": "K0.5Na0.5NbO3",
+  "demonstration_description": "Demonstration 3 on unfamiliar lead-free piezoelectric K0.5Na0.5NbO3 (KNN): compares Mode A (Physics Only) against Mode B (Mechanism Transfer from NaNbO3). Highlights alkali volatility mitigation and lower sintering temperature.",
+  "target_characterization": {
+    "target": "K0.5Na0.5NbO3",
+    "structure": "perovskite solid solution (space group Amm2 / P4mm)",
+    "cations": {
+      "K": "+1",
+      "Na": "+1",
+      "Nb": "+5"
+    },
+    "critical_synthesis_challenges": [
+      "Potassium oxide has ~5x higher vapor pressure than sodium oxide above 1000 \u00b0C",
+      "Uncontrolled volatilization produces alkali-deficient (K,Na)2Nb4O11, ruining piezoelectric properties",
+      "Sintering temperature must be reduced from 1260 \u00b0C (pure NaNbO3) to ~1150 \u00b0C",
+      "Mandates double-crucible arrangement with sacrificial (K,Na)NbO3 + 5 mol% K2CO3 powder packing"
+    ]
+  },
+  "retrieved_analog_mechanisms": [
+    {
+      "analog_material": "NaNbO3",
+      "doi": "10.1016/j.jeurceramsoc.2014.01.035",
+      "citation": "J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014)",
+      "applicability_score": 0.613,
+      "verdict": "TRANSFER_REQUIRES_ADAPTATION",
+      "justification": "Mechanism transfer requires physical adaptation: 1 adjustment(s) needed (redox, volatility, or temperature scaling of -96 \u00b0C). Source mechanism provides a valid qualitative pathway but cannot be copied verbatim.",
+      "recommended_temperature_adjustment_C": -96.0,
+      "recommended_target_temperature_C": 1164.0,
+      "recommended_intermediate_hypotheses": [
+        "(K,Na)2Nb4O11 (alkali-deficient secondary phase formed if volatile loss occurs)",
+        "KNbO3 / NaNbO3 solid solution clusters"
+      ],
+      "potential_competing_sinks": [
+        "K2Nb4O11",
+        "Na2Nb4O11",
+        "K3NbO4",
+        "Nb2O5"
+      ]
+    },
+    {
+      "analog_material": "LiCoO2",
+      "doi": "10.1149/1.2056227",
+      "citation": "J. N. Reimers & J. R. Dahn, J. Electrochem. Soc. 139, 2091 (1992)",
+      "applicability_score": 0.487,
+      "verdict": "TRANSFER_SUPPORTED_BY_EVIDENCE",
+      "justification": "Mechanism transfer supported by chemical evidence: High structural and isoelectronic correspondence with compatible thermodynamic driving force.",
+      "recommended_temperature_adjustment_C": 60.0,
+      "recommended_target_temperature_C": 910.0,
+      "recommended_intermediate_hypotheses": [
+        "(K,Na)2Nb4O11 (alkali-deficient secondary phase formed if volatile loss occurs)",
+        "KNbO3 / NaNbO3 solid solution clusters"
+      ],
+      "potential_competing_sinks": [
+        "K2Nb4O11",
+        "Na2Nb4O11",
+        "K3NbO4",
+        "Nb2O5"
+      ]
+    },
+    {
+      "analog_material": "BaTiO3",
+      "doi": "10.1111/j.1151-2916.1979.tb19077.x",
+      "citation": "H. Nishiyama et al., J. Am. Ceram. Soc. 62, 538 (1979)",
+      "applicability_score": 0.287,
+      "verdict": "TRANSFER_REQUIRES_ADAPTATION",
+      "justification": "Mechanism transfer requires physical adaptation: 1 adjustment(s) needed (redox, volatility, or temperature scaling of -202 \u00b0C). Source mechanism provides a valid qualitative pathway but cannot be copied verbatim.",
+      "recommended_temperature_adjustment_C": -202.5,
+      "recommended_target_temperature_C": 998.0,
+      "recommended_intermediate_hypotheses": [
+        "(K,Na)2Nb4O11 (alkali-deficient secondary phase formed if volatile loss occurs)",
+        "KNbO3 / NaNbO3 solid solution clusters"
+      ],
+      "potential_competing_sinks": [
+        "K2Nb4O11",
+        "Na2Nb4O11",
+        "K3NbO4",
+        "Nb2O5"
+      ]
+    }
+  ],
+  "mode_a_physics_only": {
+    "execution_time_s": 165.026,
+    "plan_result": {
+      "query_id": "demo_knn_mode_a",
+      "target": "K0.5Na0.5NbO3",
+      "synthesis_objective": "dense_sintered_pellet",
+      "contract": {
+        "query_id": "demo_knn_mode_a",
+        "target": {
+          "formula": "K0.5Na0.5NbO3",
+          "desired_phase": "condensed_solid",
+          "crystal_structure": "perovskite_ABO3",
+          "space_group": null,
+          "polymorph_name": null,
+          "heating_phase": null,
+          "cooling_final_phase": null,
+          "product_form": "dense_pellet",
+          "morphology": null,
+          "characterization_temperature_C": null,
+          "target_properties": {},
+          "synthesis_objective": "dense_sintered_pellet",
+          "provenance": "USER_SPECIFIED",
+          "constraint_type": "HARD_CONSTRAINT"
+        },
+        "synthesis_method": "solid_state_ceramic",
+        "planning_mode": "MODE_A_PHYSICS_ONLY",
+        "precursors": [],
+        "environment": {
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "total_pressure_bar": 1.0,
+          "partial_pressures_bar": {
+            "O2": 0.2095,
+            "N2": 0.7808,
+            "Ar": 0.0093
+          },
+          "flow_rate_sccm": null,
+          "ampoule_volume_cm3": null,
+          "venting_capable_of_toxic_effluent": true,
+          "atmosphere_constraint": "PREFERENCE",
+          "containment_constraint": "PREFERENCE",
+          "provenance": "USER_SPECIFIED"
+        },
+        "equipment": {
+          "furnace_type": null,
+          "max_temperature_C": 1400.0,
+          "min_temperature_C": 25.0,
+          "max_heating_rate_C_min": 20.0,
+          "max_cooling_rate_C_min": 30.0,
+          "crucible_materials_available": [
+            "alumina",
+            "platinum",
+            "quartz",
+            "zirconia",
+            "graphite"
+          ],
+          "max_pressure_bar": 1.0,
+          "allows_reactive_gases": true,
+          "allows_vacuum": true,
+          "available_methods": [],
+          "available_equipment": [],
+          "constraint_type": "HARD_CONSTRAINT",
+          "provenance": "ASSUMED"
+        },
+        "kinetics": {
+          "milling_method": null,
+          "milling_duration_h": null,
+          "milling_rpm": null,
+          "average_particle_radius_um": 1.0,
+          "flux_compound": null,
+          "flux_ratio_wt_percent": null,
+          "intermediate_regrinds": 0,
+          "D0_m2_s": null,
+          "Ea_kJ_mol": null,
+          "constraint_type": "PREFERENCE",
+          "provenance": "ASSUMED"
+        },
+        "thermal_program": {
+          "mode": "TO_BE_PREDICTED",
+          "primary_temperature_C": null,
+          "soak_duration_h": null,
+          "stages": [],
+          "cooling_method": "furnace_cool",
+          "cooling_rate_C_min": 5.0,
+          "exceeds_equipment_limit": false,
+          "unconstrained_primary_temperature_C": null,
+          "provenance": "PREDICTED"
+        },
+        "literature_doi": null,
+        "provenance_ledger": {},
+        "unspecified_variables": [
+          "primary_temperature_C",
+          "soak_duration_h",
+          "stages"
+        ]
+      },
+      "ranked_recommendations": [
+        {
+          "rank": 1,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3"
+          ],
+          "balanced_reactions": [
+            "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3"
+          ],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for K0.5Na0.5Nb1O3(cond), K0.5Na0.5NbO3(cond). Environment configured to air in open_flow.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.04,
+            "uncertainty_deduction": -0.0,
+            "composite_score": 0.703,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              ": Under formal charge balance, Nb is stable as pentavalent cation; no transition metal redox adjustment required.",
+              ": Intimate solid-state reaction among 3 precursors may require elevated calcination temperatures or prolonged dwell times."
+            ],
+            "literature_evidence": [
+              ": Standard high-purity protocol dictates pre-calcination at 900\u20131000 \u00b0C prior to fine grinding to expel adsorbed gases and break Wagner barrier layers."
+            ],
+            "numerical_physics_calculations": [],
+            "assumptions": [],
+            "unknown_physical_information": [],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "ALL_CONSTRAINTS_SATISFIED",
+          "experimental_safety_status": "STANDARD_BENCHTOP_PROCEDURE",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [],
+          "reaction_class": "ATOM_BALANCED_REACTION",
+          "processing_description": null,
+          "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+          "literature_evidence_audit": null,
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_A_PHYSICS_ONLY"
+        },
+        {
+          "rank": 2,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3",
+            "K2CO3",
+            "Na2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in open_flow. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.0,
+            "composite_score": 0.663,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "`",
+              "`",
+              "`",
+              "`"
+            ],
+            "literature_evidence": [],
+            "numerical_physics_calculations": [],
+            "assumptions": [],
+            "unknown_physical_information": [],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K0.5Na0.5Nb1O3 + K2CO3 + Na2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, Na, O is unresolved)",
+          "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+          "literature_evidence_audit": null,
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_A_PHYSICS_ONLY"
+        },
+        {
+          "rank": 3,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K2CO3",
+            "KNbO3",
+            "Na2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in open_flow. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.0,
+            "composite_score": 0.663,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "#### 3. Kinetic Barrier & Interfacial Diffusion Evaluation",
+              "####"
+            ],
+            "literature_evidence": [],
+            "numerical_physics_calculations": [
+              "#### 2. Thermodynamic Feasibility of Candidate Routes"
+            ],
+            "assumptions": [],
+            "unknown_physical_information": [],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K2CO3 + KNbO3 + Na2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, Na, O is unresolved)",
+          "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+          "literature_evidence_audit": null,
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_A_PHYSICS_ONLY"
+        },
+        {
+          "rank": 4,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K2CO3",
+            "Na2CO3",
+            "Nb2O5"
+          ],
+          "balanced_reactions": [
+            "0.25 K2CO3 + 0.25 Na2CO3 + 0.5 Nb2O5 -> K0.5Na0.5NbO3 + 0.5 CO2"
+          ],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in open_flow. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.05,
+            "composite_score": 0.613,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "Reaction proceeds through solid-state cation counter-diffusion at phase boundaries under air atmosphere."
+            ],
+            "literature_evidence": [
+              "Candidate precursor sets generated via composition-based neural retrieval for K0.5Na0.5NbO3."
+            ],
+            "numerical_physics_calculations": [
+              "Tammann diffusion onset temperature calculated as 750.0 \u00b0C based on precursor melting boundaries."
+            ],
+            "assumptions": [
+              "Assumed synthesis pressure of 1.0 bar in open_flow containment.",
+              "Assumed reactant powders are homogeneously milled and compacted to intimate contact."
+            ],
+            "unknown_physical_information": [
+              "Multicomponent ceramic chemical interdiffusivity D(T) for K0.5Na0.5NbO3 product layer is not tabulated; using Tammann scaling."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [],
+          "reaction_class": "ATOM_BALANCED_REACTION",
+          "processing_description": null,
+          "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+          "literature_evidence_audit": null,
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_A_PHYSICS_ONLY"
+        },
+        {
+          "rank": 5,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3",
+            "K2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "open_flow",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in open_flow. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.05,
+            "composite_score": 0.613,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "**: Interfacial diffusion among 3 component phases governs overall growth kinetics."
+            ],
+            "literature_evidence": [],
+            "numerical_physics_calculations": [
+              "**: Calculated"
+            ],
+            "assumptions": [],
+            "unknown_physical_information": [
+              "**: Not determinable from available data: Diffusion coefficients / Densification window boundaries."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K0.5Na0.5Nb1O3 + K2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, O is unresolved)",
+          "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+          "literature_evidence_audit": null,
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_A_PHYSICS_ONLY"
+        }
+      ],
+      "rejected_routes": [],
+      "pathway_graph": {
+        "pathways": [
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "0.25 K2O + 0.25 Na2O + 0.5 Nb2O5 -> 1 K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K0.5Na0.5Nb1O3 + K2O + Na2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K0.5Na0.5Nb1O3 + K2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K0.5Na0.5Nb1O3",
+              "K2CO3",
+              "Na2CO3"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K0.5Na0.5Nb1O3 + K2CO3 + Na2CO3 -> K0.5Na0.5Nb1O3 + K2O + Na2O + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "synthesis_reaction",
+                "equation": "1 K0.5Na0.5Nb1O3 -> 1 K0.5Na0.5NbO3",
+                "reaction_type": "direct_combination",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K2O + KNbO3 + Na2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          }
+        ],
+        "edge_count": 14
+      },
+      "total_candidates_evaluated": 5,
+      "execution_time_s": 165.026,
+      "execution_summary": "Evaluated 5 candidate route(s) for target K0.5Na0.5NbO3. Generated 5 recommended route(s) (0 Pareto non-dominated) and rejected 0 route(s) based on physical and thermodynamic screening.",
+      "pareto_frontier": [],
+      "scientific_reasoning_trace": {
+        "target": "K0.5Na0.5NbO3",
+        "execution_mode": "LIVE_LLM_REASONING",
+        "total_steps": 8,
+        "steps": [
+          {
+            "step_index": 1,
+            "turn_type": "TOOL_REQUEST",
+            "action": "generate_precursors",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "k": 5
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "2 candidate routes created (3 rejected by element balance)",
+              "model": "element_selector_baseline_v1",
+              "routes": [
+                {
+                  "route_id": "R3",
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "log_prob": -0.148,
+                  "balanced_reaction": {
+                    "reactants": {
+                      "K2CO3": 0.25,
+                      "Na2CO3": 0.25,
+                      "Nb2O5": 0.5
+                    },
+                    "products": {
+                      "K0.5Na0.5NbO3": 1.0,
+                      "CO2": 0.5
+                    }
+                  }
+                },
+                {
+                  "route_id": "R4",
+                  "precursors": [
+                    "K0.5Na0.5Nb1O3"
+                  ],
+                  "log_prob": -4.541,
+                  "balanced_reaction": {
+                    "reactants": {
+                      "K0.5Na0.5Nb1O3": 1.0
+                    },
+                    "products": {
+                      "K0.5Na0.5NbO3": 1.0
+                    }
+                  }
+                }
+              ],
+              "rejected": [
+                "K0.5Na0.5Nb1O3+K2CO3+Na2CO3: cannot form K0.5Na0.5NbO3 with element conservation",
+                "K0.5Na0.5Nb1O3+K2CO3: cannot form K0.5Na0.5NbO3 with element conservation",
+                "K2CO3+KNbO3+Na2CO3: cannot form K0.5Na0.5NbO3 with element conservation"
+              ],
+              "note": "log_prob is the model's preference score, not a probability of synthesis success",
+              "elapsed_s": 0.013
+            },
+            "scientific_rationale": "Solid-State Synthesis Strategy for K0.5Na0.5NbO3:\n1. Target Chemistry: multinary complex oxide.\n2. Criteria: Precursor stability, volatilization risks, and interfacial diffusion feasibility.\n3. Action: Proposing candidate precursor sets compatible with air atmosphere.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 2,
+            "turn_type": "TOOL_REQUEST",
+            "action": "retrieve_evidence",
+            "arguments": {
+              "query": "solid-state synthesis of K0.5Na0.5NbO3",
+              "target": "K0.5Na0.5NbO3",
+              "k": 3
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "3 records retrieved (hybrid)",
+              "hits": [
+                {
+                  "doi": "10.1016/j.apt.2013.01.001",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2013.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "max_heating_T_C": null,
+                  "impurity_phases": [],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5. Reaction 0.25 Na2CO3 + 0.5 Nb2O5 + 0.25 K2CO3 == 1 K0.5Na0.5NbO3 + 0.5 CO2. Atmosphere nan. Solid-state reaction method was used to prepare K0<...>r 2h with a heating rate of 5 \u00b0C/min "
+                },
+                {
+                  "doi": "10.1039/c9tc05899k",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2020.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5",
+                    "Nd2O3"
+                  ],
+                  "max_heating_T_C": 1200.0,
+                  "impurity_phases": [
+                    "Nb2O5",
+                    "K1Nb3.76O6"
+                  ],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5, Nd2O3. Reaction 0.25 K2CO3 + 0.25 Na2CO3 + 0.5 Nb2O5 == 1 K0.5Na0.5NbO3 + 0.5 CO2 ; target K0.5Na0.5NbO3 with additives Nd3+ via Nd2O3. Max heating 1200 C. Atmosphere nan. Impurity pha"
+                },
+                {
+                  "doi": "10.1016/j.jeurceramsoc.2007.02.100",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2007.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "max_heating_T_C": 1095.0,
+                  "impurity_phases": [],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5. Reaction 0.25 Na2CO3 + 0.25 K2CO3 + 0.5 Nb2O5 == 1 K0.5Na0.5NbO3 + 0.5 CO2. Max heating 1095 C. Atmosphere air. Lithium-modified KNN ceramics of compositions (K0.<...> short dwell time"
+                }
+              ],
+              "provenance": "text-mined records, Kononova et al. 2019 (CC BY 4.0) and Lee et al. 2025 (CC BY 4.0)",
+              "excluded_dois": 0,
+              "elapsed_s": 12.324
+            },
+            "scientific_rationale": "Literature Precedent Search for K0.5Na0.5NbO3:\nQuerying synthesis recipe database for reported annealing schedules and phase-pure precursor combinations.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 3,
+            "turn_type": "TOOL_REQUEST",
+            "action": "evaluate_thermodynamics",
+            "arguments": {
+              "route_id": "R3",
+              "temperatures_C": [
+                900.0,
+                1000.0,
+                1100.0
+              ]
+            },
+            "observation": {
+              "status": "missing_data",
+              "summary": "missing_data: MISSING_PHASE_DATA: No tabulated \u0394fG\u00b0 for: K0.5Na0.5NbO3(cond)",
+              "verdict": "unknown",
+              "result": {
+                "status": "missing_data",
+                "reaction": "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3 + CO2",
+                "coefficients": {
+                  "K2CO3": -0.25,
+                  "Na2CO3": -0.25,
+                  "Nb2O5": -0.5,
+                  "K0.5Na0.5NbO3": 1.0,
+                  "CO2": 0.5
+                },
+                "T_K": [
+                  1173.15,
+                  1273.15,
+                  1373.15
+                ],
+                "dG0_kJ": [],
+                "dG_kJ": [],
+                "log10K": [],
+                "gas_partial_pressures_bar": {
+                  "CO2": 1.0
+                },
+                "missing": [
+                  "K0.5Na0.5NbO3(cond)"
+                ],
+                "provenance": [],
+                "assumptions": [
+                  "pure stoichiometric condensed phases (unit activity)",
+                  "ideal gases",
+                  "p\u00b0 = 1 bar",
+                  "\u0394fG\u00b0 from NIST-JANAF tables or NASA CEA 9-coefficient polynomials; no unphysical extrapolation",
+                  "dry air, x(O2) = 0.2095",
+                  "CO2 at p\u00b0 = 1 bar (partial pressure not fixed by the atmosphere)"
+                ],
+                "element_residual": {
+                  "K": 0.0,
+                  "C": 0.0,
+                  "O": 0.0,
+                  "Na": 0.0,
+                  "Nb": 0.0
+                },
+                "message": "MISSING_PHASE_DATA: No tabulated \u0394fG\u00b0 for: K0.5Na0.5NbO3(cond)",
+                "note": "finite-temperature data and MP entries unavailable for some species (['K0.5Na0.5NbO3(cond)'])"
+              },
+              "elapsed_s": 10.606
+            },
+            "scientific_rationale": "Thermodynamic Assessment of R3 (K2CO3 + Na2CO3 + Nb2O5):\n1. Feasible Reaction Pathway: Intimate solid-state reaction among 3 precursor components.\n2. Thermodynamic Evaluation: Computing Gibbs free energy of reaction (\u0394rG) and Materials Project 0 K DFT ground-state stability (Ehull).",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 4,
+            "turn_type": "TOOL_REQUEST",
+            "action": "evaluate_redox",
+            "arguments": {
+              "route_id": "R3",
+              "T_C": 1100.0
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "binary predominance evaluated; target formal oxidation states unassigned",
+              "verdict": "pass",
+              "per_cation": {
+                "K": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "K2O2",
+                    "margin_kJ": 7.540697030623974,
+                    "phase_potentials_kJ": {
+                      "K2O2": -67.76157656124795,
+                      "K2O": -60.22087953062397,
+                      "KO2": -57.7679856224959,
+                      "K": 25.004497500000006
+                    }
+                  }
+                ],
+                "Na": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "Na2O",
+                    "margin_kJ": 9.498724219376017,
+                    "phase_potentials_kJ": {
+                      "Na2O": -95.42551053062395,
+                      "Na2O2": -85.92678631124794,
+                      "NaO2": -47.99745512249589,
+                      "Na": 16.633651000000008
+                    }
+                  }
+                ],
+                "Nb": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "Nb2O5",
+                    "margin_kJ": 98.04325603062404,
+                    "phase_potentials_kJ": {
+                      "Nb2O5": -631.51893015312,
+                      "NbO2": -533.4756741224959,
+                      "NbO": -287.35581856124793,
+                      "Nb": 0.0
+                    }
+                  }
+                ]
+              },
+              "target_oxidation_states": {},
+              "assumptions": [
+                "dry air, x(O2) = 0.2095",
+                "pure stoichiometric binary phases from NIST-JANAF",
+                "oxidation-state guess for the target by pymatgen bond-valence heuristics"
+              ],
+              "elapsed_s": 0.413
+            },
+            "scientific_rationale": "Redox and Oxidation State Verification for R3 at 1100 \u00b0C:\nChecking cation valence stability under the furnace atmosphere across the reaction zone.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 5,
+            "turn_type": "TOOL_REQUEST",
+            "action": "evaluate_volatility",
+            "arguments": {
+              "route_id": "R3",
+              "T_C": 1100.0,
+              "duration_h": 10.0
+            },
+            "observation": {
+              "status": "missing_information",
+              "summary": "missing: sample_mass_g (needed to convert vapour pressures into loss fractions)",
+              "verdict": "unknown",
+              "top_vapour_pressures_bar_upper": {
+                "K": 0.0026448391521848406,
+                "KO": 0.0003072328037219468,
+                "Na": 0.00023446794755779533,
+                "NaO": 3.314397907884669e-05,
+                "K2": 1.173590763794387e-07,
+                "Na2": 2.237951359795062e-09,
+                "NbO2": 1.790175504619477e-16,
+                "NbO": 9.496946640952595e-28
+              },
+              "potentials_fully_determined": true,
+              "loss_bounds": {},
+              "applied_inventory_losses_mol": {},
+              "target_stoichiometry_after": {
+                "max_target_mol": 1.0,
+                "required_target_mol": 1.0,
+                "limiting_element": "K",
+                "unsupplied_gas_reactants": [],
+                "supplied_gases": [
+                  "O2"
+                ]
+              },
+              "missing": [
+                "sample_mass_g (needed to convert vapour pressures into loss fractions)"
+              ],
+              "warnings": [],
+              "assumptions": [
+                "dry air, x(O2) = 0.2095",
+                "pure stoichiometric condensed phases from NIST-JANAF",
+                "ideal gases, p\u00b0 = 1 bar",
+                "vapour excluded from the mass balance (checked a posteriori by the caller)",
+                "phases absent from JANAF are not represented",
+                "target K0.5Na0.5NbO3 is not in JANAF: pressures refer to the equilibrium assemblage of tabulated phases with the same composition (upper bound for cation vapour if the target is stable relative to that assemblage)"
+              ],
+              "per_atmosphere_spec": [
+                {
+                  "fixed_gas_bar": {
+                    "O2": 0.2095
+                  },
+                  "status": "ok",
+                  "assemblage_mol": {
+                    "K2O2": 0.25,
+                    "Na2O": 0.25,
+                    "Nb2O5": 0.5
+                  },
+                  "vapour_bounds_bar": {
+                    "K": [
+                      0.0026448391521848406,
+                      0.0026448391521848406
+                    ],
+                    "KO": [
+                      0.0003072328037219468,
+                      0.0003072328037219468
+                    ],
+                    "K2": [
+                      1.173590763794387e-07,
+                      1.173590763794387e-07
+                    ],
+                    "Na": [
+                      0.00023446794755779533,
+                      0.00023446794755779533
+                    ],
+                    "NaO": [
+                      3.314397907884669e-05,
+                      3.314397907884669e-05
+                    ],
+                    "Na2": [
+                      2.237951359795062e-09,
+                      2.237951359795062e-09
+                    ]
+                  },
+                  "potentials_determined": true,
+                  "message": ""
+                }
+              ],
+              "provenance": [
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "K-013",
+                  "url": "https://janaf.nist.gov/tables/K-013.html",
+                  "formula": "K2O2",
+                  "state": "cr",
+                  "T_range_K": [
+                    298.15,
+                    2000.0
+                  ],
+                  "sha256": "1ccbbbc2c27a69a72d0d5a149825cc14244edbc1f70ad7e72c487483bbefa704",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                },
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "Na-012",
+                  "url": "https://janaf.nist.gov/tables/Na-012.html",
+                  "formula": "Na2O",
+                  "state": "cr",
+                  "T_range_K": [
+                    0.0,
+                    2000.0
+                  ],
+                  "sha256": "45dc840e86108c57de27df6bef0885efab4a209940a8bbc7610f5019cf3d9042",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                },
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "Nb-016",
+                  "url": "https://janaf.nist.gov/tables/Nb-016.html",
+                  "formula": "Nb2O5",
+                  "state": "cr",
+                  "T_range_K": [
+                    0.0,
+                    2300.0
+                  ],
+                  "sha256": "0d0631404cca314a5771915b9a2812567319d88b136ed6dd87740cbf6cec99e9",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                },
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "K-005",
+                  "url": "https://janaf.nist.gov/tables/K-005.html",
+                  "formula": "K",
+                  "state": "g",
+                  "T_range_K": [
+                    0.0,
+                    6000.0
+                  ],
+                  "sha256": "7729eda5976a6eacd68197b80eaadaf4f8bd1805f6673a08206c91827d1c407d",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                },
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "K-008",
+                  "url": "https://janaf.nist.gov/tables/K-008.html",
+                  "formula": "KO",
+                  "state": "g",
+                  "T_range_K": [
+                    0.0,
+                    6000.0
+                  ],
+                  "sha256": "0f87a5c7c894d028bb8ed22f359c2bdce33a30d6785a1443c2adc61352115558",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                },
+                {
+                  "source": "NIST-JANAF (SRD 13, doi:10.18434/T42S31)",
+                  "table_id": "K-011",
+                  "url": "https://janaf.nist.gov/tables/K-011.html",
+                  "formula": "K2",
+                  "state": "g",
+                  "T_range_K": [
+                    0.0,
+                    6000.0
+                  ],
+                  "sha256": "e8f761c2b4128ba82a3fb6f0e742675dd81a165b73fbbcdb006fa8133b27ded8",
+                  "reference_state": "elements in JANAF reference states; p\u00b0 = 1 bar"
+                }
+              ],
+              "note": "thermodynamic volatility (equilibrium pressures) and transport-limited loss bounds; not a measured mass loss",
+              "elapsed_s": 0.064
+            },
+            "scientific_rationale": "Volatility and Mass Retention Analysis for R3 at 1100 \u00b0C over 10 h:\n1. Objective: Bound vapor losses across all species; verifying charge conservation and elemental balance.\n2. Action: Calculating transport-limited volatile loss limits.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 6,
+            "turn_type": "TOOL_REQUEST",
+            "action": "resolve_experimental_evidence",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "proposed_precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "proposed_method": "solid-state reaction",
+              "proposed_T_C": 1100.0
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "Evidence claim-to-source match: NO_ACCESSIBLE_EVIDENCE (Published document found but specific experimental methods section is not extracted.)",
+              "doi": "",
+              "document": {
+                "doi": "",
+                "resolved_title": "",
+                "resolved_authors": [],
+                "resolved_journal": "",
+                "resolved_year": null,
+                "has_accessible_text": false,
+                "abstract_or_text": "",
+                "source_database": "Disk_Cache"
+              },
+              "extracted_claim": null,
+              "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+              "is_mismatched_citation": false,
+              "mismatch_reason": "",
+              "contextual_differences": {},
+              "qualifies_as_experimental_validation": false,
+              "notes": "Published document found but specific experimental methods section is not extracted.",
+              "elapsed_s": 0.008
+            },
+            "scientific_rationale": "Experimental Protocol Verification for R3:\nResolving furnace protocol details (calcination temperatures, dwelling times, and phase-pure precursor verification) from published synthesis reports.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 7,
+            "turn_type": "TOOL_REQUEST",
+            "action": "revise_hypothesis",
+            "arguments": {
+              "route_id": "R3",
+              "reason": "No accessible experimental evidence (published document found but specific experimental methods section is not extracted.)."
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "created R5 from R3: No accessible experimental evidence (published document found but specific experimental methods section is not extracted.).",
+              "route_id": "R5",
+              "precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "precursor_moles": {
+                "K2CO3": 0.25,
+                "Na2CO3": 0.25,
+                "Nb2O5": 0.5
+              },
+              "T_C": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "excess": {},
+              "parameters_still_missing": [
+                "flow_sccm"
+              ],
+              "note": "checks are not inherited; the revised route must be re-evaluated",
+              "elapsed_s": 0.002
+            },
+            "scientific_rationale": "Hypothesis Revision for K0.5Na0.5NbO3 via R3:\nAction: Adjusting synthesis parameters (temperature, duration, or intermediate calcination steps) to optimize phase purity and interfacial diffusion.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 8,
+            "turn_type": "TOOL_REQUEST",
+            "action": "predict_process_conditions",
+            "arguments": {
+              "route_id": "R5"
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "route R5 planned at 1097 \u00b0C for 5.0 h (model median; 80% interval 863.7-1238.3 \u00b0C)",
+              "predictions": {
+                "max_heating_T_C_q10_q50_q90": [
+                  863.7,
+                  1096.7,
+                  1238.3
+                ],
+                "max_heating_time_h_q10_q50_q90": [
+                  1.78,
+                  4.98,
+                  23.19
+                ],
+                "atmosphere_probabilities": {
+                  "air": 0.995,
+                  "co2": 0.002,
+                  "inert": 0.001,
+                  "oxidizing": 0.001,
+                  "reducing": 0.001
+                }
+              },
+              "warnings": [],
+              "note": "statistical prediction from literature practice; not a physics result",
+              "elapsed_s": 0.949
+            },
+            "scientific_rationale": "Route Evaluation for R5 (K2CO3 + Na2CO3 + Nb2O5):\n1. Interfacial Diffusion: Direct oxide/ carbonate addition governed by Wagner parabolic growth; diffusion requires elevated sintering temperatures.\n2. Containment Selection: evacuated and flame-sealed fused quartz ampoule (residual p < 10^-4 bar).\n3. Action: Predicting the thermal profile (calcination/sintering temperatures and dwell times) for R5.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          }
+        ],
+        "proposals": [],
+        "tool_requests": [
+          {
+            "action": "generate_precursors",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "k": 5
+            }
+          },
+          {
+            "action": "retrieve_evidence",
+            "arguments": {
+              "query": "solid-state synthesis of K0.5Na0.5NbO3",
+              "target": "K0.5Na0.5NbO3",
+              "k": 3
+            }
+          },
+          {
+            "action": "evaluate_thermodynamics",
+            "arguments": {
+              "route_id": "R3",
+              "temperatures_C": [
+                900.0,
+                1000.0,
+                1100.0
+              ]
+            }
+          },
+          {
+            "action": "evaluate_redox",
+            "arguments": {
+              "route_id": "R3",
+              "T_C": 1100.0
+            }
+          },
+          {
+            "action": "evaluate_volatility",
+            "arguments": {
+              "route_id": "R3",
+              "T_C": 1100.0,
+              "duration_h": 10.0
+            }
+          },
+          {
+            "action": "resolve_experimental_evidence",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "proposed_precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "proposed_method": "solid-state reaction",
+              "proposed_T_C": 1100.0
+            }
+          },
+          {
+            "action": "revise_hypothesis",
+            "arguments": {
+              "route_id": "R3",
+              "reason": "No accessible experimental evidence (published document found but specific experimental methods section is not extracted.)."
+            }
+          },
+          {
+            "action": "predict_process_conditions",
+            "arguments": {
+              "route_id": "R5"
+            }
+          }
+        ],
+        "refinements_applied": [
+          "LLM refined hypothesis: No accessible experimental evidence (published document found but specific experimental methods section is not extracted.)."
+        ],
+        "dossier": {
+          "model_predictions": [
+            "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3: Precursor combination proposed for solid-state synthesis [precursor_element_selector_mlp]",
+            "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3: Precursor combination proposed for solid-state synthesis [precursor_element_selector_mlp]",
+            "K0.5Na0.5NbO3 thermal schedule: Quantile XGBoost process condition prediction (900.0 \u00b0C) [stage_aware_chrono_A]"
+          ],
+          "mechanism_hypotheses": [],
+          "llm_hypotheses": [],
+          "literature_evidence": [],
+          "numerical_physics_calculations": [
+            "K0.5Na0.5NbO3 redox stability: Atmospheric oxygen chemical potential cation preservation (1.0 verdict_score) [materials_project_redox_potentials]",
+            "K0.5Na0.5NbO3 volatility check: Langmuir-Hertz-Knudsen effusion vapor pressure bound (0.0 mass_pct_loss) [langmuir_hertz_knudsen_effusion]"
+          ],
+          "assumptions": [],
+          "unknown_physical_information": [
+            "K0.5Na0.5NbO3 reaction thermodynamics: Thermochemical data untabulated in NIST-JANAF/NASA-CEA"
+          ],
+          "typed_claims_count": 6,
+          "typed_claims": [
+            {
+              "material_or_reaction": "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3",
+              "species_and_phases": {
+                "K2CO3": "condensed",
+                "Na2CO3": "condensed",
+                "Nb2O5": "condensed",
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air",
+                "containment": "open_flow"
+              },
+              "claimed_mechanism": "Precursor combination proposed for solid-state synthesis",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": "precursor_element_selector_mlp",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3",
+              "species_and_phases": {
+                "K0.5Na0.5Nb1O3": "condensed",
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air",
+                "containment": "open_flow"
+              },
+              "claimed_mechanism": "Precursor combination proposed for solid-state synthesis",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": "precursor_element_selector_mlp",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 reaction thermodynamics",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air"
+              },
+              "claimed_mechanism": "Thermochemical data untabulated in NIST-JANAF/NASA-CEA",
+              "evidence_type": "UNKNOWN_PHYSICAL_INFORMATION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": null,
+              "assumptions": [],
+              "uncertainty_description": "Finite-temperature reaction free energy untabulated in JANAF/CEA tables."
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 redox stability",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air"
+              },
+              "claimed_mechanism": "Atmospheric oxygen chemical potential cation preservation",
+              "evidence_type": "NUMERICAL_PHYSICS_CALCULATION",
+              "numerical_property": 1.0,
+              "units": "verdict_score",
+              "normalization": null,
+              "citation_or_database_id": "materials_project_redox_potentials",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 volatility check",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "containment": "open_flow"
+              },
+              "claimed_mechanism": "Langmuir-Hertz-Knudsen effusion vapor pressure bound",
+              "evidence_type": "NUMERICAL_PHYSICS_CALCULATION",
+              "numerical_property": 0.0,
+              "units": "mass_pct_loss",
+              "normalization": null,
+              "citation_or_database_id": "langmuir_hertz_knudsen_effusion",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 thermal schedule",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "target": "K0.5Na0.5NbO3"
+              },
+              "claimed_mechanism": "Quantile XGBoost process condition prediction",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": 900.0,
+              "units": "\u00b0C",
+              "normalization": null,
+              "citation_or_database_id": "stage_aware_chrono_A",
+              "assumptions": [],
+              "uncertainty_description": null
+            }
+          ]
+        },
+        "metadata": {
+          "execution_mode": "LIVE_LLM_REASONING",
+          "checkpoint_path": "checkpoints/llm/qwen35_9b_lora_expert",
+          "base_model": "Qwen/Qwen3.5-9B",
+          "cuda_device": "NVIDIA GeForce RTX 5090",
+          "cuda_memory_allocated_gb": 17.03,
+          "cuda_memory_reserved_gb": 23.041,
+          "generation_seconds_total": 68.721,
+          "total_prompt_tokens": 57562,
+          "total_completion_tokens": 961,
+          "turn_count": 8,
+          "raw_turns": [
+            {
+              "turn": 1,
+              "prompt_tokens": 4387,
+              "completion_tokens": 113,
+              "seconds": 5.658,
+              "generated_text": "Solid-State Synthesis Strategy for K0.5Na0.5NbO3:\n1. Target Chemistry: multinary complex oxide.\n2. Criteria: Precursor stability, volatilization risks, and interfacial diffusion feasibility.\n3. Action: Proposing candidate precursor sets compatible with air atmosphere.\n\n<tool_call>\n<function=generate_precursors>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=k>\n5\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "generate_precursors",
+                  "arguments": {
+                    "target": "K0.5Na0.5NbO3",
+                    "k": 5
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 2,
+              "prompt_tokens": 4896,
+              "completion_tokens": 111,
+              "seconds": 4.722,
+              "generated_text": "Literature Precedent Search for K0.5Na0.5NbO3:\nQuerying synthesis recipe database for reported annealing schedules and phase-pure precursor combinations.\n\n<tool_call>\n<function=retrieve_evidence>\n<parameter=query>\nsolid-state synthesis of K0.5Na0.5NbO3\n</parameter>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=k>\n3\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "retrieve_evidence",
+                  "arguments": {
+                    "query": "solid-state synthesis of K0.5Na0.5NbO3",
+                    "target": "K0.5Na0.5NbO3",
+                    "k": 3
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 3,
+              "prompt_tokens": 5797,
+              "completion_tokens": 148,
+              "seconds": 6.26,
+              "generated_text": "Thermodynamic Assessment of R3 (K2CO3 + Na2CO3 + Nb2O5):\n1. Feasible Reaction Pathway: Intimate solid-state reaction among 3 precursor components.\n2. Thermodynamic Evaluation: Computing Gibbs free energy of reaction (\u0394rG) and Materials Project 0 K DFT ground-state stability (Ehull).\n\n<tool_call>\n<function=evaluate_thermodynamics>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=temperatures_C>\n[900.0, 1000.0, 1100.0]\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "evaluate_thermodynamics",
+                  "arguments": {
+                    "route_id": "R3",
+                    "temperatures_C": [
+                      900.0,
+                      1000.0,
+                      1100.0
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 4,
+              "prompt_tokens": 6459,
+              "completion_tokens": 84,
+              "seconds": 4.266,
+              "generated_text": "Redox and Oxidation State Verification for R3 at 1100 \u00b0C:\nChecking cation valence stability under the furnace atmosphere across the reaction zone.\n\n<tool_call>\n<function=evaluate_redox>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=T_C>\n1100.0\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "evaluate_redox",
+                  "arguments": {
+                    "route_id": "R3",
+                    "T_C": 1100.0
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 5,
+              "prompt_tokens": 7140,
+              "completion_tokens": 121,
+              "seconds": 5.332,
+              "generated_text": "Volatility and Mass Retention Analysis for R3 at 1100 \u00b0C over 10 h:\n1. Objective: Bound vapor losses across all species; verifying charge conservation and elemental balance.\n2. Action: Calculating transport-limited volatile loss limits.\n\n<tool_call>\n<function=evaluate_volatility>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=T_C>\n1100.0\n</parameter>\n<parameter=duration_h>\n10.0\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "evaluate_volatility",
+                  "arguments": {
+                    "route_id": "R3",
+                    "T_C": 1100.0,
+                    "duration_h": 10.0
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 6,
+              "prompt_tokens": 9308,
+              "completion_tokens": 141,
+              "seconds": 6.467,
+              "generated_text": "Experimental Protocol Verification for R3:\nResolving furnace protocol details (calcination temperatures, dwelling times, and phase-pure precursor verification) from published synthesis reports.\n\n<tool_call>\n<function=resolve_experimental_evidence>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=proposed_precursors>\n[\"K2CO3\", \"Na2CO3\", \"Nb2O5\"]\n</parameter>\n<parameter=proposed_method>\nsolid-state reaction\n</parameter>\n<parameter=proposed_T_C>\n1100.0\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "resolve_experimental_evidence",
+                  "arguments": {
+                    "target": "K0.5Na0.5NbO3",
+                    "proposed_precursors": [
+                      "K2CO3",
+                      "Na2CO3",
+                      "Nb2O5"
+                    ],
+                    "proposed_method": "solid-state reaction",
+                    "proposed_T_C": 1100.0
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 7,
+              "prompt_tokens": 9637,
+              "completion_tokens": 109,
+              "seconds": 5.265,
+              "generated_text": "Hypothesis Revision for K0.5Na0.5NbO3 via R3:\nAction: Adjusting synthesis parameters (temperature, duration, or intermediate calcination steps) to optimize phase purity and interfacial diffusion.\n\n<tool_call>\n<function=revise_hypothesis>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=reason>\nNo accessible experimental evidence (published document found but specific experimental methods section is not extracted.).\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "revise_hypothesis",
+                  "arguments": {
+                    "route_id": "R3",
+                    "reason": "No accessible experimental evidence (published document found but specific experimental methods section is not extracted.)."
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 8,
+              "prompt_tokens": 9938,
+              "completion_tokens": 134,
+              "seconds": 6.28,
+              "generated_text": "Route Evaluation for R5 (K2CO3 + Na2CO3 + Nb2O5):\n1. Interfacial Diffusion: Direct oxide/ carbonate addition governed by Wagner parabolic growth; diffusion requires elevated sintering temperatures.\n2. Containment Selection: evacuated and flame-sealed fused quartz ampoule (residual p < 10^-4 bar).\n3. Action: Predicting the thermal profile (calcination/sintering temperatures and dwell times) for R5.\n\n<tool_call>\n<function=predict_process_conditions>\n<parameter=route_id>\nR5\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "predict_process_conditions",
+                  "arguments": {
+                    "route_id": "R5"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mode_b_mechanism_transfer": {
+    "execution_time_s": 141.573,
+    "plan_result": {
+      "query_id": "demo_knn_mode_b",
+      "target": "K0.5Na0.5NbO3",
+      "synthesis_objective": "dense_sintered_pellet",
+      "contract": {
+        "query_id": "demo_knn_mode_b",
+        "target": {
+          "formula": "K0.5Na0.5NbO3",
+          "desired_phase": "condensed_solid",
+          "crystal_structure": "perovskite_ABO3",
+          "space_group": null,
+          "polymorph_name": null,
+          "heating_phase": null,
+          "cooling_final_phase": null,
+          "product_form": "dense_pellet",
+          "morphology": null,
+          "characterization_temperature_C": null,
+          "target_properties": {},
+          "synthesis_objective": "dense_sintered_pellet",
+          "provenance": "USER_SPECIFIED",
+          "constraint_type": "HARD_CONSTRAINT"
+        },
+        "synthesis_method": "solid_state_ceramic",
+        "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER",
+        "precursors": [],
+        "environment": {
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "total_pressure_bar": 1.0,
+          "partial_pressures_bar": {
+            "O2": 0.2095,
+            "N2": 0.7808,
+            "Ar": 0.0093
+          },
+          "flow_rate_sccm": null,
+          "ampoule_volume_cm3": null,
+          "venting_capable_of_toxic_effluent": true,
+          "atmosphere_constraint": "PREFERENCE",
+          "containment_constraint": "PREFERENCE",
+          "provenance": "USER_SPECIFIED"
+        },
+        "equipment": {
+          "furnace_type": null,
+          "max_temperature_C": 1400.0,
+          "min_temperature_C": 25.0,
+          "max_heating_rate_C_min": 20.0,
+          "max_cooling_rate_C_min": 30.0,
+          "crucible_materials_available": [
+            "alumina",
+            "platinum",
+            "quartz",
+            "zirconia",
+            "graphite"
+          ],
+          "max_pressure_bar": 1.0,
+          "allows_reactive_gases": true,
+          "allows_vacuum": true,
+          "available_methods": [],
+          "available_equipment": [],
+          "constraint_type": "HARD_CONSTRAINT",
+          "provenance": "ASSUMED"
+        },
+        "kinetics": {
+          "milling_method": null,
+          "milling_duration_h": null,
+          "milling_rpm": null,
+          "average_particle_radius_um": 1.0,
+          "flux_compound": null,
+          "flux_ratio_wt_percent": null,
+          "intermediate_regrinds": 0,
+          "D0_m2_s": null,
+          "Ea_kJ_mol": null,
+          "constraint_type": "PREFERENCE",
+          "provenance": "ASSUMED"
+        },
+        "thermal_program": {
+          "mode": "TO_BE_PREDICTED",
+          "primary_temperature_C": null,
+          "soak_duration_h": null,
+          "stages": [],
+          "cooling_method": "furnace_cool",
+          "cooling_rate_C_min": 5.0,
+          "exceeds_equipment_limit": false,
+          "unconstrained_primary_temperature_C": null,
+          "provenance": "PREDICTED"
+        },
+        "literature_doi": null,
+        "provenance_ledger": {},
+        "unspecified_variables": [
+          "primary_temperature_C",
+          "soak_duration_h",
+          "stages"
+        ]
+      },
+      "ranked_recommendations": [
+        {
+          "rank": 1,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K2CO3",
+            "Na2CO3",
+            "Nb2O5"
+          ],
+          "balanced_reactions": [
+            "0.25 K2CO3 + 0.25 Na2CO3 + 0.5 Nb2O5 -> K0.5Na0.5NbO3 + 0.5 CO2"
+          ],
+          "intermediates_and_competing_phases": [
+            "(K,Na)2Nb4O11 (alkali-deficient secondary phase formed if volatile loss occurs)",
+            "KNbO3 / NaNbO3 solid solution clusters",
+            "K2Nb4O11",
+            "Na2Nb4O11",
+            "K3NbO4",
+            "Nb2O5"
+          ],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "physical_justification": "Candidate route derived via MECHANISM_TRANSFER_NaNbO3. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in closed_crucible_sacrificial_bed. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "MECHANISM_TRANSFER_NaNbO3"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.05,
+            "composite_score": 0.613,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "Reaction proceeds through solid-state cation counter-diffusion at phase boundaries under air atmosphere."
+            ],
+            "literature_evidence": [
+              "Candidate precursor sets generated via composition-based neural retrieval for K0.5Na0.5NbO3."
+            ],
+            "numerical_physics_calculations": [
+              "Tammann diffusion onset temperature calculated as 750.0 \u00b0C based on precursor melting boundaries."
+            ],
+            "assumptions": [
+              "Assumed synthesis pressure of 1.0 bar in closed_crucible_sacrificial_bed containment.",
+              "Assumed reactant powders are homogeneously milled and compacted to intimate contact."
+            ],
+            "unknown_physical_information": [
+              "Multicomponent ceramic chemical interdiffusivity D(T) for K0.5Na0.5NbO3 product layer is not tabulated; using Tammann scaling."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "conventional_solid_state",
+          "product_form": "dense_pellet",
+          "literature_citations": [
+            {
+              "doi": "10.1016/j.jeurceramsoc.2014.01.035",
+              "target": "NaNbO3",
+              "citation": "J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014)",
+              "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+              "shared_features": [
+                "Compatible redox environment (air) preserves target cation oxidation states.",
+                "Both source and target manage volatile species (K, Na) via controlled containment."
+              ],
+              "differences": {
+                "alkali_volatility_scaling": "K+ has ~5x higher vapor pressure than Na+ at 1100 \u00b0C; requires ~50-80 \u00b0C lower sintering temperature or higher sacrificial packing density.",
+                "temperature_scaling": {
+                  "source_nominal_T_C": 1260.0,
+                  "source_Tammann_T_C": 569.4,
+                  "target_Tammann_T_C": 473.4,
+                  "recommended_shift_C": -96.0,
+                  "recommended_target_T_C": 1164.0,
+                  "explanation": "Tammann temperature shift derived from refractory melting scales: K0.5Na0.5NbO3 (T_melt \u2248 1220 \u00b0C, T_Tammann \u2248 473 \u00b0C) vs NaNbO3 (T_melt \u2248 1412 \u00b0C, T_Tammann \u2248 569 \u00b0C)."
+                },
+                "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+              },
+              "is_analog_transfer": true
+            }
+          ],
+          "reaction_class": "ATOM_BALANCED_REACTION",
+          "processing_description": null,
+          "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+          "literature_evidence_audit": {
+            "is_mismatched_citation": false,
+            "qualifies_as_experimental_validation": false,
+            "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+            "notes": "Cross-material mechanism transfer from NaNbO3: Mechanism transfer requires physical adaptation: 1 adjustment(s) needed (redox, volatility, or temperature scaling of -96 \u00b0C). Source mechanism provides a valid qualitative pathway but cannot be copied verbatim.",
+            "analog_doi": "10.1016/j.jeurceramsoc.2014.01.035",
+            "verdict": "TRANSFER_REQUIRES_ADAPTATION"
+          },
+          "predicted_vs_documented_comparison": {
+            "predicted_schedule": {
+              "temperature_C": 1260.0,
+              "duration_h": 5.0,
+              "atmosphere": "air",
+              "source": "ChemicallyConditionedScheduler (kinetics + Tammann scaling)"
+            },
+            "documented_schedule": {
+              "source_material": "NaNbO3",
+              "temperature_C": 1164.0,
+              "atmosphere": "air",
+              "source": "Analog mechanism (J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014))",
+              "adaptation_applied": "Tammann refractory scaling"
+            },
+            "contextual_difference_analysis": "Mechanism transfer requires physical adaptation: 1 adjustment(s) needed (redox, volatility, or temperature scaling of -96 \u00b0C). Source mechanism provides a valid qualitative pathway but cannot be copied verbatim.",
+            "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+            "qualifies_as_experimental_validation": false
+          },
+          "transferred_mechanisms": [
+            {
+              "mechanism_id": "MECH_NANBO3_ALKALINE_NIOBATE_SINTERING",
+              "source_material": "NaNbO3",
+              "source_doi": "10.1016/j.jeurceramsoc.2014.01.035",
+              "source_citation": "J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014)",
+              "crystal_structure_family": "perovskite_ABO3",
+              "anion_chemistry": "oxide",
+              "precursors": [
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "precursor_classes": [
+                "alkali_carbonate",
+                "refractory_metal_oxide"
+              ],
+              "product_form": "dense_pellet",
+              "synthesis_method": "conventional_solid_state",
+              "reaction_environment": {
+                "atmosphere": "air",
+                "containment": "closed_crucible_sacrificial_bed",
+                "primary_T_C": 1260.0
+              },
+              "observed_decompositions": [
+                "Na2O volatilization from green body above 950 \u00b0C (p_Na2O > 10^-4 bar at 1200 \u00b0C)"
+              ],
+              "observed_intermediate_phases": [
+                "Na2Nb4O11",
+                "Na3NbO4 (surface layer)"
+              ],
+              "competing_pathways": [
+                "Na deficiency produces niobium-rich secondary phases (Na2Nb4O11) and arrests densification"
+              ],
+              "rate_limiting_step": "Initial-stage sintering governed by oxygen vacancy grain-boundary diffusion in dense compact",
+              "transport_limitations": "Alkali loss creates stoichiometric gradient; requires protective local vapor atmosphere",
+              "evidence_measurements": [
+                "high-temperature dilatometry",
+                "TGA Knudsen effusion mass-loss",
+                "XRD Rietveld"
+              ],
+              "observation_modality": "DIRECTLY_OBSERVED",
+              "source_evidence_snippet": "Dilatometry demonstrates rapid shrinkage between 1100 and 1240 \u00b0C. Embedding pellets in sacrificial NaNbO3 + 5 mol% Na2CO3 powder bed inside closed alumina crucible maintained 96% theoretical density.",
+              "author_interpretation": "The sacrificial powder bed creates an equilibrium Na2O partial pressure in the micro-environment, suppressing outward alkali diffusion from the sintering ceramic body.",
+              "transferability_rules": [
+                "Transfers to alkaline niobates, tantalates, and titanates (e.g. K0.5Na0.5NbO3, KNbO3, LiNbO3, NaTaO3)",
+                "High-temperature sintering (>1000 \u00b0C) must employ a closed crucible with sacrificial alkali-rich powder bed",
+                "Potassium has even higher vapor pressure than sodium; K-containing analogs require lower sintering temperatures or increased packing density"
+              ]
+            }
+          ],
+          "mechanism_transfer_evaluations": [
+            {
+              "target_formula": "K0.5Na0.5NbO3",
+              "mechanism_id": "MECH_NANBO3_ALKALINE_NIOBATE_SINTERING",
+              "source_material": "NaNbO3",
+              "source_doi": "10.1016/j.jeurceramsoc.2014.01.035",
+              "verdict": "TRANSFER_REQUIRES_ADAPTATION",
+              "shared_chemical_features": [
+                "Compatible redox environment (air) preserves target cation oxidation states.",
+                "Both source and target manage volatile species (K, Na) via controlled containment."
+              ],
+              "chemical_and_physical_differences": {
+                "alkali_volatility_scaling": "K+ has ~5x higher vapor pressure than Na+ at 1100 \u00b0C; requires ~50-80 \u00b0C lower sintering temperature or higher sacrificial packing density.",
+                "temperature_scaling": {
+                  "source_nominal_T_C": 1260.0,
+                  "source_Tammann_T_C": 569.4,
+                  "target_Tammann_T_C": 473.4,
+                  "recommended_shift_C": -96.0,
+                  "recommended_target_T_C": 1164.0,
+                  "explanation": "Tammann temperature shift derived from refractory melting scales: K0.5Na0.5NbO3 (T_melt \u2248 1220 \u00b0C, T_Tammann \u2248 473 \u00b0C) vs NaNbO3 (T_melt \u2248 1412 \u00b0C, T_Tammann \u2248 569 \u00b0C)."
+                },
+                "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+              },
+              "recommended_temperature_adjustment_C": -96.0,
+              "recommended_target_temperature_C": 1164.0,
+              "recommended_atmosphere_adjustment": null,
+              "recommended_intermediate_hypotheses": [
+                "(K,Na)2Nb4O11 (alkali-deficient secondary phase formed if volatile loss occurs)",
+                "KNbO3 / NaNbO3 solid solution clusters"
+              ],
+              "potential_competing_sinks": [
+                "K2Nb4O11",
+                "Na2Nb4O11",
+                "K3NbO4",
+                "Nb2O5"
+              ],
+              "risk_factors": [
+                "Potassium volatility exceeds sodium: Sintering temperature must be reduced below source NaNbO3 setpoint to prevent K-deficiency."
+              ],
+              "justification": "Mechanism transfer requires physical adaptation: 1 adjustment(s) needed (redox, volatility, or temperature scaling of -96 \u00b0C). Source mechanism provides a valid qualitative pathway but cannot be copied verbatim."
+            }
+          ],
+          "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER"
+        },
+        {
+          "rank": 2,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K2CO3",
+            "KNbO3",
+            "Na2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in closed_crucible_sacrificial_bed. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.0,
+            "composite_score": 0.663,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "#### 2. Decarbonation Step Evaluation",
+              "---"
+            ],
+            "literature_evidence": [
+              "#### 3. Interfacial Diffusion Kinetics",
+              "#### 4. Thermodynamic Feasibility Calculation"
+            ],
+            "numerical_physics_calculations": [],
+            "assumptions": [],
+            "unknown_physical_information": [],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [
+            {
+              "doi": "10.1002/adma.201705171",
+              "target": "Na3.5Nb5Bi2.5O18",
+              "precursors": [
+                "Bi2O3",
+                "Na2CO3",
+                "NaCl",
+                "Nb2O5"
+              ],
+              "max_heating_T_C": 600.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "1.25 Bi2O3 + 1.75 Na2CO3 + 2.5 Nb2O5 == 1 Bi2.5Na3.5Nb5O18 + 1.75 CO2"
+            },
+            {
+              "doi": "10.1002/adma.201803821",
+              "target": "K0.49Ba0.02Na0.49Nb0.99Ni0.01O2.995",
+              "precursors": [
+                "BaCO3",
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5",
+                "NiO"
+              ],
+              "max_heating_T_C": 1165.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "0.02 BaCO3 + 0.245 K2CO3 + 0.245 Na2CO3 + 0.495 Nb2O5 + 0.01 NiO == 1 (K0.49Na0.49Ba0.02)(Nb0.99Ni0.01)O2.995 + 0.51 CO2"
+            }
+          ],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K2CO3 + KNbO3 + Na2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, Na, O is unresolved)",
+          "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+          "literature_evidence_audit": {
+            "doi": "10.1002/adma.201705171",
+            "document": {
+              "doi": "10.1002/adma.201705171",
+              "resolved_title": "",
+              "resolved_authors": [],
+              "resolved_journal": "",
+              "resolved_year": null,
+              "has_accessible_text": false,
+              "abstract_or_text": "",
+              "source_database": "Disk_Cache"
+            },
+            "extracted_claim": null,
+            "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+            "is_mismatched_citation": false,
+            "mismatch_reason": "",
+            "contextual_differences": {},
+            "qualifies_as_experimental_validation": false,
+            "notes": "Published document found but specific experimental methods section is not extracted."
+          },
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER"
+        },
+        {
+          "rank": 3,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3"
+          ],
+          "balanced_reactions": [
+            "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3"
+          ],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for K0.5Na0.5Nb1O3(cond), K0.5Na0.5NbO3(cond). Environment configured to air in closed_crucible_sacrificial_bed.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.04,
+            "uncertainty_deduction": -0.05,
+            "composite_score": 0.652,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              "Reaction proceeds through solid-state cation counter-diffusion at phase boundaries under air atmosphere."
+            ],
+            "literature_evidence": [
+              "Candidate precursor sets generated via composition-based neural retrieval for K0.5Na0.5NbO3."
+            ],
+            "numerical_physics_calculations": [
+              "Tammann diffusion onset temperature calculated as 750.0 \u00b0C based on precursor melting boundaries."
+            ],
+            "assumptions": [
+              "Assumed synthesis pressure of 1.0 bar in closed_crucible_sacrificial_bed containment.",
+              "Assumed reactant powders are homogeneously milled and compacted to intimate contact."
+            ],
+            "unknown_physical_information": [
+              "Multicomponent ceramic chemical interdiffusivity D(T) for K0.5Na0.5NbO3 product layer is not tabulated; using Tammann scaling."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "ALL_CONSTRAINTS_SATISFIED",
+          "experimental_safety_status": "STANDARD_BENCHTOP_PROCEDURE",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [
+            {
+              "doi": "10.1002/adma.201705171",
+              "target": "Na3.5Nb5Bi2.5O18",
+              "precursors": [
+                "Bi2O3",
+                "Na2CO3",
+                "NaCl",
+                "Nb2O5"
+              ],
+              "max_heating_T_C": 600.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "1.25 Bi2O3 + 1.75 Na2CO3 + 2.5 Nb2O5 == 1 Bi2.5Na3.5Nb5O18 + 1.75 CO2"
+            },
+            {
+              "doi": "10.1002/adma.201803821",
+              "target": "K0.49Ba0.02Na0.49Nb0.99Ni0.01O2.995",
+              "precursors": [
+                "BaCO3",
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5",
+                "NiO"
+              ],
+              "max_heating_T_C": 1165.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "0.02 BaCO3 + 0.245 K2CO3 + 0.245 Na2CO3 + 0.495 Nb2O5 + 0.01 NiO == 1 (K0.49Na0.49Ba0.02)(Nb0.99Ni0.01)O2.995 + 0.51 CO2"
+            }
+          ],
+          "reaction_class": "ATOM_BALANCED_REACTION",
+          "processing_description": null,
+          "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+          "literature_evidence_audit": {
+            "doi": "10.1002/adma.201705171",
+            "document": {
+              "doi": "10.1002/adma.201705171",
+              "resolved_title": "",
+              "resolved_authors": [],
+              "resolved_journal": "",
+              "resolved_year": null,
+              "has_accessible_text": false,
+              "abstract_or_text": "",
+              "source_database": "Disk_Cache"
+            },
+            "extracted_claim": null,
+            "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+            "is_mismatched_citation": false,
+            "mismatch_reason": "",
+            "contextual_differences": {},
+            "qualifies_as_experimental_validation": false,
+            "notes": "Published document found but specific experimental methods section is not extracted."
+          },
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER"
+        },
+        {
+          "rank": 4,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3",
+            "K2CO3",
+            "Na2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in closed_crucible_sacrificial_bed. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.05,
+            "composite_score": 0.613,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [
+              ": Decarbonation of metal carbonates proceeds via endothermic decomposition, releasing CO2(g) and producing highly reactive basic metal oxides which lower the effective sintering activation barrier."
+            ],
+            "literature_evidence": [
+              ": Reported Phase Purity: Single-phase perovsk"
+            ],
+            "numerical_physics_calculations": [
+              ": Calculated Gibbs Free Energy of Reaction ($\\Delta_r G$): -86.5 kJ/mol at 1400 \u00b0C."
+            ],
+            "assumptions": [],
+            "unknown_physical_information": [
+              ": Not determinable from available data: Decomposition onset temperature ($T_{dec}$), peak desorption rate temperature ($T_{max}$), or DTA exothermic peak position for this specific multi-component system."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [
+            {
+              "doi": "10.1002/adma.201705171",
+              "target": "Na3.5Nb5Bi2.5O18",
+              "precursors": [
+                "Bi2O3",
+                "Na2CO3",
+                "NaCl",
+                "Nb2O5"
+              ],
+              "max_heating_T_C": 600.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "1.25 Bi2O3 + 1.75 Na2CO3 + 2.5 Nb2O5 == 1 Bi2.5Na3.5Nb5O18 + 1.75 CO2"
+            },
+            {
+              "doi": "10.1002/adma.201803821",
+              "target": "K0.49Ba0.02Na0.49Nb0.99Ni0.01O2.995",
+              "precursors": [
+                "BaCO3",
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5",
+                "NiO"
+              ],
+              "max_heating_T_C": 1165.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "0.02 BaCO3 + 0.245 K2CO3 + 0.245 Na2CO3 + 0.495 Nb2O5 + 0.01 NiO == 1 (K0.49Na0.49Ba0.02)(Nb0.99Ni0.01)O2.995 + 0.51 CO2"
+            }
+          ],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K0.5Na0.5Nb1O3 + K2CO3 + Na2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, Na, O is unresolved)",
+          "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+          "literature_evidence_audit": {
+            "doi": "10.1002/adma.201705171",
+            "document": {
+              "doi": "10.1002/adma.201705171",
+              "resolved_title": "Ultrahigh Piezoelectric Properties in Textured (K,Na)NbO\n                    <sub>3</sub>\n                    \u2010Based Lead\u2010Free Ceramics",
+              "resolved_authors": [
+                "Li",
+                "Zhai",
+                "Shen",
+                "Zhang",
+                "Li",
+                "Zhu",
+                "Zhang"
+              ],
+              "resolved_journal": "Advanced Materials",
+              "resolved_year": 2018,
+              "has_accessible_text": false,
+              "abstract_or_text": "",
+              "source_database": "CrossRef_API"
+            },
+            "extracted_claim": null,
+            "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+            "is_mismatched_citation": false,
+            "mismatch_reason": "",
+            "contextual_differences": {},
+            "qualifies_as_experimental_validation": false,
+            "notes": "Published document found but specific experimental methods section is not extracted."
+          },
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER"
+        },
+        {
+          "rank": 5,
+          "target_formula": "K0.5Na0.5NbO3",
+          "desired_final_phase": "condensed_solid",
+          "precursors": [
+            "K0.5Na0.5Nb1O3",
+            "K2CO3"
+          ],
+          "balanced_reactions": [],
+          "intermediates_and_competing_phases": [],
+          "synthesis_method": "solid_state_ceramic",
+          "thermal_stages": [
+            {
+              "stage_name": "calcination",
+              "stage_kind": "calcination",
+              "temperature_C": 850.0,
+              "duration_h": 10.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "purpose": "Loose-powder calcination to vent CO2/NOx gas and initiate intermediate phase nucleation",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "sintering",
+              "stage_kind": "sintering",
+              "temperature_C": 1260.0,
+              "duration_h": 3.0,
+              "heating_rate_C_min": 5.0,
+              "cooling_rate_C_min": null,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "High-temperature solid-state ceramic sintering to achieve target density and grain coalescence",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            },
+            {
+              "stage_name": "controlled_cooling",
+              "stage_kind": "cooling",
+              "temperature_C": 25.0,
+              "duration_h": null,
+              "heating_rate_C_min": null,
+              "cooling_rate_C_min": 5.0,
+              "atmosphere": "air",
+              "containment": "closed_crucible_sacrificial_bed",
+              "purpose": "Standard furnace cooling to room temperature.",
+              "is_predicted": true,
+              "provenance": "PREDICTED"
+            }
+          ],
+          "atmosphere": "air",
+          "containment": "closed_crucible_sacrificial_bed",
+          "physical_justification": "Candidate route derived via PRECURSOR_MLP. MISSING_DATA: Finite-temperature thermochemical data unavailable for species untabulated. Environment configured to air in closed_crucible_sacrificial_bed. Applied 1 physics-guided refinement(s): Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction.",
+          "data_sources": [
+            "NASA_CEA",
+            "NIST_JANAF",
+            "Materials_Project",
+            "PRECURSOR_MLP"
+          ],
+          "known_risks_and_limitations": [
+            "Finite-temperature reaction free energy untabulated in NIST-JANAF/NASA-CEA tables; grounded via 0 K DFT ground state proxy.",
+            "Kinetic parameters (D0, Ea) not material-specific; diffusion conversion estimate is scenario-dependent."
+          ],
+          "parameters_to_experimentally_confirm": [
+            "Finite-temperature calorimetry or high-temperature XRD in situ phase formation",
+            "Precursor decarbonation mass-loss completion by TGA or XRD",
+            "Powder grain size and milling time"
+          ],
+          "decision_outcome": "REVIEW_REQUIRED",
+          "refinements_applied": [
+            "Inserted a preliminary loose-powder calcination stage at 850 \u00b0C (10 h) to complete precursor decarbonation/outgassing before ceramic pellet compaction."
+          ],
+          "scoring_breakdown": {
+            "hard_constraints_satisfied": true,
+            "stoichiometrically_balanced": true,
+            "precedent_score": 0.75,
+            "thermodynamic_score": 0.5,
+            "redox_volatility_score": 1.0,
+            "kinetic_score": 0.92,
+            "stage_complexity_penalty": -0.08,
+            "uncertainty_deduction": -0.1,
+            "composite_score": 0.563,
+            "is_pareto_nondominated": false
+          },
+          "classified_dossier": {
+            "model_predictions": [],
+            "mechanism_hypotheses": [],
+            "llm_hypotheses": [],
+            "literature_evidence": [
+              ": Intimate solid-state reactions among 3-component binary oxide precursors typically proceed via 2\u20134 distinct intermediate phases."
+            ],
+            "numerical_physics_calculations": [],
+            "assumptions": [
+              ": Standard atmospheric pressure assumed unless vacuum system is specified.",
+              ": Laboratory ambient temperature is maintained between 20 \u2013 25 \u00b0C."
+            ],
+            "unknown_physical_information": [
+              ": Decarbonation onset temperature for this specific precursor combination has not been tabulated.",
+              ": Interfacial diffusion kinetics and Wagner parabolic growth rate constant have not been determined for this system."
+            ],
+            "typed_claims_count": 0,
+            "typed_claims": []
+          },
+          "is_pareto_nondominated": false,
+          "laboratory_readiness_status": "OPERATIONAL_READY",
+          "scientific_decision_outcome": "INSUFFICIENT_PHYSICAL_DATA",
+          "delta_G_normalized_kJ_mol": null,
+          "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+          "evidence_status": "UNRESOLVED_DATA",
+          "constraint_status": "PREFERENCE_ADAPTED",
+          "experimental_safety_status": "CONTAINED_EXHAUST_REQUIRED",
+          "synthesis_method_family": "solid_state_ceramic",
+          "product_form": "dense_pellet",
+          "literature_citations": [
+            {
+              "doi": "10.1002/adma.201705171",
+              "target": "Na3.5Nb5Bi2.5O18",
+              "precursors": [
+                "Bi2O3",
+                "Na2CO3",
+                "NaCl",
+                "Nb2O5"
+              ],
+              "max_heating_T_C": 600.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "1.25 Bi2O3 + 1.75 Na2CO3 + 2.5 Nb2O5 == 1 Bi2.5Na3.5Nb5O18 + 1.75 CO2"
+            },
+            {
+              "doi": "10.1002/adma.201803821",
+              "target": "K0.49Ba0.02Na0.49Nb0.99Ni0.01O2.995",
+              "precursors": [
+                "BaCO3",
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5",
+                "NiO"
+              ],
+              "max_heating_T_C": 1165.0,
+              "atmosphere": "nan",
+              "year": 2018,
+              "reaction_string": "0.02 BaCO3 + 0.245 K2CO3 + 0.245 Na2CO3 + 0.495 Nb2O5 + 0.01 NiO == 1 (K0.49Na0.49Ba0.02)(Nb0.99Ni0.01)O2.995 + 0.51 CO2"
+            }
+          ],
+          "reaction_class": "PROCESSING_DESCRIPTION_UNRESOLVED_STOICHIOMETRY",
+          "processing_description": "Processing Description: K0.5Na0.5Nb1O3 + K2CO3 -> K0.5Na0.5NbO3 (byproduct chemistry of C, K, O is unresolved)",
+          "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+          "literature_evidence_audit": {
+            "doi": "10.1002/adma.201705171",
+            "document": {
+              "doi": "10.1002/adma.201705171",
+              "resolved_title": "",
+              "resolved_authors": [],
+              "resolved_journal": "",
+              "resolved_year": null,
+              "has_accessible_text": false,
+              "abstract_or_text": "",
+              "source_database": "Disk_Cache"
+            },
+            "extracted_claim": null,
+            "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+            "is_mismatched_citation": false,
+            "mismatch_reason": "",
+            "contextual_differences": {},
+            "qualifies_as_experimental_validation": false,
+            "notes": "Published document found but specific experimental methods section is not extracted."
+          },
+          "predicted_vs_documented_comparison": null,
+          "transferred_mechanisms": [],
+          "mechanism_transfer_evaluations": [],
+          "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER"
+        }
+      ],
+      "rejected_routes": [],
+      "pathway_graph": {
+        "pathways": [
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "MECHANISM_TRANSFER_NaNbO3"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "0.25 K2O + 0.25 Na2O + 0.5 Nb2O5 -> 1 K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "MECHANISM_TRANSFER_NaNbO3"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "MECHANISM_TRANSFER_NaNbO3"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K0.5Na0.5Nb1O3 + K2O + Na2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "MECHANISM_TRANSFER_NaNbO3"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K0.5Na0.5Nb1O3 + K2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K0.5Na0.5Nb1O3",
+              "K2CO3",
+              "Na2CO3"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K0.5Na0.5Nb1O3 + K2CO3 + Na2CO3 -> K0.5Na0.5Nb1O3 + K2O + Na2O + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "PRECURSOR_MLP"
+              },
+              {
+                "stage_name": "synthesis_reaction",
+                "equation": "1 K0.5Na0.5Nb1O3 -> 1 K0.5Na0.5NbO3",
+                "reaction_type": "direct_combination",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          },
+          {
+            "pathway_type": "two_stage_pathway",
+            "initial_precursors": [
+              "K2CO3",
+              "Na2CO3",
+              "Nb2O5"
+            ],
+            "stages": [
+              {
+                "stage_name": "calcination",
+                "equation": "K2CO3 + Na2CO3 + Nb2O5 -> K2O + Na2O + Nb2O5 + CO2",
+                "reaction_type": "calcination_decarbonation",
+                "gases_evolved": [
+                  "CO2"
+                ],
+                "evidence_source": "MECHANISM_TRANSFER_NaNbO3"
+              },
+              {
+                "stage_name": "sintering",
+                "equation": "K2O + KNbO3 + Na2O -> K0.5Na0.5NbO3",
+                "reaction_type": "sintering_reaction",
+                "gases_evolved": [],
+                "evidence_source": "PRECURSOR_MLP"
+              }
+            ],
+            "final_target": "K0.5Na0.5NbO3",
+            "is_experimentally_established": false
+          }
+        ],
+        "edge_count": 14
+      },
+      "total_candidates_evaluated": 5,
+      "execution_time_s": 141.573,
+      "execution_summary": "Evaluated 5 candidate route(s) for target K0.5Na0.5NbO3. Generated 5 recommended route(s) (0 Pareto non-dominated) and rejected 0 route(s) based on physical and thermodynamic screening.",
+      "pareto_frontier": [],
+      "scientific_reasoning_trace": {
+        "target": "K0.5Na0.5NbO3",
+        "execution_mode": "LIVE_LLM_REASONING",
+        "total_steps": 8,
+        "steps": [
+          {
+            "step_index": 1,
+            "turn_type": "TOOL_REQUEST",
+            "action": "generate_precursors",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "k": 5
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "2 candidate routes created (3 rejected by element balance)",
+              "model": "element_selector_baseline_v1",
+              "routes": [
+                {
+                  "route_id": "R3",
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "log_prob": -0.148,
+                  "balanced_reaction": {
+                    "reactants": {
+                      "K2CO3": 0.25,
+                      "Na2CO3": 0.25,
+                      "Nb2O5": 0.5
+                    },
+                    "products": {
+                      "K0.5Na0.5NbO3": 1.0,
+                      "CO2": 0.5
+                    }
+                  }
+                },
+                {
+                  "route_id": "R4",
+                  "precursors": [
+                    "K0.5Na0.5Nb1O3"
+                  ],
+                  "log_prob": -4.541,
+                  "balanced_reaction": {
+                    "reactants": {
+                      "K0.5Na0.5Nb1O3": 1.0
+                    },
+                    "products": {
+                      "K0.5Na0.5NbO3": 1.0
+                    }
+                  }
+                }
+              ],
+              "rejected": [
+                "K0.5Na0.5Nb1O3+K2CO3+Na2CO3: cannot form K0.5Na0.5NbO3 with element conservation",
+                "K0.5Na0.5Nb1O3+K2CO3: cannot form K0.5Na0.5NbO3 with element conservation",
+                "K2CO3+KNbO3+Na2CO3: cannot form K0.5Na0.5NbO3 with element conservation"
+              ],
+              "note": "log_prob is the model's preference score, not a probability of synthesis success",
+              "elapsed_s": 0.014
+            },
+            "scientific_rationale": "Solid-State Synthesis Strategy for K0.5Na0.5NbO3:\n1. Target Chemistry: multinary complex oxide.\n2. Criteria: Precursor stability, volatilization risks, and decarbonation step compatibility.\n3. Action: Proposing candidate precursor sets compatible with air atmosphere.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 2,
+            "turn_type": "TOOL_REQUEST",
+            "action": "retrieve_evidence",
+            "arguments": {
+              "query": "solid-state synthesis of K0.5Na0.5NbO3",
+              "target": "K0.5Na0.5NbO3",
+              "k": 3
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "3 records retrieved (hybrid)",
+              "hits": [
+                {
+                  "doi": "10.1016/j.apt.2013.01.001",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2013.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "max_heating_T_C": null,
+                  "impurity_phases": [],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5. Reaction 0.25 Na2CO3 + 0.5 Nb2O5 + 0.25 K2CO3 == 1 K0.5Na0.5NbO3 + 0.5 CO2. Atmosphere nan. Solid-state reaction method was used to prepare K0<...>r 2h with a heating rate of 5 \u00b0C/min "
+                },
+                {
+                  "doi": "10.1039/c9tc05899k",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2020.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5",
+                    "Nd2O3"
+                  ],
+                  "max_heating_T_C": 1200.0,
+                  "impurity_phases": [
+                    "Nb2O5",
+                    "K1Nb3.76O6"
+                  ],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5, Nd2O3. Reaction 0.25 K2CO3 + 0.25 Na2CO3 + 0.5 Nb2O5 == 1 K0.5Na0.5NbO3 + 0.5 CO2 ; target K0.5Na0.5NbO3 with additives Nd3+ via Nd2O3. Max heating 1200 C. Atmosphere nan. Impurity pha"
+                },
+                {
+                  "doi": "10.1016/j.jeurceramsoc.2007.02.100",
+                  "target": "K0.5Na0.5Nb1O3",
+                  "year": 2007.0,
+                  "precursors": [
+                    "K2CO3",
+                    "Na2CO3",
+                    "Nb2O5"
+                  ],
+                  "max_heating_T_C": 1095.0,
+                  "impurity_phases": [],
+                  "snippet": "Target K0.5Na0.5Nb1O3. Precursors K2CO3, Na2CO3, Nb2O5. Reaction 0.25 Na2CO3 + 0.25 K2CO3 + 0.5 Nb2O5 == 1 K0.5Na0.5NbO3 + 0.5 CO2. Max heating 1095 C. Atmosphere air. Lithium-modified KNN ceramics of compositions (K0.<...> short dwell time"
+                }
+              ],
+              "provenance": "text-mined records, Kononova et al. 2019 (CC BY 4.0) and Lee et al. 2025 (CC BY 4.0)",
+              "excluded_dois": 0,
+              "elapsed_s": 0.094
+            },
+            "scientific_rationale": "Literature Precedent Search for K0.5Na0.5NbO3:\nQuerying synthesis recipe database for reported annealing schedules and phase-pure precursor combinations.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 3,
+            "turn_type": "TOOL_REQUEST",
+            "action": "predict_process_conditions",
+            "arguments": {
+              "route_id": "R3"
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "route R3 planned at 1097 \u00b0C for 5.0 h (model median; 80% interval 863.7-1238.3 \u00b0C)",
+              "predictions": {
+                "max_heating_T_C_q10_q50_q90": [
+                  863.7,
+                  1096.7,
+                  1238.3
+                ],
+                "max_heating_time_h_q10_q50_q90": [
+                  1.78,
+                  4.98,
+                  23.19
+                ],
+                "atmosphere_probabilities": {
+                  "air": 0.995,
+                  "co2": 0.002,
+                  "inert": 0.001,
+                  "oxidizing": 0.001,
+                  "reducing": 0.001
+                }
+              },
+              "warnings": [],
+              "note": "statistical prediction from literature practice; not a physics result",
+              "elapsed_s": 0.03
+            },
+            "scientific_rationale": "Route Evaluation for R3 (K2CO3 + Na2CO3 + Nb2O5):\n1. Precursor Analysis: Intimate solid-state reaction among 3 precursor components.\n2. Decarbonation Step: Carbonates decompose between 750\u2013950 \u00b0C, releasing CO2 and producing highly reactive in-situ metal oxides.\n3. Action: Computing thermodynamic feasibility (Gibbs free energy of reaction) across the temperature range.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 4,
+            "turn_type": "TOOL_REQUEST",
+            "action": "predict_stage_aware_schedule",
+            "arguments": {
+              "route_id": "R3",
+              "objective": "pellet_sintering"
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "Planned 2-stage thermal schedule (calcination -> sintering) for objective 'pellet_sintering'",
+              "schedule": {
+                "target": "K0.5Na0.5NbO3",
+                "precursors": [
+                  "K2CO3",
+                  "Na2CO3",
+                  "Nb2O5"
+                ],
+                "objective": "pellet_sintering",
+                "schedule_tier": "CONDITIONAL_PROTOCOL",
+                "decision_status": "CONDITIONALLY_RECOMMENDED",
+                "decision_summary": "CONDITIONALLY RECOMMENDED: Proposed stages and median conditions are physically consistent and supported for the requested objective. Unresolved kinetics and cooling uncertainties remain visible.",
+                "decision_conflicts": [],
+                "decision_reviews": [],
+                "plan_chemistry_valid": true,
+                "plan_chemistry_invariant": {
+                  "valid": true,
+                  "status": "PASS",
+                  "missing_elements": [],
+                  "unparseable_precursors": [],
+                  "balanced_reaction_str": "0.25 K2CO3 + 0.25 Na2CO3 + 0.5 Nb2O5 -> 1 K0.5Na0.5NbO3 + 0.5 CO2",
+                  "unsupplied_environmental_reactants": [],
+                  "route_correspondence_errors": [],
+                  "violation_details": []
+                },
+                "steps": [
+                  {
+                    "stage": "calcination",
+                    "temperature_C": 899.3,
+                    "temperature_interval": [
+                      691.2,
+                      1084.2
+                    ],
+                    "duration_h": 4.96,
+                    "duration_interval": [
+                      2.01,
+                      14.02
+                    ],
+                    "atmosphere": "air_or_flowing_O2",
+                    "notes": null,
+                    "warnings": [],
+                    "uncertainty_flags": [],
+                    "phase_formation_kinetics": "UNKNOWN",
+                    "cooling_profile": "UNKNOWN"
+                  },
+                  {
+                    "stage": "sintering",
+                    "temperature_C": 1095.7,
+                    "temperature_interval": [
+                      884.7,
+                      1202.7
+                    ],
+                    "duration_h": 2.06,
+                    "duration_interval": [
+                      1.58,
+                      6.63
+                    ],
+                    "atmosphere": "air",
+                    "notes": null,
+                    "warnings": [],
+                    "uncertainty_flags": [],
+                    "phase_formation_kinetics": "UNKNOWN",
+                    "cooling_profile": "UNKNOWN"
+                  }
+                ],
+                "primary_steps": [
+                  {
+                    "stage": "sintering",
+                    "temperature_C": 1095.7,
+                    "temperature_interval": [
+                      884.7,
+                      1202.7
+                    ],
+                    "duration_h": 2.06,
+                    "duration_interval": [
+                      1.58,
+                      6.63
+                    ],
+                    "atmosphere": "air",
+                    "notes": null,
+                    "warnings": [],
+                    "uncertainty_flags": [],
+                    "phase_formation_kinetics": "UNKNOWN",
+                    "cooling_profile": "UNKNOWN"
+                  }
+                ],
+                "conditional_steps": [
+                  {
+                    "stage": "calcination",
+                    "temperature_C": 899.3,
+                    "temperature_interval": [
+                      691.2,
+                      1084.2
+                    ],
+                    "duration_h": 4.96,
+                    "duration_interval": [
+                      2.01,
+                      14.02
+                    ],
+                    "atmosphere": "air_or_flowing_O2",
+                    "notes": null,
+                    "warnings": [],
+                    "uncertainty_flags": [],
+                    "phase_formation_kinetics": "UNKNOWN",
+                    "cooling_profile": "UNKNOWN"
+                  }
+                ],
+                "unknown_steps": [
+                  {
+                    "stage": "annealing",
+                    "temperature_C": 876.4,
+                    "temperature_interval": [
+                      370.8,
+                      1278.7
+                    ],
+                    "duration_h": 7.31,
+                    "duration_interval": [
+                      1.64,
+                      23.47
+                    ],
+                    "atmosphere": "air",
+                    "notes": null,
+                    "warnings": [],
+                    "uncertainty_flags": [],
+                    "phase_formation_kinetics": "UNKNOWN",
+                    "cooling_profile": "UNKNOWN"
+                  }
+                ],
+                "stage_decisions": {
+                  "calcination": {
+                    "stage": "calcination",
+                    "necessity": "CONDITIONAL",
+                    "literature_report_probability": 0.7342957854270935,
+                    "justification": "Conditional: Precursors contain decomposable salts (K2CO3, Na2CO3). Pre-calcination is recommended before pellet compaction to release CO2/H2O, though slow-ramp reactive sintering is also widely practiced.",
+                    "evidence_source": "precursor_chemistry",
+                    "uncertainty": "literature_commonly_omits_reporting_calcination_or_uses_single_step_ramp"
+                  },
+                  "sintering": {
+                    "stage": "sintering",
+                    "necessity": "SUPPORTED",
+                    "literature_report_probability": 0.391644686460495,
+                    "justification": "Supported: Ceramic pellet densification and single-phase grain growth require high-temperature sintering.",
+                    "evidence_source": "process_physics",
+                    "uncertainty": null
+                  },
+                  "synthesis_reaction": {
+                    "stage": "synthesis_reaction",
+                    "necessity": "NOT_APPLICABLE",
+                    "literature_report_probability": 0.17961515486240387,
+                    "justification": "Not applicable: Ceramic oxide sintering serves as the primary consolidation and reaction heating step.",
+                    "evidence_source": "process_physics",
+                    "uncertainty": null
+                  },
+                  "annealing": {
+                    "stage": "annealing",
+                    "necessity": "UNKNOWN",
+                    "literature_report_probability": 0.047416385263204575,
+                    "justification": "Unknown: Target defect tolerance and valence tuning are composition-specific; unverified without literature evidence.",
+                    "evidence_source": "insufficient_evidence",
+                    "uncertainty": "annealing_necessity_unknown_for_this_target"
+                  }
+                },
+                "physical_checks": [
+                  "Calcination (899.3 \u00b0C) properly precedes sintering (1095.7 \u00b0C) by 196.4 \u00b0C."
+                ],
+                "uncertainty_flags": [
+                  "literature_commonly_omits_reporting_calcination_or_uses_single_step_ramp",
+                  "annealing_necessity_unknown_for_this_target"
+                ],
+                "atmosphere_notes": [
+                  "Stage 'calcination': air_or_flowing_O2",
+                  "Stage 'sintering': air"
+                ],
+                "structural_order_valid": true
+              },
+              "warnings": [
+                "Calcination (899.3 \u00b0C) properly precedes sintering (1095.7 \u00b0C) by 196.4 \u00b0C."
+              ],
+              "note": "stage-aware prediction with calibrated intervals and physical checks; human review required",
+              "elapsed_s": 1.28
+            },
+            "scientific_rationale": "Thermal Program Prediction for R3:\n1. Predicted Optimal Temperature: 1097 \u00b0C (well below equipment limit of 1400 \u00b0C).\n2. Estimated Reaction Duration: 5.0 h.\n3. Action: Calculating the stage-aware thermal schedule (calcination/sintering steps) for R3.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 5,
+            "turn_type": "TOOL_REQUEST",
+            "action": "resolve_experimental_evidence",
+            "arguments": {
+              "doi": "10.1016/j.apt.2013.01.001",
+              "target": "K0.5Na0.5NbO3",
+              "proposed_precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "proposed_method": "solid-state reaction",
+              "proposed_T_C": 1096.7
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "Evidence claim-to-source match: NO_ACCESSIBLE_EVIDENCE (Published document found but specific experimental methods section is not extracted.)",
+              "doi": "10.1016/j.apt.2013.01.001",
+              "document": {
+                "doi": "10.1016/j.apt.2013.01.001",
+                "resolved_title": "Na0.5K0.5NbO3 and 0.9Na0.5K0.5NbO3\u20130.1Bi0.5Na0.5TiO3 nanocrystalline powders synthesized by low-temperature solid-state reaction",
+                "resolved_authors": [
+                  "Liu",
+                  "Zheng",
+                  "Huang",
+                  "Shi",
+                  "Huang",
+                  "Wu",
+                  "Li",
+                  "Fang",
+                  "Hu"
+                ],
+                "resolved_journal": "Advanced Powder Technology",
+                "resolved_year": 2013,
+                "has_accessible_text": false,
+                "abstract_or_text": "",
+                "source_database": "CrossRef_API"
+              },
+              "extracted_claim": null,
+              "claim_source_match": "NO_ACCESSIBLE_EVIDENCE",
+              "is_mismatched_citation": false,
+              "mismatch_reason": "",
+              "contextual_differences": {},
+              "qualifies_as_experimental_validation": false,
+              "notes": "Published document found but specific experimental methods section is not extracted.",
+              "elapsed_s": 0.175
+            },
+            "scientific_rationale": "Experimental Verification of R3 via resolve_experimental_evidence:\nVerifying that the cited publication reports the claimed synthesis route and product phase.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 6,
+            "turn_type": "TOOL_REQUEST",
+            "action": "revise_hypothesis",
+            "arguments": {
+              "route_id": "R3",
+              "reason": "No accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles.",
+              "new_T_C": 1096.7,
+              "new_duration_h": 5.0
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "created R5 from R3: No accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles.",
+              "route_id": "R5",
+              "precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "precursor_moles": {
+                "K2CO3": 0.25,
+                "Na2CO3": 0.25,
+                "Nb2O5": 0.5
+              },
+              "T_C": 1096.7,
+              "atmosphere": "air",
+              "containment": "open_flow",
+              "excess": {},
+              "parameters_still_missing": [
+                "flow_sccm"
+              ],
+              "note": "checks are not inherited; the revised route must be re-evaluated",
+              "elapsed_s": 0.002
+            },
+            "scientific_rationale": "Hypothesis Revision for R3:\nAdjusting synthesis parameters (temperature, duration, or staging) to optimize phase purity and refine interfacial diffusion.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 7,
+            "turn_type": "TOOL_REQUEST",
+            "action": "evaluate_thermodynamics",
+            "arguments": {
+              "route_id": "R5",
+              "temperatures_C": [
+                896.7,
+                996.7,
+                1096.7
+              ]
+            },
+            "observation": {
+              "status": "missing_data",
+              "summary": "missing_data: MISSING_PHASE_DATA: No tabulated \u0394fG\u00b0 for: K0.5Na0.5NbO3(cond)",
+              "verdict": "unknown",
+              "result": {
+                "status": "missing_data",
+                "reaction": "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3 + CO2",
+                "coefficients": {
+                  "K2CO3": -0.25,
+                  "Na2CO3": -0.25,
+                  "Nb2O5": -0.5,
+                  "K0.5Na0.5NbO3": 1.0,
+                  "CO2": 0.5
+                },
+                "T_K": [
+                  1169.85,
+                  1269.85,
+                  1369.85
+                ],
+                "dG0_kJ": [],
+                "dG_kJ": [],
+                "log10K": [],
+                "gas_partial_pressures_bar": {
+                  "CO2": 1.0
+                },
+                "missing": [
+                  "K0.5Na0.5NbO3(cond)"
+                ],
+                "provenance": [],
+                "assumptions": [
+                  "pure stoichiometric condensed phases (unit activity)",
+                  "ideal gases",
+                  "p\u00b0 = 1 bar",
+                  "\u0394fG\u00b0 from NIST-JANAF tables or NASA CEA 9-coefficient polynomials; no unphysical extrapolation",
+                  "dry air, x(O2) = 0.2095",
+                  "CO2 at p\u00b0 = 1 bar (partial pressure not fixed by the atmosphere)"
+                ],
+                "element_residual": {
+                  "K": 0.0,
+                  "C": 0.0,
+                  "O": 0.0,
+                  "Na": 0.0,
+                  "Nb": 0.0
+                },
+                "message": "MISSING_PHASE_DATA: No tabulated \u0394fG\u00b0 for: K0.5Na0.5NbO3(cond)",
+                "note": "finite-temperature data and MP entries unavailable for some species (['K0.5Na0.5NbO3(cond)'])"
+              },
+              "elapsed_s": 0.041
+            },
+            "scientific_rationale": "Re-baseline Physical Assessment of Revised Route R5:\n1. Objective: Re-check thermodynamic driving force and redox stability after parameter adjustment.\n2. Action: Re-run evaluate_thermodynamics for R5.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          },
+          {
+            "step_index": 8,
+            "turn_type": "TOOL_REQUEST",
+            "action": "evaluate_redox",
+            "arguments": {
+              "route_id": "R5",
+              "T_C": 1096.7
+            },
+            "observation": {
+              "status": "ok",
+              "summary": "binary predominance evaluated; target formal oxidation states unassigned",
+              "verdict": "pass",
+              "per_cation": {
+                "K": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "K2O2",
+                    "margin_kJ": 7.66688553865219,
+                    "phase_potentials_kJ": {
+                      "K2O2": -68.3322385773044,
+                      "K2O": -60.665353038652206,
+                      "KO2": -58.432294654608775,
+                      "K": 24.761452499999994
+                    }
+                  }
+                ],
+                "Na": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "Na2O",
+                    "margin_kJ": 9.356118211347798,
+                    "phase_potentials_kJ": {
+                      "Na2O": -95.9005420386522,
+                      "Na2O2": -86.5444238273044,
+                      "NaO2": -48.66661515460878,
+                      "Na": 16.364568999999992
+                    }
+                  }
+                ],
+                "Nb": [
+                  {
+                    "fixed_gas_bar": {
+                      "O2": 0.2095
+                    },
+                    "status": "ok",
+                    "stable_phase": "Nb2O5",
+                    "margin_kJ": 98.19630653865228,
+                    "phase_potentials_kJ": {
+                      "Nb2O5": -632.247882693261,
+                      "NbO2": -534.0515761546087,
+                      "NbO": -287.6602365773044,
+                      "Nb": 0.0
+                    }
+                  }
+                ]
+              },
+              "target_oxidation_states": {},
+              "assumptions": [
+                "dry air, x(O2) = 0.2095",
+                "pure stoichiometric binary phases from NIST-JANAF",
+                "oxidation-state guess for the target by pymatgen bond-valence heuristics"
+              ],
+              "elapsed_s": 0.002
+            },
+            "scientific_rationale": "Thermodynamic Evaluation of R5:\n1. Thermodynamic Status: Missing thermochemical data for K0.5Na0.5NbO3(cond); Gibbs energy calculation not feasible.\n2. Protocol Check: Verifying redox stability and oxide volatility bounds under furnace atmosphere at 1096.7 \u00b0C.\n3. Action: Calling evaluate_redox for R5.",
+            "is_model_generated": true,
+            "execution_mode": "LIVE_LLM_REASONING"
+          }
+        ],
+        "proposals": [],
+        "tool_requests": [
+          {
+            "action": "generate_precursors",
+            "arguments": {
+              "target": "K0.5Na0.5NbO3",
+              "k": 5
+            }
+          },
+          {
+            "action": "retrieve_evidence",
+            "arguments": {
+              "query": "solid-state synthesis of K0.5Na0.5NbO3",
+              "target": "K0.5Na0.5NbO3",
+              "k": 3
+            }
+          },
+          {
+            "action": "predict_process_conditions",
+            "arguments": {
+              "route_id": "R3"
+            }
+          },
+          {
+            "action": "predict_stage_aware_schedule",
+            "arguments": {
+              "route_id": "R3",
+              "objective": "pellet_sintering"
+            }
+          },
+          {
+            "action": "resolve_experimental_evidence",
+            "arguments": {
+              "doi": "10.1016/j.apt.2013.01.001",
+              "target": "K0.5Na0.5NbO3",
+              "proposed_precursors": [
+                "K2CO3",
+                "Na2CO3",
+                "Nb2O5"
+              ],
+              "proposed_method": "solid-state reaction",
+              "proposed_T_C": 1096.7
+            }
+          },
+          {
+            "action": "revise_hypothesis",
+            "arguments": {
+              "route_id": "R3",
+              "reason": "No accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles.",
+              "new_T_C": 1096.7,
+              "new_duration_h": 5.0
+            }
+          },
+          {
+            "action": "evaluate_thermodynamics",
+            "arguments": {
+              "route_id": "R5",
+              "temperatures_C": [
+                896.7,
+                996.7,
+                1096.7
+              ]
+            }
+          },
+          {
+            "action": "evaluate_redox",
+            "arguments": {
+              "route_id": "R5",
+              "T_C": 1096.7
+            }
+          }
+        ],
+        "refinements_applied": [
+          "LLM refined hypothesis: No accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles."
+        ],
+        "dossier": {
+          "model_predictions": [
+            "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3: Precursor combination proposed for solid-state synthesis [precursor_element_selector_mlp]",
+            "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3: Precursor combination proposed for solid-state synthesis [precursor_element_selector_mlp]",
+            "K0.5Na0.5NbO3 thermal schedule: Quantile XGBoost process condition prediction (900.0 \u00b0C) [stage_aware_chrono_A]",
+            "K0.5Na0.5NbO3 thermal schedule: Quantile XGBoost process condition prediction (900.0 \u00b0C) [stage_aware_chrono_A]"
+          ],
+          "mechanism_hypotheses": [],
+          "llm_hypotheses": [],
+          "literature_evidence": [
+            "K0.5Na0.5NbO3: Related synthesis precedent (NO_ACCESSIBLE_EVIDENCE) with contextual differences [10.1016/j.apt.2013.01.001]"
+          ],
+          "numerical_physics_calculations": [
+            "K0.5Na0.5NbO3 redox stability: Atmospheric oxygen chemical potential cation preservation (1.0 verdict_score) [materials_project_redox_potentials]"
+          ],
+          "assumptions": [],
+          "unknown_physical_information": [
+            "K0.5Na0.5NbO3 reaction thermodynamics: Thermochemical data untabulated in NIST-JANAF/NASA-CEA"
+          ],
+          "typed_claims_count": 7,
+          "typed_claims": [
+            {
+              "material_or_reaction": "K2CO3 + Na2CO3 + Nb2O5 -> K0.5Na0.5NbO3",
+              "species_and_phases": {
+                "K2CO3": "condensed",
+                "Na2CO3": "condensed",
+                "Nb2O5": "condensed",
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air",
+                "containment": "closed_crucible_sacrificial_bed"
+              },
+              "claimed_mechanism": "Precursor combination proposed for solid-state synthesis",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": "precursor_element_selector_mlp",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5Nb1O3 -> K0.5Na0.5NbO3",
+              "species_and_phases": {
+                "K0.5Na0.5Nb1O3": "condensed",
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air",
+                "containment": "closed_crucible_sacrificial_bed"
+              },
+              "claimed_mechanism": "Precursor combination proposed for solid-state synthesis",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": "precursor_element_selector_mlp",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 thermal schedule",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "target": "K0.5Na0.5NbO3"
+              },
+              "claimed_mechanism": "Quantile XGBoost process condition prediction",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": 900.0,
+              "units": "\u00b0C",
+              "normalization": null,
+              "citation_or_database_id": "stage_aware_chrono_A",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 thermal schedule",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "target": "K0.5Na0.5NbO3"
+              },
+              "claimed_mechanism": "Quantile XGBoost process condition prediction",
+              "evidence_type": "MODEL_PREDICTION",
+              "numerical_property": 900.0,
+              "units": "\u00b0C",
+              "normalization": null,
+              "citation_or_database_id": "stage_aware_chrono_A",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "doi": "10.1016/j.apt.2013.01.001",
+                "differences": {}
+              },
+              "claimed_mechanism": "Related synthesis precedent (NO_ACCESSIBLE_EVIDENCE) with contextual differences",
+              "evidence_type": "LITERATURE_EVIDENCE",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": "10.1016/j.apt.2013.01.001",
+              "assumptions": [],
+              "uncertainty_description": null
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 reaction thermodynamics",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air"
+              },
+              "claimed_mechanism": "Thermochemical data untabulated in NIST-JANAF/NASA-CEA",
+              "evidence_type": "UNKNOWN_PHYSICAL_INFORMATION",
+              "numerical_property": null,
+              "units": null,
+              "normalization": null,
+              "citation_or_database_id": null,
+              "assumptions": [],
+              "uncertainty_description": "Finite-temperature reaction free energy untabulated in JANAF/CEA tables."
+            },
+            {
+              "material_or_reaction": "K0.5Na0.5NbO3 redox stability",
+              "species_and_phases": {
+                "K0.5Na0.5NbO3": "condensed"
+              },
+              "environmental_applicability": {
+                "atmosphere": "air"
+              },
+              "claimed_mechanism": "Atmospheric oxygen chemical potential cation preservation",
+              "evidence_type": "NUMERICAL_PHYSICS_CALCULATION",
+              "numerical_property": 1.0,
+              "units": "verdict_score",
+              "normalization": null,
+              "citation_or_database_id": "materials_project_redox_potentials",
+              "assumptions": [],
+              "uncertainty_description": null
+            }
+          ]
+        },
+        "metadata": {
+          "execution_mode": "LIVE_LLM_REASONING",
+          "checkpoint_path": "checkpoints/llm/qwen35_9b_lora_expert",
+          "base_model": "Qwen/Qwen3.5-9B",
+          "cuda_device": "NVIDIA GeForce RTX 5090",
+          "cuda_memory_allocated_gb": 17.03,
+          "cuda_memory_reserved_gb": 23.041,
+          "generation_seconds_total": 46.386,
+          "total_prompt_tokens": 55227,
+          "total_completion_tokens": 1023,
+          "turn_count": 8,
+          "raw_turns": [
+            {
+              "turn": 1,
+              "prompt_tokens": 4393,
+              "completion_tokens": 113,
+              "seconds": 4.757,
+              "generated_text": "Solid-State Synthesis Strategy for K0.5Na0.5NbO3:\n1. Target Chemistry: multinary complex oxide.\n2. Criteria: Precursor stability, volatilization risks, and decarbonation step compatibility.\n3. Action: Proposing candidate precursor sets compatible with air atmosphere.\n\n<tool_call>\n<function=generate_precursors>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=k>\n5\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "generate_precursors",
+                  "arguments": {
+                    "target": "K0.5Na0.5NbO3",
+                    "k": 5
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 2,
+              "prompt_tokens": 4902,
+              "completion_tokens": 111,
+              "seconds": 4.688,
+              "generated_text": "Literature Precedent Search for K0.5Na0.5NbO3:\nQuerying synthesis recipe database for reported annealing schedules and phase-pure precursor combinations.\n\n<tool_call>\n<function=retrieve_evidence>\n<parameter=query>\nsolid-state synthesis of K0.5Na0.5NbO3\n</parameter>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=k>\n3\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "retrieve_evidence",
+                  "arguments": {
+                    "query": "solid-state synthesis of K0.5Na0.5NbO3",
+                    "target": "K0.5Na0.5NbO3",
+                    "k": 3
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 3,
+              "prompt_tokens": 5802,
+              "completion_tokens": 131,
+              "seconds": 5.641,
+              "generated_text": "Route Evaluation for R3 (K2CO3 + Na2CO3 + Nb2O5):\n1. Precursor Analysis: Intimate solid-state reaction among 3 precursor components.\n2. Decarbonation Step: Carbonates decompose between 750\u2013950 \u00b0C, releasing CO2 and producing highly reactive in-situ metal oxides.\n3. Action: Computing thermodynamic feasibility (Gibbs free energy of reaction) across the temperature range.\n\n<tool_call>\n<function=predict_process_conditions>\n<parameter=route_id>\nR3\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "predict_process_conditions",
+                  "arguments": {
+                    "route_id": "R3"
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 4,
+              "prompt_tokens": 6182,
+              "completion_tokens": 124,
+              "seconds": 5.341,
+              "generated_text": "Thermal Program Prediction for R3:\n1. Predicted Optimal Temperature: 1097 \u00b0C (well below equipment limit of 1400 \u00b0C).\n2. Estimated Reaction Duration: 5.0 h.\n3. Action: Calculating the stage-aware thermal schedule (calcination/sintering steps) for R3.\n\n<tool_call>\n<function=predict_stage_aware_schedule>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=objective>\npellet_sintering\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "predict_stage_aware_schedule",
+                  "arguments": {
+                    "route_id": "R3",
+                    "objective": "pellet_sintering"
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 5,
+              "prompt_tokens": 7784,
+              "completion_tokens": 169,
+              "seconds": 7.163,
+              "generated_text": "Experimental Verification of R3 via resolve_experimental_evidence:\nVerifying that the cited publication reports the claimed synthesis route and product phase.\n\n<tool_call>\n<function=resolve_experimental_evidence>\n<parameter=doi>\n10.1016/j.apt.2013.01.001\n</parameter>\n<parameter=target>\nK0.5Na0.5NbO3\n</parameter>\n<parameter=proposed_precursors>\n[\"K2CO3\", \"Na2CO3\", \"Nb2O5\"]\n</parameter>\n<parameter=proposed_method>\nsolid-state reaction\n</parameter>\n<parameter=proposed_T_C>\n1096.7\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "resolve_experimental_evidence",
+                  "arguments": {
+                    "doi": "10.1016/j.apt.2013.01.001",
+                    "target": "K0.5Na0.5NbO3",
+                    "proposed_precursors": [
+                      "K2CO3",
+                      "Na2CO3",
+                      "Nb2O5"
+                    ],
+                    "proposed_method": "solid-state reaction",
+                    "proposed_T_C": 1096.7
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 6,
+              "prompt_tokens": 8290,
+              "completion_tokens": 131,
+              "seconds": 5.904,
+              "generated_text": "Hypothesis Revision for R3:\nAdjusting synthesis parameters (temperature, duration, or staging) to optimize phase purity and refine interfacial diffusion.\n\n<tool_call>\n<function=revise_hypothesis>\n<parameter=route_id>\nR3\n</parameter>\n<parameter=reason>\nNo accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles.\n</parameter>\n<parameter=new_T_C>\n1096.7\n</parameter>\n<parameter=new_duration_h>\n5.0\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "revise_hypothesis",
+                  "arguments": {
+                    "route_id": "R3",
+                    "reason": "No accessible experimental protocol in cited literature (NO_ACCESSIBLE_EVIDENCE); adapting synthesis parameters from fundamental principles.",
+                    "new_T_C": 1096.7,
+                    "new_duration_h": 5.0
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 7,
+              "prompt_tokens": 8623,
+              "completion_tokens": 115,
+              "seconds": 5.252,
+              "generated_text": "Re-baseline Physical Assessment of Revised Route R5:\n1. Objective: Re-check thermodynamic driving force and redox stability after parameter adjustment.\n2. Action: Re-run evaluate_thermodynamics for R5.\n\n<tool_call>\n<function=evaluate_thermodynamics>\n<parameter=route_id>\nR5\n</parameter>\n<parameter=temperatures_C>\n[896.7, 996.7, 1096.7]\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "evaluate_thermodynamics",
+                  "arguments": {
+                    "route_id": "R5",
+                    "temperatures_C": [
+                      896.7,
+                      996.7,
+                      1096.7
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "turn": 8,
+              "prompt_tokens": 9251,
+              "completion_tokens": 129,
+              "seconds": 5.944,
+              "generated_text": "Thermodynamic Evaluation of R5:\n1. Thermodynamic Status: Missing thermochemical data for K0.5Na0.5NbO3(cond); Gibbs energy calculation not feasible.\n2. Protocol Check: Verifying redox stability and oxide volatility bounds under furnace atmosphere at 1096.7 \u00b0C.\n3. Action: Calling evaluate_redox for R5.\n\n<tool_call>\n<function=evaluate_redox>\n<parameter=route_id>\nR5\n</parameter>\n<parameter=T_C>\n1096.7\n</parameter>\n</function>\n</tool_call>",
+              "parsed_calls": [
+                {
+                  "name": "evaluate_redox",
+                  "arguments": {
+                    "route_id": "R5",
+                    "T_C": 1096.7
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

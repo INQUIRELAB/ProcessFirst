@@ -1,0 +1,71 @@
+{
+  "n_index_docs": 57357,
+  "n_test_targets": 1696,
+  "n_queries": 500,
+  "relevance": "same chemical system as query target",
+  "results": {
+    "self_retrieval_sanity[matbert]": {
+      "n": 200,
+      "dense_self_top1": 0.925
+    },
+    "bm25": {
+      "hit@1": 0.218,
+      "hit@5": 0.49,
+      "hit@10": 0.608,
+      "recall@10": 0.3978793650793651,
+      "mrr@10": 0.3315301587301587,
+      "ndcg@10": 0.30812030851248634,
+      "leaked_hits": 0,
+      "median_latency_s": 0.10438656806945801,
+      "index_build_s": 26.237534046173096
+    },
+    "dense[matbert]": {
+      "hit@1": 0.126,
+      "hit@5": 0.272,
+      "hit@10": 0.35,
+      "recall@10": 0.1488420634920635,
+      "mrr@10": 0.18891111111111109,
+      "ndcg@10": 0.12945075919806914,
+      "leaked_hits": 0,
+      "median_latency_s": 0.015282750129699707,
+      "index_build_s": 26.237534046173096
+    },
+    "hybrid[matbert]": {
+      "hit@1": 0.306,
+      "hit@5": 0.562,
+      "hit@10": 0.658,
+      "recall@10": 0.37447619047619046,
+      "mrr@10": 0.4129952380952381,
+      "ndcg@10": 0.327484042604622,
+      "leaked_hits": 0,
+      "median_latency_s": 0.11297607421875,
+      "index_build_s": 26.237534046173096
+    },
+    "self_retrieval_sanity[sentence-transformers/all-MiniLM-L6-v2]": {
+      "n": 200,
+      "dense_self_top1": 0.91
+    },
+    "dense[sentence-transformers/all-MiniLM-L6-v2]": {
+      "hit@1": 0.232,
+      "hit@5": 0.404,
+      "hit@10": 0.47,
+      "recall@10": 0.22708809523809526,
+      "mrr@10": 0.3014293650793651,
+      "ndcg@10": 0.208057830872431,
+      "leaked_hits": 0,
+      "median_latency_s": 0.009278535842895508,
+      "index_build_s": 18.039562940597534
+    },
+    "hybrid[sentence-transformers/all-MiniLM-L6-v2]": {
+      "hit@1": 0.386,
+      "hit@5": 0.658,
+      "hit@10": 0.764,
+      "recall@10": 0.47988492063492066,
+      "mrr@10": 0.4955761904761905,
+      "ndcg@10": 0.41534897483460553,
+      "leaked_hits": 0,
+      "median_latency_s": 0.10716402530670166,
+      "index_build_s": 18.039562940597534
+    }
+  }
+}

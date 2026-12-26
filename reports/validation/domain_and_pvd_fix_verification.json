@@ -1,0 +1,329 @@
+{
+  "execution_time_s": 35.19,
+  "thin_film_pvd_conservation_n": 201,
+  "thin_film_plan_statuses": {
+    "EXPLORATORY_PROPOSAL_ONLY": 14,
+    "RECOMMENDED": 56,
+    "CONDITIONAL_RECOMMENDATION": 127,
+    "GUARD_BLOCKED_UNBALANCED": 4
+  },
+  "thin_film_conservation_statuses": {
+    "source_available_flux_unconstrained": 133,
+    "quantitative_flux_conserved": 55,
+    "unresolved_composition_feasibility": 2,
+    "ald_chemisorption_conserved": 7,
+    "bulk_stoichiometric_conserved": 4
+  },
+  "thin_film_by_method": {
+    "physical_vapor_deposition_other": {
+      "source_available_flux_unconstrained": 11,
+      "quantitative_flux_conserved": 2
+    },
+    "pulsed_laser_deposition": {
+      "quantitative_flux_conserved": 39,
+      "source_available_flux_unconstrained": 6
+    },
+    "sputter_deposition": {
+      "source_available_flux_unconstrained": 116,
+      "quantitative_flux_conserved": 13,
+      "unresolved_composition_feasibility": 2
+    },
+    "atomic_layer_deposition": {
+      "ald_chemisorption_conserved": 7
+    },
+    "bulk_solid_state": {
+      "bulk_stoichiometric_conserved": 4
+    },
+    "molecular_beam_epitaxy": {
+      "quantitative_flux_conserved": 1
+    }
+  },
+  "sample_conditional_pvd": [
+    {
+      "target": "CuSSr",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Cu2S",
+        "SrS"
+      ],
+      "conservation_status": "source_available_flux_unconstrained",
+      "balanced_ok": false,
+      "note": "All target cations (Cu, Sr) and anions are supplied by 2 source(s)/chamber, but quantitative deposition flux/power ratios are unconstrained; conditional recommendation requires flux calibration."
+    },
+    {
+      "target": "ZnSnN",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Sn",
+        "Zn"
+      ],
+      "conservation_status": "source_available_flux_unconstrained",
+      "balanced_ok": false,
+      "note": "All target cations (Sn, Zn) and anions are supplied by 2 source(s)/chamber, but quantitative deposition flux/power ratios are unconstrained; conditional recommendation requires flux calibration."
+    },
+    {
+      "target": "ZnGeN",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Ge",
+        "Zn"
+      ],
+      "conservation_status": "source_available_flux_unconstrained",
+      "balanced_ok": false,
+      "note": "All target cations (Ge, Zn) and anions are supplied by 2 source(s)/chamber, but quantitative deposition flux/power ratios are unconstrained; conditional recommendation requires flux calibration."
+    },
+    {
+      "target": "HfOBaYZr",
+      "method": "pulsed_laser_deposition",
+      "precursors": [
+        "BaCO3",
+        "BaZr7Y3O3",
+        "HfO2"
+      ],
+      "conservation_status": "source_available_flux_unconstrained",
+      "balanced_ok": false,
+      "note": "All target cations (Ba, Hf, Y, Zr) and anions are supplied by 3 source(s)/chamber, but quantitative deposition flux/power ratios are unconstrained; conditional recommendation requires flux calibration."
+    },
+    {
+      "target": "ZnSnN",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Sn",
+        "Zn"
+      ],
+      "conservation_status": "source_available_flux_unconstrained",
+      "balanced_ok": false,
+      "note": "All target cations (Sn, Zn) and anions are supplied by 2 source(s)/chamber, but quantitative deposition flux/power ratios are unconstrained; conditional recommendation requires flux calibration."
+    }
+  ],
+  "sample_blocked_pvd": [
+    {
+      "target": "MnOCrN",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Cr",
+        "MnO"
+      ],
+      "conservation_status": "unresolved_composition_feasibility",
+      "rejection_reasons": [
+        "UNBACKED_CHAMBER_ANIONS(N)"
+      ]
+    },
+    {
+      "target": "MnOCrN",
+      "method": "sputter_deposition",
+      "precursors": [
+        "Cr",
+        "MnO"
+      ],
+      "conservation_status": "unresolved_composition_feasibility",
+      "rejection_reasons": [
+        "UNBACKED_CHAMBER_ANIONS(N)"
+      ]
+    },
+    {
+      "target": "Li2CO3",
+      "method": "bulk_solid_state",
+      "precursors": [
+        "Li2CO3"
+      ],
+      "conservation_status": "bulk_stoichiometric_conserved",
+      "rejection_reasons": [
+        "TRIVIAL_SELF_IDENTITY_PRECURSOR"
+      ]
+    },
+    {
+      "target": "CsI",
+      "method": "bulk_solid_state",
+      "precursors": [
+        "CsI"
+      ],
+      "conservation_status": "bulk_stoichiometric_conserved",
+      "rejection_reasons": [
+        "TRIVIAL_SELF_IDENTITY_PRECURSOR"
+      ]
+    }
+  ],
+  "ood_abstention_probes": {
+    "sol_gel": {
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "abstained": true,
+      "best_route": null
+    },
+    "hydrothermal": {
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "abstained": true,
+      "best_route": null
+    },
+    "molten_flux_growth": {
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "abstained": true,
+      "best_route": null
+    },
+    "chemical_vapor_transport": {
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "abstained": true,
+      "best_route": null
+    },
+    "melt_quenching": {
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "abstained": true,
+      "best_route": null
+    }
+  },
+  "ald_temperature_enforcement": {
+    "Al2O3_no_curated_match": {
+      "status": "CONDITIONAL_RECOMMENDATION",
+      "recommended_T_C": null,
+      "temp_rec": {
+        "status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "abstained": true,
+        "recommended_T_C": null,
+        "recommended_T_range_C": null,
+        "source": "abstained_no_curated_ald_window",
+        "suppressed_neural_T_C": 1286.4,
+        "suppression_reason": "Stage 1 neural predictor exhibits +309.1 C bias / 317.4 C MAE (+343.5 C test bias; 38.5% cov @ q80) on ALD and must not be recommended unconstrained."
+      }
+    },
+    "ZnO_ZnEt2_curated_override": {
+      "status": "RECOMMENDED",
+      "recommended_T_C": 195.0,
+      "temp_rec": {
+        "status": "CURATED_ALD_WINDOW_OVERRIDE",
+        "abstained": false,
+        "recommended_T_C": 195.0,
+        "recommended_T_range_C": [
+          150.0,
+          240.0
+        ],
+        "source": "ald_precursor_properties.json",
+        "matched_precursors": [
+          "ZnEt2"
+        ],
+        "suppressed_neural_T_C": 897.8,
+        "suppression_reason": "Replaced Stage 1 neural ALD T (317.4 C MAE hot bias) with curated ALD precursor window."
+      }
+    }
+  },
+  "mbe_exploratory_enforcement": {
+    "status": "EXPLORATORY_PROPOSAL_ONLY",
+    "recommended_T_C": null,
+    "temp_rec": {
+      "status": "ABSTAINED_TIER3_EXPLORATORY_TEMP",
+      "abstained": true,
+      "recommended_T_C": null,
+      "suppressed_neural_T_C": 1278.8,
+      "suppression_reason": "Zero held-out numeric T/duration test calibration records (n_test = 0); qualitative source/oxidant chemistry only.",
+      "source": "abstained_tier3_exploratory"
+    }
+  },
+  "pmma_clamped_feasibility_enforcement": {
+    "status": "GROWTH_INFEASIBLE",
+    "accepted": false,
+    "growth_feasible": false,
+    "T_C": 120.0,
+    "feasibility": {
+      "growth_feasible": false,
+      "feasibility_status": "THERMALLY_INFEASIBLE_AFTER_CLAMP",
+      "temperature_clamped": true,
+      "clamp_delta_C": 1158.8,
+      "substrate_ceiling_status": "MAPPED_WITHIN_CEILING",
+      "note": "Clamping T from 1279 C to 120 C (-1159 C) leaves insufficient thermal budget for crystalline film growth on 'PMMA'."
+    }
+  },
+  "n30_bulk_verification": {
+    "accepted": "30/30",
+    "accepted_top1": "19/30",
+    "asymmetric_hull_interval_examples": [
+      {
+        "target": "V0.5Fe1Co1Ni2Mo0.2",
+        "precursors": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "dG_kJ_mol": -84.65,
+        "interval_80_kJ_mol": [
+          -348.45,
+          -83.85
+        ],
+        "interval_90_kJ_mol": [
+          -425.57,
+          -77.54
+        ]
+      },
+      {
+        "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "dG_kJ_mol": -106.25,
+        "interval_80_kJ_mol": [
+          -386.88,
+          -105.39
+        ],
+        "interval_90_kJ_mol": [
+          -468.92,
+          -98.68
+        ]
+      },
+      {
+        "target": "Ti1Fe0.5Se2",
+        "precursors": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "dG_kJ_mol": -421.44,
+        "interval_80_kJ_mol": [
+          -617.89,
+          -420.84
+        ],
+        "interval_90_kJ_mol": [
+          -675.32,
+          -416.14
+        ]
+      },
+      {
+        "target": "Ta1.5Ti0.75Ni0.75O6",
+        "precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "dG_kJ_mol": -39.93,
+        "interval_80_kJ_mol": [
+          -545.07,
+          -38.38
+        ],
+        "interval_90_kJ_mol": [
+          -692.75,
+          -26.3
+        ]
+      }
+    ]
+  },
+  "hull_residual_distribution": {
+    "n_compounds": 220,
+    "residual_definition": "true_Ef_minus_loo_hull_Ef_eV_atom",
+    "mean_residual_eV_atom": -0.2168,
+    "mae_eV_atom": 0.2219,
+    "rmse_eV_atom": 0.3534,
+    "frac_negative": 0.8909,
+    "quantiles_eV_atom": {
+      "q05": -0.7518,
+      "q10": -0.5817,
+      "q25": -0.294,
+      "q50": -0.1373,
+      "q75": -0.0338,
+      "q90": 0.0018,
+      "q95": 0.0157
+    },
+    "is_symmetric_mae_valid": false
+  }
+}

@@ -1,0 +1,1026 @@
+{
+  "execution_time_s": 1448.6,
+  "T07_T08_T12_stratified_N220": {
+    "n_targets": 220,
+    "stage1_method_accuracy": 0.9409,
+    "ablation_2x2_and_pf_summary": {
+      "PF_Raw": {
+        "strict_accepted_rate": 0.45,
+        "admissible_strict_or_cond_rate": 0.7318,
+        "precursor_top1_exact": 0.6727
+      },
+      "PF_Rerank": {
+        "strict_accepted_rate": 0.6409,
+        "admissible_strict_or_cond_rate": 0.9864,
+        "precursor_top1_exact": 0.5909
+      },
+      "A_NoCond_NoRerank": {
+        "strict_accepted_rate": 0.4909,
+        "admissible_strict_or_cond_rate": 0.7727,
+        "precursor_top1_exact": 0.7045
+      },
+      "B_NoCond_Rerank": {
+        "strict_accepted_rate": 0.6409,
+        "admissible_strict_or_cond_rate": 0.9818,
+        "precursor_top1_exact": 0.5955
+      },
+      "C_Cond_NoRerank": {
+        "strict_accepted_rate": 0.4909,
+        "admissible_strict_or_cond_rate": 0.7727,
+        "precursor_top1_exact": 0.7
+      },
+      "D_ProcessFirst": {
+        "strict_accepted_rate": 0.6409,
+        "admissible_strict_or_cond_rate": 0.9864,
+        "precursor_top1_exact": 0.5864
+      }
+    },
+    "paired_mcnemar_2x2_effects": {
+      "D_vs_A__admissible": {
+        "n": 220,
+        "rate_A": 0.7727,
+        "rate_B": 0.9864,
+        "delta_B_minus_A": 0.2136,
+        "n10_B_wins": 47,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 1.4210854715202004e-14
+      },
+      "D_vs_A__strict": {
+        "n": 220,
+        "rate_A": 0.4909,
+        "rate_B": 0.6409,
+        "delta_B_minus_A": 0.15,
+        "n10_B_wins": 33,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 2.3283064365386963e-10
+      },
+      "B_vs_A_rerank_effect_on_Agnostic__admissible": {
+        "n": 220,
+        "rate_A": 0.7727,
+        "rate_B": 0.9818,
+        "delta_B_minus_A": 0.2091,
+        "n10_B_wins": 46,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 2.842170943040401e-14
+      },
+      "D_vs_C_rerank_effect_on_ProcessCond__admissible": {
+        "n": 220,
+        "rate_A": 0.7727,
+        "rate_B": 0.9864,
+        "delta_B_minus_A": 0.2136,
+        "n10_B_wins": 47,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 1.4210854715202004e-14
+      },
+      "C_vs_A_conditioning_effect_at_rank1__admissible": {
+        "n": 220,
+        "rate_A": 0.7727,
+        "rate_B": 0.7727,
+        "delta_B_minus_A": 0.0,
+        "n10_B_wins": 6,
+        "n01_A_wins": 6,
+        "mcnemar_exact_p": 1.0
+      },
+      "D_vs_B_conditioning_effect_after_rerank__admissible": {
+        "n": 220,
+        "rate_A": 0.9818,
+        "rate_B": 0.9864,
+        "delta_B_minus_A": 0.0045,
+        "n10_B_wins": 1,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "T08_generation_vs_ranking": {
+      "PF_ElemSel": {
+        "strict_oracle_at_K": {
+          "K=1": 0.45,
+          "K=5": 0.6,
+          "K=10": 0.6136,
+          "K=32": 0.6273
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.7318,
+          "K=5": 0.9,
+          "K=10": 0.9455,
+          "K=32": 0.9727
+        }
+      },
+      "Agnostic_1951": {
+        "strict_oracle_at_K": {
+          "K=1": 0.4909,
+          "K=5": 0.5955,
+          "K=10": 0.6136,
+          "K=32": 0.6318
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.7727,
+          "K=5": 0.8955,
+          "K=10": 0.95,
+          "K=32": 0.9727
+        }
+      },
+      "ProcessCond_1951": {
+        "strict_oracle_at_K": {
+          "K=1": 0.4909,
+          "K=5": 0.6045,
+          "K=10": 0.6182,
+          "K=32": 0.6273
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.7727,
+          "K=5": 0.9182,
+          "K=10": 0.9636,
+          "K=32": 0.9727
+        }
+      }
+    },
+    "T09_candidate_count_stats": {
+      "PF_ElemSel": {
+        "mean": 29.67,
+        "median": 32.0,
+        "min": 4,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      },
+      "Agnostic_1951": {
+        "mean": 30.02,
+        "median": 32.0,
+        "min": 3,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      },
+      "ProcessCond_1951": {
+        "mean": 29.78,
+        "median": 32.0,
+        "min": 3,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      }
+    },
+    "T12_complete_outcome_breakdowns": {
+      "PF_Raw": {
+        "strict_accepted": 99,
+        "conditional_accepted": 58,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 58,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "PF_Rerank": {
+        "strict_accepted": 141,
+        "conditional_accepted": 71,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 3,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "A_NoCond_NoRerank": {
+        "strict_accepted": 108,
+        "conditional_accepted": 58,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 49,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "B_NoCond_Rerank": {
+        "strict_accepted": 141,
+        "conditional_accepted": 70,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 4,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "C_Cond_NoRerank": {
+        "strict_accepted": 108,
+        "conditional_accepted": 58,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 49,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "D_ProcessFirst": {
+        "strict_accepted": 141,
+        "conditional_accepted": 71,
+        "exploratory_tier3": 5,
+        "blocked_physical_gate": 3,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      }
+    }
+  },
+  "T07_T08_T12_temporal_disjoint_N150": {
+    "n_targets": 150,
+    "stage1_method_accuracy": 1.0,
+    "ablation_2x2_and_pf_summary": {
+      "PF_Raw": {
+        "strict_accepted_rate": 0.72,
+        "admissible_strict_or_cond_rate": 0.72,
+        "precursor_top1_exact": 0.5067
+      },
+      "PF_Rerank": {
+        "strict_accepted_rate": 0.9467,
+        "admissible_strict_or_cond_rate": 0.9467,
+        "precursor_top1_exact": 0.54
+      },
+      "A_NoCond_NoRerank": {
+        "strict_accepted_rate": 0.7267,
+        "admissible_strict_or_cond_rate": 0.7267,
+        "precursor_top1_exact": 0.5067
+      },
+      "B_NoCond_Rerank": {
+        "strict_accepted_rate": 0.94,
+        "admissible_strict_or_cond_rate": 0.94,
+        "precursor_top1_exact": 0.5533
+      },
+      "C_Cond_NoRerank": {
+        "strict_accepted_rate": 0.74,
+        "admissible_strict_or_cond_rate": 0.74,
+        "precursor_top1_exact": 0.5267
+      },
+      "D_ProcessFirst": {
+        "strict_accepted_rate": 0.9533,
+        "admissible_strict_or_cond_rate": 0.9533,
+        "precursor_top1_exact": 0.52
+      }
+    },
+    "paired_mcnemar_2x2_effects": {
+      "D_vs_A__admissible": {
+        "n": 150,
+        "rate_A": 0.7267,
+        "rate_B": 0.9533,
+        "delta_B_minus_A": 0.2267,
+        "n10_B_wins": 34,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 1.1641532182693481e-10
+      },
+      "D_vs_A__strict": {
+        "n": 150,
+        "rate_A": 0.7267,
+        "rate_B": 0.9533,
+        "delta_B_minus_A": 0.2267,
+        "n10_B_wins": 34,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 1.1641532182693481e-10
+      },
+      "B_vs_A_rerank_effect_on_Agnostic__admissible": {
+        "n": 150,
+        "rate_A": 0.7267,
+        "rate_B": 0.94,
+        "delta_B_minus_A": 0.2133,
+        "n10_B_wins": 32,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 4.656612873077393e-10
+      },
+      "D_vs_C_rerank_effect_on_ProcessCond__admissible": {
+        "n": 150,
+        "rate_A": 0.74,
+        "rate_B": 0.9533,
+        "delta_B_minus_A": 0.2133,
+        "n10_B_wins": 32,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 4.656612873077393e-10
+      },
+      "C_vs_A_conditioning_effect_at_rank1__admissible": {
+        "n": 150,
+        "rate_A": 0.7267,
+        "rate_B": 0.74,
+        "delta_B_minus_A": 0.0133,
+        "n10_B_wins": 3,
+        "n01_A_wins": 1,
+        "mcnemar_exact_p": 0.625
+      },
+      "D_vs_B_conditioning_effect_after_rerank__admissible": {
+        "n": 150,
+        "rate_A": 0.94,
+        "rate_B": 0.9533,
+        "delta_B_minus_A": 0.0133,
+        "n10_B_wins": 2,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 0.5
+      }
+    },
+    "T08_generation_vs_ranking": {
+      "PF_ElemSel": {
+        "strict_oracle_at_K": {
+          "K=1": 0.72,
+          "K=5": 0.8667,
+          "K=10": 0.8733,
+          "K=32": 0.9067
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.72,
+          "K=5": 0.8667,
+          "K=10": 0.8733,
+          "K=32": 0.9067
+        }
+      },
+      "Agnostic_1951": {
+        "strict_oracle_at_K": {
+          "K=1": 0.7267,
+          "K=5": 0.86,
+          "K=10": 0.8733,
+          "K=32": 0.9
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.7267,
+          "K=5": 0.86,
+          "K=10": 0.8733,
+          "K=32": 0.9
+        }
+      },
+      "ProcessCond_1951": {
+        "strict_oracle_at_K": {
+          "K=1": 0.74,
+          "K=5": 0.8467,
+          "K=10": 0.8667,
+          "K=32": 0.9133
+        },
+        "admissible_oracle_at_K": {
+          "K=1": 0.74,
+          "K=5": 0.8467,
+          "K=10": 0.8667,
+          "K=32": 0.9133
+        }
+      }
+    },
+    "T09_candidate_count_stats": {
+      "PF_ElemSel": {
+        "mean": 31.99,
+        "median": 32.0,
+        "min": 30,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      },
+      "Agnostic_1951": {
+        "mean": 31.99,
+        "median": 32.0,
+        "min": 30,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      },
+      "ProcessCond_1951": {
+        "mean": 31.99,
+        "median": 32.0,
+        "min": 30,
+        "max": 32,
+        "p25_p75": [
+          32.0,
+          32.0
+        ]
+      }
+    },
+    "T12_complete_outcome_breakdowns": {
+      "PF_Raw": {
+        "strict_accepted": 108,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 42,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "PF_Rerank": {
+        "strict_accepted": 142,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 8,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "A_NoCond_NoRerank": {
+        "strict_accepted": 109,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 41,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "B_NoCond_Rerank": {
+        "strict_accepted": 141,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 9,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "C_Cond_NoRerank": {
+        "strict_accepted": 111,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 39,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      },
+      "D_ProcessFirst": {
+        "strict_accepted": 143,
+        "conditional_accepted": 0,
+        "exploratory_tier3": 0,
+        "blocked_physical_gate": 7,
+        "out_of_domain_abstained": 0,
+        "no_proposal": 0
+      }
+    }
+  },
+  "T09_search_fairness_audit": {
+    "search_budget": {
+      "k": 32,
+      "beam_width": 32,
+      "per_element_top": 12,
+      "length_normalized": true
+    },
+    "stopping_criterion": "Single pass over unique target source cations (stopping after all cations covered); top beam_width beams retained per step.",
+    "shared_stage1_context": "All 2x2 configs (A, B, C, D) and PF_Rerank receive identical Stage 1 (method, T, P, atmosphere) and identical frozen Phase 1 Stage 3 evaluator.",
+    "process_conditioning_inputs": {
+      "A_and_B_MethodAgnostic": "Stage 2 conditioned on agnostic dummy tokens (method=0, T=None, P=None); 1,951-entry vocab + 15 co-reactants; T01 method mask enabled.",
+      "C_and_D_ProcessFirst": "Stage 2 conditioned on Stage 1 (method, T_C, pressure_mtorr, atmosphere); 1,951-entry vocab + 15 co-reactants; T01 method mask enabled.",
+      "PF_ElementSelector": "Stage 2 unconditioned on (m, T, P); 1,890-entry solid-state vocab without co-reactants; evaluated at matched k=32, beam=32, per_element_top=12."
+    }
+  },
+  "T10_shared_vocabulary_comparison": {
+    "vocab_sizes_and_overlap": {
+      "vocab_1890_raw": 1890,
+      "vocab_1890_canonical_unique": 1889,
+      "vocab_1951_raw": 1951,
+      "vocab_1951_canonical_unique": 1946,
+      "canonical_intersection_count": 1889,
+      "raw_1890_mapped_to_intersection": 1890,
+      "raw_1951_mapped_to_intersection": 1894,
+      "only_in_1890_count": 0,
+      "sample_only_in_1890": [],
+      "only_in_1951_count": 57,
+      "sample_only_in_1951": [
+        "Ac2CuO2",
+        "Ac4SnO4",
+        "Ag(hfac)(cod)",
+        "AlMe3",
+        "BaY3Zr6FeO3",
+        "BaY3Zr7O3",
+        "BaZr9CoO3",
+        "BaZrCoO3",
+        "CeS2",
+        "Co(N(SiMe3)2)2(THF)",
+        "CoCp2",
+        "CuS2",
+        "Ga2Se",
+        "GaEt3",
+        "GaMe3"
+      ]
+    },
+    "test_reference_coverage": {
+      "N220_overall": {
+        "n_targets": 220,
+        "covered_1890": "213/220 (0.9682)",
+        "covered_1951": "213/220 (0.9682)",
+        "covered_intersection": "213/220 (0.9682)"
+      },
+      "N220_bulk_120": {
+        "n_targets": 120,
+        "covered_1890": "115/120 (0.9583)",
+        "covered_1951": "115/120 (0.9583)",
+        "covered_intersection": "115/120 (0.9583)"
+      },
+      "N220_thin_film_100": {
+        "n_targets": 100,
+        "covered_1890": "98/100 (0.98)",
+        "covered_1951": "98/100 (0.98)",
+        "covered_intersection": "98/100 (0.98)"
+      },
+      "N150_temporal_bulk": {
+        "n_targets": 150,
+        "covered_1890": "142/150 (0.9467)",
+        "covered_1951": "142/150 (0.9467)",
+        "covered_intersection": "142/150 (0.9467)"
+      }
+    },
+    "jointly_representable_subset_performance": {
+      "N220_joint_subset": {
+        "n_jointly_representable": 213,
+        "results": {
+          "PF_Shared_Raw": {
+            "strict_accepted_rate": 0.4554,
+            "admissible_rate": 0.7418,
+            "precursor_top1_exact": 0.6948
+          },
+          "PF_Shared_Rerank": {
+            "strict_accepted_rate": 0.6385,
+            "admissible_rate": 0.9859,
+            "precursor_top1_exact": 0.6103
+          },
+          "A_Shared_Agn_Raw": {
+            "strict_accepted_rate": 0.4977,
+            "admissible_rate": 0.7793,
+            "precursor_top1_exact": 0.7277
+          },
+          "C_Shared_Cond_Raw": {
+            "strict_accepted_rate": 0.4977,
+            "admissible_rate": 0.7793,
+            "precursor_top1_exact": 0.723
+          },
+          "D_Shared_ProcessFirst": {
+            "strict_accepted_rate": 0.6385,
+            "admissible_rate": 0.9859,
+            "precursor_top1_exact": 0.6056
+          }
+        }
+      },
+      "N150_joint_subset": {
+        "n_jointly_representable": 142,
+        "results": {
+          "PF_Shared_Raw": {
+            "strict_accepted_rate": 0.7394,
+            "admissible_rate": 0.7394,
+            "precursor_top1_exact": 0.5352
+          },
+          "PF_Shared_Rerank": {
+            "strict_accepted_rate": 0.9507,
+            "admissible_rate": 0.9507,
+            "precursor_top1_exact": 0.5704
+          },
+          "A_Shared_Agn_Raw": {
+            "strict_accepted_rate": 0.7465,
+            "admissible_rate": 0.7465,
+            "precursor_top1_exact": 0.5352
+          },
+          "C_Shared_Cond_Raw": {
+            "strict_accepted_rate": 0.7606,
+            "admissible_rate": 0.7606,
+            "precursor_top1_exact": 0.5563
+          },
+          "D_Shared_ProcessFirst": {
+            "strict_accepted_rate": 0.9577,
+            "admissible_rate": 0.9577,
+            "precursor_top1_exact": 0.5493
+          }
+        }
+      }
+    }
+  },
+  "T11_published_reference_direct_audit": {
+    "N220_stratified_published_refs": {
+      "n_published_recipes": 220,
+      "classification_counts": {
+        "EXTRACTION_OR_ANNOTATION_ARTIFACT": 48,
+        "ACCEPTED_STRICT": 76,
+        "GENUINE_PHYSICAL_RULE_CONFLICT": 27,
+        "CONDITIONAL_OPEN_SYSTEM_OR_UNSPECIFIED_FLUX": 59,
+        "MISSING_DATA_OR_OTHER": 8,
+        "METADATA_OR_ATMOSPHERE_OMISSION": 2
+      },
+      "raw_rejection_code_counts": {
+        "ELEMENTAL_CONSERVATION_VIOLATION": 48,
+        "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG": 25,
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL": 16,
+        "SUB_TAMMANN_DIFFUSION_INFEASIBLE": 4,
+        "FOREIGN_CONTAMINANT_ELEMENTS(Co)": 2,
+        "FOREIGN_CONTAMINANT_ELEMENTS(Ni)": 2,
+        "ANION_DEFICIT_WITHOUT_REACTIVE_GAS(Se(0.50<1.00))": 1,
+        "FOREIGN_CONTAMINANT_ELEMENTS(Sn)": 1,
+        "FOREIGN_CONTAMINANT_ELEMENTS(Al)": 1,
+        "FOREIGN_CONTAMINANT_ELEMENTS(Cu)": 1,
+        "UNBACKED_CHAMBER_ANIONS(H)": 1,
+        "UNBACKED_CHAMBER_ANIONS(N)": 1
+      },
+      "representative_examples": {
+        "EXTRACTION_OR_ANNOTATION_ARTIFACT": [
+          {
+            "target": "BaNaY(BO3)2",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "KBaY(BO3)2",
+              "NaF"
+            ],
+            "T_C": 950.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          {
+            "target": "SrLiTa2HO7",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "H4NCl",
+              "SrLi2Ta2O7"
+            ],
+            "T_C": 225.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "Ba2SmCu3O7",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "BaCO3",
+              "CuO",
+              "Sm2O3"
+            ],
+            "T_C": 900.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          {
+            "target": "Ba2.2Tb1.8Ti2Cu2O11",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "BaCO3",
+              "CuO",
+              "Tb2O3",
+              "TiO2"
+            ],
+            "T_C": 1070.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ],
+        "GENUINE_PHYSICAL_RULE_CONFLICT": [
+          {
+            "target": "Ti3.87Fe0.4Ni1.73C0.3",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "C",
+              "Fe",
+              "Ni",
+              "Ti"
+            ],
+            "T_C": 999.85,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "Zr5Fe21Ni14(BC)5",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "B",
+              "C",
+              "Fe",
+              "Ni",
+              "Zr"
+            ],
+            "T_C": 900.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "BaZrO3",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "BaCO3",
+              "ZrO2"
+            ],
+            "T_C": 1300.0,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+            ],
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          {
+            "target": "Ba4Ca2Nb2O11",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "BaCO3",
+              "CaCO3",
+              "Nb2O5"
+            ],
+            "T_C": 1499.85,
+            "atm": "unspecified",
+            "rejection_reasons": [
+              "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ],
+        "CONDITIONAL_OPEN_SYSTEM_OR_UNSPECIFIED_FLUX": [
+          {
+            "target": "CuSSr",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Cu2S",
+              "SrS"
+            ],
+            "T_C": 200.0,
+            "atm": "inert_argon",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "SnS",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "SnS2"
+            ],
+            "T_C": 25.0,
+            "atm": "vacuum",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          {
+            "target": "ZnSnN",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Zn",
+              "Sn"
+            ],
+            "T_C": 200.0,
+            "atm": "inert_nitrogen",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "ZnGeN",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Zn",
+              "Ge"
+            ],
+            "T_C": 500.0,
+            "atm": "inert_nitrogen",
+            "rejection_reasons": [
+              "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ],
+        "MISSING_DATA_OR_OTHER": [
+          {
+            "target": "CuSe",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Cu2Se"
+            ],
+            "T_C": 500.0,
+            "atm": "vacuum",
+            "rejection_reasons": [
+              "ANION_DEFICIT_WITHOUT_REACTIVE_GAS(Se(0.50<1.00))"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          {
+            "target": "NiO",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "NiO",
+              "CoO",
+              "NiO"
+            ],
+            "T_C": 25.0,
+            "atm": "oxygen",
+            "rejection_reasons": [
+              "FOREIGN_CONTAMINANT_ELEMENTS(Co)"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          {
+            "target": "CrOMgN",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Cr2O3",
+              "MgO",
+              "Co"
+            ],
+            "T_C": 575.0,
+            "atm": "inert_nitrogen",
+            "rejection_reasons": [
+              "FOREIGN_CONTAMINANT_ELEMENTS(Co)"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "CuN",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "Cu",
+              "Sn",
+              "N2"
+            ],
+            "T_C": 25.0,
+            "atm": "inert_nitrogen",
+            "rejection_reasons": [
+              "FOREIGN_CONTAMINANT_ELEMENTS(Sn)"
+            ],
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          }
+        ],
+        "METADATA_OR_ATMOSPHERE_OMISSION": [
+          {
+            "target": "TiOZnH",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "TiO2",
+              "ZnO"
+            ],
+            "T_C": 450.0,
+            "atm": "oxygen",
+            "rejection_reasons": [
+              "UNBACKED_CHAMBER_ANIONS(H)"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "MnOCrN",
+            "method": "sputter_deposition",
+            "gt_precursors": [
+              "MnO",
+              "Cr2O3"
+            ],
+            "T_C": 600.0,
+            "atm": "oxygen",
+            "rejection_reasons": [
+              "UNBACKED_CHAMBER_ANIONS(N)"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ]
+      }
+    },
+    "N150_temporal_bulk_published_refs": {
+      "n_published_recipes": 150,
+      "classification_counts": {
+        "ACCEPTED_STRICT": 84,
+        "GENUINE_PHYSICAL_RULE_CONFLICT": 32,
+        "EXTRACTION_OR_ANNOTATION_ARTIFACT": 34
+      },
+      "raw_rejection_code_counts": {
+        "ATMOSPHERE_REDOX_CONFLICT": 45,
+        "ELEMENTAL_CONSERVATION_VIOLATION": 34,
+        "SUB_TAMMANN_DIFFUSION_INFEASIBLE": 10,
+        "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG": 5
+      },
+      "representative_examples": {
+        "GENUINE_PHYSICAL_RULE_CONFLICT": [
+          {
+            "target": "Al0.01Bi1.99S3",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Al",
+              "Bi",
+              "S"
+            ],
+            "T_C": 949.85,
+            "atm": "air",
+            "rejection_reasons": [
+              "ATMOSPHERE_REDOX_CONFLICT"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "AlZnSe",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Al",
+              "Se",
+              "Zn"
+            ],
+            "T_C": 900.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "ATMOSPHERE_REDOX_CONFLICT"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "Sr1Nb0.15Ir1O3.03",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "IrO2",
+              "Nb2O5",
+              "SrCO3"
+            ],
+            "T_C": 900.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "TaVCrMoW",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Cr",
+              "Mo",
+              "Ta",
+              "V",
+              "W"
+            ],
+            "T_C": 900.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "ATMOSPHERE_REDOX_CONFLICT",
+              "SUB_TAMMANN_DIFFUSION_INFEASIBLE"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ],
+        "EXTRACTION_OR_ANNOTATION_ARTIFACT": [
+          {
+            "target": "Ti2Al23Cr23Fe23Co23Ni23C2",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Al",
+              "Co",
+              "Cr",
+              "Fe",
+              "Fe5C",
+              "Ni",
+              "Ti"
+            ],
+            "T_C": 999.85,
+            "atm": "air",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION",
+              "ATMOSPHERE_REDOX_CONFLICT"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "La1.18Ce2.18Pr0.21Nd10.08Fe80.32B6.03",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Nd13.5Fe80.5B6"
+            ],
+            "T_C": 900.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION",
+              "ATMOSPHERE_REDOX_CONFLICT"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "La0.3Tb0.7Al11Zn1O19",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "Al(HO)3",
+              "B(HO)3",
+              "Cr2O3",
+              "La2O3",
+              "Tb4O7",
+              "ZnH10(C2O3)2"
+            ],
+            "T_C": 900.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          },
+          {
+            "target": "Lu3Mg2Ga(SiO6)2",
+            "method": "bulk_solid_state",
+            "gt_precursors": [
+              "CeO2",
+              "Ga2O3",
+              "Lu2O3",
+              "MgO",
+              "SiO2"
+            ],
+            "T_C": 1350.0,
+            "atm": "air",
+            "rejection_reasons": [
+              "ELEMENTAL_CONSERVATION_VIOLATION"
+            ],
+            "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)"
+          }
+        ]
+      }
+    }
+  }
+}

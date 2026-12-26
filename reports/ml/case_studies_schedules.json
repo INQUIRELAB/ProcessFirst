@@ -1,0 +1,346 @@
+[
+  {
+    "target": "BaTiO3",
+    "precursors": [
+      "BaCO3",
+      "TiO2"
+    ],
+    "objective": "pellet_sintering",
+    "steps": [
+      {
+        "stage": "calcination",
+        "temperature_C": 1096.1,
+        "temperature_interval": [
+          816.5,
+          1319.6
+        ],
+        "duration_h": 4.05,
+        "duration_interval": [
+          1.95,
+          15.47
+        ],
+        "atmosphere": "air_or_flowing_O2",
+        "notes": null,
+        "warnings": [],
+        "uncertainty_flags": [
+          "lower_interval_extends_below_BaCO3_decomposition_onset (816.5 < 850 \u00b0C)"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      },
+      {
+        "stage": "sintering",
+        "temperature_C": 1296.5,
+        "temperature_interval": [
+          1063.2,
+          1515.3
+        ],
+        "duration_h": 4.84,
+        "duration_interval": [
+          1.62,
+          20.85
+        ],
+        "atmosphere": "air",
+        "notes": null,
+        "warnings": [],
+        "uncertainty_flags": [],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      }
+    ],
+    "physical_checks": [
+      "Calcination (1096.1 \u00b0C) properly precedes sintering (1296.5 \u00b0C) by 200.4 \u00b0C."
+    ],
+    "uncertainty_flags": [
+      "lower_interval_extends_below_BaCO3_decomposition_onset (816.5 < 850 \u00b0C)"
+    ],
+    "atmosphere_notes": [
+      "Stage 'calcination': air_or_flowing_O2",
+      "Stage 'sintering': air"
+    ],
+    "title": "Case 1: BaTiO3 (Perovskite Dielectric \u2014 Decarbonation & Densification)"
+  },
+  {
+    "target": "LiCoO2",
+    "precursors": [
+      "Li2CO3",
+      "Co3O4"
+    ],
+    "objective": "pellet_sintering",
+    "steps": [
+      {
+        "stage": "calcination",
+        "temperature_C": 799.6,
+        "temperature_interval": [
+          481.2,
+          1007.1
+        ],
+        "duration_h": 10.83,
+        "duration_interval": [
+          2.93,
+          23.7
+        ],
+        "atmosphere": "air_or_flowing_O2",
+        "notes": null,
+        "warnings": [
+          "Volatile element 'Li' present in LiCoO2; upper predicted interval (1007.1 \u00b0C) exceeds open volatility threshold (950 \u00b0C). Requires sealed containment or suppressed T."
+        ],
+        "uncertainty_flags": [
+          "lower_interval_extends_below_Li2CO3_decomposition_onset (481.2 < 650 \u00b0C)",
+          "upper_prediction_interval_extends_into_Li_volatility_regime (1007.1 > 950 \u00b0C)"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      },
+      {
+        "stage": "sintering",
+        "temperature_C": 858.6,
+        "temperature_interval": [
+          722.7,
+          961.7
+        ],
+        "duration_h": 12.06,
+        "duration_interval": [
+          2.1,
+          30.52
+        ],
+        "atmosphere": "air",
+        "notes": null,
+        "warnings": [
+          "Volatile element 'Li' present in LiCoO2; upper predicted interval (961.7 \u00b0C) exceeds open volatility threshold (950 \u00b0C). Requires sealed containment or suppressed T."
+        ],
+        "uncertainty_flags": [
+          "upper_prediction_interval_extends_into_Li_volatility_regime (961.7 > 950 \u00b0C)"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      }
+    ],
+    "physical_checks": [
+      "Calcination (799.6 \u00b0C) properly precedes sintering (858.6 \u00b0C) by 59.0 \u00b0C.",
+      "Volatile element 'Li' present in LiCoO2; upper predicted interval (1007.1 \u00b0C) exceeds open volatility threshold (950 \u00b0C). Requires sealed containment or suppressed T.",
+      "Volatile element 'Li' present in LiCoO2; upper predicted interval (961.7 \u00b0C) exceeds open volatility threshold (950 \u00b0C). Requires sealed containment or suppressed T."
+    ],
+    "uncertainty_flags": [
+      "lower_interval_extends_below_Li2CO3_decomposition_onset (481.2 < 650 \u00b0C)",
+      "upper_prediction_interval_extends_into_Li_volatility_regime (1007.1 > 950 \u00b0C)",
+      "upper_prediction_interval_extends_into_Li_volatility_regime (961.7 > 950 \u00b0C)"
+    ],
+    "atmosphere_notes": [
+      "Stage 'calcination': air_or_flowing_O2",
+      "Stage 'sintering': air"
+    ],
+    "title": "Case 2: LiCoO2 (Battery Cathode \u2014 Salt Decomposition & Li Volatility)"
+  },
+  {
+    "target": "YBa2Cu3O7",
+    "precursors": [
+      "Y2O3",
+      "BaCO3",
+      "CuO"
+    ],
+    "objective": "pellet_sintering",
+    "steps": [
+      {
+        "stage": "calcination",
+        "temperature_C": 932.1,
+        "temperature_interval": [
+          757.3,
+          1056.3
+        ],
+        "duration_h": 17.25,
+        "duration_interval": [
+          3.74,
+          26.8
+        ],
+        "atmosphere": "air_or_flowing_O2",
+        "notes": null,
+        "warnings": [
+          "Thermal safety warning: Upper prediction interval (1056.3 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C)."
+        ],
+        "uncertainty_flags": [
+          "lower_interval_extends_below_BaCO3_decomposition_onset (757.3 < 850 \u00b0C)",
+          "upper_interval_exceeds_YBa2Cu3O7_melting_boundary"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      },
+      {
+        "stage": "sintering",
+        "temperature_C": 948.2,
+        "temperature_interval": [
+          851.7,
+          1068.0
+        ],
+        "duration_h": 13.78,
+        "duration_interval": [
+          5.1,
+          34.64
+        ],
+        "atmosphere": "air",
+        "notes": null,
+        "warnings": [
+          "Thermal safety warning: Upper prediction interval (1068.0 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C)."
+        ],
+        "uncertainty_flags": [
+          "upper_interval_exceeds_YBa2Cu3O7_melting_boundary"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      },
+      {
+        "stage": "annealing",
+        "temperature_C": 596.6,
+        "temperature_interval": [
+          337.5,
+          1209.8
+        ],
+        "duration_h": 10.6,
+        "duration_interval": [
+          2.95,
+          46.91
+        ],
+        "atmosphere": "flowing_O2",
+        "notes": null,
+        "warnings": [
+          "Thermal safety warning: Upper prediction interval (1209.8 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C)."
+        ],
+        "uncertainty_flags": [
+          "upper_interval_exceeds_YBa2Cu3O7_melting_boundary"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      }
+    ],
+    "physical_checks": [
+      "Calcination (932.1 \u00b0C) properly precedes sintering (948.2 \u00b0C) by 16.1 \u00b0C.",
+      "Post-synthesis annealing (596.6 \u00b0C) properly follows sintering (948.2 \u00b0C) by 351.6 \u00b0C.",
+      "Thermal safety warning: Upper prediction interval (1056.3 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C).",
+      "Thermal safety warning: Upper prediction interval (1068.0 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C).",
+      "Thermal safety warning: Upper prediction interval (1209.8 \u00b0C) extends into or above known decomposition / melting threshold of YBa2Cu3O7 (1010 \u00b0C)."
+    ],
+    "uncertainty_flags": [
+      "lower_interval_extends_below_BaCO3_decomposition_onset (757.3 < 850 \u00b0C)",
+      "upper_interval_exceeds_YBa2Cu3O7_melting_boundary"
+    ],
+    "atmosphere_notes": [
+      "Stage 'calcination': air_or_flowing_O2",
+      "Stage 'sintering': air",
+      "Stage 'annealing': flowing_O2"
+    ],
+    "title": "Case 3: YBa2Cu3O7-delta (High-Tc Cuprate \u2014 Decarbonation, Sintering & Oxygen Annealing)"
+  },
+  {
+    "target": "Sr2TlCl5",
+    "precursors": [
+      "SrCl2",
+      "TlCl"
+    ],
+    "objective": "pellet_sintering",
+    "steps": [
+      {
+        "stage": "synthesis_reaction",
+        "temperature_C": 919.2,
+        "temperature_interval": [
+          531.7,
+          1367.7
+        ],
+        "duration_h": 23.81,
+        "duration_interval": [
+          2.16,
+          73.87
+        ],
+        "atmosphere": "sealed_quartz_tube_or_inert",
+        "notes": null,
+        "warnings": [
+          "Thermal safety warning: Upper prediction interval (1367.7 \u00b0C) extends into or above known decomposition / melting threshold of Sr2TlCl5 (550 \u00b0C)."
+        ],
+        "uncertainty_flags": [
+          "upper_prediction_interval_extends_into_Tl_volatility_regime (1367.7 > 450 \u00b0C)",
+          "upper_interval_exceeds_Sr2TlCl5_melting_boundary"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      },
+      {
+        "stage": "sintering",
+        "temperature_C": 1085.2,
+        "temperature_interval": [
+          823.3,
+          1274.3
+        ],
+        "duration_h": 6.44,
+        "duration_interval": [
+          2.81,
+          32.08
+        ],
+        "atmosphere": "sealed_quartz_tube_or_inert",
+        "notes": null,
+        "warnings": [
+          "Thermal safety warning: Upper prediction interval (1274.3 \u00b0C) extends into or above known decomposition / melting threshold of Sr2TlCl5 (550 \u00b0C)."
+        ],
+        "uncertainty_flags": [
+          "upper_prediction_interval_extends_into_Tl_volatility_regime (1274.3 > 450 \u00b0C)",
+          "upper_interval_exceeds_Sr2TlCl5_melting_boundary"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      }
+    ],
+    "physical_checks": [
+      "Thermal safety warning: Upper prediction interval (1367.7 \u00b0C) extends into or above known decomposition / melting threshold of Sr2TlCl5 (550 \u00b0C).",
+      "Thermal safety warning: Upper prediction interval (1274.3 \u00b0C) extends into or above known decomposition / melting threshold of Sr2TlCl5 (550 \u00b0C)."
+    ],
+    "uncertainty_flags": [
+      "upper_prediction_interval_extends_into_Tl_volatility_regime (1367.7 > 450 \u00b0C)",
+      "upper_interval_exceeds_Sr2TlCl5_melting_boundary",
+      "upper_prediction_interval_extends_into_Tl_volatility_regime (1274.3 > 450 \u00b0C)"
+    ],
+    "atmosphere_notes": [
+      "Stage 'synthesis_reaction': sealed_quartz_tube_or_inert",
+      "Stage 'sintering': sealed_quartz_tube_or_inert"
+    ],
+    "title": "Case 4: Sr2TlCl5 (Ternary Halide \u2014 Low-T Processing & Thallium Volatility)"
+  },
+  {
+    "target": "In0.01Bi1.99S3",
+    "precursors": [
+      "In2S3",
+      "Bi2S3"
+    ],
+    "objective": "pellet_sintering",
+    "steps": [
+      {
+        "stage": "synthesis_reaction",
+        "temperature_C": 601.6,
+        "temperature_interval": [
+          404.3,
+          1104.1
+        ],
+        "duration_h": 20.41,
+        "duration_interval": [
+          4.14,
+          102.33
+        ],
+        "atmosphere": "sealed_quartz_tube",
+        "notes": null,
+        "warnings": [],
+        "uncertainty_flags": [
+          "upper_prediction_interval_extends_into_S_volatility_regime (1104.1 > 450 \u00b0C)",
+          "upper_prediction_interval_extends_into_Bi_volatility_regime (1104.1 > 850 \u00b0C)"
+        ],
+        "phase_formation_kinetics": "UNKNOWN",
+        "cooling_profile": "UNKNOWN"
+      }
+    ],
+    "physical_checks": [],
+    "uncertainty_flags": [
+      "upper_prediction_interval_extends_into_S_volatility_regime (1104.1 > 450 \u00b0C)",
+      "upper_prediction_interval_extends_into_Bi_volatility_regime (1104.1 > 850 \u00b0C)"
+    ],
+    "atmosphere_notes": [
+      "Stage 'synthesis_reaction': sealed_quartz_tube"
+    ],
+    "title": "Case 5: In0.01Bi1.99S3 (Doped Chalcogenide \u2014 Sealed-Tube Synthesis & Sulfur Containment)"
+  }
+]
