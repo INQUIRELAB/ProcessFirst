@@ -1,0 +1,45 @@
+{
+  "n_records": 100294,
+  "by_source": {
+    "B": 80806,
+    "A": 19488
+  },
+  "flags": {
+    "target_unparseable": 21175,
+    "precursor_unparseable": 3129,
+    "heating_T_outside_extraction_window": 256,
+    "target_element_not_in_precursors": 942,
+    "target_oxygen_nonstoichiometry_nominal": 978,
+    "target_fractional_subscripts_converted": 299,
+    "heating_time_outside_extraction_window": 78
+  },
+  "records_without_flags": 75190,
+  "variable_target": 6294,
+  "duplicate_groups_multi_record": 5921,
+  "rows_in_duplicate_groups": 12165,
+  "canonical_rows": 94050,
+  "cross_source_groups": 4838,
+  "family_counts_canonical": {
+    "oxide": 47705,
+    "unknown": 19999,
+    "other": 17704,
+    "selenide_telluride": 2954,
+    "sulfide": 2462,
+    "halide": 1465,
+    "nitride": 1196,
+    "oxysulfide_or_sulfate": 565
+  },
+  "label_coverage_canonical": {
+    "max_heating_T_C": 74155,
+    "max_heating_time_h": 56957,
+    "atmosphere_at_max_T": 7199
+  },
+  "B_impurity_reported": 18869,
+  "unique_targets_canonical": 31512,
+  "unique_dois": 65794,
+  "records_without_year": 0,
+  "year_range": [
+    1947.0,
+    2024.0
+  ]
+}
