@@ -1,0 +1,4613 @@
+[
+  {
+    "cid": "pos_001",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba2Li0.12Nd0.96Nb4Fe1O15",
+    "precursors": [
+      "BaCO3",
+      "Fe2O3",
+      "Li2CO3",
+      "Nb2O5",
+      "Nd2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1310.0,
+    "doi": "10.1016/j.ceramint.2020.12.179",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2020.12.179) documents successful experimental solid-state ceramic synthesis of target 'Ba2Li0.12Nd0.96Nb4Fe1O15' from precursors ['BaCO3', 'Fe2O3', 'Li2CO3', 'Nb2O5', 'Nd2O3'] under air atmosphere at 1310.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.12.179."
+  },
+  {
+    "cid": "pos_002",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "BaEu2ZnO5",
+    "precursors": [
+      "BaO",
+      "Eu2O3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jssc.2020.121489",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2020.121489) documents successful experimental solid-state ceramic synthesis of target 'BaEu2ZnO5' from precursors ['BaO', 'Eu2O3', 'ZnO'] under air atmosphere at 1200.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2020.121489."
+  },
+  {
+    "cid": "pos_003",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba0.85Ca0.15Zr0.05Ti0.95O3",
+    "precursors": [
+      "BaCO3",
+      "CaCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1595.0,
+    "doi": "10.1016/j.jmat.2021.08.006",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmat.2021.08.006) documents successful experimental solid-state ceramic synthesis of target 'Ba0.85Ca0.15Zr0.05Ti0.95O3' from precursors ['BaCO3', 'CaCO3', 'TiO2', 'ZrO2'] under air atmosphere at 1595.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmat.2021.08.006."
+  },
+  {
+    "cid": "pos_004",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na1Zr0.05Ti0.2Mn0.3Ni0.45O2",
+    "precursors": [
+      "MnO2",
+      "Na2CO3",
+      "NiO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1016/j.jallcom.2020.157533",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2020.157533) documents successful experimental solid-state ceramic synthesis of target 'Na1Zr0.05Ti0.2Mn0.3Ni0.45O2' from precursors ['MnO2', 'Na2CO3', 'NiO', 'TiO2', 'ZrO2'] under air atmosphere at 950.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.157533."
+  },
+  {
+    "cid": "pos_005",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "GdMn2O5",
+    "precursors": [
+      "Gd2O3",
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1400.0,
+    "doi": "10.1088/1674-1056/28/2/027502",
+    "physical_basis": "Source publication (DOI 10.1088/1674-1056/28/2/027502) documents successful experimental solid-state ceramic synthesis of target 'GdMn2O5' from precursors ['Gd2O3', 'Mn2O3'] under air atmosphere at 1400.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1674-1056/28/2/027502."
+  },
+  {
+    "cid": "pos_006",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li1.2Ti0.4Mn0.4O2",
+    "precursors": [
+      "Li2O",
+      "Mn2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D0TA03358H",
+    "physical_basis": "Source publication (DOI 10.1039/D0TA03358H) documents successful experimental solid-state ceramic synthesis of target 'Li1.2Ti0.4Mn0.4O2' from precursors ['Li2O', 'Mn2O3', 'TiO2'] under air atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D0TA03358H."
+  },
+  {
+    "cid": "pos_007",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba1Nb3.6O10",
+    "precursors": [
+      "BaCO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "doi": "10.1016/j.jallcom.2020.154306",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2020.154306) documents successful experimental solid-state ceramic synthesis of target 'Ba1Nb3.6O10' from precursors ['BaCO3', 'Nb2O5'] under air atmosphere at 1100.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.154306."
+  },
+  {
+    "cid": "pos_008",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "La0.04Zr0.552Ti0.08Sn0.368Pb0.94O3",
+    "precursors": [
+      "La2O3",
+      "Pb3O4",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "doi": "10.1111/jace.16878",
+    "physical_basis": "Source publication (DOI 10.1111/jace.16878) documents successful experimental solid-state ceramic synthesis of target 'La0.04Zr0.552Ti0.08Sn0.368Pb0.94O3' from precursors ['La2O3', 'Pb3O4', 'SnO2', 'TiO2', 'ZrO2'] under air atmosphere at 1200.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1111/jace.16878."
+  },
+  {
+    "cid": "pos_009",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na0.67Ti0.15Mn0.52Ni0.33O2",
+    "precursors": [
+      "MnO2",
+      "NaCO3",
+      "NiO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jmst.2020.06.055",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmst.2020.06.055) documents successful experimental solid-state ceramic synthesis of target 'Na0.67Ti0.15Mn0.52Ni0.33O2' from precursors ['MnO2', 'NaCO3', 'NiO', 'TiO2'] under air atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmst.2020.06.055."
+  },
+  {
+    "cid": "pos_010",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba12Nb9SbO36",
+    "precursors": [
+      "BaCO3",
+      "Nb2O5",
+      "Sb2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "doi": "10.1016/j.ceramint.2022.06.240",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2022.06.240) documents successful experimental solid-state ceramic synthesis of target 'Ba12Nb9SbO36' from precursors ['BaCO3', 'Nb2O5', 'Sb2O3'] under air atmosphere at 1250.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2022.06.240."
+  },
+  {
+    "cid": "pos_011",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba2SrGaO4F",
+    "precursors": [
+      "BaCO3",
+      "Ga2O3",
+      "SrCO3",
+      "SrF2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.jssc.2019.05.024",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2019.05.024) documents successful experimental solid-state ceramic synthesis of target 'Ba2SrGaO4F' from precursors ['BaCO3', 'Ga2O3', 'SrCO3', 'SrF2'] under air atmosphere at 1050.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2019.05.024."
+  },
+  {
+    "cid": "pos_012",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba1La1Sc0.1In0.9O4",
+    "precursors": [
+      "BaCO3",
+      "In2O3",
+      "La2O3",
+      "Sc2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1134/S1023193521080127",
+    "physical_basis": "Source publication (DOI 10.1134/S1023193521080127) documents successful experimental solid-state ceramic synthesis of target 'Ba1La1Sc0.1In0.9O4' from precursors ['BaCO3', 'In2O3', 'La2O3', 'Sc2O3'] under air atmosphere at 1300.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1134/S1023193521080127."
+  },
+  {
+    "cid": "pos_013",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "LiMoPO6",
+    "precursors": [
+      "Li2CO3",
+      "MoO3",
+      "PH6NO4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 580.0,
+    "doi": "10.1039/C9DT03451J",
+    "physical_basis": "Source publication (DOI 10.1039/C9DT03451J) documents successful experimental solid-state ceramic synthesis of target 'LiMoPO6' from precursors ['Li2CO3', 'MoO3', 'PH6NO4'] under air atmosphere at 580.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C9DT03451J."
+  },
+  {
+    "cid": "pos_014",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ca6.25V7Pb4.25O28",
+    "precursors": [
+      "CaCO3",
+      "PbO",
+      "V2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 899.9,
+    "doi": "10.1016/j.ssi.2020.115518",
+    "physical_basis": "Source publication (DOI 10.1016/j.ssi.2020.115518) documents successful experimental solid-state ceramic synthesis of target 'Ca6.25V7Pb4.25O28' from precursors ['CaCO3', 'PbO', 'V2O5'] under air atmosphere at 899.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ssi.2020.115518."
+  },
+  {
+    "cid": "pos_015",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "K0.12Na0.54Nb4Ag0.34As1O13",
+    "precursors": [
+      "AgNO3",
+      "As2O5",
+      "K2CO3",
+      "Na2CO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "doi": "10.1016/j.solidstatesciences.2022.107106",
+    "physical_basis": "Source publication (DOI 10.1016/j.solidstatesciences.2022.107106) documents successful experimental solid-state ceramic synthesis of target 'K0.12Na0.54Nb4Ag0.34As1O13' from precursors ['AgNO3', 'As2O5', 'K2CO3', 'Na2CO3', 'Nb2O5'] under air atmosphere at 800.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.solidstatesciences.2022.107106."
+  },
+  {
+    "cid": "pos_016",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn0.96Cu0.04Mo1O4",
+    "precursors": [
+      "CuO",
+      "MoO3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1016/j.jallcom.2023.169348",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2023.169348) documents successful experimental solid-state ceramic synthesis of target 'Zn0.96Cu0.04Mo1O4' from precursors ['CuO', 'MoO3', 'ZnO'] under air atmosphere at 850.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2023.169348."
+  },
+  {
+    "cid": "pos_017",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sr0.95Ti1Bi0.05O3",
+    "precursors": [
+      "Bi2O3",
+      "SrCO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "doi": "10.1007/s10854-023-10039-z",
+    "physical_basis": "Source publication (DOI 10.1007/s10854-023-10039-z) documents successful experimental solid-state ceramic synthesis of target 'Sr0.95Ti1Bi0.05O3' from precursors ['Bi2O3', 'SrCO3', 'TiO2'] under air atmosphere at 1250.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1007/s10854-023-10039-z."
+  },
+  {
+    "cid": "pos_018",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "La0.9Nd0.1Gd1Zr2O7",
+    "precursors": [
+      "Gd2O3",
+      "La2O3",
+      "Nd2O3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1850.0,
+    "doi": "10.1016/j.ceramint.2020.05.305",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2020.05.305) documents successful experimental solid-state ceramic synthesis of target 'La0.9Nd0.1Gd1Zr2O7' from precursors ['Gd2O3', 'La2O3', 'Nd2O3', 'ZrO2'] under air atmosphere at 1850.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.05.305."
+  },
+  {
+    "cid": "pos_019",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li3.2Si0.2P0.8O4",
+    "precursors": [
+      "Li2CO3",
+      "PH9(NO2)2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2TA07825B",
+    "physical_basis": "Source publication (DOI 10.1039/D2TA07825B) documents successful experimental solid-state ceramic synthesis of target 'Li3.2Si0.2P0.8O4' from precursors ['Li2CO3', 'PH9(NO2)2', 'SiO2'] under air atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2TA07825B."
+  },
+  {
+    "cid": "pos_020",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "YVSnBi2O9",
+    "precursors": [
+      "Bi2O3",
+      "SnO2",
+      "V2O5",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.ceramint.2020.07.270",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2020.07.270) documents successful experimental solid-state ceramic synthesis of target 'YVSnBi2O9' from precursors ['Bi2O3', 'SnO2', 'V2O5', 'Y2O3'] under air atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.07.270."
+  },
+  {
+    "cid": "pos_021",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ti0.97Nb2Zn1Ge0.03O8",
+    "precursors": [
+      "GeO2",
+      "Nb2O5",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1120.0,
+    "doi": "10.1016/j.jeurceramsoc.2020.09.008",
+    "physical_basis": "Source publication (DOI 10.1016/j.jeurceramsoc.2020.09.008) documents successful experimental solid-state ceramic synthesis of target 'Ti0.97Nb2Zn1Ge0.03O8' from precursors ['GeO2', 'Nb2O5', 'TiO2', 'ZnO'] under air atmosphere at 1120.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2020.09.008."
+  },
+  {
+    "cid": "pos_022",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ti0.01Mo0.99O3",
+    "precursors": [
+      "MoO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.matpr.2022.08.244",
+    "physical_basis": "Source publication (DOI 10.1016/j.matpr.2022.08.244) documents successful experimental solid-state ceramic synthesis of target 'Ti0.01Mo0.99O3' from precursors ['MoO3', 'TiO2'] under air atmosphere at 750.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2022.08.244."
+  },
+  {
+    "cid": "pos_023",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Gd2.88Ho0.03Tm0.09Al2Ga3O12",
+    "precursors": [
+      "Al2O3",
+      "Ga2O3",
+      "Gd2O3",
+      "Ho2O3",
+      "Tm2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1500.0,
+    "doi": "10.1016/j.jcrysgro.2022.126948",
+    "physical_basis": "Source publication (DOI 10.1016/j.jcrysgro.2022.126948) documents successful experimental solid-state ceramic synthesis of target 'Gd2.88Ho0.03Tm0.09Al2Ga3O12' from precursors ['Al2O3', 'Ga2O3', 'Gd2O3', 'Ho2O3', 'Tm2O3'] under air atmosphere at 1500.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jcrysgro.2022.126948."
+  },
+  {
+    "cid": "pos_024",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "BaGa2Fe10O19",
+    "precursors": [
+      "BaCO3",
+      "Fe2O3",
+      "Ga2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.jmmm.2021.168483",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmmm.2021.168483) documents successful experimental solid-state ceramic synthesis of target 'BaGa2Fe10O19' from precursors ['BaCO3', 'Fe2O3', 'Ga2O3'] under air atmosphere at 1150.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.168483."
+  },
+  {
+    "cid": "pos_025",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba3Y2O6",
+    "precursors": [
+      "BaCO3",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1312.9,
+    "doi": "10.1016/j.ceramint.2022.06.198",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2022.06.198) documents successful experimental solid-state ceramic synthesis of target 'Ba3Y2O6' from precursors ['BaCO3', 'Y2O3'] under air atmosphere at 1312.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2022.06.198."
+  },
+  {
+    "cid": "pos_026",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "K2Sr(PO3)4",
+    "precursors": [
+      "K2CO3",
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 650.0,
+    "doi": "10.1039/C9DT02842K",
+    "physical_basis": "Source publication (DOI 10.1039/C9DT02842K) documents successful experimental solid-state ceramic synthesis of target 'K2Sr(PO3)4' from precursors ['K2CO3', 'PH6NO4', 'SrCO3'] under air atmosphere at 650.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C9DT02842K."
+  },
+  {
+    "cid": "pos_027",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sr0.2Ca0.1La0.5Pr0.2Mn1O3",
+    "precursors": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "Pr6O11",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1199.8,
+    "doi": "10.1016/j.jallcom.2020.154292",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2020.154292) documents successful experimental solid-state ceramic synthesis of target 'Sr0.2Ca0.1La0.5Pr0.2Mn1O3' from precursors ['CaCO3', 'La2O3', 'MnO2', 'Pr6O11', 'SrCO3'] under air atmosphere at 1199.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.154292."
+  },
+  {
+    "cid": "pos_028",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "La0.75Gd0.25Fe1O3",
+    "precursors": [
+      "Fe2O3",
+      "Gd2O3",
+      "La2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1016/j.matpr.2022.02.271",
+    "physical_basis": "Source publication (DOI 10.1016/j.matpr.2022.02.271) documents successful experimental solid-state ceramic synthesis of target 'La0.75Gd0.25Fe1O3' from precursors ['Fe2O3', 'Gd2O3', 'La2O3'] under air atmosphere at 1300.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2022.02.271."
+  },
+  {
+    "cid": "pos_029",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba0.95Ca0.045Zr0.12Ti0.875Sn0.01O3",
+    "precursors": [
+      "BaO",
+      "CaO",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "doi": "10.1016/j.jeurceramsoc.2023.01.051",
+    "physical_basis": "Source publication (DOI 10.1016/j.jeurceramsoc.2023.01.051) documents successful experimental solid-state ceramic synthesis of target 'Ba0.95Ca0.045Zr0.12Ti0.875Sn0.01O3' from precursors ['BaO', 'CaO', 'SnO2', 'TiO2', 'ZrO2'] under air atmosphere at 1350.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2023.01.051."
+  },
+  {
+    "cid": "pos_030",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na3.89Ca0.67Ti0.77Al0.23P3O12",
+    "precursors": [
+      "Al2O3",
+      "CaCO3",
+      "Na2CO3",
+      "PH9(NO2)2",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.molstruc.2023.135129",
+    "physical_basis": "Source publication (DOI 10.1016/j.molstruc.2023.135129) documents successful experimental solid-state ceramic synthesis of target 'Na3.89Ca0.67Ti0.77Al0.23P3O12' from precursors ['Al2O3', 'CaCO3', 'Na2CO3', 'PH9(NO2)2', 'TiO2'] under air atmosphere at 1050.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.molstruc.2023.135129."
+  },
+  {
+    "cid": "pos_031",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Pr2Mo2O9",
+    "precursors": [
+      "MoO3",
+      "Pr2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "doi": "10.1039/C9DT01192G",
+    "physical_basis": "Source publication (DOI 10.1039/C9DT01192G) documents successful experimental solid-state ceramic synthesis of target 'Pr2Mo2O9' from precursors ['MoO3', 'Pr2O3'] under air atmosphere at 1000.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C9DT01192G."
+  },
+  {
+    "cid": "pos_032",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ca0.5Pr0.5Mn0.9V0.1O3",
+    "precursors": [
+      "CaCO3",
+      "MnO2",
+      "Pr6O11",
+      "V2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1299.8,
+    "doi": "10.1016/j.jmmm.2021.167738",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmmm.2021.167738) documents successful experimental solid-state ceramic synthesis of target 'Ca0.5Pr0.5Mn0.9V0.1O3' from precursors ['CaCO3', 'MnO2', 'Pr6O11', 'V2O5'] under air atmosphere at 1299.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.167738."
+  },
+  {
+    "cid": "pos_033",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mg0.75Nb1.5Bi1.5O6.75",
+    "precursors": [
+      "Bi2O3",
+      "MgO",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1080.0,
+    "doi": "10.1016/j.ceramint.2021.07.187",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2021.07.187) documents successful experimental solid-state ceramic synthesis of target 'Mg0.75Nb1.5Bi1.5O6.75' from precursors ['Bi2O3', 'MgO', 'Nb2O5'] under air atmosphere at 1080.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2021.07.187."
+  },
+  {
+    "cid": "pos_034",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sm0.08Sc0.03Fe0.97Bi0.92O3",
+    "precursors": [
+      "Bi2O3",
+      "Fe2O3",
+      "Sc2O3",
+      "Sm2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 870.0,
+    "doi": "10.1016/j.jallcom.2019.03.132",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.03.132) documents successful experimental solid-state ceramic synthesis of target 'Sm0.08Sc0.03Fe0.97Bi0.92O3' from precursors ['Bi2O3', 'Fe2O3', 'Sc2O3', 'Sm2O3'] under air atmosphere at 870.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.03.132."
+  },
+  {
+    "cid": "pos_035",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na0.1Sr9.8Eu0.1P6O24F2",
+    "precursors": [
+      "Eu2O3",
+      "H5NF2",
+      "NaF",
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 799.9,
+    "doi": "10.1016/j.jallcom.2019.151906",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.151906) documents successful experimental solid-state ceramic synthesis of target 'Na0.1Sr9.8Eu0.1P6O24F2' from precursors ['Eu2O3', 'H5NF2', 'NaF', 'PH6NO4', 'SrCO3'] under air atmosphere at 799.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.151906."
+  },
+  {
+    "cid": "pos_036",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li6.4La3Zr1.6Ta0.4O12",
+    "precursors": [
+      "La2O3",
+      "LiH3O2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1260.0,
+    "doi": "10.1016/j.jpowsour.2020.228379",
+    "physical_basis": "Source publication (DOI 10.1016/j.jpowsour.2020.228379) documents successful experimental solid-state ceramic synthesis of target 'Li6.4La3Zr1.6Ta0.4O12' from precursors ['La2O3', 'LiH3O2', 'Ta2O5', 'ZrO2'] under air atmosphere at 1260.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jpowsour.2020.228379."
+  },
+  {
+    "cid": "pos_037",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Rb2Mo3O10",
+    "precursors": [
+      "MoO3",
+      "Rb2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 520.0,
+    "doi": "10.1016/j.jssc.2022.122953",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2022.122953) documents successful experimental solid-state ceramic synthesis of target 'Rb2Mo3O10' from precursors ['MoO3', 'Rb2CO3'] under air atmosphere at 520.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2022.122953."
+  },
+  {
+    "cid": "pos_038",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ca0.37La0.43Ti0.94Ni0.06O3",
+    "precursors": [
+      "CaCO3",
+      "La2O3",
+      "NiH18(NO6)3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1400.0,
+    "doi": "10.1016/j.apcatb.2019.117950",
+    "physical_basis": "Source publication (DOI 10.1016/j.apcatb.2019.117950) documents successful experimental solid-state ceramic synthesis of target 'Ca0.37La0.43Ti0.94Ni0.06O3' from precursors ['CaCO3', 'La2O3', 'NiH18(NO6)3', 'TiO2'] under air atmosphere at 1400.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.apcatb.2019.117950."
+  },
+  {
+    "cid": "pos_039",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "YbNb(PbO3)2",
+    "precursors": [
+      "Nb2O5",
+      "PbO",
+      "Yb2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1016/j.matpr.2020.05.743",
+    "physical_basis": "Source publication (DOI 10.1016/j.matpr.2020.05.743) documents successful experimental solid-state ceramic synthesis of target 'YbNb(PbO3)2' from precursors ['Nb2O5', 'PbO', 'Yb2O3'] under air atmosphere at 1300.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2020.05.743."
+  },
+  {
+    "cid": "pos_040",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "K0.55W1O3.275",
+    "precursors": [
+      "K2CO3",
+      "WO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.ssc.2020.114107",
+    "physical_basis": "Source publication (DOI 10.1016/j.ssc.2020.114107) documents successful experimental solid-state ceramic synthesis of target 'K0.55W1O3.275' from precursors ['K2CO3', 'WO3'] under air atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ssc.2020.114107."
+  },
+  {
+    "cid": "pos_041",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sr0.1Ca0.6La0.6Fe12.4Co0.4O19",
+    "precursors": [
+      "CaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "La2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1260.0,
+    "doi": "10.1088/2053-1591/ab89da",
+    "physical_basis": "Source publication (DOI 10.1088/2053-1591/ab89da) documents successful experimental solid-state ceramic synthesis of target 'Sr0.1Ca0.6La0.6Fe12.4Co0.4O19' from precursors ['CaCO3', 'Co3O4', 'Fe2O3', 'La2O3', 'SrCO3'] under air atmosphere at 1260.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/2053-1591/ab89da."
+  },
+  {
+    "cid": "pos_042",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ce7Nd3Ta2O23.5",
+    "precursors": [
+      "CeO2",
+      "Nd2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 999.9,
+    "doi": "10.1016/j.ceramint.2019.12.136",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2019.12.136) documents successful experimental solid-state ceramic synthesis of target 'Ce7Nd3Ta2O23.5' from precursors ['CeO2', 'Nd2O3', 'Ta2O5'] under air atmosphere at 999.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2019.12.136."
+  },
+  {
+    "cid": "pos_043",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li0.35Ti0.15Mn0.05Zn0.3Fe2.15O4",
+    "precursors": [
+      "Fe2O3",
+      "Li2CO3",
+      "Mn3O4",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 920.0,
+    "doi": "10.1016/j.jallcom.2019.05.102",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.05.102) documents successful experimental solid-state ceramic synthesis of target 'Li0.35Ti0.15Mn0.05Zn0.3Fe2.15O4' from precursors ['Fe2O3', 'Li2CO3', 'Mn3O4', 'TiO2', 'ZnO'] under air atmosphere at 920.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.05.102."
+  },
+  {
+    "cid": "pos_044",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Eu0.005Y0.995Br1O1",
+    "precursors": [
+      "Eu2O3",
+      "H4BrN",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "doi": "10.1063/5.0049826",
+    "physical_basis": "Source publication (DOI 10.1063/5.0049826) documents successful experimental solid-state ceramic synthesis of target 'Eu0.005Y0.995Br1O1' from precursors ['Eu2O3', 'H4BrN', 'Y2O3'] under air atmosphere at 500.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/5.0049826."
+  },
+  {
+    "cid": "pos_045",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba0.37Nb2Pb0.63O6",
+    "precursors": [
+      "BaCO3",
+      "Nb2O5",
+      "PbO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1270.0,
+    "doi": "10.1063/1.5067243",
+    "physical_basis": "Source publication (DOI 10.1063/1.5067243) documents successful experimental solid-state ceramic synthesis of target 'Ba0.37Nb2Pb0.63O6' from precursors ['BaCO3', 'Nb2O5', 'PbO'] under air atmosphere at 1270.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/1.5067243."
+  },
+  {
+    "cid": "pos_046",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn1.7In1Cu1.3S4",
+    "precursors": [
+      "Cu",
+      "In",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1039/D1DT03218F",
+    "physical_basis": "Source publication (DOI 10.1039/D1DT03218F) documents successful experimental solid-state ceramic synthesis of target 'Zn1.7In1Cu1.3S4' from precursors ['Cu', 'In', 'S', 'Zn'] under vacuum atmosphere at 699.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D1DT03218F."
+  },
+  {
+    "cid": "pos_047",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "K3Re(PS4)2",
+    "precursors": [
+      "K",
+      "P",
+      "Re2S3",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 650.0,
+    "doi": "10.1016/j.mtphys.2022.100885",
+    "physical_basis": "Source publication (DOI 10.1016/j.mtphys.2022.100885) documents successful experimental solid-state ceramic synthesis of target 'K3Re(PS4)2' from precursors ['K', 'P', 'Re2S3', 'S'] under vacuum atmosphere at 650.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2022.100885."
+  },
+  {
+    "cid": "pos_048",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "SrLiSbS3",
+    "precursors": [
+      "Li",
+      "S",
+      "Sb",
+      "Sr"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2DT01698B",
+    "physical_basis": "Source publication (DOI 10.1039/D2DT01698B) documents successful experimental solid-state ceramic synthesis of target 'SrLiSbS3' from precursors ['Li', 'S', 'Sb', 'Sr'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2DT01698B."
+  },
+  {
+    "cid": "pos_049",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "In2Ag2GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "In",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 850.0,
+    "doi": "10.1039/D2QI00795A",
+    "physical_basis": "Source publication (DOI 10.1039/D2QI00795A) documents successful experimental solid-state ceramic synthesis of target 'In2Ag2GeS6' from precursors ['Ag', 'Ge', 'In', 'S'] under vacuum atmosphere at 850.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2QI00795A."
+  },
+  {
+    "cid": "pos_050",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "CuBiPdS3",
+    "precursors": [
+      "Bi",
+      "Cu",
+      "Pd",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2019.04.120",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.04.120) documents successful experimental solid-state ceramic synthesis of target 'CuBiPdS3' from precursors ['Bi', 'Cu', 'Pd', 'S'] under vacuum atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.04.120."
+  },
+  {
+    "cid": "pos_051",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn0.6Cd0.4Cu2Sn1S4",
+    "precursors": [
+      "Cd",
+      "Cu",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 976.9,
+    "doi": "10.1088/1367-2630/ac8b9f",
+    "physical_basis": "Source publication (DOI 10.1088/1367-2630/ac8b9f) documents successful experimental solid-state ceramic synthesis of target 'Zn0.6Cd0.4Cu2Sn1S4' from precursors ['Cd', 'Cu', 'S', 'Sn', 'Zn'] under vacuum atmosphere at 976.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1367-2630/ac8b9f."
+  },
+  {
+    "cid": "pos_052",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li6.96Si1.71Sn1.55P0.8S12",
+    "precursors": [
+      "Li2S",
+      "P2S5",
+      "SiS2",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 499.9,
+    "doi": "10.1016/j.ssi.2020.115458",
+    "physical_basis": "Source publication (DOI 10.1016/j.ssi.2020.115458) documents successful experimental solid-state ceramic synthesis of target 'Li6.96Si1.71Sn1.55P0.8S12' from precursors ['Li2S', 'P2S5', 'SiS2', 'SnS2'] under vacuum atmosphere at 499.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ssi.2020.115458."
+  },
+  {
+    "cid": "pos_053",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cu3Sb1S3.25",
+    "precursors": [
+      "Cu",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 349.9,
+    "doi": "10.1039/C8TC05301D",
+    "physical_basis": "Source publication (DOI 10.1039/C8TC05301D) documents successful experimental solid-state ceramic synthesis of target 'Cu3Sb1S3.25' from precursors ['Cu', 'S', 'Sb'] under vacuum atmosphere at 349.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C8TC05301D."
+  },
+  {
+    "cid": "pos_054",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sr(BiS2)2",
+    "precursors": [
+      "Bi",
+      "S",
+      "Sr"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "doi": "10.1016/j.jssc.2022.123250",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2022.123250) documents successful experimental solid-state ceramic synthesis of target 'Sr(BiS2)2' from precursors ['Bi', 'S', 'Sr'] under vacuum atmosphere at 799.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2022.123250."
+  },
+  {
+    "cid": "pos_055",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "MnCu2SnS4",
+    "precursors": [
+      "Cu",
+      "MnSn",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1100.0,
+    "doi": "10.1134/S0020168521100034",
+    "physical_basis": "Source publication (DOI 10.1134/S0020168521100034) documents successful experimental solid-state ceramic synthesis of target 'MnCu2SnS4' from precursors ['Cu', 'MnSn', 'S'] under vacuum atmosphere at 1100.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1134/S0020168521100034."
+  },
+  {
+    "cid": "pos_056",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "La6Cd0.75Ga2S11.5Cl2.5",
+    "precursors": [
+      "CdS",
+      "Ga2S3",
+      "La2S3",
+      "LaCl3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D0CE01852J",
+    "physical_basis": "Source publication (DOI 10.1039/D0CE01852J) documents successful experimental solid-state ceramic synthesis of target 'La6Cd0.75Ga2S11.5Cl2.5' from precursors ['CdS', 'Ga2S3', 'La2S3', 'LaCl3'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D0CE01852J."
+  },
+  {
+    "cid": "pos_057",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "MnCu2GeS4",
+    "precursors": [
+      "Cu",
+      "Ge",
+      "Mn",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 850.0,
+    "doi": "10.1039/D1DT02535J",
+    "physical_basis": "Source publication (DOI 10.1039/D1DT02535J) documents successful experimental solid-state ceramic synthesis of target 'MnCu2GeS4' from precursors ['Cu', 'Ge', 'Mn', 'S'] under vacuum atmosphere at 850.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D1DT02535J."
+  },
+  {
+    "cid": "pos_058",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na2Ga4S7",
+    "precursors": [
+      "Ga",
+      "Na",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2DT00295G",
+    "physical_basis": "Source publication (DOI 10.1039/D2DT00295G) documents successful experimental solid-state ceramic synthesis of target 'Na2Ga4S7' from precursors ['Ga', 'Na', 'S'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2DT00295G."
+  },
+  {
+    "cid": "pos_059",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ag2SnS3",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.jcrysgro.2020.125967",
+    "physical_basis": "Source publication (DOI 10.1016/j.jcrysgro.2020.125967) documents successful experimental solid-state ceramic synthesis of target 'Ag2SnS3' from precursors ['Ag', 'S', 'Sn'] under vacuum atmosphere at 1050.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jcrysgro.2020.125967."
+  },
+  {
+    "cid": "pos_060",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ag8GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1006.9,
+    "doi": "10.1016/j.jpcs.2022.110828",
+    "physical_basis": "Source publication (DOI 10.1016/j.jpcs.2022.110828) documents successful experimental solid-state ceramic synthesis of target 'Ag8GeS6' from precursors ['Ag', 'Ge', 'S'] under vacuum atmosphere at 1006.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jpcs.2022.110828."
+  },
+  {
+    "cid": "pos_061",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba7(Fe3S7)2",
+    "precursors": [
+      "BaS",
+      "Fe",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1099.8,
+    "doi": "10.1007/s10948-021-05829-7",
+    "physical_basis": "Source publication (DOI 10.1007/s10948-021-05829-7) documents successful experimental solid-state ceramic synthesis of target 'Ba7(Fe3S7)2' from precursors ['BaS', 'Fe', 'S'] under vacuum atmosphere at 1099.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1007/s10948-021-05829-7."
+  },
+  {
+    "cid": "pos_062",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na10Sn(SbS6)2",
+    "precursors": [
+      "Na2S",
+      "S",
+      "Sb",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 550.0,
+    "doi": "10.1016/j.cej.2020.127692",
+    "physical_basis": "Source publication (DOI 10.1016/j.cej.2020.127692) documents successful experimental solid-state ceramic synthesis of target 'Na10Sn(SbS6)2' from precursors ['Na2S', 'S', 'Sb', 'SnS2'] under vacuum atmosphere at 550.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2020.127692."
+  },
+  {
+    "cid": "pos_063",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cu1.9Sn0.38Ge0.62S3",
+    "precursors": [
+      "Cu2S",
+      "GeS2",
+      "S",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "doi": "10.1039/D1SE00914A",
+    "physical_basis": "Source publication (DOI 10.1039/D1SE00914A) documents successful experimental solid-state ceramic synthesis of target 'Cu1.9Sn0.38Ge0.62S3' from precursors ['Cu2S', 'GeS2', 'S', 'SnS2'] under vacuum atmosphere at 800.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D1SE00914A."
+  },
+  {
+    "cid": "pos_064",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba2FeS3",
+    "precursors": [
+      "BaS",
+      "FeS"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2020.157839",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2020.157839) documents successful experimental solid-state ceramic synthesis of target 'Ba2FeS3' from precursors ['BaS', 'FeS'] under vacuum atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.157839."
+  },
+  {
+    "cid": "pos_065",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ce3Ge2S8I",
+    "precursors": [
+      "Ce",
+      "Ge",
+      "I",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jssc.2019.03.034",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2019.03.034) documents successful experimental solid-state ceramic synthesis of target 'Ce3Ge2S8I' from precursors ['Ce', 'Ge', 'I', 'S'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2019.03.034."
+  },
+  {
+    "cid": "pos_066",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cu13.5Sb4S13",
+    "precursors": [
+      "Cu",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.mtphys.2021.100590",
+    "physical_basis": "Source publication (DOI 10.1016/j.mtphys.2021.100590) documents successful experimental solid-state ceramic synthesis of target 'Cu13.5Sb4S13' from precursors ['Cu', 'S', 'Sb'] under vacuum atmosphere at 699.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2021.100590."
+  },
+  {
+    "cid": "pos_067",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li6.5Ge0.5Sb0.5S5I1",
+    "precursors": [
+      "GeS2",
+      "Li2S",
+      "LiI",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 500.0,
+    "doi": "10.1016/j.apmt.2023.101770",
+    "physical_basis": "Source publication (DOI 10.1016/j.apmt.2023.101770) documents successful experimental solid-state ceramic synthesis of target 'Li6.5Ge0.5Sb0.5S5I1' from precursors ['GeS2', 'Li2S', 'LiI', 'S', 'Sb2S3'] under vacuum atmosphere at 500.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.apmt.2023.101770."
+  },
+  {
+    "cid": "pos_068",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ta2Ni3S8",
+    "precursors": [
+      "Ni",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.jallcom.2022.166752",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2022.166752) documents successful experimental solid-state ceramic synthesis of target 'Ta2Ni3S8' from precursors ['Ni', 'S', 'Ta'] under vacuum atmosphere at 750.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2022.166752."
+  },
+  {
+    "cid": "pos_069",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Na3.1Ge0.1Sb0.9S4",
+    "precursors": [
+      "GeS2",
+      "Na2H18SO9",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2022.165229",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2022.165229) documents successful experimental solid-state ceramic synthesis of target 'Na3.1Ge0.1Sb0.9S4' from precursors ['GeS2', 'Na2H18SO9', 'S', 'Sb2S3'] under vacuum atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2022.165229."
+  },
+  {
+    "cid": "pos_070",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "K2Ba3Ge3S9Cl2",
+    "precursors": [
+      "Ba",
+      "Ge",
+      "KCl",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1016/j.jallcom.2021.162602",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2021.162602) documents successful experimental solid-state ceramic synthesis of target 'K2Ba3Ge3S9Cl2' from precursors ['Ba', 'Ge', 'KCl', 'S'] under vacuum atmosphere at 949.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2021.162602."
+  },
+  {
+    "cid": "pos_071",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mn1.06Te1",
+    "precursors": [
+      "Mn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.nanoen.2020.105649",
+    "physical_basis": "Source publication (DOI 10.1016/j.nanoen.2020.105649) documents successful experimental solid-state ceramic synthesis of target 'Mn1.06Te1' from precursors ['Mn', 'Te'] under vacuum atmosphere at 699.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.nanoen.2020.105649."
+  },
+  {
+    "cid": "pos_072",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn0.04Ge0.9Bi0.06Te1",
+    "precursors": [
+      "Bi",
+      "Ge",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1039/D0TA08700A",
+    "physical_basis": "Source publication (DOI 10.1039/D0TA08700A) documents successful experimental solid-state ceramic synthesis of target 'Zn0.04Ge0.9Bi0.06Te1' from precursors ['Bi', 'Ge', 'Te', 'Zn'] under vacuum atmosphere at 949.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D0TA08700A."
+  },
+  {
+    "cid": "pos_073",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cu3TeSe",
+    "precursors": [
+      "Cu",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1100.0,
+    "doi": "10.1007/s11669-023-01032-4",
+    "physical_basis": "Source publication (DOI 10.1007/s11669-023-01032-4) documents successful experimental solid-state ceramic synthesis of target 'Cu3TeSe' from precursors ['Cu', 'Se', 'Te'] under vacuum atmosphere at 1100.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1007/s11669-023-01032-4."
+  },
+  {
+    "cid": "pos_074",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cr4.8Te8",
+    "precursors": [
+      "Cr",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 920.0,
+    "doi": "10.1088/1361-648X/abf388",
+    "physical_basis": "Source publication (DOI 10.1088/1361-648X/abf388) documents successful experimental solid-state ceramic synthesis of target 'Cr4.8Te8' from precursors ['Cr', 'Te'] under vacuum atmosphere at 920.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1361-648X/abf388."
+  },
+  {
+    "cid": "pos_075",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ge0.927Bi0.049Te1",
+    "precursors": [
+      "Bi",
+      "Ge",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "doi": "10.1038/s41467-022-33330-9",
+    "physical_basis": "Source publication (DOI 10.1038/s41467-022-33330-9) documents successful experimental solid-state ceramic synthesis of target 'Ge0.927Bi0.049Te1' from precursors ['Bi', 'Ge', 'Te'] under vacuum atmosphere at 999.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1038/s41467-022-33330-9."
+  },
+  {
+    "cid": "pos_076",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Y0.015Cu0.01Bi1.985Te2.7Se0.3",
+    "precursors": [
+      "Bi",
+      "Cu",
+      "Se",
+      "Te",
+      "Y"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1016/j.mtphys.2023.100986",
+    "physical_basis": "Source publication (DOI 10.1016/j.mtphys.2023.100986) documents successful experimental solid-state ceramic synthesis of target 'Y0.015Cu0.01Bi1.985Te2.7Se0.3' from precursors ['Bi', 'Cu', 'Se', 'Te', 'Y'] under vacuum atmosphere at 1049.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2023.100986."
+  },
+  {
+    "cid": "pos_077",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ba1Cu5.74Te6.54Se0.46",
+    "precursors": [
+      "Ba",
+      "Cu",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 749.9,
+    "doi": "10.1039/C9DT01616C",
+    "physical_basis": "Source publication (DOI 10.1039/C9DT01616C) documents successful experimental solid-state ceramic synthesis of target 'Ba1Cu5.74Te6.54Se0.46' from precursors ['Ba', 'Cu', 'Se', 'Te'] under vacuum atmosphere at 749.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C9DT01616C."
+  },
+  {
+    "cid": "pos_078",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li4.37Ga0.89Sn0.24Se4",
+    "precursors": [
+      "Ga",
+      "Li2Se",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1039/D2DT02843C",
+    "physical_basis": "Source publication (DOI 10.1039/D2DT02843C) documents successful experimental solid-state ceramic synthesis of target 'Li4.37Ga0.89Sn0.24Se4' from precursors ['Ga', 'Li2Se', 'Se', 'Sn'] under vacuum atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2DT02843C."
+  },
+  {
+    "cid": "pos_079",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "SrZnSnSe4",
+    "precursors": [
+      "Se",
+      "SnSe",
+      "SrSe",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 650.0,
+    "doi": "10.1016/j.jssc.2021.122092",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2021.122092) documents successful experimental solid-state ceramic synthesis of target 'SrZnSnSe4' from precursors ['Se', 'SnSe', 'SrSe', 'Zn'] under vacuum atmosphere at 650.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2021.122092."
+  },
+  {
+    "cid": "pos_080",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "MnBi4Te7",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1002/adma.202001815",
+    "physical_basis": "Source publication (DOI 10.1002/adma.202001815) documents successful experimental solid-state ceramic synthesis of target 'MnBi4Te7' from precursors ['Bi', 'Mn', 'Te'] under vacuum atmosphere at 1000.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1002/adma.202001815."
+  },
+  {
+    "cid": "pos_081",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cu2SnTe3",
+    "precursors": [
+      "Cu",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.jssc.2020.121566",
+    "physical_basis": "Source publication (DOI 10.1016/j.jssc.2020.121566) documents successful experimental solid-state ceramic synthesis of target 'Cu2SnTe3' from precursors ['Cu', 'Sn', 'Te'] under vacuum atmosphere at 699.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2020.121566."
+  },
+  {
+    "cid": "pos_082",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Fe1.04Te1",
+    "precursors": [
+      "Fe",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 450.0,
+    "doi": "10.1016/j.jpcs.2019.109311",
+    "physical_basis": "Source publication (DOI 10.1016/j.jpcs.2019.109311) documents successful experimental solid-state ceramic synthesis of target 'Fe1.04Te1' from precursors ['Fe', 'Te'] under vacuum atmosphere at 450.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jpcs.2019.109311."
+  },
+  {
+    "cid": "pos_083",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sb0.03Te1Pb0.97",
+    "precursors": [
+      "Pb",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1039/D2NR04419F",
+    "physical_basis": "Source publication (DOI 10.1039/D2NR04419F) documents successful experimental solid-state ceramic synthesis of target 'Sb0.03Te1Pb0.97' from precursors ['Pb', 'Sb', 'Te'] under vacuum atmosphere at 1049.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2NR04419F."
+  },
+  {
+    "cid": "pos_084",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Er(CuTe)3",
+    "precursors": [
+      "Cu",
+      "Er",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1259.8,
+    "doi": "10.1016/j.mtphys.2020.100180",
+    "physical_basis": "Source publication (DOI 10.1016/j.mtphys.2020.100180) documents successful experimental solid-state ceramic synthesis of target 'Er(CuTe)3' from precursors ['Cu', 'Er', 'Te'] under vacuum atmosphere at 1259.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2020.100180."
+  },
+  {
+    "cid": "pos_085",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Co0.1Bi2Se3",
+    "precursors": [
+      "Bi2Se3",
+      "Co"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "doi": "10.1007/s10948-019-5006-7",
+    "physical_basis": "Source publication (DOI 10.1007/s10948-019-5006-7) documents successful experimental solid-state ceramic synthesis of target 'Co0.1Bi2Se3' from precursors ['Bi2Se3', 'Co'] under vacuum atmosphere at 950.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1007/s10948-019-5006-7."
+  },
+  {
+    "cid": "pos_086",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Fe1.087Te1",
+    "precursors": [
+      "Fe",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 780.0,
+    "doi": "10.1016/j.physb.2019.411875",
+    "physical_basis": "Source publication (DOI 10.1016/j.physb.2019.411875) documents successful experimental solid-state ceramic synthesis of target 'Fe1.087Te1' from precursors ['Fe', 'Te'] under vacuum atmosphere at 780.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.physb.2019.411875."
+  },
+  {
+    "cid": "pos_087",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cd0.0384Cu0.08Sn0.8256Sb0.096Te0.96Se0.04",
+    "precursors": [
+      "Cd",
+      "Cu2Se",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1016/j.cej.2022.139916",
+    "physical_basis": "Source publication (DOI 10.1016/j.cej.2022.139916) documents successful experimental solid-state ceramic synthesis of target 'Cd0.0384Cu0.08Sn0.8256Sb0.096Te0.96Se0.04' from precursors ['Cd', 'Cu2Se', 'Sb', 'Sn', 'Te'] under vacuum atmosphere at 949.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2022.139916."
+  },
+  {
+    "cid": "pos_088",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn2In3Cu3Te8",
+    "precursors": [
+      "Cu",
+      "In",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "doi": "10.1016/j.jmat.2020.09.005",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmat.2020.09.005) documents successful experimental solid-state ceramic synthesis of target 'Zn2In3Cu3Te8' from precursors ['Cu', 'In', 'Te', 'Zn'] under vacuum atmosphere at 899.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmat.2020.09.005."
+  },
+  {
+    "cid": "pos_089",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Bi0.42Sb1.58Te3",
+    "precursors": [
+      "Bi",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 389.9,
+    "doi": "10.1039/D0TA09795K",
+    "physical_basis": "Source publication (DOI 10.1039/D0TA09795K) documents successful experimental solid-state ceramic synthesis of target 'Bi0.42Sb1.58Te3' from precursors ['Bi', 'Sb', 'Te'] under vacuum atmosphere at 389.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D0TA09795K."
+  },
+  {
+    "cid": "pos_090",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Bi0.005Te1Pb0.995",
+    "precursors": [
+      "Bi",
+      "Pb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1063/5.0013039",
+    "physical_basis": "Source publication (DOI 10.1063/5.0013039) documents successful experimental solid-state ceramic synthesis of target 'Bi0.005Te1Pb0.995' from precursors ['Bi', 'Pb', 'Te'] under vacuum atmosphere at 1049.8 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/5.0013039."
+  },
+  {
+    "cid": "pos_091",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Nb0.9Bi1.2Se3",
+    "precursors": [
+      "Bi",
+      "Nb",
+      "Se"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.ssc.2020.114051",
+    "physical_basis": "Source publication (DOI 10.1016/j.ssc.2020.114051) documents successful experimental solid-state ceramic synthesis of target 'Nb0.9Bi1.2Se3' from precursors ['Bi', 'Nb', 'Se'] under vacuum atmosphere at 700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ssc.2020.114051."
+  },
+  {
+    "cid": "pos_092",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cr0.91Sb0.1Te0.9",
+    "precursors": [
+      "Cr",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "doi": "10.1063/5.0080124",
+    "physical_basis": "Source publication (DOI 10.1063/5.0080124) documents successful experimental solid-state ceramic synthesis of target 'Cr0.91Sb0.1Te0.9' from precursors ['Cr', 'Sb', 'Te'] under vacuum atmosphere at 799.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/5.0080124."
+  },
+  {
+    "cid": "pos_093",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Dy0.1Bi1.9Se3",
+    "precursors": [
+      "Bi",
+      "Dy",
+      "Se"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "doi": "10.1088/1361-6463/ac128f",
+    "physical_basis": "Source publication (DOI 10.1088/1361-6463/ac128f) documents successful experimental solid-state ceramic synthesis of target 'Dy0.1Bi1.9Se3' from precursors ['Bi', 'Dy', 'Se'] under vacuum atmosphere at 950.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1361-6463/ac128f."
+  },
+  {
+    "cid": "pos_094",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zn0.02Sn0.68Te1Pb0.3",
+    "precursors": [
+      "Pb",
+      "Sn",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "doi": "10.1016/j.jallcom.2020.155181",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2020.155181) documents successful experimental solid-state ceramic synthesis of target 'Zn0.02Sn0.68Te1Pb0.3' from precursors ['Pb', 'Sn', 'Te', 'Zn'] under vacuum atmosphere at 999.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.155181."
+  },
+  {
+    "cid": "pos_095",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Fe1Te0.5Se0.45Br0.05",
+    "precursors": [
+      "Fe",
+      "FeBr2",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jallcom.2019.152683",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.152683) documents successful experimental solid-state ceramic synthesis of target 'Fe1Te0.5Se0.45Br0.05' from precursors ['Fe', 'FeBr2', 'Se', 'Te'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.152683."
+  },
+  {
+    "cid": "pos_096",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Sr3Fe2F12",
+    "precursors": [
+      "FeF3",
+      "SrF2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 569.9,
+    "doi": "10.1016/j.jmmm.2020.166516",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmmm.2020.166516) documents successful experimental solid-state ceramic synthesis of target 'Sr3Fe2F12' from precursors ['FeF3', 'SrF2'] under vacuum atmosphere at 569.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2020.166516."
+  },
+  {
+    "cid": "pos_097",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "SrFeF5",
+    "precursors": [
+      "FeF3",
+      "SrF2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 599.9,
+    "doi": "10.1063/5.0139748",
+    "physical_basis": "Source publication (DOI 10.1063/5.0139748) documents successful experimental solid-state ceramic synthesis of target 'SrFeF5' from precursors ['FeF3', 'SrF2'] under vacuum atmosphere at 599.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/5.0139748."
+  },
+  {
+    "cid": "pos_098",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Li3InCl6",
+    "precursors": [
+      "InCl3",
+      "LiCl"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 270.0,
+    "doi": "10.1007/s12598-021-01804-2",
+    "physical_basis": "Source publication (DOI 10.1007/s12598-021-01804-2) documents successful experimental solid-state ceramic synthesis of target 'Li3InCl6' from precursors ['InCl3', 'LiCl'] under vacuum atmosphere at 270.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1007/s12598-021-01804-2."
+  },
+  {
+    "cid": "pos_099",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cs2BaBr4",
+    "precursors": [
+      "BaBr2",
+      "CsBr"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.radmeas.2020.106260",
+    "physical_basis": "Source publication (DOI 10.1016/j.radmeas.2020.106260) documents successful experimental solid-state ceramic synthesis of target 'Cs2BaBr4' from precursors ['BaBr2', 'CsBr'] under vacuum atmosphere at 900.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.radmeas.2020.106260."
+  },
+  {
+    "cid": "pos_100",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cs4PbI6",
+    "precursors": [
+      "CsI",
+      "PbI2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.jlumin.2023.119701",
+    "physical_basis": "Source publication (DOI 10.1016/j.jlumin.2023.119701) documents successful experimental solid-state ceramic synthesis of target 'Cs4PbI6' from precursors ['CsI', 'PbI2'] under vacuum atmosphere at 750.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jlumin.2023.119701."
+  },
+  {
+    "cid": "pos_101",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cs3Cu2I5",
+    "precursors": [
+      "CsI",
+      "CuI"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "doi": "10.1016/j.cej.2021.129223",
+    "physical_basis": "Source publication (DOI 10.1016/j.cej.2021.129223) documents successful experimental solid-state ceramic synthesis of target 'Cs3Cu2I5' from precursors ['CsI', 'CuI'] under vacuum atmosphere at 100.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2021.129223."
+  },
+  {
+    "cid": "pos_102",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "BaMnF4",
+    "precursors": [
+      "BaF2",
+      "MnF2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 649.9,
+    "doi": "10.1016/j.jmmm.2019.165782",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmmm.2019.165782) documents successful experimental solid-state ceramic synthesis of target 'BaMnF4' from precursors ['BaF2', 'MnF2'] under vacuum atmosphere at 649.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2019.165782."
+  },
+  {
+    "cid": "pos_103",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cs3ZnCl5",
+    "precursors": [
+      "CsCl",
+      "ZnCl2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 749.9,
+    "doi": "10.35848/1347-4065/ab9655",
+    "physical_basis": "Source publication (DOI 10.35848/1347-4065/ab9655) documents successful experimental solid-state ceramic synthesis of target 'Cs3ZnCl5' from precursors ['CsCl', 'ZnCl2'] under vacuum atmosphere at 749.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.35848/1347-4065/ab9655."
+  },
+  {
+    "cid": "pos_104",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Fe3Pb5F19",
+    "precursors": [
+      "FeF3",
+      "PbF2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 509.9,
+    "doi": "10.1016/j.jmmm.2021.168540",
+    "physical_basis": "Source publication (DOI 10.1016/j.jmmm.2021.168540) documents successful experimental solid-state ceramic synthesis of target 'Fe3Pb5F19' from precursors ['FeF3', 'PbF2'] under vacuum atmosphere at 509.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.168540."
+  },
+  {
+    "cid": "pos_105",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Cs3Bi2I9",
+    "precursors": [
+      "BiI3",
+      "CsI"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1100.0,
+    "doi": "10.1016/j.jhazmat.2020.123279",
+    "physical_basis": "Source publication (DOI 10.1016/j.jhazmat.2020.123279) documents successful experimental solid-state ceramic synthesis of target 'Cs3Bi2I9' from precursors ['BiI3', 'CsI'] under vacuum atmosphere at 1100.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jhazmat.2020.123279."
+  },
+  {
+    "cid": "pos_106",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Re0.1B2Os0.9",
+    "precursors": [
+      "B",
+      "Os",
+      "Re"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1700.0,
+    "doi": "10.1016/j.ceramint.2019.04.202",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2019.04.202) documents successful experimental solid-state ceramic synthesis of target 'Re0.1B2Os0.9' from precursors ['B', 'Os', 'Re'] under vacuum atmosphere at 1700.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2019.04.202."
+  },
+  {
+    "cid": "pos_107",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mg17Al3",
+    "precursors": [
+      "Al",
+      "Mg"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 600.0,
+    "doi": "10.1016/j.jallcom.2019.06.221",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.06.221) documents successful experimental solid-state ceramic synthesis of target 'Mg17Al3' from precursors ['Al', 'Mg'] under vacuum atmosphere at 600.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.06.221."
+  },
+  {
+    "cid": "pos_108",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "U3Ni3Sb4",
+    "precursors": [
+      "Ni",
+      "Sb",
+      "U"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1063/1.5128593",
+    "physical_basis": "Source publication (DOI 10.1063/1.5128593) documents successful experimental solid-state ceramic synthesis of target 'U3Ni3Sb4' from precursors ['Ni', 'Sb', 'U'] under vacuum atmosphere at 1200.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1063/1.5128593."
+  },
+  {
+    "cid": "pos_109",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ti2.4Al1Mo0.6C2",
+    "precursors": [
+      "Al",
+      "Mo",
+      "Ti",
+      "TiC"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1350.0,
+    "doi": "10.1016/j.ceramint.2021.05.276",
+    "physical_basis": "Source publication (DOI 10.1016/j.ceramint.2021.05.276) documents successful experimental solid-state ceramic synthesis of target 'Ti2.4Al1Mo0.6C2' from precursors ['Al', 'Mo', 'Ti', 'TiC'] under vacuum atmosphere at 1350.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2021.05.276."
+  },
+  {
+    "cid": "pos_110",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "GeB2Mo5",
+    "precursors": [
+      "B",
+      "Ge",
+      "Mo"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1420.0,
+    "doi": "10.1088/1361-6668/abdf3e",
+    "physical_basis": "Source publication (DOI 10.1088/1361-6668/abdf3e) documents successful experimental solid-state ceramic synthesis of target 'GeB2Mo5' from precursors ['B', 'Ge', 'Mo'] under vacuum atmosphere at 1420.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1361-6668/abdf3e."
+  },
+  {
+    "cid": "pos_111",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mn3Zn0.5Sn0.5C1",
+    "precursors": [
+      "C",
+      "Mn",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 876.9,
+    "doi": "10.1016/j.mtcomm.2022.104459",
+    "physical_basis": "Source publication (DOI 10.1016/j.mtcomm.2022.104459) documents successful experimental solid-state ceramic synthesis of target 'Mn3Zn0.5Sn0.5C1' from precursors ['C', 'Mn', 'Sn', 'Zn'] under vacuum atmosphere at 876.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.mtcomm.2022.104459."
+  },
+  {
+    "cid": "pos_112",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mg2V(NiSb)3",
+    "precursors": [
+      "Mg",
+      "Ni",
+      "Sb",
+      "V"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "doi": "10.1039/D2TA04593A",
+    "physical_basis": "Source publication (DOI 10.1039/D2TA04593A) documents successful experimental solid-state ceramic synthesis of target 'Mg2V(NiSb)3' from precursors ['Mg', 'Ni', 'Sb', 'V'] under vacuum atmosphere at 799.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D2TA04593A."
+  },
+  {
+    "cid": "pos_113",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Mg1Co1.5Ni1.5C1",
+    "precursors": [
+      "C",
+      "Co",
+      "Mg",
+      "Ni"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "doi": "10.1016/j.jallcom.2019.153621",
+    "physical_basis": "Source publication (DOI 10.1016/j.jallcom.2019.153621) documents successful experimental solid-state ceramic synthesis of target 'Mg1Co1.5Ni1.5C1' from precursors ['C', 'Co', 'Mg', 'Ni'] under vacuum atmosphere at 950.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.153621."
+  },
+  {
+    "cid": "pos_114",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "TiAlZnFeNi",
+    "precursors": [
+      "Al",
+      "Fe",
+      "Ni",
+      "Ti",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1016/j.vacuum.2023.111878",
+    "physical_basis": "Source publication (DOI 10.1016/j.vacuum.2023.111878) documents successful experimental solid-state ceramic synthesis of target 'TiAlZnFeNi' from precursors ['Al', 'Fe', 'Ni', 'Ti', 'Zn'] under vacuum atmosphere at 1000.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.vacuum.2023.111878."
+  },
+  {
+    "cid": "pos_115",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Nb0.8Co1Sb1",
+    "precursors": [
+      "Co",
+      "Nb",
+      "Sb"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "doi": "10.1039/D0NR04957C",
+    "physical_basis": "Source publication (DOI 10.1039/D0NR04957C) documents successful experimental solid-state ceramic synthesis of target 'Nb0.8Co1Sb1' from precursors ['Co', 'Nb', 'Sb'] under vacuum atmosphere at 899.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D0NR04957C."
+  },
+  {
+    "cid": "pos_116",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "EuSnP",
+    "precursors": [
+      "Eu",
+      "P",
+      "Sn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1050.0,
+    "doi": "10.1039/C9DT00449A",
+    "physical_basis": "Source publication (DOI 10.1039/C9DT00449A) documents successful experimental solid-state ceramic synthesis of target 'EuSnP' from precursors ['Eu', 'P', 'Sn'] under vacuum atmosphere at 1050.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/C9DT00449A."
+  },
+  {
+    "cid": "pos_117",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Al1Cr0.1B1Mo0.9",
+    "precursors": [
+      "Al",
+      "B",
+      "Cr",
+      "Mo"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jeurceramsoc.2022.10.075",
+    "physical_basis": "Source publication (DOI 10.1016/j.jeurceramsoc.2022.10.075) documents successful experimental solid-state ceramic synthesis of target 'Al1Cr0.1B1Mo0.9' from precursors ['Al', 'B', 'Cr', 'Mo'] under vacuum atmosphere at 1200.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2022.10.075."
+  },
+  {
+    "cid": "pos_118",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Zr2NiP2",
+    "precursors": [
+      "Ni",
+      "P",
+      "Zr"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1016/j.cplett.2022.139896",
+    "physical_basis": "Source publication (DOI 10.1016/j.cplett.2022.139896) documents successful experimental solid-state ceramic synthesis of target 'Zr2NiP2' from precursors ['Ni', 'P', 'Zr'] under vacuum atmosphere at 1000.0 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1016/j.cplett.2022.139896."
+  },
+  {
+    "cid": "pos_119",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "Ag17Pd3",
+    "precursors": [
+      "Ag",
+      "Pd"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 926.9,
+    "doi": "10.1039/D1CP05046J",
+    "physical_basis": "Source publication (DOI 10.1039/D1CP05046J) documents successful experimental solid-state ceramic synthesis of target 'Ag17Pd3' from precursors ['Ag', 'Pd'] under vacuum atmosphere at 926.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1039/D1CP05046J."
+  },
+  {
+    "cid": "pos_120",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "reference_grounding": "SOURCE_DERIVED",
+    "target": "ErIn3",
+    "precursors": [
+      "Er",
+      "In"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "doi": "10.1088/1361-648X/ad0674",
+    "physical_basis": "Source publication (DOI 10.1088/1361-648X/ad0674) documents successful experimental solid-state ceramic synthesis of target 'ErIn3' from precursors ['Er', 'In'] under vacuum atmosphere at 999.9 \u00b0C.",
+    "notes": "Published solid-state ceramic route from DOI 10.1088/1361-648X/ad0674."
+  },
+  {
+    "cid": "neg_001",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba2Li0.12Nd0.96Nb4Fe1O15",
+    "precursors": [
+      "Fe2O3",
+      "Li2CO3",
+      "Nb2O5",
+      "Nd2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1310.0,
+    "doi": "10.1016/j.ceramint.2020.12.179",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_001: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_002",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "BaEu2ZnO5",
+    "precursors": [
+      "Eu2O3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jssc.2020.121489",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaO' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_002: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_003",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba0.85Ca0.15Zr0.05Ti0.95O3",
+    "precursors": [
+      "CaCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1595.0,
+    "doi": "10.1016/j.jmat.2021.08.006",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_003: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_004",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na1Zr0.05Ti0.2Mn0.3Ni0.45O2",
+    "precursors": [
+      "Na2CO3",
+      "NiO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1016/j.jallcom.2020.157533",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'MnO2' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_004: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_005",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "GdMn2O5",
+    "precursors": [
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1400.0,
+    "doi": "10.1088/1674-1056/28/2/027502",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Gd2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_005: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_006",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li1.2Ti0.4Mn0.4O2",
+    "precursors": [
+      "Mn2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D0TA03358H",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Li2O' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_006: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_007",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba1Nb3.6O10",
+    "precursors": [
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "doi": "10.1016/j.jallcom.2020.154306",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_007: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_008",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "La0.04Zr0.552Ti0.08Sn0.368Pb0.94O3",
+    "precursors": [
+      "Pb3O4",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "doi": "10.1111/jace.16878",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'La2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_008: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_009",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na0.67Ti0.15Mn0.52Ni0.33O2",
+    "precursors": [
+      "NaCO3",
+      "NiO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jmst.2020.06.055",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'MnO2' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_009: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_010",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba12Nb9SbO36",
+    "precursors": [
+      "Nb2O5",
+      "Sb2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "doi": "10.1016/j.ceramint.2022.06.240",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_010: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_011",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba2SrGaO4F",
+    "precursors": [
+      "Ga2O3",
+      "SrCO3",
+      "SrF2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.jssc.2019.05.024",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_011: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_012",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba1La1Sc0.1In0.9O4",
+    "precursors": [
+      "In2O3",
+      "La2O3",
+      "Sc2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1134/S1023193521080127",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_012: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_013",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "LiMoPO6",
+    "precursors": [
+      "MoO3",
+      "PH6NO4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 580.0,
+    "doi": "10.1039/C9DT03451J",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Li2CO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_013: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_014",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ca6.25V7Pb4.25O28",
+    "precursors": [
+      "PbO",
+      "V2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 899.9,
+    "doi": "10.1016/j.ssi.2020.115518",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'CaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_014: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_015",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "K0.12Na0.54Nb4Ag0.34As1O13",
+    "precursors": [
+      "As2O5",
+      "K2CO3",
+      "Na2CO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "doi": "10.1016/j.solidstatesciences.2022.107106",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'AgNO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_015: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_016",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn0.96Cu0.04Mo1O4",
+    "precursors": [
+      "MoO3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1016/j.jallcom.2023.169348",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'CuO' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_016: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_017",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sr0.95Ti1Bi0.05O3",
+    "precursors": [
+      "SrCO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "doi": "10.1007/s10854-023-10039-z",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Bi2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_017: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_018",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "La0.9Nd0.1Gd1Zr2O7",
+    "precursors": [
+      "La2O3",
+      "Nd2O3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1850.0,
+    "doi": "10.1016/j.ceramint.2020.05.305",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Gd2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_018: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_019",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li3.2Si0.2P0.8O4",
+    "precursors": [
+      "PH9(NO2)2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2TA07825B",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Li2CO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_019: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_020",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "YVSnBi2O9",
+    "precursors": [
+      "SnO2",
+      "V2O5",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.ceramint.2020.07.270",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Bi2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_020: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_021",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ti0.97Nb2Zn1Ge0.03O8",
+    "precursors": [
+      "Nb2O5",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1120.0,
+    "doi": "10.1016/j.jeurceramsoc.2020.09.008",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'GeO2' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_021: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_022",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ti0.01Mo0.99O3",
+    "precursors": [
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.matpr.2022.08.244",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'MoO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_022: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_023",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Gd2.88Ho0.03Tm0.09Al2Ga3O12",
+    "precursors": [
+      "Ga2O3",
+      "Gd2O3",
+      "Ho2O3",
+      "Tm2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1500.0,
+    "doi": "10.1016/j.jcrysgro.2022.126948",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Al2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_023: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_024",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "BaGa2Fe10O19",
+    "precursors": [
+      "Fe2O3",
+      "Ga2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.jmmm.2021.168483",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_024: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_025",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba3Y2O6",
+    "precursors": [
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1312.9,
+    "doi": "10.1016/j.ceramint.2022.06.198",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_025: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_026",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "K2Sr(PO3)4",
+    "precursors": [
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 650.0,
+    "doi": "10.1039/C9DT02842K",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'K2CO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_026: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_027",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sr0.2Ca0.1La0.5Pr0.2Mn1O3",
+    "precursors": [
+      "La2O3",
+      "MnO2",
+      "Pr6O11",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1199.8,
+    "doi": "10.1016/j.jallcom.2020.154292",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'CaCO3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_027: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_028",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "La0.75Gd0.25Fe1O3",
+    "precursors": [
+      "Gd2O3",
+      "La2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1016/j.matpr.2022.02.271",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Fe2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_028: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_029",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba0.95Ca0.045Zr0.12Ti0.875Sn0.01O3",
+    "precursors": [
+      "CaO",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "doi": "10.1016/j.jeurceramsoc.2023.01.051",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'BaO' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_029: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_030",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na3.89Ca0.67Ti0.77Al0.23P3O12",
+    "precursors": [
+      "CaCO3",
+      "Na2CO3",
+      "PH9(NO2)2",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.molstruc.2023.135129",
+    "physical_basis": "Defensible mandatory constraint violation: Omitted essential precursor 'Al2O3' leaving required cation unsupplied.. Physical mechanism: ELEMENTAL_INVENTORY_OR_MASS_BALANCE_VIOLATION. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_030: missing element cannot balance stoichiometry."
+  },
+  {
+    "cid": "neg_031",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Pr2Mo2O9",
+    "precursors": [
+      "MoO3",
+      "Pr2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1039/C9DT01192G",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_031: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_032",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ca0.5Pr0.5Mn0.9V0.1O3",
+    "precursors": [
+      "CaCO3",
+      "MnO2",
+      "Pr6O11",
+      "V2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1299.8,
+    "doi": "10.1016/j.jmmm.2021.167738",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_032: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_033",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mg0.75Nb1.5Bi1.5O6.75",
+    "precursors": [
+      "Bi2O3",
+      "MgO",
+      "Nb2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1080.0,
+    "doi": "10.1016/j.ceramint.2021.07.187",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_033: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_034",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sm0.08Sc0.03Fe0.97Bi0.92O3",
+    "precursors": [
+      "Bi2O3",
+      "Fe2O3",
+      "Sc2O3",
+      "Sm2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 870.0,
+    "doi": "10.1016/j.jallcom.2019.03.132",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_034: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_035",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na0.1Sr9.8Eu0.1P6O24F2",
+    "precursors": [
+      "Eu2O3",
+      "H5NF2",
+      "NaF",
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "doi": "10.1016/j.jallcom.2019.151906",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_035: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_036",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li6.4La3Zr1.6Ta0.4O12",
+    "precursors": [
+      "La2O3",
+      "LiH3O2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1260.0,
+    "doi": "10.1016/j.jpowsour.2020.228379",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_036: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_037",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Rb2Mo3O10",
+    "precursors": [
+      "MoO3",
+      "Rb2CO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 520.0,
+    "doi": "10.1016/j.jssc.2022.122953",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_037: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_038",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ca0.37La0.43Ti0.94Ni0.06O3",
+    "precursors": [
+      "CaCO3",
+      "La2O3",
+      "NiH18(NO6)3",
+      "TiO2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1400.0,
+    "doi": "10.1016/j.apcatb.2019.117950",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_038: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_039",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "YbNb(PbO3)2",
+    "precursors": [
+      "Nb2O5",
+      "PbO",
+      "Yb2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1300.0,
+    "doi": "10.1016/j.matpr.2020.05.743",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_039: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_040",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "K0.55W1O3.275",
+    "precursors": [
+      "K2CO3",
+      "WO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.ssc.2020.114107",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_040: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_041",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sr0.1Ca0.6La0.6Fe12.4Co0.4O19",
+    "precursors": [
+      "CaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "La2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1260.0,
+    "doi": "10.1088/2053-1591/ab89da",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_041: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_042",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ce7Nd3Ta2O23.5",
+    "precursors": [
+      "CeO2",
+      "Nd2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "doi": "10.1016/j.ceramint.2019.12.136",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_042: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_043",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li0.35Ti0.15Mn0.05Zn0.3Fe2.15O4",
+    "precursors": [
+      "Fe2O3",
+      "Li2CO3",
+      "Mn3O4",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 920.0,
+    "doi": "10.1016/j.jallcom.2019.05.102",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_043: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_044",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Eu0.005Y0.995Br1O1",
+    "precursors": [
+      "Eu2O3",
+      "H4BrN",
+      "Y2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 500.0,
+    "doi": "10.1063/5.0049826",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_044: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_045",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba0.37Nb2Pb0.63O6",
+    "precursors": [
+      "BaCO3",
+      "Nb2O5",
+      "PbO"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1270.0,
+    "doi": "10.1063/1.5067243",
+    "physical_basis": "Defensible mandatory constraint violation: Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.. Physical mechanism: UNSUPPLIED_ENVIRONMENTAL_REACTANT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_045: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_046",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn1.7In1Cu1.3S4",
+    "precursors": [
+      "Cu",
+      "In",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 699.9,
+    "doi": "10.1039/D1DT03218F",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_046: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_047",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "K3Re(PS4)2",
+    "precursors": [
+      "K",
+      "P",
+      "Re2S3",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 650.0,
+    "doi": "10.1016/j.mtphys.2022.100885",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_047: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_048",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "SrLiSbS3",
+    "precursors": [
+      "Li",
+      "S",
+      "Sb",
+      "Sr"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2DT01698B",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_048: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_049",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "In2Ag2GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "In",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1039/D2QI00795A",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_049: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_050",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "CuBiPdS3",
+    "precursors": [
+      "Bi",
+      "Cu",
+      "Pd",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2019.04.120",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_050: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_051",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn0.6Cd0.4Cu2Sn1S4",
+    "precursors": [
+      "Cd",
+      "Cu",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 976.9,
+    "doi": "10.1088/1367-2630/ac8b9f",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_051: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_052",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li6.96Si1.71Sn1.55P0.8S12",
+    "precursors": [
+      "Li2S",
+      "P2S5",
+      "SiS2",
+      "SnS2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 499.9,
+    "doi": "10.1016/j.ssi.2020.115458",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_052: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_053",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cu3Sb1S3.25",
+    "precursors": [
+      "Cu",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 349.9,
+    "doi": "10.1039/C8TC05301D",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_053: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_054",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sr(BiS2)2",
+    "precursors": [
+      "Bi",
+      "S",
+      "Sr"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 799.9,
+    "doi": "10.1016/j.jssc.2022.123250",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_054: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_055",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "MnCu2SnS4",
+    "precursors": [
+      "Cu",
+      "MnSn",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "doi": "10.1134/S0020168521100034",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_055: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_056",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "La6Cd0.75Ga2S11.5Cl2.5",
+    "precursors": [
+      "CdS",
+      "Ga2S3",
+      "La2S3",
+      "LaCl3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D0CE01852J",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_056: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_057",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "MnCu2GeS4",
+    "precursors": [
+      "Cu",
+      "Ge",
+      "Mn",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1039/D1DT02535J",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_057: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_058",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na2Ga4S7",
+    "precursors": [
+      "Ga",
+      "Na",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1039/D2DT00295G",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_058: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_059",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ag2SnS3",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/j.jcrysgro.2020.125967",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_059: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_060",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ag8GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1006.9,
+    "doi": "10.1016/j.jpcs.2022.110828",
+    "physical_basis": "Defensible mandatory constraint violation: Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.. Physical mechanism: ATMOSPHERIC_DECOMPOSITION_CONFLICT. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_060: environmental boundary condition violates chemistry."
+  },
+  {
+    "cid": "neg_061",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba7(Fe3S7)2",
+    "precursors": [
+      "Fe2O3",
+      "Fe",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1099.8,
+    "doi": "10.1007/s10948-021-05829-7",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'BaS'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_061: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_062",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na10Sn(SbS6)2",
+    "precursors": [
+      "Fe2O3",
+      "S",
+      "Sb",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 550.0,
+    "doi": "10.1016/j.cej.2020.127692",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'Na2S'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_062: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_063",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cu1.9Sn0.38Ge0.62S3",
+    "precursors": [
+      "Fe2O3",
+      "GeS2",
+      "S",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "doi": "10.1039/D1SE00914A",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'Cu2S'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_063: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_064",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba2FeS3",
+    "precursors": [
+      "Fe2O3",
+      "FeS"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2020.157839",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'BaS'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_064: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_065",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ce3Ge2S8I",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "I",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jssc.2019.03.034",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Ce'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_065: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_066",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cu13.5Sb4S13",
+    "precursors": [
+      "CaCO3",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.mtphys.2021.100590",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cu'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_066: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_067",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li6.5Ge0.5Sb0.5S5I1",
+    "precursors": [
+      "Fe2O3",
+      "Li2S",
+      "LiI",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 500.0,
+    "doi": "10.1016/j.apmt.2023.101770",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'GeS2'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_067: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_068",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ta2Ni3S8",
+    "precursors": [
+      "CaCO3",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.jallcom.2022.166752",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Ni'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_068: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_069",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Na3.1Ge0.1Sb0.9S4",
+    "precursors": [
+      "Fe2O3",
+      "Na2H18SO9",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2022.165229",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'GeS2'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_069: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_070",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "K2Ba3Ge3S9Cl2",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "KCl",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1016/j.jallcom.2021.162602",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Ba'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_070: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_071",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mn1.06Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.nanoen.2020.105649",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Mn'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_071: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_072",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn0.04Ge0.9Bi0.06Te1",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1039/D0TA08700A",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_072: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_073",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cu3TeSe",
+    "precursors": [
+      "CaCO3",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1100.0,
+    "doi": "10.1007/s11669-023-01032-4",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cu'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_073: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_074",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cr4.8Te8",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 920.0,
+    "doi": "10.1088/1361-648X/abf388",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cr'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_074: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_075",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ge0.927Bi0.049Te1",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "doi": "10.1038/s41467-022-33330-9",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_075: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_076",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Y0.015Cu0.01Bi1.985Te2.7Se0.3",
+    "precursors": [
+      "CaCO3",
+      "Cu",
+      "Se",
+      "Te",
+      "Y"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1016/j.mtphys.2023.100986",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_076: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_077",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ba1Cu5.74Te6.54Se0.46",
+    "precursors": [
+      "CaCO3",
+      "Cu",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 749.9,
+    "doi": "10.1039/C9DT01616C",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Ba'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_077: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_078",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li4.37Ga0.89Sn0.24Se4",
+    "precursors": [
+      "CaCO3",
+      "Li2Se",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1039/D2DT02843C",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Ga'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_078: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_079",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "SrZnSnSe4",
+    "precursors": [
+      "Fe2O3",
+      "SnSe",
+      "SrSe",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 650.0,
+    "doi": "10.1016/j.jssc.2021.122092",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'Se'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_079: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_080",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "MnBi4Te7",
+    "precursors": [
+      "CaCO3",
+      "Mn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1002/adma.202001815",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_080: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_081",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cu2SnTe3",
+    "precursors": [
+      "CaCO3",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 699.9,
+    "doi": "10.1016/j.jssc.2020.121566",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cu'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_081: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_082",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Fe1.04Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 450.0,
+    "doi": "10.1016/j.jpcs.2019.109311",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Fe'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_082: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_083",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sb0.03Te1Pb0.97",
+    "precursors": [
+      "CaCO3",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1039/D2NR04419F",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Pb'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_083: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_084",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Er(CuTe)3",
+    "precursors": [
+      "CaCO3",
+      "Er",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1259.8,
+    "doi": "10.1016/j.mtphys.2020.100180",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cu'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_084: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_085",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Co0.1Bi2Se3",
+    "precursors": [
+      "Fe2O3",
+      "Co"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "doi": "10.1007/s10948-019-5006-7",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'Fe2O3' in place of 'Bi2Se3'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_085: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_086",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Fe1.087Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 780.0,
+    "doi": "10.1016/j.physb.2019.411875",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Fe'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_086: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_087",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cd0.0384Cu0.08Sn0.8256Sb0.096Te0.96Se0.04",
+    "precursors": [
+      "CaCO3",
+      "Cu2Se",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 949.9,
+    "doi": "10.1016/j.cej.2022.139916",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cd'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_087: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_088",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn2In3Cu3Te8",
+    "precursors": [
+      "CaCO3",
+      "In",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "doi": "10.1016/j.jmat.2020.09.005",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Cu'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_088: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_089",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Bi0.42Sb1.58Te3",
+    "precursors": [
+      "CaCO3",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 389.9,
+    "doi": "10.1039/D0TA09795K",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_089: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_090",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Bi0.005Te1Pb0.995",
+    "precursors": [
+      "CaCO3",
+      "Pb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1049.8,
+    "doi": "10.1063/5.0013039",
+    "physical_basis": "Defensible mandatory constraint violation: Substituted incompatible precursor 'CaCO3' in place of 'Bi'.. Physical mechanism: INCOMPATIBLE_PRECURSOR_CHEMISTRY. Reaction cannot yield pure target phase.",
+    "notes": "Counterfactual of pos_090: foreign cation or incompatible valency prevents target formation."
+  },
+  {
+    "cid": "neg_091",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Nb0.9Bi1.2Se3",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.ssc.2020.114051",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_092",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cr0.91Sb0.1Te0.9",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1063/5.0080124",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_093",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Dy0.1Bi1.9Se3",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1088/1361-6463/ac128f",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_094",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zn0.02Sn0.68Te1Pb0.3",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jallcom.2020.155181",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_095",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Fe1Te0.5Se0.45Br0.05",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jallcom.2019.152683",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_096",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Sr3Fe2F12",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jmmm.2020.166516",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_097",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "SrFeF5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1063/5.0139748",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_098",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Li3InCl6",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1007/s12598-021-01804-2",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_099",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cs2BaBr4",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.radmeas.2020.106260",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_100",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cs4PbI6",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jlumin.2023.119701",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_101",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cs3Cu2I5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.cej.2021.129223",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_102",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "BaMnF4",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jmmm.2019.165782",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_103",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cs3ZnCl5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.35848/1347-4065/ab9655",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_104",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Fe3Pb5F19",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jmmm.2021.168540",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_105",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Cs3Bi2I9",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/j.jhazmat.2020.123279",
+    "physical_basis": "Defensible mandatory constraint violation: Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].. Physical mechanism: SEVERE_THERMODYNAMIC_UPHILL_REACTION. Reaction cannot yield pure target phase.",
+    "notes": "Thermodynamically unfeasible: \u0394rG >> +100 kJ/mol, cannot drive solid-state ceramic formation."
+  },
+  {
+    "cid": "neg_106",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Re0.1B2Os0.9",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.ceramint.2019.04.202",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_107",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mg17Al3",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.jallcom.2019.06.221",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_108",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "U3Ni3Sb4",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1063/1.5128593",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_109",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ti2.4Al1Mo0.6C2",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.ceramint.2021.05.276",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_110",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "GeB2Mo5",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1088/1361-6668/abdf3e",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_111",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mn3Zn0.5Sn0.5C1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.mtcomm.2022.104459",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_112",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mg2V(NiSb)3",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1039/D2TA04593A",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_113",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Mg1Co1.5Ni1.5C1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.jallcom.2019.153621",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_114",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "TiAlZnFeNi",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.vacuum.2023.111878",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_115",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Nb0.8Co1Sb1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1039/D0NR04957C",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_116",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "EuSnP",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1039/C9DT00449A",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_117",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Al1Cr0.1B1Mo0.9",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.jeurceramsoc.2022.10.075",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_118",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Zr2NiP2",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1016/j.cplett.2022.139896",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_119",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "Ag17Pd3",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1039/D1CP05046J",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "neg_120",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "reference_grounding": "COUNTERFACTUAL_MUTATION",
+    "target": "ErIn3",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1150.0,
+    "doi": "10.1088/1361-648X/ad0674",
+    "physical_basis": "Defensible mandatory constraint violation: Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.. Physical mechanism: COMPLETE_VOLATILIZATION_AND_CONTAINMENT_BREACH. Reaction cannot yield pure target phase.",
+    "notes": "Physical conflict: volatile species completely evaporate before reaction onset in open containment."
+  },
+  {
+    "cid": "unres_001",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Co5Ge7",
+    "precursors": [
+      "Co",
+      "Ge"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 810.0,
+    "doi": "10.1063/1.1862331",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Experimental phase stable at ~806-811 \u00b0C; static DFT 0 K Ehull = 0.568 eV/atom decomposes at 0 K."
+  },
+  {
+    "cid": "unres_002",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Sr3Nb2CoO9",
+    "precursors": [
+      "CoO",
+      "Nb2O5",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "doi": "10.1016/j.jssc.2014.05.012",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.jssc.2014.05.012): computed Ehull ~ 0.258 eV/atom. Complex B-site ordering and oxygen vacancy distribution"
+  },
+  {
+    "cid": "unres_003",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Ba3GaSe4Cl",
+    "precursors": [
+      "BaCl2",
+      "BaSe",
+      "Ga2Se3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "doi": "10.1021/acs.inorgchem.8b01234",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1021/acs.inorgchem.8b01234): computed Ehull ~ 0.219 eV/atom. Mixed anion chalcohalide with ambiguous site occupancy"
+  },
+  {
+    "cid": "unres_004",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "AgBiTeSe",
+    "precursors": [
+      "Ag2Te",
+      "Bi2Se3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 650.0,
+    "doi": "10.1021/ja0638702",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1021/ja0638702): computed Ehull ~ 0.189 eV/atom. Disordered high-entropy rocksalt chalcogenide"
+  },
+  {
+    "cid": "unres_005",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Fe7S8",
+    "precursors": [
+      "Fe",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 600.0,
+    "doi": "10.1007/s00269-005-0012-3",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1007/s00269-005-0012-3): computed Ehull ~ 0.126 eV/atom. Pyrrhotite non-stoichiometric vacancy ordered superstructures"
+  },
+  {
+    "cid": "unres_006",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "FePS3",
+    "precursors": [
+      "Fe",
+      "P",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1039/C8TC04314C",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1039/C8TC04314C): computed Ehull ~ 0.126 eV/atom. Layered thiophosphate with van der Waals gap and weak inter-layer bonding"
+  },
+  {
+    "cid": "unres_007",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "LaMnO3",
+    "precursors": [
+      "La2O3",
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "doi": "10.1016/0022-4596(81)90045-8",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0022-4596(81)90045-8): computed Ehull ~ 0.126 eV/atom. Jahn-Teller distorted perovskite with extensive cation/oxygen non-stoichiometry"
+  },
+  {
+    "cid": "unres_008",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "LaFeSi",
+    "precursors": [
+      "Fe",
+      "La",
+      "Si"
+    ],
+    "atmosphere": "argon_inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1000.0,
+    "doi": "10.1016/j.jallcom.2008.01.045",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.jallcom.2008.01.045): computed Ehull ~ 0.123 eV/atom. Ternary silicide near magnetic phase instability"
+  },
+  {
+    "cid": "unres_009",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "CuGe2P3",
+    "precursors": [
+      "Cu",
+      "Ge",
+      "P"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 750.0,
+    "doi": "10.1016/j.jssc.2016.02.019",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.jssc.2016.02.019): computed Ehull ~ 0.121 eV/atom. Defect chalcopyrite-derived tetrahedral pnictide"
+  },
+  {
+    "cid": "unres_010",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "CoSe",
+    "precursors": [
+      "Co",
+      "Se"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 700.0,
+    "doi": "10.1016/j.jallcom.2010.04.112",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.jallcom.2010.04.112): computed Ehull ~ 0.121 eV/atom. NiAs-type hexagonal selenide with variable selenium non-stoichiometry"
+  },
+  {
+    "cid": "unres_011",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Li2FeS2",
+    "precursors": [
+      "FeS",
+      "Li2S"
+    ],
+    "atmosphere": "argon_inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "doi": "10.1021/cm048876p",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1021/cm048876p): computed Ehull ~ 0.116 eV/atom. Metastable anti-Ce2O2S structure synthesized at high temperature"
+  },
+  {
+    "cid": "unres_012",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "BaCuSeF",
+    "precursors": [
+      "BaF2",
+      "Cu2Se",
+      "Se"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "temperature_C": 600.0,
+    "doi": "10.1021/ja037746z",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1021/ja037746z): computed Ehull ~ 0.112 eV/atom. Layered oxychalcogenide/halide with complex 2D charge transport"
+  },
+  {
+    "cid": "unres_013",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Mg8Al4Cu2Si7",
+    "precursors": [
+      "Al",
+      "Cu",
+      "Mg",
+      "Si"
+    ],
+    "atmosphere": "argon_inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 550.0,
+    "doi": "10.1016/j.intermet.2009.07.011",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.intermet.2009.07.011): computed Ehull ~ 0.103 eV/atom. Quaternary intermetallic precipitation phase with variable site occupancy"
+  },
+  {
+    "cid": "unres_014",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Bi2Sn2O7",
+    "precursors": [
+      "Bi2O3",
+      "SnO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "doi": "10.1021/cm020942x",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1021/cm020942x): computed Ehull ~ 0.142 eV/atom. Metastable alpha/beta/gamma polymorphic transformations"
+  },
+  {
+    "cid": "unres_015",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "FeSb2O4",
+    "precursors": [
+      "Fe2O3",
+      "Sb2O3"
+    ],
+    "atmosphere": "argon_inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "doi": "10.1016/j.jssc.2005.10.015",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.jssc.2005.10.015): computed Ehull ~ 0.138 eV/atom. Schafarzikite-type mixed-valence iron antimonite"
+  },
+  {
+    "cid": "unres_016",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Fe2TeO6",
+    "precursors": [
+      "Fe2O3",
+      "TeO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1016/j.materresbull.2011.08.021",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/j.materresbull.2011.08.021): computed Ehull ~ 0.115 eV/atom. Trirutile tellurate with complex magnetic and oxidation equilibria"
+  },
+  {
+    "cid": "unres_017",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "La2NiO4",
+    "precursors": [
+      "La2O3",
+      "NiO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1300.0,
+    "doi": "10.1016/S0167-2738(02)00453-9",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/S0167-2738(02)00453-9): computed Ehull ~ 0.110 eV/atom. K2NiF4-type oxide with large interstitial oxygen excess (La2NiO4+delta)"
+  },
+  {
+    "cid": "unres_018",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Pr2CuO4",
+    "precursors": [
+      "CuO",
+      "Pr6O11"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/0921-4534(89)90123-5",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0921-4534(89)90123-5): computed Ehull ~ 0.118 eV/atom. T'-phase cuprate requiring sensitive post-annealing reduction"
+  },
+  {
+    "cid": "unres_019",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Nd2CuO4",
+    "precursors": [
+      "CuO",
+      "Nd2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/0038-1098(89)90342-9",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0038-1098(89)90342-9): computed Ehull ~ 0.114 eV/atom. Electron-doped parent cuprate with narrow phase stability window"
+  },
+  {
+    "cid": "unres_020",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Sm2CuO4",
+    "precursors": [
+      "CuO",
+      "Sm2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/0921-4534(90)90345-T",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0921-4534(90)90345-T): computed Ehull ~ 0.122 eV/atom. T'-phase cuprate with high convex hull energy in 0 K DFT"
+  },
+  {
+    "cid": "unres_021",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Eu2CuO4",
+    "precursors": [
+      "CuO",
+      "Eu2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/0921-4534(91)90456-M",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0921-4534(91)90456-M): computed Ehull ~ 0.128 eV/atom. Metastable square-planar coordinated cuprate phase"
+  },
+  {
+    "cid": "unres_022",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Gd2CuO4",
+    "precursors": [
+      "CuO",
+      "Gd2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1050.0,
+    "doi": "10.1016/0921-4534(92)90567-N",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0921-4534(92)90567-N): computed Ehull ~ 0.135 eV/atom. Boundary member of lanthanide cuprate series"
+  },
+  {
+    "cid": "unres_023",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Y2Cu2O5",
+    "precursors": [
+      "CuO",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1016/0022-4596(89)90012-7",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0022-4596(89)90012-7): computed Ehull ~ 0.105 eV/atom. Blue cuprate phase with low-dimensional quantum spin interactions"
+  },
+  {
+    "cid": "unres_024",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Sr2CuO3",
+    "precursors": [
+      "CuO",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1007/BF01323548",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1007/BF01323548): computed Ehull ~ 0.108 eV/atom. 1D spin-chain cuprate with corner-sharing CuO4 squares"
+  },
+  {
+    "cid": "unres_025",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "Ca2CuO3",
+    "precursors": [
+      "CaCO3",
+      "CuO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1103/PhysRevB.56.R8499",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1103/PhysRevB.56.R8499): computed Ehull ~ 0.112 eV/atom. Linear chain cuprate stabilized by alkaline earth coordination"
+  },
+  {
+    "cid": "unres_026",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "SrCuO2",
+    "precursors": [
+      "CuO",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "doi": "10.1016/0022-4596(69)90012-4",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0022-4596(69)90012-4): computed Ehull ~ 0.115 eV/atom. Zig-zag chain cuprate unstable relative to disproportionation at 0 K"
+  },
+  {
+    "cid": "unres_027",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "BaCuO2",
+    "precursors": [
+      "BaCO3",
+      "CuO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "doi": "10.1016/0022-4596(77)90022-8",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0022-4596(77)90022-8): computed Ehull ~ 0.120 eV/atom. Giant cubic sphere complex with extensive Cu/O vacancy disorder"
+  },
+  {
+    "cid": "unres_028",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "LiCoO2",
+    "precursors": [
+      "Co3O4",
+      "Li2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1016/0025-5408(80)90186-0",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0025-5408(80)90186-0): computed Ehull ~ 0.102 eV/atom. High-temperature layered R-3m polymorph vs low-temperature spinel"
+  },
+  {
+    "cid": "unres_029",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "LiNiO2",
+    "precursors": [
+      "Li2CO3",
+      "NiO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 750.0,
+    "doi": "10.1016/S0167-2738(97)00216-7",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/S0167-2738(97)00216-7): computed Ehull ~ 0.109 eV/atom. Jahn-Teller active layered oxide with off-stoichiometric Ni on Li sites"
+  },
+  {
+    "cid": "unres_030",
+    "reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "reference_grounding": "LITERATURE_METASTABLE_RESOLVED",
+    "target": "NaCoO2",
+    "precursors": [
+      "Co3O4",
+      "Na2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "doi": "10.1016/0025-5408(73)90104-5",
+    "physical_basis": "Scientifically unresolved: Literature documents synthesis, but static 0 K computational screening yields Ehull > 0.100 eV/atom or finite-temperature entropy/defect equilibria are uncertain.",
+    "notes": "Literature phase (DOI 10.1016/0025-5408(73)90104-5): computed Ehull ~ 0.115 eV/atom. Non-stoichiometric sodium cobaltate with complex Na-ion order"
+  }
+]

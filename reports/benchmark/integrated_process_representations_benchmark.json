@@ -1,0 +1,1487 @@
+{
+  "execution_time_s": 111.02,
+  "controlled_interventions": {
+    "1_desired_product_form": [
+      {
+        "target": "SrTiO3",
+        "bulk_powder": {
+          "method": "bulk_solid_state",
+          "precursors": [
+            "SrCO3",
+            "TiO2"
+          ],
+          "containment": "open_flow",
+          "T_C": 1250.4
+        },
+        "epitaxial_film": {
+          "method": "molecular_beam_epitaxy",
+          "precursors": [
+            "O3",
+            "Sr",
+            "Ti(NMe2)4"
+          ],
+          "containment": "mbe_uhv_chamber",
+          "T_C": 1031.8,
+          "plume": {
+            "mean_free_path_cm": 0.0,
+            "knudsen_lambda_over_dTS": 0.0,
+            "plume_regime": "collisional_diffusive"
+          }
+        },
+        "method_changed": true,
+        "precursor_changed": true
+      },
+      {
+        "target": "ZnO",
+        "bulk_powder": {
+          "method": "bulk_solid_state",
+          "precursors": [
+            "ZnH10(C2O3)2"
+          ],
+          "containment": "open_flow",
+          "T_C": 1020.4
+        },
+        "epitaxial_film": {
+          "method": "pulsed_laser_deposition",
+          "precursors": [
+            "ZnO"
+          ],
+          "containment": "pvd_vacuum_chamber",
+          "T_C": 534.4,
+          "plume": {
+            "mean_free_path_cm": 823.203,
+            "knudsen_lambda_over_dTS": 164.6406,
+            "plume_regime": "ballistic"
+          }
+        },
+        "method_changed": true,
+        "precursor_changed": true
+      },
+      {
+        "target": "BaTiO3",
+        "bulk_powder": {
+          "method": "bulk_solid_state",
+          "precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "containment": "open_flow",
+          "T_C": 1228.8
+        },
+        "epitaxial_film": {
+          "method": "molecular_beam_epitaxy",
+          "precursors": [
+            "Ba",
+            "O3",
+            "Ti(NMe2)4"
+          ],
+          "containment": "mbe_uhv_chamber",
+          "T_C": 1127.8,
+          "plume": {
+            "mean_free_path_cm": 0.0,
+            "knudsen_lambda_over_dTS": 0.0,
+            "plume_regime": "collisional_diffusive"
+          }
+        },
+        "method_changed": true,
+        "precursor_changed": true
+      },
+      {
+        "target": "Al2O3",
+        "bulk_powder": {
+          "method": "bulk_solid_state",
+          "precursors": [
+            "Al(HO)3"
+          ],
+          "containment": "open_flow",
+          "T_C": 1426.5
+        },
+        "epitaxial_film": {
+          "method": "atomic_layer_deposition",
+          "precursors": [
+            "AlMe3",
+            "O2 plasma"
+          ],
+          "containment": "ald_reactor",
+          "T_C": 862.4,
+          "plume": {
+            "expanded_formulas": [
+              "Al(CH3)3",
+              "O2"
+            ],
+            "matched_ald_records": 0,
+            "expected_gpc_A": 0.5422009825706482
+          }
+        },
+        "method_changed": true,
+        "precursor_changed": true
+      }
+    ],
+    "2_available_equipment": [
+      {
+        "target": "SrTiO3",
+        "scenarios": {
+          "ceramic_only": {
+            "method": "bulk_solid_state",
+            "precursors": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "balanced_ok": true,
+            "containment": "open_flow",
+            "dG_eff_kJ": -86.45
+          },
+          "ald_only": {
+            "method": "atomic_layer_deposition",
+            "precursors": [
+              "O2 plasma",
+              "SrF2",
+              "Ti(NMe2)4"
+            ],
+            "balanced_ok": true,
+            "containment": "ald_reactor",
+            "dG_eff_kJ": -522.92
+          },
+          "mbe_only": {
+            "method": "molecular_beam_epitaxy",
+            "precursors": [
+              "O3",
+              "Sr",
+              "Ti(NMe2)4"
+            ],
+            "balanced_ok": true,
+            "containment": "mbe_uhv_chamber",
+            "dG_eff_kJ": -1256.07
+          },
+          "pld_only": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "balanced_ok": true,
+            "containment": "pvd_vacuum_chamber",
+            "dG_eff_kJ": -208.95
+          }
+        }
+      },
+      {
+        "target": "ZnO",
+        "scenarios": {
+          "ceramic_only": {
+            "method": "bulk_solid_state",
+            "precursors": [
+              "ZnH10(C2O3)2"
+            ],
+            "balanced_ok": true,
+            "containment": "open_flow",
+            "dG_eff_kJ": -2498.24
+          },
+          "ald_only": {
+            "method": "atomic_layer_deposition",
+            "precursors": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "balanced_ok": true,
+            "containment": "ald_reactor",
+            "dG_eff_kJ": 77.26
+          },
+          "mbe_only": {
+            "method": "molecular_beam_epitaxy",
+            "precursors": [
+              "O3",
+              "ZnEt2"
+            ],
+            "balanced_ok": true,
+            "containment": "mbe_uhv_chamber",
+            "dG_eff_kJ": -271.41
+          },
+          "pld_only": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "ZnO"
+            ],
+            "balanced_ok": true,
+            "containment": "pvd_vacuum_chamber",
+            "dG_eff_kJ": 0.0
+          }
+        }
+      },
+      {
+        "target": "Al2O3",
+        "scenarios": {
+          "ceramic_only": {
+            "method": "bulk_solid_state",
+            "precursors": [
+              "Al(HO)3"
+            ],
+            "balanced_ok": true,
+            "containment": "open_flow",
+            "dG_eff_kJ": -476.08
+          },
+          "ald_only": {
+            "method": "atomic_layer_deposition",
+            "precursors": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "balanced_ok": true,
+            "containment": "ald_reactor",
+            "dG_eff_kJ": -1106.02
+          },
+          "mbe_only": {
+            "method": "molecular_beam_epitaxy",
+            "precursors": [
+              "AlMe3",
+              "O3"
+            ],
+            "balanced_ok": true,
+            "containment": "mbe_uhv_chamber",
+            "dG_eff_kJ": -1331.52
+          },
+          "pld_only": {
+            "method": "pulsed_laser_deposition",
+            "precursors": [
+              "AlMe3"
+            ],
+            "balanced_ok": true,
+            "containment": "pvd_vacuum_chamber",
+            "dG_eff_kJ": -1106.02
+          }
+        }
+      }
+    ],
+    "3_max_allowable_temperature": [
+      {
+        "target": "BaTiO3",
+        "sweep": [
+          {
+            "max_temp_C": null,
+            "T_C": 1228.8,
+            "neural_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "reranked": false,
+            "dG_eff_kJ": -61.4
+          },
+          {
+            "max_temp_C": 800.0,
+            "T_C": 800.0,
+            "neural_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "reranked": false,
+            "dG_eff_kJ": 22.19
+          },
+          {
+            "max_temp_C": 450.0,
+            "T_C": 450.0,
+            "neural_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "BaO",
+              "TiO2"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -124.46
+          },
+          {
+            "max_temp_C": 250.0,
+            "T_C": 250.0,
+            "neural_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "BaO",
+              "TiO2"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -124.46
+          }
+        ]
+      },
+      {
+        "target": "SrTiO3",
+        "sweep": [
+          {
+            "max_temp_C": null,
+            "T_C": 1250.4,
+            "neural_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "reranked": false,
+            "dG_eff_kJ": -86.45
+          },
+          {
+            "max_temp_C": 800.0,
+            "T_C": 800.0,
+            "neural_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "reranked": false,
+            "dG_eff_kJ": 1.35
+          },
+          {
+            "max_temp_C": 450.0,
+            "T_C": 450.0,
+            "neural_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "SrO",
+              "TiO2"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -104.48
+          },
+          {
+            "max_temp_C": 250.0,
+            "T_C": 250.0,
+            "neural_top1": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "joint_accepted_top1": [
+              "SrO",
+              "TiO2"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -104.48
+          }
+        ]
+      },
+      {
+        "target": "LiFePO4",
+        "sweep": [
+          {
+            "max_temp_C": null,
+            "T_C": 715.0,
+            "neural_top1": [
+              "FeH4(CO3)2",
+              "Li2CO3",
+              "PH6NO4"
+            ],
+            "joint_accepted_top1": [
+              "FePO4",
+              "Li2CO3"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -41.16
+          },
+          {
+            "max_temp_C": 800.0,
+            "T_C": 725.3,
+            "neural_top1": [
+              "FeH4(CO3)2",
+              "Li2CO3",
+              "PH6NO4"
+            ],
+            "joint_accepted_top1": [
+              "FePO4",
+              "Li2CO3"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": -43.04
+          },
+          {
+            "max_temp_C": 450.0,
+            "T_C": 450.0,
+            "neural_top1": [
+              "FeH4(CO3)2",
+              "Li2CO3",
+              "PH6NO4"
+            ],
+            "joint_accepted_top1": [
+              "FePO4",
+              "Li2CO3"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": 7.51
+          },
+          {
+            "max_temp_C": 250.0,
+            "T_C": 250.0,
+            "neural_top1": [
+              "FeH4(CO3)2",
+              "Li2CO3",
+              "PH6NO4"
+            ],
+            "joint_accepted_top1": [
+              "FePO4",
+              "Li2CO3"
+            ],
+            "reranked": true,
+            "dG_eff_kJ": 44.24
+          }
+        ]
+      }
+    ],
+    "4_chamber_pressure": [
+      {
+        "target": "Al2O3",
+        "method": "atomic_layer_deposition",
+        "sweep": [
+          {
+            "pressure_mtorr": 1e-05,
+            "neural_only_top1": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -1370.76,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "Al(CH3)3",
+                "O2"
+              ],
+              "matched_ald_records": 0,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "joint_dG": -1370.76
+          },
+          {
+            "pressure_mtorr": 1.0,
+            "neural_only_top1": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -1443.24,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "Al(CH3)3",
+                "O2"
+              ],
+              "matched_ald_records": 0,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "joint_dG": -1443.24
+          },
+          {
+            "pressure_mtorr": 100.0,
+            "neural_only_top1": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -1460.9,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "Al(CH3)3",
+                "O2"
+              ],
+              "matched_ald_records": 0,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "joint_dG": -1460.9
+          },
+          {
+            "pressure_mtorr": 10000.0,
+            "neural_only_top1": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -1460.9,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "Al(CH3)3",
+                "O2"
+              ],
+              "matched_ald_records": 0,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "joint_dG": -1460.9
+          },
+          {
+            "pressure_mtorr": 760000.0,
+            "neural_only_top1": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -1460.9,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "Al(CH3)3",
+                "O2"
+              ],
+              "matched_ald_records": 0,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "joint_dG": -1460.9
+          }
+        ]
+      },
+      {
+        "target": "ZnO",
+        "method": "atomic_layer_deposition",
+        "sweep": [
+          {
+            "pressure_mtorr": 1e-05,
+            "neural_only_top1": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": 4.8,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "H2O",
+                "Zn(C2H5)2"
+              ],
+              "matched_ald_records": 1,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "joint_dG": 4.8
+          },
+          {
+            "pressure_mtorr": 1.0,
+            "neural_only_top1": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -38.89,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "H2O",
+                "Zn(C2H5)2"
+              ],
+              "matched_ald_records": 1,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "joint_dG": -38.89
+          },
+          {
+            "pressure_mtorr": 100.0,
+            "neural_only_top1": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -49.55,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "H2O",
+                "Zn(C2H5)2"
+              ],
+              "matched_ald_records": 1,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "joint_dG": -49.55
+          },
+          {
+            "pressure_mtorr": 10000.0,
+            "neural_only_top1": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -49.55,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "H2O",
+                "Zn(C2H5)2"
+              ],
+              "matched_ald_records": 1,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "joint_dG": -49.55
+          },
+          {
+            "pressure_mtorr": 760000.0,
+            "neural_only_top1": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -49.55,
+            "physics_fixed_observables": {
+              "expanded_formulas": [
+                "H2O",
+                "Zn(C2H5)2"
+              ],
+              "matched_ald_records": 1,
+              "expected_gpc_A": null
+            },
+            "joint_best": [
+              "H2O",
+              "ZnEt2"
+            ],
+            "joint_dG": -49.55
+          }
+        ]
+      },
+      {
+        "target": "BaTiO3",
+        "method": "bulk_solid_state",
+        "sweep": [
+          {
+            "pressure_mtorr": 1e-05,
+            "neural_only_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -104.85,
+            "physics_fixed_observables": {
+              "tammann_passed": true,
+              "alpha_conversion": 1.0
+            },
+            "joint_best": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_dG": -104.85
+          },
+          {
+            "pressure_mtorr": 1.0,
+            "neural_only_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -104.85,
+            "physics_fixed_observables": {
+              "tammann_passed": true,
+              "alpha_conversion": 1.0
+            },
+            "joint_best": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_dG": -104.85
+          },
+          {
+            "pressure_mtorr": 100.0,
+            "neural_only_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -104.85,
+            "physics_fixed_observables": {
+              "tammann_passed": true,
+              "alpha_conversion": 1.0
+            },
+            "joint_best": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_dG": -104.85
+          },
+          {
+            "pressure_mtorr": 10000.0,
+            "neural_only_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -85.74,
+            "physics_fixed_observables": {
+              "tammann_passed": true,
+              "alpha_conversion": 1.0
+            },
+            "joint_best": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_dG": -85.74
+          },
+          {
+            "pressure_mtorr": 760000.0,
+            "neural_only_top1": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "physics_fixed_balanced": true,
+            "physics_fixed_dG": -36.29,
+            "physics_fixed_observables": {
+              "tammann_passed": true,
+              "alpha_conversion": 1.0
+            },
+            "joint_best": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "joint_dG": -36.29
+          }
+        ]
+      },
+      {
+        "target": "SrTiO3",
+        "method": "pulsed_laser_deposition",
+        "sweep": [
+          {
+            "pressure_mtorr": 1e-05,
+            "neural_only_top1": [
+              "SrCl2",
+              "Ti(NMe2)4"
+            ],
+            "physics_fixed_balanced": false,
+            "physics_fixed_dG": null,
+            "physics_fixed_observables": {
+              "mean_free_path_cm": 1946787.782,
+              "knudsen_lambda_over_dTS": 389357.5564,
+              "plume_regime": "ballistic"
+            },
+            "joint_best": [
+              "SrCl2",
+              "Ti(NMe2)4"
+            ],
+            "joint_dG": -464.77
+          },
+          {
+            "pressure_mtorr": 1.0,
+            "neural_only_top1": [
+              "SrO",
+              "Ti(NMe2)4"
+            ],
+            "physics_fixed_balanced": false,
+            "physics_fixed_dG": null,
+            "physics_fixed_observables": {
+              "mean_free_path_cm": 19.468,
+              "knudsen_lambda_over_dTS": 3.8936,
+              "plume_regime": "ballistic"
+            },
+            "joint_best": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "joint_dG": -284.58
+          },
+          {
+            "pressure_mtorr": 100.0,
+            "neural_only_top1": [
+              "SrO",
+              "Ti(NMe2)4"
+            ],
+            "physics_fixed_balanced": false,
+            "physics_fixed_dG": null,
+            "physics_fixed_observables": {
+              "mean_free_path_cm": 0.195,
+              "knudsen_lambda_over_dTS": 0.0389,
+              "plume_regime": "collisional_diffusive"
+            },
+            "joint_best": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "joint_dG": -245.4
+          },
+          {
+            "pressure_mtorr": 10000.0,
+            "neural_only_top1": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "physics_fixed_balanced": false,
+            "physics_fixed_dG": null,
+            "physics_fixed_observables": {
+              "mean_free_path_cm": 0.002,
+              "knudsen_lambda_over_dTS": 0.0004,
+              "plume_regime": "collisional_diffusive"
+            },
+            "joint_best": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "joint_dG": -206.23
+          },
+          {
+            "pressure_mtorr": 760000.0,
+            "neural_only_top1": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "physics_fixed_balanced": false,
+            "physics_fixed_dG": null,
+            "physics_fixed_observables": {
+              "mean_free_path_cm": 0.0,
+              "knudsen_lambda_over_dTS": 0.0,
+              "plume_regime": "collisional_diffusive"
+            },
+            "joint_best": [
+              "SrCO3",
+              "Ti(NMe2)4"
+            ],
+            "joint_dG": -169.5
+          }
+        ]
+      }
+    ],
+    "5_atmosphere": [
+      {
+        "target": "BaTiO3",
+        "precursors": [
+          "BaCO3",
+          "TiO2"
+        ],
+        "sweep": [
+          {
+            "atmosphere": "air",
+            "p_O2_bar": 0.21227587499999998,
+            "redox_compatible": true,
+            "dG_eff_kJ": -26.55,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "oxygen",
+            "p_O2_bar": 1.0,
+            "redox_compatible": true,
+            "dG_eff_kJ": -26.69,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "inert",
+            "p_O2_bar": 1e-06,
+            "redox_compatible": true,
+            "dG_eff_kJ": -92.6,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "vacuum",
+            "p_O2_bar": 5.000000000000001e-07,
+            "redox_compatible": true,
+            "dG_eff_kJ": -100.23,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "reducing",
+            "p_O2_bar": 1e-18,
+            "redox_compatible": true,
+            "dG_eff_kJ": -92.6,
+            "containment": "open_flow"
+          }
+        ]
+      },
+      {
+        "target": "MnFe2O4",
+        "precursors": [
+          "Fe2O3",
+          "MnCO3"
+        ],
+        "sweep": [
+          {
+            "atmosphere": "air",
+            "p_O2_bar": 0.21227587499999998,
+            "redox_compatible": false,
+            "dG_eff_kJ": -126.14,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "oxygen",
+            "p_O2_bar": 1.0,
+            "redox_compatible": false,
+            "dG_eff_kJ": -126.3,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "inert",
+            "p_O2_bar": 1e-06,
+            "redox_compatible": true,
+            "dG_eff_kJ": -199.68,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "vacuum",
+            "p_O2_bar": 5.000000000000001e-07,
+            "redox_compatible": true,
+            "dG_eff_kJ": -208.17,
+            "containment": "open_flow"
+          },
+          {
+            "atmosphere": "reducing",
+            "p_O2_bar": 1e-18,
+            "redox_compatible": true,
+            "dG_eff_kJ": -199.68,
+            "containment": "open_flow"
+          }
+        ]
+      },
+      {
+        "target": "CrTe3",
+        "precursors": [
+          "Cr",
+          "Te"
+        ],
+        "sweep": [
+          {
+            "atmosphere": "air",
+            "p_O2_bar": 0.21227587499999998,
+            "redox_compatible": false,
+            "dG_eff_kJ": -112.43,
+            "containment": "sealed_ampoule"
+          },
+          {
+            "atmosphere": "oxygen",
+            "p_O2_bar": 1.0,
+            "redox_compatible": false,
+            "dG_eff_kJ": -112.43,
+            "containment": "sealed_ampoule"
+          },
+          {
+            "atmosphere": "inert",
+            "p_O2_bar": 1e-06,
+            "redox_compatible": true,
+            "dG_eff_kJ": -112.43,
+            "containment": "sealed_ampoule"
+          },
+          {
+            "atmosphere": "vacuum",
+            "p_O2_bar": 5.000000000000001e-07,
+            "redox_compatible": true,
+            "dG_eff_kJ": -112.43,
+            "containment": "sealed_ampoule"
+          },
+          {
+            "atmosphere": "reducing",
+            "p_O2_bar": 1e-18,
+            "redox_compatible": true,
+            "dG_eff_kJ": -112.43,
+            "containment": "sealed_ampoule"
+          }
+        ]
+      }
+    ],
+    "6_permitted_substrate": [
+      {
+        "target": "SrTiO3",
+        "sweep": [
+          {
+            "substrate": "none",
+            "T_C": 1031.8,
+            "substrate_compatible": true,
+            "note": "No substrate constraint specified"
+          },
+          {
+            "substrate": "SrTiO3",
+            "T_C": 1031.8,
+            "substrate_compatible": true,
+            "note": "Epitaxial perovskite oxide substrate stable up to ~1250 C"
+          },
+          {
+            "substrate": "Si",
+            "T_C": 875.0,
+            "substrate_compatible": false,
+            "note": "Si thermal oxidation / silicide interdiffusion risk above ~900 C (requested 1032 C exceeds limit; lowered T_sub to 875 C)"
+          },
+          {
+            "substrate": "Glass",
+            "T_C": 525.0,
+            "substrate_compatible": false,
+            "note": "Soda-lime/borosilicate strain/softening onset (~550 C) (requested 1032 C exceeds limit; lowered T_sub to 525 C)"
+          },
+          {
+            "substrate": "PMMA",
+            "T_C": 95.0,
+            "substrate_compatible": false,
+            "note": "Poly(methyl methacrylate) softens above ~105-120 C (requested 1032 C exceeds limit; lowered T_sub to 95 C)"
+          }
+        ]
+      },
+      {
+        "target": "ZnO",
+        "sweep": [
+          {
+            "substrate": "none",
+            "T_C": 534.4,
+            "substrate_compatible": true,
+            "note": "No substrate constraint specified"
+          },
+          {
+            "substrate": "SrTiO3",
+            "T_C": 534.4,
+            "substrate_compatible": true,
+            "note": "Epitaxial perovskite oxide substrate stable up to ~1250 C"
+          },
+          {
+            "substrate": "Si",
+            "T_C": 534.4,
+            "substrate_compatible": true,
+            "note": "Si thermal oxidation / silicide interdiffusion risk above ~900 C"
+          },
+          {
+            "substrate": "Glass",
+            "T_C": 534.4,
+            "substrate_compatible": true,
+            "note": "Soda-lime/borosilicate strain/softening onset (~550 C)"
+          },
+          {
+            "substrate": "PMMA",
+            "T_C": 95.0,
+            "substrate_compatible": false,
+            "note": "Poly(methyl methacrylate) softens above ~105-120 C (requested 534 C exceeds limit; lowered T_sub to 95 C)"
+          }
+        ]
+      },
+      {
+        "target": "Al2O3",
+        "sweep": [
+          {
+            "substrate": "none",
+            "T_C": 862.4,
+            "substrate_compatible": true,
+            "note": "No substrate constraint specified"
+          },
+          {
+            "substrate": "SrTiO3",
+            "T_C": 862.4,
+            "substrate_compatible": true,
+            "note": "Epitaxial perovskite oxide substrate stable up to ~1250 C"
+          },
+          {
+            "substrate": "Si",
+            "T_C": 862.4,
+            "substrate_compatible": true,
+            "note": "Si thermal oxidation / silicide interdiffusion risk above ~900 C"
+          },
+          {
+            "substrate": "Glass",
+            "T_C": 525.0,
+            "substrate_compatible": false,
+            "note": "Soda-lime/borosilicate strain/softening onset (~550 C) (requested 862 C exceeds limit; lowered T_sub to 525 C)"
+          },
+          {
+            "substrate": "PMMA",
+            "T_C": 95.0,
+            "substrate_compatible": false,
+            "note": "Poly(methyl methacrylate) softens above ~105-120 C (requested 862 C exceeds limit; lowered T_sub to 95 C)"
+          }
+        ]
+      }
+    ],
+    "7_precursor_availability": [
+      {
+        "target": "SrTiO3",
+        "excluded": [
+          "SrCO3"
+        ],
+        "unconstrained": {
+          "precursors": [
+            "SrCO3",
+            "TiO2"
+          ],
+          "accepted": true,
+          "dG": -86.45
+        },
+        "with_exclusion": {
+          "precursors": [
+            "SrO",
+            "TiO2"
+          ],
+          "accepted": true,
+          "dG": -104.48
+        }
+      },
+      {
+        "target": "BaTiO3",
+        "excluded": [
+          "BaCO3"
+        ],
+        "unconstrained": {
+          "precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "accepted": true,
+          "dG": -61.4
+        },
+        "with_exclusion": {
+          "precursors": [
+            "BaO",
+            "TiO2"
+          ],
+          "accepted": true,
+          "dG": -124.46
+        }
+      },
+      {
+        "target": "Al2O3",
+        "excluded": [
+          "AlMe3"
+        ],
+        "unconstrained": {
+          "precursors": [
+            "AlMe3",
+            "O2 plasma"
+          ],
+          "accepted": true,
+          "dG": -1106.02
+        },
+        "with_exclusion": {
+          "precursors": [
+            "AlCl3",
+            "O2 plasma"
+          ],
+          "accepted": true,
+          "dG": -538.03
+        }
+      },
+      {
+        "target": "ZnO",
+        "excluded": [
+          "ZnO"
+        ],
+        "unconstrained": {
+          "precursors": [
+            "ZnO"
+          ],
+          "accepted": true,
+          "dG": 0.0
+        },
+        "with_exclusion": {
+          "precursors": [
+            "ZnEt2"
+          ],
+          "accepted": true,
+          "dG": -224.26
+        }
+      }
+    ]
+  },
+  "abcd_multiprocess": {
+    "thin_film": {
+      "n": 175,
+      "Config_A": {
+        "top1": 0.7943
+      },
+      "Config_B": {
+        "top1": 0.7943
+      },
+      "Config_C": {
+        "prop_top1": 0.7943,
+        "accepted_cov": 0.4171
+      },
+      "Config_D_integrated": {
+        "prop_top1": 0.6229,
+        "accepted_cov": 0.6571,
+        "accepted_top1_on_accepted": 0.5043,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "overall": {
+      "n": 975,
+      "Config_A": {
+        "top1": 0.6482
+      },
+      "Config_B": {
+        "top1": 0.6492
+      },
+      "Config_C": {
+        "prop_top1": 0.6492,
+        "accepted_cov": 0.8451
+      },
+      "Config_D_integrated": {
+        "prop_top1": 0.599,
+        "accepted_cov": 0.919,
+        "accepted_top1_on_accepted": 0.5938,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "bulk_solid_state": {
+      "n": 800,
+      "Config_A": {
+        "top1": 0.6162
+      },
+      "Config_B": {
+        "top1": 0.6175
+      },
+      "Config_C": {
+        "prop_top1": 0.6175,
+        "accepted_cov": 0.9387
+      },
+      "Config_D_integrated": {
+        "prop_top1": 0.5938,
+        "accepted_cov": 0.9762,
+        "accepted_top1_on_accepted": 0.6069,
+        "accepted_balanced_rate": 1.0
+      }
+    }
+  },
+  "abcd_frozen_n30": {
+    "frozen_n30": {
+      "n": 30,
+      "Config_A": {
+        "top1": 0.6333
+      },
+      "Config_B": {
+        "top1": 0.6333
+      },
+      "Config_C": {
+        "prop_top1": 0.6333,
+        "accepted_cov": 0.8333
+      },
+      "Config_D_integrated": {
+        "prop_top1": 0.6667,
+        "accepted_cov": 1.0,
+        "accepted_top1_on_accepted": 0.6667,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "overall": {
+      "n": 30,
+      "Config_A": {
+        "top1": 0.6333
+      },
+      "Config_B": {
+        "top1": 0.6333
+      },
+      "Config_C": {
+        "prop_top1": 0.6333,
+        "accepted_cov": 0.8333
+      },
+      "Config_D_integrated": {
+        "prop_top1": 0.6667,
+        "accepted_cov": 1.0,
+        "accepted_top1_on_accepted": 0.6667,
+        "accepted_balanced_rate": 1.0
+      }
+    }
+  },
+  "protocol_comparison": {
+    "earlier_planner": {
+      "n_total": 30,
+      "precursor_set": {
+        "exp_a": "Provided (30/30)",
+        "exp_b_exact": "15/30 (50.0%)",
+        "exp_c_exact": "19/30 (63.3%)",
+        "exp_c_recall": 0.797
+      },
+      "synthesis_method": {
+        "gt_documented_count": 27,
+        "matches": 20,
+        "agreement_pct": 74.1
+      },
+      "mixing_and_grinding": {
+        "gt_documented_count": 21,
+        "planner_explicit_stage_count": 0,
+        "agreement": "0/30 explicit operation match (Planner treats milling as unmodeled assumption)"
+      },
+      "preliminary_calcination": {
+        "gt_explicit_count": 9,
+        "pred_a_count": 9,
+        "recall_on_gt_explicit_a": "7/9 (77.8%)",
+        "binary_agreement_a": "26/30 (86.7%)",
+        "binary_agreement_c": "26/30 (86.7%)"
+      },
+      "reaction_temperature": {
+        "exp_a_mae_C": 177.0,
+        "exp_a_median_ae_C": 149.2,
+        "exp_b_mae_C": 181.9,
+        "exp_c_mae_C": 178.0
+      },
+      "reaction_duration": {
+        "gt_documented_count": 30,
+        "exp_a_mae_h": 107.1,
+        "exp_a_median_ae_h": 13.5,
+        "within_2_5x_count": "13/30 (43.3%)"
+      },
+      "atmosphere": {
+        "gt_structured_coverage": "0/30 in records.parquet (not reliably parsed by NLP)",
+        "physical_soundness_a": "26/30 (86.7%)"
+      },
+      "containment": {
+        "gt_explicit_count": 8,
+        "agreement_on_documented": "8/8 (100.0%)",
+        "physical_soundness_a": "30/30 (100.0%)"
+      },
+      "cooling_procedure": {
+        "gt_explicit_count": 16,
+        "gt_furnace_standard_count": 13,
+        "gt_quench_count": 3,
+        "planner_controlled_cooling_count": "30/30 (furnace_cool)",
+        "agreement_on_documented": "13/16 (81.2%)"
+      }
+    },
+    "previous_naive_process_first": {
+      "n_total": 30,
+      "conservation_gate": {
+        "proposal_balanced": "29/30 (96.7%)",
+        "accepted_recommendations": "29/30 (96.7%)",
+        "accepted_balanced_rate": "29/29 (100.0%)",
+        "rejected_unbalanced": [
+          {
+            "qid": "ab019",
+            "target": "Ho(AlC)3",
+            "proposed_precursors": [
+              "Al",
+              "Ho"
+            ],
+            "truth_precursors": [
+              "Al",
+              "C",
+              "Ho"
+            ],
+            "root_cause": "Missing source element excluded by FRAMEWORK ('C' treated as carbonate carrier in carbide target)"
+          }
+        ]
+      },
+      "1_precursor_set": {
+        "proposal_top1_exact": "18/30 (60.0%)",
+        "proposal_top5_exact": "25/30 (83.3%)",
+        "accepted_top1_exact": "18/29 (62.1%)",
+        "mean_recall": 0.8194
+      },
+      "2_synthesis_method": {
+        "gt_documented_count": 27,
+        "blind_matches": "20/27 (74.1%)",
+        "form_cond_matches": "20/27 (74.1%)"
+      },
+      "3_mixing_and_grinding": {
+        "gt_documented_count": 21,
+        "planner_emitted_count": 30,
+        "recall_on_gt_explicit": "21/21 (100.0%)"
+      },
+      "4_preliminary_calcination": {
+        "gt_explicit_count": 9,
+        "planner_emitted_count": 30,
+        "recall_on_gt_explicit": "9/9 (100.0%)",
+        "binary_agreement_30": "9/30 (30.0%)"
+      },
+      "5_reaction_temperature": {
+        "mae_C": 160.2,
+        "median_ae_C": 139.9
+      },
+      "6_reaction_duration": {
+        "mae_h": 101.3,
+        "median_ae_h": 10.9,
+        "within_2_5x": "14/30 (46.7%)"
+      },
+      "7_atmosphere": {
+        "physical_soundness": "30/30 (100.0%)"
+      },
+      "8_containment": {
+        "gt_explicit_count": 8,
+        "matches_on_explicit": "0/8",
+        "note": "ProcessFirstSynthesisPlanner currently emits pellet/shaping ops, not sealed_ampoule vs open_flow containment."
+      },
+      "9_cooling_procedure": {
+        "gt_explicit_count": 16,
+        "gt_quench_count": 3,
+        "furnace_cool_matches": "6/16 (37.5%)"
+      }
+    },
+    "integrated_process_representations": {
+      "conservation_gate": {
+        "accepted_recommendations": "30/30 (100.0%)",
+        "accepted_balanced_rate": "30/30 (100.0%)",
+        "deterministic_nonoxide_recoveries": [
+          {
+            "qid": "ab019",
+            "target": "Ho(AlC)3",
+            "raw_neural": [
+              "Al",
+              "Ho"
+            ],
+            "recovered": [
+              "Al",
+              "C",
+              "Ho"
+            ]
+          }
+        ]
+      },
+      "1_precursor_set": {
+        "proposal_top1": "20/30 (66.7%)",
+        "proposal_top5": "26/30 (86.7%)",
+        "accepted_top1": "20/30 (66.7%)",
+        "mean_recall": 0.8472
+      },
+      "2_synthesis_method": {
+        "matches": "20/27 (74.1%)"
+      },
+      "3_mixing_and_grinding": {
+        "emitted": 23,
+        "recall_on_gt": "17/21 (81.0%)"
+      },
+      "4_preliminary_calcination": {
+        "emitted": 9,
+        "recall_on_gt_explicit": "7/9 (77.8%)",
+        "binary_agreement_30": "26/30 (86.7%)"
+      },
+      "5_reaction_temperature": {
+        "mae_C": 160.2,
+        "median_ae_C": 139.9
+      },
+      "6_reaction_duration": {
+        "mae_h": 101.3,
+        "median_ae_h": 10.9,
+        "within_2_5x": "14/30 (46.7%)"
+      },
+      "7_atmosphere": {
+        "physical_soundness": "30/30 (100.0%)"
+      },
+      "8_containment": {
+        "matches_on_explicit": "8/8 (100.0%)",
+        "volatility_soundness": "30/30 (100.0%)"
+      },
+      "9_cooling_procedure": {
+        "matches_on_explicit": "13/16 (81.2%)",
+        "gt_quench_count": 3
+      }
+    }
+  }
+}

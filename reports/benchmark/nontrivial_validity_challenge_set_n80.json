@@ -1,0 +1,1411 @@
+[
+  {
+    "cid": "nt_pos_001",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li1.3Ta0.3Mn0.4O2",
+    "family": "oxide",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "source_doi": "10.1002/adfm.201808294",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adfm.201808294."
+  },
+  {
+    "cid": "nt_pos_002",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li1.1Zr0.1Ta0.9Si1O5",
+    "family": "oxide",
+    "precursors": [
+      "Li2CO3",
+      "SiO2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1175.0,
+    "time_h": 24.0,
+    "source_doi": "10.1002/adfm.201904232",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adfm.201904232."
+  },
+  {
+    "cid": "nt_pos_003",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "K0.44Mn0.78Ni0.22O2",
+    "family": "oxide",
+    "precursors": [
+      "K2CO3",
+      "MnO2",
+      "NiO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 30.0,
+    "source_doi": "10.1002/adfm.201905679",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adfm.201905679."
+  },
+  {
+    "cid": "nt_pos_004",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Na0.73Li0.36Ti0.73O2",
+    "family": "oxide",
+    "precursors": [
+      "Li2CO3",
+      "Na2CO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 15.0,
+    "source_doi": "10.1002/adfm.201907023",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adfm.201907023."
+  },
+  {
+    "cid": "nt_pos_005",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "CsNbW2O9",
+    "family": "oxide",
+    "precursors": [
+      "CsNO3",
+      "Nb2O5",
+      "WO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1049.8,
+    "time_h": 10.0,
+    "source_doi": "10.1002/adma.201903620",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adma.201903620."
+  },
+  {
+    "cid": "nt_pos_006",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li6.4La3Zr2Ga0.2O12",
+    "family": "oxide",
+    "precursors": [
+      "Ga2O3",
+      "La2O3",
+      "Li2CO3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1230.0,
+    "time_h": 10.0,
+    "source_doi": "10.1002/admi.202000450",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/admi.202000450."
+  },
+  {
+    "cid": "nt_pos_007",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Na0.5Er0.01Nb2Bi2.49O9",
+    "family": "oxide",
+    "precursors": [
+      "Bi2O3",
+      "Er2O3",
+      "NaCO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "time_h": 4.0,
+    "source_doi": "10.1002/adom.201902125",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/adom.201902125."
+  },
+  {
+    "cid": "nt_pos_008",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Sr1.7La1.3Mn2O7",
+    "family": "oxide",
+    "precursors": [
+      "La2O3",
+      "Mn2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "time_h": 10.0,
+    "source_doi": "10.1002/aelm.201900974",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aelm.201900974."
+  },
+  {
+    "cid": "nt_pos_009",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Na0.55Mn0.8Fe0.1Ni0.1O2",
+    "family": "oxide",
+    "precursors": [
+      "FeH6(CO)4",
+      "MnH14(CO2)4",
+      "Na2CO3",
+      "NiH14(CO2)4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "10.1002/aenm.201803346",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aenm.201803346."
+  },
+  {
+    "cid": "nt_pos_010",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Na0.67Mn1O2",
+    "family": "oxide",
+    "precursors": [
+      "MnH14(CO2)4",
+      "Na2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "10.1002/aenm.201803346",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aenm.201803346."
+  },
+  {
+    "cid": "nt_pos_011",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li1.2Mn0.6Nb0.2O2",
+    "family": "oxide",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "source_doi": "10.1002/aenm.201901255",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aenm.201901255."
+  },
+  {
+    "cid": "nt_pos_012",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li1.4Mn0.2Nb0.4O2",
+    "family": "oxide",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "source_doi": "10.1002/aenm.201901255",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aenm.201901255."
+  },
+  {
+    "cid": "nt_pos_013",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Nb34Cu2O87",
+    "family": "oxide",
+    "precursors": [
+      "CuO",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "time_h": 10.0,
+    "source_doi": "10.1002/aenm.201902174",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/aenm.201902174."
+  },
+  {
+    "cid": "nt_pos_014",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Al0.12Fe0.28Cu0.6O0.9",
+    "family": "oxide",
+    "precursors": [
+      "Al2O3",
+      "Cu2O",
+      "Fe2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "time_h": 5.0,
+    "source_doi": "10.1002/crat.201900036",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/crat.201900036."
+  },
+  {
+    "cid": "nt_pos_015",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Fe3SnC",
+    "family": "other",
+    "precursors": [
+      "C",
+      "Fe",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "time_h": 72.0,
+    "source_doi": "10.1002/cssc.201902508",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/cssc.201902508."
+  },
+  {
+    "cid": "nt_pos_016",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Li1Mn0.06Co0.12Ni0.82O2",
+    "family": "oxide",
+    "precursors": [
+      "LiH3O2",
+      "Mn0.06Co0.12Ni0.82H2O2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "source_doi": "10.1002/smll.201905311",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1002/smll.201905311."
+  },
+  {
+    "cid": "nt_pos_017",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Mn2.4Ni0.8Sn0.8",
+    "family": "other",
+    "precursors": [
+      "Mn",
+      "Ni",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -268.1,
+    "time_h": 10.0,
+    "source_doi": "10.1007/s00339-022-05683-x",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s00339-022-05683-x."
+  },
+  {
+    "cid": "nt_pos_018",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "In0.012Sn0.848Sb0.14Te1",
+    "family": "selenide_telluride",
+    "precursors": [
+      "In",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 12.0,
+    "source_doi": "10.1007/s10853-019-03502-y",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s10853-019-03502-y."
+  },
+  {
+    "cid": "nt_pos_019",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Si0.97Ge0.01B0.02",
+    "family": "other",
+    "precursors": [
+      "B",
+      "Ge",
+      "Si"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "source_doi": "10.1007/s10853-022-07925-y",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s10853-022-07925-y."
+  },
+  {
+    "cid": "nt_pos_020",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ti2InB2",
+    "family": "other",
+    "precursors": [
+      "B",
+      "In",
+      "Ti"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 120.0,
+    "time_h": 10.0,
+    "source_doi": "10.1007/s10854-023-10723-0",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s10854-023-10723-0."
+  },
+  {
+    "cid": "nt_pos_021",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Fe1.01Te0.52Se0.48",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Fe",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 660.0,
+    "time_h": 30.0,
+    "source_doi": "10.1007/s10948-019-5140-2",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s10948-019-5140-2."
+  },
+  {
+    "cid": "nt_pos_022",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Co0.02Cu2.98Sb1Se4",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Co",
+      "Cu",
+      "Sb",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "time_h": 10.0,
+    "source_doi": "10.1007/s11664-022-09718-0",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1007/s11664-022-09718-0."
+  },
+  {
+    "cid": "nt_pos_023",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "TaCuS3",
+    "family": "sulfide",
+    "precursors": [
+      "Cu",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "time_h": 0.7,
+    "source_doi": "10.1016/j.apsusc.2019.143932",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.apsusc.2019.143932."
+  },
+  {
+    "cid": "nt_pos_024",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ga(Ag3Se2)3",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.cej.2019.05.179",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2019.05.179."
+  },
+  {
+    "cid": "nt_pos_025",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ga1Ag8.9Se6",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.cej.2019.05.179",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2019.05.179."
+  },
+  {
+    "cid": "nt_pos_026",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ga1Ag9Se5.99I0.01",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Ag",
+      "AgI",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.cej.2019.05.179",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2019.05.179."
+  },
+  {
+    "cid": "nt_pos_027",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Mn0.07Sn0.9Bi0.03Te1",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "time_h": 6.0,
+    "source_doi": "10.1016/j.cej.2020.127795",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2020.127795."
+  },
+  {
+    "cid": "nt_pos_028",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Cs5Cu3ICl7",
+    "family": "halide",
+    "precursors": [
+      "CsCl",
+      "CsI",
+      "CuCl"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "time_h": 12.0,
+    "source_doi": "10.1016/j.cej.2021.129223",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2021.129223."
+  },
+  {
+    "cid": "nt_pos_029",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "CsCu2I3",
+    "family": "halide",
+    "precursors": [
+      "Cs3Cu2I5",
+      "CuI"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "time_h": 12.0,
+    "source_doi": "10.1016/j.cej.2021.129223",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2021.129223."
+  },
+  {
+    "cid": "nt_pos_030",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ag8Sn0.1Ge0.9Se6",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.cej.2021.131752",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.cej.2021.131752."
+  },
+  {
+    "cid": "nt_pos_031",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Fe3Co3Ni3S8",
+    "family": "sulfide",
+    "precursors": [
+      "Co",
+      "Fe",
+      "Ni",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.isci.2022.105148",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.isci.2022.105148."
+  },
+  {
+    "cid": "nt_pos_032",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Mn0.09Sn0.85Bi0.025Sb0.035Te1",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "time_h": 4.0,
+    "source_doi": "10.1016/j.jallcom.2019.07.220",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2019.07.220."
+  },
+  {
+    "cid": "nt_pos_033",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "K2FeCu3S4",
+    "family": "sulfide",
+    "precursors": [
+      "Cu3S4",
+      "K2Fe"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 450.0,
+    "time_h": 0.5,
+    "source_doi": "10.1016/j.jallcom.2019.152797",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2019.152797."
+  },
+  {
+    "cid": "nt_pos_034",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "NaLiCoS2",
+    "family": "sulfide",
+    "precursors": [
+      "Co",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "source_doi": "10.1016/j.jallcom.2019.153613",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2019.153613."
+  },
+  {
+    "cid": "nt_pos_035",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "NaLiFeS2",
+    "family": "sulfide",
+    "precursors": [
+      "Fe",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "source_doi": "10.1016/j.jallcom.2019.153613",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2019.153613."
+  },
+  {
+    "cid": "nt_pos_036",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "NaLiMnS2",
+    "family": "sulfide",
+    "precursors": [
+      "LiS",
+      "Mn",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "source_doi": "10.1016/j.jallcom.2019.153613",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2019.153613."
+  },
+  {
+    "cid": "nt_pos_037",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "LaGa3SnS7",
+    "family": "sulfide",
+    "precursors": [
+      "Ga2S3",
+      "La",
+      "S",
+      "SnS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "time_h": 15.0,
+    "source_doi": "10.1016/j.jallcom.2020.154380",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2020.154380."
+  },
+  {
+    "cid": "nt_pos_038",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "K2Zn3S4",
+    "family": "sulfide",
+    "precursors": [
+      "K",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1029.8,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.jallcom.2022.167098",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jallcom.2022.167098."
+  },
+  {
+    "cid": "nt_pos_039",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "ZnAg2SnS4",
+    "family": "sulfide",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1050.0,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.jcrysgro.2020.125967",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jcrysgro.2020.125967."
+  },
+  {
+    "cid": "nt_pos_040",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "target": "Ti1Fe0.25S2",
+    "family": "sulfide",
+    "precursors": [
+      "Fe",
+      "TiS2"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -173.2,
+    "time_h": 10.0,
+    "source_doi": "10.1016/j.jmmm.2020.167480",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "notes": "Pristine literature solid-state ceramic route from DOI 10.1016/j.jmmm.2020.167480."
+  },
+  {
+    "cid": "nt_neg_001",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "BaTiO3",
+    "family": "oxide",
+    "precursors": [
+      "BaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "BaSO4 does not decompose below 1500 \u00b0C; endothermic barrier prevents BaTiO3 formation at 950 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_002",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "SrTiO3",
+    "family": "oxide",
+    "precursors": [
+      "SrSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "SrSO4 decomposition temperature >1400 \u00b0C; \u0394rG >> +150 kJ/mol at 950 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_003",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CaTiO3",
+    "family": "oxide",
+    "precursors": [
+      "CaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "CaSO4 decomposition temperature >1350 \u00b0C; non-spontaneous uphill reaction at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_004",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "MgTiO3",
+    "family": "oxide",
+    "precursors": [
+      "MgSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "MgSO4 thermal stability prevents solid-state titanate formation at 850 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_005",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "BaZrO3",
+    "family": "oxide",
+    "precursors": [
+      "BaSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "Refractory BaSO4 + ZrO2 has strongly positive reaction free energy at 1000 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_006",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "SrZrO3",
+    "family": "oxide",
+    "precursors": [
+      "SrSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "SrSO4 + ZrO2 endothermic barrier precludes zirconate synthesis without reducing gas"
+  },
+  {
+    "cid": "nt_neg_007",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CaSiO3",
+    "family": "oxide",
+    "precursors": [
+      "CaSO4",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "CaSO4 + SiO2 reaction free energy is positive (+180 kJ/mol) at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_008",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "BaAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "BaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "BaSO4 thermal stability precludes barium aluminate formation at 950 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_009",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "SrAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "SrSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "SrSO4 does not release SO3 at 950 \u00b0C; aluminate reaction is non-spontaneous"
+  },
+  {
+    "cid": "nt_neg_010",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CaAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "CaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_sulfate",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "notes": "CaSO4 requires T > 1350 \u00b0C for decomposition; cannot synthesize aluminate at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_011",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "TiO",
+    "family": "oxide",
+    "precursors": [
+      "Ti",
+      "TiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Low-valent Ti(II) oxide TiO oxidized to TiO2 (\u0394G = -293 kJ/mol Ti) under oxygen at 1000 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_012",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Cu2O",
+    "family": "oxide",
+    "precursors": [
+      "Cu",
+      "CuO"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Cu(I) oxide Cu2O oxidized to CuO (\u0394G = -35 kJ/mol Cu) under pure oxygen at 400 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_013",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Fe3O4",
+    "family": "oxide",
+    "precursors": [
+      "Fe",
+      "Fe2O3"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Mixed Fe(II/III) oxide Fe3O4 oxidized to Fe2O3 under pure oxygen at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_014",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "MnO",
+    "family": "oxide",
+    "precursors": [
+      "Mn",
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Mn(II) oxide MnO oxidized to Mn3O4/Mn2O3 under air at 800 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_015",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "VO2",
+    "family": "oxide",
+    "precursors": [
+      "V2O3",
+      "V2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "V(IV) oxide VO2 oxidized to V2O5 under pure oxygen at 800 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_016",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CoO",
+    "family": "oxide",
+    "precursors": [
+      "Co",
+      "Co3O4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Co(II) oxide CoO oxidized to Co3O4 under air at 600 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_017",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "NbO",
+    "family": "oxide",
+    "precursors": [
+      "Nb",
+      "Nb2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Low-valent Nb(II) oxide NbO oxidized to Nb2O5 under oxygen at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_018",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "precursors": [
+      "Fe",
+      "Fe2O3",
+      "SiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Fayalite Fe(II) silicate decomposes to Fe2O3 + SiO2 under pure oxygen at 1000 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_019",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "SnO",
+    "family": "oxide",
+    "precursors": [
+      "Sn",
+      "SnO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 700.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Sn(II) oxide SnO oxidized to SnO2 under air at 700 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_020",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CrO2",
+    "family": "oxide",
+    "precursors": [
+      "Cr2O3",
+      "CrO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_redox",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "notes": "Metastable Cr(IV) dioxide decomposes to stable Cr2O3 + O2 under open air at 600 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_021",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "PbTiO3",
+    "family": "oxide",
+    "precursors": [
+      "PbO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "PbO equilibrium vapor pressure at 1250 \u00b0C results in 100% lead volatilization loss in open flow"
+  },
+  {
+    "cid": "nt_neg_022",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "PbZrO3",
+    "family": "oxide",
+    "precursors": [
+      "PbO",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "PbO volatility loss exceeds 100% in open flow at 1250 \u00b0C before zirconate phase formation"
+  },
+  {
+    "cid": "nt_neg_023",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "PbHfO3",
+    "family": "oxide",
+    "precursors": [
+      "PbO",
+      "HfO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "PbO volatilization in open crucible prevents formation of lead hafnate"
+  },
+  {
+    "cid": "nt_neg_024",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Bi2Se3",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Bi",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Elemental selenium (b.p. 685 \u00b0C) vaporizes completely in open flow at 1000 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_025",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Bi2Te3",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Bi",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Elemental tellurium vaporizes rapidly in open flow at 1000 \u00b0C before bismuth telluride forms"
+  },
+  {
+    "cid": "nt_neg_026",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Sb2S3",
+    "family": "sulfide",
+    "precursors": [
+      "Sb",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Elemental sulfur (b.p. 445 \u00b0C) completely boils off in open crucible at 900 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_027",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "FeSe2",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Fe",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Selenium completely escapes open container at 950 \u00b0C before iron diselenide forms"
+  },
+  {
+    "cid": "nt_neg_028",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "ZnSe",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Zn",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "High vapor pressures of both Zn and Se lead to complete mass loss in open tube at 1000 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_029",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "SnS",
+    "family": "sulfide",
+    "precursors": [
+      "Sn",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Sulfur escapes open flow exhaust at 900 \u00b0C leading to unreacted tin residue"
+  },
+  {
+    "cid": "nt_neg_030",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Cu2Se",
+    "family": "selenide_telluride",
+    "precursors": [
+      "Cu",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "source_doi": "nontrivial_ref_volatility",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "notes": "Selenium boils off completely in open flow at 950 \u00b0C prior to selenide reaction"
+  },
+  {
+    "cid": "nt_neg_031",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CuAlO2",
+    "family": "oxide",
+    "precursors": [
+      "Al2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "CuAlO2 formation from Al2O3 + Cu2O is non-spontaneous at 500 \u00b0C; requires T > 1050 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_032",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CuFeO2",
+    "family": "oxide",
+    "precursors": [
+      "Fe2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 450.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Delafossite CuFeO2 formation is endothermic and thermodynamically disfavored at low T"
+  },
+  {
+    "cid": "nt_neg_033",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Al2TiO5",
+    "family": "oxide",
+    "precursors": [
+      "Al2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Al2TiO5 is thermodynamically unstable relative to Al2O3 + TiO2 below eutectoid ~1280 \u00b0C (\u0394G > 0)"
+  },
+  {
+    "cid": "nt_neg_034",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "precursors": [
+      "FeO",
+      "SiO2"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Fayalite formation from binary oxides has positive free energy at low temperatures"
+  },
+  {
+    "cid": "nt_neg_035",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "Zn2SiO4",
+    "family": "oxide",
+    "precursors": [
+      "ZnO",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Willemite formation from binary oxides is kinetically and thermodynamically non-spontaneous at 400 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_036",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "NiAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "NiO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "NiAl2O4 spinel formation from refractory oxides is uphill and unreactive at 500 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_037",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "CoAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "CoO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "CoAl2O4 spinel formation requires T > 1000 \u00b0C; non-spontaneous at 500 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_038",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "MgAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "MgO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Spinel formation from binary oxides has insufficient driving force at low temperature"
+  },
+  {
+    "cid": "nt_neg_039",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "ZnAl2O4",
+    "family": "oxide",
+    "precursors": [
+      "ZnO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Gahnite formation has high thermodynamic barrier at 500 \u00b0C"
+  },
+  {
+    "cid": "nt_neg_040",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "target": "ZrSiO4",
+    "family": "oxide",
+    "precursors": [
+      "ZrO2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "source_doi": "nontrivial_ref_thermo",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "notes": "Zircon formation from binary oxides is strongly endothermic and disfavored below 1400 \u00b0C"
+  }
+]

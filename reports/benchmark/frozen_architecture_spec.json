@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-11-06T03:58:33Z",
+  "architecture": {
+    "primary": "Configuration F (Precursor Expert + One-Pass Guard + Bounded Top-K Deterministic Recovery)",
+    "baseline": "Configuration E (Precursor Expert + One-Pass Guard)",
+    "ablation": "Configuration G (Configuration F + 1 Bounded LLM Recovery Turn upon Deterministic Exhaustion)",
+    "top_k_candidates": 5,
+    "max_recovery_evaluations": 5,
+    "max_llm_recovery_turns": 1,
+    "volatility_inventory_loss_threshold": 0.15,
+    "0K_ehull_stability_eV_atom": 0.05,
+    "0K_max_exothermic_dH_kJ_mol": 150.0,
+    "finite_T_missing_data_status": "UNKNOWN (non-blocking)"
+  },
+  "code_hashes": {
+    "synthesis_planner/agents/planner/hybrid.py": "e46fe99023b29ba1be079e66549984e006001ec0ac35d531036a8448217ed309",
+    "synthesis_planner/agents/planner/recovery.py": "951f87e91431eb4e2af29a5c2a34ee7f6e44df8ed244132ff00a4a4539c65f4e",
+    "synthesis_planner/agents/tools/executor.py": "65cf0a18a6f6aa3d3eedf40f81140c83a03f9926b52328da154cac7b8b70d962",
+    "synthesis_planner/agents/tools/resources.py": "17d5e50254c8fbb6ad1471a2d48cc4d0d5eb8748ccfae632f5f122e6ff55cf73",
+    "synthesis_planner/physics/thermodynamics/verification.py": "cf335b57e00605a9d9ea42b8acfcf358bec3ed482573ea600563d579b27ee1cb",
+    "synthesis_planner/physics/volatility/transport.py": "0eb694b3eaae219319c74c6129bf56e0de00c20e3ea72ad64aee001ea6ed432c",
+    "synthesis_planner/models/precursors/element_selector.py": "90e2715afbf47503960e18a431c18e05fa415147f03993e7f6893fc13517d716",
+    "synthesis_planner/models/conditions/models.py": "051299bfaf67f2e4d9a8030e48b4842ae57d5a2d532b98d5e6b21bef53266af3"
+  },
+  "checkpoint_hashes": {
+    "checkpoints/precursors/element_selector_chrono/element_selector.pt": "779b2d537de89f5071a36a7618769b7db113c245917b3bf2f7cd18556ebfccac",
+    "checkpoints/conditions/chrono_A/xgb_max_heating_T_C.json": "a4f79380e50098d5c980f59a76323dbc32b119d521e7747f2b384647c0f842ae",
+    "checkpoints/conditions/chrono_A/xgb_log10_max_heating_time_h.json": "f8ccbdf011c32501c3e1fe46223d9f6c6950fc1c186070c751295ec38c241a16",
+    "checkpoints/conditions/chrono_A/xgb_atmosphere.json": "138644467cff9c354ac6a69d77acdd44c48c2d50efa22aa6e2d273084f482e28",
+    "checkpoints/llm/qwen35_9b_lora_expert/adapter_model.safetensors": "2d3c49bef6ecc215d365ab49e8f7271c74a1c65acccbc9fa14aa286d01c0755a"
+  }
+}

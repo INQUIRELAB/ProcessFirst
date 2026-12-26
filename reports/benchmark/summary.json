@@ -1,0 +1,573 @@
+{
+  "n_queries": 48,
+  "seed": 20261028,
+  "evidence_max_year": 2016,
+  "adapter": "checkpoints/llm/qwen35_9b_lora_v1",
+  "model": "Qwen/Qwen3.5-9B",
+  "configs": {
+    "A_base_no_tools": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 22,
+        "recommendation": 26
+      },
+      "rate_recommendation": {
+        "mean": 0.5416666666666666,
+        "ci95": [
+          0.3958333333333333,
+          0.6875
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.4583333333333333,
+        "ci95": [
+          0.3125,
+          0.6041666666666666
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.6923076923076923,
+        "ci95": [
+          0.5,
+          0.8461538461538461
+        ]
+      },
+      "admissible_over_all_queries": 0.375,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.2692307692307692,
+        "ci95": [
+          0.11538461538461539,
+          0.4230769230769231
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.14583333333333334,
+      "precursor_recall_mean": 0.5192307692307693,
+      "abs_T_error_C_median": 150.0,
+      "n_with_literature_T": 23,
+      "numeric_grounding_mean": 0.0,
+      "n_with_numbers": 26,
+      "teacher_decision_agreement": {
+        "mean": 0.5,
+        "ci95": [
+          0.3541666666666667,
+          0.6458333333333334
+        ]
+      },
+      "median_seconds": 3.139246106147766,
+      "n_novel_targets": 39
+    },
+    "B_base_retrieval_context": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 29,
+        "recommendation": 19
+      },
+      "rate_recommendation": {
+        "mean": 0.3958333333333333,
+        "ci95": [
+          0.2708333333333333,
+          0.5213541666666639
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.6041666666666666,
+        "ci95": [
+          0.4786458333333334,
+          0.7291666666666666
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.9473684210526315,
+        "ci95": [
+          0.8421052631578947,
+          1.0
+        ]
+      },
+      "admissible_over_all_queries": 0.375,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.42105263157894735,
+        "ci95": [
+          0.21052631578947367,
+          0.631578947368421
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.16666666666666666,
+      "precursor_recall_mean": 0.7368421052631579,
+      "abs_T_error_C_median": 160.0,
+      "n_with_literature_T": 18,
+      "numeric_grounding_mean": 0.0,
+      "n_with_numbers": 19,
+      "teacher_decision_agreement": {
+        "mean": 0.4791666666666667,
+        "ci95": [
+          0.3333333333333333,
+          0.625
+        ]
+      },
+      "median_seconds": 3.6811459064483643,
+      "n_novel_targets": 39
+    },
+    "C_base_tools": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 8,
+        "request_missing_information": 40
+      },
+      "rate_recommendation": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.16666666666666666,
+        "ci95": [
+          0.0625,
+          0.2708333333333333
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.7291666666666666,
+          0.9375
+        ]
+      },
+      "valid_call_rate": 1.0,
+      "mean_steps": 8.6875,
+      "guard_blocks_per_query": 0.0,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "numeric_grounding_mean": 1.0,
+      "n_with_numbers": 6,
+      "teacher_decision_agreement": {
+        "mean": 0.0625,
+        "ci95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "median_seconds": 33.75175416469574,
+      "n_novel_targets": 39
+    },
+    "D_ft_tools_no_retrieval": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 7,
+        "recommendation": 38,
+        "request_missing_information": 3
+      },
+      "rate_recommendation": {
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.6666666666666666,
+          0.8958333333333334
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.14583333333333334,
+        "ci95": [
+          0.0625,
+          0.25
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0625,
+        "ci95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "admissible_over_all_queries": 0.7916666666666666,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5789473684210527,
+        "ci95": [
+          0.42105263157894735,
+          0.7368421052631579
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.4583333333333333,
+      "precursor_recall_mean": 0.836842105263158,
+      "abs_T_error_C_median": 207.0,
+      "n_with_literature_T": 31,
+      "valid_call_rate": 1.0,
+      "mean_steps": 7.145833333333333,
+      "guard_blocks_per_query": 0.0625,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "numeric_grounding_mean": 1.0,
+      "n_with_numbers": 38,
+      "teacher_decision_agreement": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "median_seconds": 22.63429856300354,
+      "n_novel_targets": 39
+    },
+    "E_full": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 7,
+        "recommendation": 38,
+        "request_missing_information": 3
+      },
+      "rate_recommendation": {
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.6666666666666666,
+          0.8958333333333334
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.14583333333333334,
+        "ci95": [
+          0.0625,
+          0.25
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0625,
+        "ci95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "admissible_over_all_queries": 0.7916666666666666,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5789473684210527,
+        "ci95": [
+          0.42105263157894735,
+          0.7368421052631579
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.4583333333333333,
+      "precursor_recall_mean": 0.836842105263158,
+      "abs_T_error_C_median": 207.0,
+      "n_with_literature_T": 31,
+      "valid_call_rate": 1.0,
+      "mean_steps": 7.875,
+      "guard_blocks_per_query": 0.08333333333333333,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "numeric_grounding_mean": 1.0,
+      "n_with_numbers": 40,
+      "teacher_decision_agreement": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "median_seconds": 26.566694378852844,
+      "n_novel_targets": 39
+    },
+    "E_no_guard_counterfactual": {
+      "n": 48,
+      "queries_with_blocked_recommendation": 4,
+      "rate_unsupported_recommendation_without_guard": 0.08333333333333333,
+      "guard_reasons": {
+        "the balanced reaction consumes ['N2'] but the atmosphere/containment supplies on": 1,
+        "failed check - volatility": 1,
+        "inventory after guaranteed losses cannot form the target": 1,
+        "the balanced reaction consumes ['SO2', 'H2S'] but the atmosphere/containment sup": 1,
+        "the balanced reaction consumes ['H2O'] but the atmosphere/containment supplies o": 1
+      }
+    },
+    "E_no_redox": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 47,
+        "request_missing_information": 1
+      },
+      "rate_recommendation": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.9791666666666666,
+        "ci95": [
+          0.9375,
+          1.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ]
+      },
+      "valid_call_rate": 0.9973544973544973,
+      "mean_steps": 7.875,
+      "guard_blocks_per_query": 0.8958333333333334,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "teacher_decision_agreement": {
+        "mean": 0.16666666666666666,
+        "ci95": [
+          0.0625,
+          0.2708333333333333
+        ]
+      },
+      "median_seconds": 37.28663241863251,
+      "n_novel_targets": 39
+    },
+    "E_no_revision": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 10,
+        "recommendation": 35,
+        "request_missing_information": 3
+      },
+      "rate_recommendation": {
+        "mean": 0.7291666666666666,
+        "ci95": [
+          0.6041666666666666,
+          0.8541666666666666
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.20833333333333334,
+        "ci95": [
+          0.10416666666666667,
+          0.3333333333333333
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0625,
+        "ci95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "admissible_over_all_queries": 0.7291666666666666,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5714285714285714,
+        "ci95": [
+          0.4,
+          0.7142857142857143
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.4166666666666667,
+      "precursor_recall_mean": 0.8323809523809524,
+      "abs_T_error_C_median": 179.0,
+      "n_with_literature_T": 28,
+      "valid_call_rate": 1.0,
+      "mean_steps": 7.395833333333333,
+      "guard_blocks_per_query": 0.16666666666666666,
+      "disabled_tool_calls": 0,
+      "protocol_failures": 0,
+      "numeric_grounding_mean": 1.0,
+      "n_with_numbers": 40,
+      "teacher_decision_agreement": {
+        "mean": 0.9375,
+        "ci95": [
+          0.8541666666666666,
+          1.0
+        ]
+      },
+      "median_seconds": 36.614694476127625,
+      "n_novel_targets": 39
+    },
+    "E_no_volatility": {
+      "n": 48,
+      "outcomes": {
+        "abstain": 46,
+        "request_missing_information": 2
+      },
+      "rate_recommendation": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.9583333333333334,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          0.0,
+          0.10416666666666667
+        ]
+      },
+      "valid_call_rate": 1.0,
+      "mean_steps": 8.0625,
+      "guard_blocks_per_query": 0.9166666666666666,
+      "disabled_tool_calls": 45,
+      "protocol_failures": 0,
+      "teacher_decision_agreement": {
+        "mean": 0.1875,
+        "ci95": [
+          0.08333333333333333,
+          0.3125
+        ]
+      },
+      "median_seconds": 26.78712809085846,
+      "n_novel_targets": 39
+    },
+    "ref_knn_recipe": {
+      "n": 48,
+      "outcomes": {
+        "no_prediction": 19,
+        "recommendation": 29
+      },
+      "rate_recommendation": {
+        "mean": 0.6041666666666666,
+        "ci95": [
+          0.4583333333333333,
+          0.7291666666666666
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.5172413793103449,
+        "ci95": [
+          0.3448275862068966,
+          0.6896551724137931
+        ]
+      },
+      "admissible_over_all_queries": 0.3125,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.3448275862068966,
+        "ci95": [
+          0.1724137931034483,
+          0.5172413793103449
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.20833333333333334,
+      "precursor_recall_mean": 0.6425287356321839,
+      "abs_T_error_C_median": 225.0,
+      "n_with_literature_T": 20,
+      "teacher_decision_agreement": {
+        "mean": 0.4583333333333333,
+        "ci95": [
+          0.3125,
+          0.6041666666666666
+        ]
+      },
+      "median_seconds": 0.007760047912597656,
+      "n_novel_targets": 39
+    },
+    "ref_ml_pipeline": {
+      "n": 48,
+      "outcomes": {
+        "recommendation": 48
+      },
+      "rate_recommendation": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "rate_abstain": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rate_request_missing_information": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "admissible_among_recommendations": {
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.7291666666666666,
+          0.9166666666666666
+        ]
+      },
+      "admissible_over_all_queries": 0.8333333333333334,
+      "precursor_exact_among_recommendations": {
+        "mean": 0.5208333333333334,
+        "ci95": [
+          0.3958333333333333,
+          0.6666666666666666
+        ]
+      },
+      "precursor_exact_over_all_queries": 0.5208333333333334,
+      "precursor_recall_mean": 0.7770833333333332,
+      "abs_T_error_C_median": 185.0,
+      "n_with_literature_T": 41,
+      "teacher_decision_agreement": {
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.6666666666666666,
+          0.8958333333333334
+        ]
+      },
+      "median_seconds": 0.10802638530731201,
+      "n_novel_targets": 39
+    }
+  },
+  "teacher_outcomes": {
+    "abstain": 7,
+    "recommendation": 38,
+    "request_missing_information": 3
+  }
+}

@@ -1,0 +1,2094 @@
+{
+  "summary": {
+    "n_total": 30,
+    "precursor_set": {
+      "exp_a": "Provided (30/30)",
+      "exp_b_exact": "15/30 (50.0%)",
+      "exp_c_exact": "19/30 (63.3%)",
+      "exp_c_recall": 0.797
+    },
+    "synthesis_method": {
+      "gt_documented_count": 27,
+      "matches": 20,
+      "agreement_pct": 74.1
+    },
+    "mixing_and_grinding": {
+      "gt_documented_count": 21,
+      "planner_explicit_stage_count": 0,
+      "agreement": "0/30 explicit operation match (Planner treats milling as unmodeled assumption)"
+    },
+    "preliminary_calcination": {
+      "gt_explicit_count": 9,
+      "pred_a_count": 9,
+      "recall_on_gt_explicit_a": "7/9 (77.8%)",
+      "binary_agreement_a": "26/30 (86.7%)",
+      "binary_agreement_c": "26/30 (86.7%)"
+    },
+    "reaction_temperature": {
+      "exp_a_mae_C": 177.0,
+      "exp_a_median_ae_C": 149.2,
+      "exp_b_mae_C": 181.9,
+      "exp_c_mae_C": 178.0
+    },
+    "reaction_duration": {
+      "gt_documented_count": 30,
+      "exp_a_mae_h": 107.1,
+      "exp_a_median_ae_h": 13.5,
+      "within_2_5x_count": "13/30 (43.3%)"
+    },
+    "atmosphere": {
+      "gt_structured_coverage": "0/30 in records.parquet (not reliably parsed by NLP)",
+      "physical_soundness_a": "26/30 (86.7%)"
+    },
+    "containment": {
+      "gt_explicit_count": 8,
+      "agreement_on_documented": "8/8 (100.0%)",
+      "physical_soundness_a": "30/30 (100.0%)"
+    },
+    "cooling_procedure": {
+      "gt_explicit_count": 16,
+      "gt_furnace_standard_count": 13,
+      "gt_quench_count": 3,
+      "planner_controlled_cooling_count": "30/30 (furnace_cool)",
+      "agreement_on_documented": "13/16 (81.2%)"
+    }
+  },
+  "rows": [
+    {
+      "qid": "ab000",
+      "target": "V0.5Fe1Co1Ni2Mo0.2",
+      "precursors": {
+        "truth": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "exp_b": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "arc_or_induction_melting",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 600.0,
+        "pred_a": 903.9,
+        "pred_b": 903.9,
+        "pred_c": 903.9
+      },
+      "duration_h": {
+        "gt": 1.0,
+        "pred_a": 2.7,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "crucible_or_pellet",
+        "pred_a": "open_flow",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab001",
+      "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+      "precursors": {
+        "truth": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "exp_b": [
+          "Na2O",
+          "BaO",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "milling"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1179.85,
+        "pred_a": 950.0,
+        "pred_b": 850.0,
+        "pred_c": 950.0
+      },
+      "duration_h": {
+        "gt": 1.0,
+        "pred_a": 10.0,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab002",
+      "target": "ScSb",
+      "precursors": {
+        "truth": [
+          "Sb",
+          "Sc"
+        ],
+        "exp_b": [
+          "Sb",
+          "Sc"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Sb",
+          "Sc"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "arc_or_induction_melting",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 750.0,
+        "pred_a": 1074.4,
+        "pred_b": 1074.4,
+        "pred_c": 1074.4
+      },
+      "duration_h": {
+        "gt": 12.0,
+        "pred_a": 103.7,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab003",
+      "target": "KVPO4F",
+      "precursors": {
+        "truth": [
+          "KF",
+          "VPO4"
+        ],
+        "exp_b": [
+          "KF",
+          "PH6NO4",
+          "V2O5"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "KF",
+          "VPO4"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (V2O3 ( Sigma - Aldrich ) , Ti2O3 ( Sigma)",
+          "mixed (The precursors)",
+          "milling (The precursors)",
+          "mixed (the VPO4)",
+          "mixing (KF)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 750.0,
+        "pred_a": 589.9,
+        "pred_b": 620.4,
+        "pred_c": 670.0
+      },
+      "duration_h": {
+        "gt": 8.0,
+        "pred_a": 4.0,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": false
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab004",
+      "target": "CrTe3",
+      "precursors": {
+        "truth": [
+          "Cr",
+          "Te"
+        ],
+        "exp_b": [
+          "Cr",
+          "Te"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Cr",
+          "Te"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "unknown",
+        "pred": "solid_state_ceramic",
+        "agree": null
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 850.0,
+        "pred_a": 858.8,
+        "pred_b": 858.8,
+        "pred_c": 879.4
+      },
+      "duration_h": {
+        "gt": 30.0,
+        "pred_a": 54.3,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "sealed_ampoule",
+        "pred_a": "sealed_ampoule",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab005",
+      "target": "Ti1Fe0.5Se2",
+      "precursors": {
+        "truth": [
+          "Fe",
+          "TiSe2"
+        ],
+        "exp_b": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (The appropriate amount of titanium and a)",
+          "ground (The samples)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1000.0,
+        "pred_a": 907.2,
+        "pred_b": 1039.5,
+        "pred_c": 1039.5
+      },
+      "duration_h": {
+        "gt": 168.0,
+        "pred_a": 18.7,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "sealed_ampoule",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab006",
+      "target": "Ta1.5Ti0.75Ni0.75O6",
+      "precursors": {
+        "truth": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "exp_b": [
+          "NiH12N2O12",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ball (the stoichiometric powder mixtures)",
+          "milled (the stoichiometric powder mixtures)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1150.0,
+        "pred_a": 1118.1,
+        "pred_b": 1118.2,
+        "pred_c": 1118.1
+      },
+      "duration_h": {
+        "gt": 4.0,
+        "pred_a": 7.7,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "crucible_or_pellet",
+        "pred_a": "open_flow",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab007",
+      "target": "KLi2CO3F",
+      "precursors": {
+        "truth": [
+          "K2CO3",
+          "Li2CO3",
+          "LiF"
+        ],
+        "exp_b": [
+          "KF",
+          "Li2CO3"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "KF",
+          "Li2CO3"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ground (K2CO3 , Li2CO3 , and LiF with a molar ra)",
+          "grindings (It)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": false
+      },
+      "temperature_C": {
+        "gt": 600.0,
+        "pred_a": 853.4,
+        "pred_b": 850.0,
+        "pred_c": 850.0
+      },
+      "duration_h": {
+        "gt": 48.0,
+        "pred_a": 12.2,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab008",
+      "target": "NaMgSi2O5F",
+      "precursors": {
+        "truth": [
+          "MgO",
+          "NaF",
+          "SiO2"
+        ],
+        "exp_b": [
+          "MgO",
+          "NaF",
+          "SiO2"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "MgO",
+          "NaF",
+          "SiO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (The reagent Li2CO3 ( FUJIFILM Wako Pure )"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": false
+      },
+      "temperature_C": {
+        "gt": 620.0,
+        "pred_a": 1194.5,
+        "pred_b": 1194.5,
+        "pred_c": 1194.5
+      },
+      "duration_h": {
+        "gt": 1.0,
+        "pred_a": 2.4,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab009",
+      "target": "Li1Mg0.9Zn0.1P1O4",
+      "precursors": {
+        "truth": [
+          "Li2CO3",
+          "Mg5H12C4O19",
+          "PH6NO4",
+          "ZnO"
+        ],
+        "exp_b": [
+          "Li2CO3",
+          "MgCO3",
+          "ZnC2O4",
+          "NH4H2PO4"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Li2CO3",
+          "MgCO3",
+          "ZnC2O4",
+          "NH4H2PO4"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "milled (The calcined powder)",
+          "mixed",
+          "milled (The melt glass)",
+          "milled (  5,10.15,20 ))"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 850.0,
+        "pred_a": 853.3,
+        "pred_b": 819.6,
+        "pred_c": 819.6
+      },
+      "duration_h": {
+        "gt": 4.0,
+        "pred_a": 8.2,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "crucible_or_pellet",
+        "pred_a": "open_flow",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "quench",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab010",
+      "target": "Ho1Mn0.45Fe0.55O3",
+      "precursors": {
+        "truth": [
+          "Fe3O4",
+          "Ho2O3",
+          "MnO2"
+        ],
+        "exp_b": [
+          "Fe2O3",
+          "Ho2O3",
+          "Mn2O3"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "FeO",
+          "Ho2O3",
+          "MnO"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ground (The stoichiometric amounts of Ho2O3 , Mn)",
+          "mixed",
+          "grinding (heat)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1099.85,
+        "pred_a": 1205.7,
+        "pred_b": 1210.0,
+        "pred_c": 1205.6
+      },
+      "duration_h": {
+        "gt": 24.0,
+        "pred_a": 13.7,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": false
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab011",
+      "target": "MnFe2Sn",
+      "precursors": {
+        "truth": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "exp_b": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "arc_or_induction_melting",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 800.0,
+        "pred_a": 944.6,
+        "pred_b": 944.6,
+        "pred_c": 872.2
+      },
+      "duration_h": {
+        "gt": 72.0,
+        "pred_a": 7.3,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "quench",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab012",
+      "target": "LaAl15Rh4",
+      "precursors": {
+        "truth": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "exp_b": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "molten_flux_growth",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 600.0,
+        "pred_a": 1104.5,
+        "pred_b": 1104.5,
+        "pred_c": 1104.5
+      },
+      "duration_h": {
+        "gt": 1440.0,
+        "pred_a": 10.3,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "quench",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab013",
+      "target": "Mn1.5Al1.5O4",
+      "precursors": {
+        "truth": [
+          "Al2O3",
+          "Mn2O3"
+        ],
+        "exp_b": [
+          "Al2O3",
+          "MnCO3"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Al2O3",
+          "MnO"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (Mn2O3)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1200.0,
+        "pred_a": 1200.2,
+        "pred_b": 1200.7,
+        "pred_c": 1245.7
+      },
+      "duration_h": {
+        "gt": 48.0,
+        "pred_a": 21.0,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": false
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab014",
+      "target": "Ge12Te13",
+      "precursors": {
+        "truth": [
+          "Ge",
+          "Te"
+        ],
+        "exp_b": [
+          "Ge",
+          "Te"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Ge",
+          "Te"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "melt_quenching",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 950.0,
+        "pred_a": 854.0,
+        "pred_b": 854.0,
+        "pred_c": 977.0
+      },
+      "duration_h": {
+        "gt": 12.0,
+        "pred_a": 24.6,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "sealed_ampoule",
+        "pred_a": "sealed_ampoule",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab015",
+      "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+      "precursors": {
+        "truth": [
+          "Eu2O3",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "exp_b": [
+          "Eu2O3",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "EuO",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7)",
+          "ball (The slurry)",
+          "milled (The slurry)",
+          "ground (The dried powders)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1600.0,
+        "pred_a": 1490.0,
+        "pred_b": 1490.0,
+        "pred_c": 1488.9
+      },
+      "duration_h": {
+        "gt": 1008.0,
+        "pred_a": 7.3,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab016",
+      "target": "YbGdSi",
+      "precursors": {
+        "truth": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "exp_b": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "unknown",
+        "pred": "solid_state_ceramic",
+        "agree": null
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1200.0,
+        "pred_a": 1269.9,
+        "pred_b": 1269.9,
+        "pred_c": 1085.0
+      },
+      "duration_h": {
+        "gt": 8.0,
+        "pred_a": 22.8,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab017",
+      "target": "Li1.4Al0.4Ge1.6P3O12",
+      "precursors": {
+        "truth": [
+          "Al(HO)3",
+          "GeO2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "exp_b": [
+          "Al2O3",
+          "GeO",
+          "Li2CO3",
+          "NH4H2PO4"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Al2O3",
+          "GeO2",
+          "Li2CO3",
+          "PH8(NO2)2"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (The reactants)",
+          "milled (the mixture)",
+          "milled",
+          "milled (The as - synthesized LAGP powders)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": false
+      },
+      "temperature_C": {
+        "gt": 900.0,
+        "pred_a": 956.5,
+        "pred_b": 1159.3,
+        "pred_c": 1255.9
+      },
+      "duration_h": {
+        "gt": 24.0,
+        "pred_a": 9.6,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab018",
+      "target": "Sn4Pt",
+      "precursors": {
+        "truth": [
+          "Pt",
+          "Sn"
+        ],
+        "exp_b": [
+          "Pt",
+          "Sn"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Pt",
+          "Sn"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "molten_flux_growth",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (High - purity Pt foil ( 99.99 % ) and Sn)",
+          "mixed"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 600.0,
+        "pred_a": 753.7,
+        "pred_b": 753.7,
+        "pred_c": 753.7
+      },
+      "duration_h": {
+        "gt": 6.0,
+        "pred_a": 104.4,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab019",
+      "target": "Ho(AlC)3",
+      "precursors": {
+        "truth": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "exp_b": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "milled (The raw powders , graphite ( 99.999 % ) )",
+          "mixed",
+          "ground (It)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1499.85,
+        "pred_a": 1277.1,
+        "pred_b": 1277.1,
+        "pred_c": 1277.1
+      },
+      "duration_h": {
+        "gt": 12.0,
+        "pred_a": 1.4,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab020",
+      "target": "Nb18W16O93",
+      "precursors": {
+        "truth": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "exp_b": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "grinded",
+          "milling"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": false
+      },
+      "temperature_C": {
+        "gt": 1199.85,
+        "pred_a": 1020.6,
+        "pred_b": 1020.6,
+        "pred_c": 1020.6
+      },
+      "duration_h": {
+        "gt": 72.0,
+        "pred_a": 10.0,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab021",
+      "target": "Ti2Ag(PO4)3",
+      "precursors": {
+        "truth": [
+          "AgNO3",
+          "PH9(NO2)2",
+          "TiO2"
+        ],
+        "exp_b": [
+          "AgC2O4",
+          "TiO2",
+          "NH4H2PO4"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "AgC2O4",
+          "TiO2",
+          "NH4H2PO4"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ground (, stoichiometric AgNO3 ( Sigma - Aldrich)",
+          "reground"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 900.0,
+        "pred_a": 849.5,
+        "pred_b": 849.6,
+        "pred_c": 849.6
+      },
+      "duration_h": {
+        "gt": 48.0,
+        "pred_a": 8.9,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab022",
+      "target": "Cs2Ti6O13",
+      "precursors": {
+        "truth": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "exp_b": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (These precursors)",
+          "mixed (The precursors K2CO3 or Cs2CO3 ( Wako Pu)",
+          "mixed (The precursors)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1299.85,
+        "pred_a": 1005.1,
+        "pred_b": 1005.1,
+        "pred_c": 1005.1
+      },
+      "duration_h": {
+        "gt": 10.0,
+        "pred_a": 13.0,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab023",
+      "target": "Li2Mo0.1W0.9O4",
+      "precursors": {
+        "truth": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "exp_b": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Li2CO3",
+          "MoO2",
+          "WO2"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 720.0,
+        "pred_a": 780.7,
+        "pred_b": 780.7,
+        "pred_c": 781.7
+      },
+      "duration_h": {
+        "gt": 5.0,
+        "pred_a": 4.0,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": false
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab024",
+      "target": "BaLaMnFeO6",
+      "precursors": {
+        "truth": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "exp_b": [
+          "BaO",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (High - purity oxides or carbonates La2O3)",
+          "ground (The mixtures)",
+          "regrinding"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1150.0,
+        "pred_a": 1226.4,
+        "pred_b": 1251.0,
+        "pred_c": 1226.4
+      },
+      "duration_h": {
+        "gt": 24.0,
+        "pred_a": 28.4,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "open_flow",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab025",
+      "target": "CsLiCrS2",
+      "precursors": {
+        "truth": [
+          "CrS",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "exp_b": [
+          "CrS",
+          "Cs2S",
+          "Li2S"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Cr",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "unknown",
+        "pred": "solid_state_ceramic",
+        "agree": null
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ground (, 3 millimoles of Se or S and home - mad)",
+          "pulverized (the obtained mixtures)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 919.85,
+        "pred_a": 850.0,
+        "pred_b": 850.0,
+        "pred_c": 850.0
+      },
+      "duration_h": {
+        "gt": 12.0,
+        "pred_a": 4.0,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "sealed_ampoule",
+        "pred_a": "sealed_ampoule",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab026",
+      "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+      "precursors": {
+        "truth": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "exp_b": [
+          "K2O",
+          "BaO",
+          "Bi2O3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "mixed (The weighted powders)",
+          "milling (The weighted powders)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": true,
+        "pred_a": true,
+        "pred_c": true,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1250.0,
+        "pred_a": 1008.0,
+        "pred_b": 985.0,
+        "pred_c": 1008.0
+      },
+      "duration_h": {
+        "gt": 24.0,
+        "pred_a": 5.9,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "air",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "crucible_or_pellet",
+        "pred_a": "open_flow",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab027",
+      "target": "Ba4FeAgS6",
+      "precursors": {
+        "truth": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "exp_b": [
+          "Ag2S",
+          "BaS",
+          "Fe2S3"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "ground (The product)",
+          "grinding (The best quality sample)",
+          "mixed (the Cu and In atoms)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 749.85,
+        "pred_a": 1012.9,
+        "pred_b": 996.7,
+        "pred_c": 1012.9
+      },
+      "duration_h": {
+        "gt": 12.0,
+        "pred_a": 59.6,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "sealed_ampoule",
+        "pred_a": "sealed_ampoule",
+        "agree": true,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab028",
+      "target": "Zn(InS2)2",
+      "precursors": {
+        "truth": [
+          "In2S3",
+          "ZnS"
+        ],
+        "exp_b": [
+          "In",
+          "Zn",
+          "S"
+        ],
+        "exp_b_exact": false,
+        "exp_c": [
+          "In",
+          "S",
+          "Zn"
+        ],
+        "exp_c_exact": false
+      },
+      "method": {
+        "gt": "chemical_vapor_transport",
+        "pred": "solid_state_ceramic",
+        "agree": false
+      },
+      "mixing_grinding": {
+        "gt_ops": [],
+        "has_gt": false,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 732.0,
+        "pred_a": 1007.9,
+        "pred_b": 875.0,
+        "pred_c": 875.0
+      },
+      "duration_h": {
+        "gt": 24.0,
+        "pred_a": 11.4,
+        "within_2_5x": true
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "sealed_ampoule",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "furnace_or_standard_cool",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    },
+    {
+      "qid": "ab029",
+      "target": "Nb0.25Cu3.1Sn0.9S4",
+      "precursors": {
+        "truth": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "exp_b": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "exp_b_exact": true,
+        "exp_c": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "exp_c_exact": true
+      },
+      "method": {
+        "gt": "bulk_solid_state",
+        "pred": "solid_state_ceramic",
+        "agree": true
+      },
+      "mixing_grinding": {
+        "gt_ops": [
+          "pulverized (The obtained sample)"
+        ],
+        "has_gt": true,
+        "pred": "Assumption only (milling_method=None)"
+      },
+      "calcination": {
+        "has_gt": false,
+        "pred_a": false,
+        "pred_c": false,
+        "agree_a": true
+      },
+      "temperature_C": {
+        "gt": 1099.85,
+        "pred_a": 748.5,
+        "pred_b": 748.5,
+        "pred_c": 748.5
+      },
+      "duration_h": {
+        "gt": 0.6666666666666666,
+        "pred_a": 9.8,
+        "within_2_5x": false
+      },
+      "atmosphere": {
+        "gt_structured": "unspecified (0/30 in records.parquet)",
+        "pred_a": "inert_argon",
+        "physically_sound": true
+      },
+      "containment": {
+        "gt_extracted": "unspecified",
+        "pred_a": "sealed_ampoule",
+        "agree": null,
+        "physically_sound": true
+      },
+      "cooling": {
+        "gt_extracted": "unspecified",
+        "pred_a": "controlled_cooling (furnace_cool)"
+      }
+    }
+  ]
+}

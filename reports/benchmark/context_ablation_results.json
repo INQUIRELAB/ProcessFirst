@@ -1,0 +1,329 @@
+{
+  "context_tiers": {
+    "C0": "Target composition only",
+    "C1": "C0 + Desired physical phase / polymorph",
+    "C2": "C1 + Synthesis method & objective",
+    "C3": "C2 + Atmosphere & containment constraints",
+    "C4": "C3 + Available precursors, equipment limits & kinetic parameters"
+  },
+  "module_consumption_audit": {
+    "Precursor MLP": {
+      "composition": true,
+      "physical_phase": false,
+      "synthesis_objective": false,
+      "atmosphere": false,
+      "containment": false,
+      "precursor_constraints": false,
+      "equipment_limits": false,
+      "kinetic_parameters": false
+    },
+    "XGBoost Condition Regressor": {
+      "composition": true,
+      "physical_phase": false,
+      "synthesis_objective": false,
+      "atmosphere": true,
+      "containment": false,
+      "precursor_constraints": true,
+      "equipment_limits": false,
+      "kinetic_parameters": false
+    },
+    "Stage-Aware Thermal Scheduler": {
+      "composition": true,
+      "physical_phase": false,
+      "synthesis_objective": true,
+      "atmosphere": true,
+      "containment": false,
+      "precursor_constraints": true,
+      "equipment_limits": false,
+      "kinetic_parameters": false
+    },
+    "Physical Guard (Thermodynamics & Redox)": {
+      "composition": true,
+      "physical_phase": true,
+      "synthesis_objective": false,
+      "atmosphere": true,
+      "containment": true,
+      "precursor_constraints": true,
+      "equipment_limits": false,
+      "kinetic_parameters": false
+    },
+    "Kinetic Module (Ginstling-Brounshtein)": {
+      "composition": true,
+      "physical_phase": true,
+      "synthesis_objective": false,
+      "atmosphere": false,
+      "containment": false,
+      "precursor_constraints": true,
+      "equipment_limits": false,
+      "kinetic_parameters": true
+    },
+    "Structured Scientific Guard": {
+      "composition": true,
+      "physical_phase": true,
+      "synthesis_objective": true,
+      "atmosphere": true,
+      "containment": true,
+      "precursor_constraints": true,
+      "equipment_limits": true,
+      "kinetic_parameters": true
+    }
+  },
+  "n80_challenge_context_ablation": {
+    "C0": {
+      "supported": 40,
+      "rejected": 20,
+      "protocol_block": 20,
+      "review_required": 0,
+      "decision_flip_vs_ground_truth": 20
+    },
+    "C1": {
+      "supported": 40,
+      "rejected": 20,
+      "protocol_block": 20,
+      "review_required": 0,
+      "decision_flip_vs_ground_truth": 20
+    },
+    "C2": {
+      "supported": 40,
+      "rejected": 20,
+      "protocol_block": 20,
+      "review_required": 0,
+      "decision_flip_vs_ground_truth": 20
+    },
+    "C3": {
+      "supported": 40,
+      "rejected": 37,
+      "protocol_block": 0,
+      "review_required": 3,
+      "decision_flip_vs_ground_truth": 0
+    },
+    "C4": {
+      "supported": 40,
+      "rejected": 37,
+      "protocol_block": 0,
+      "review_required": 3,
+      "decision_flip_vs_ground_truth": 0
+    }
+  },
+  "n100_evaluation_context_ablation": {
+    "total_n": 100,
+    "open_air_n": 55,
+    "sealed_vacuum_n": 45,
+    "open_air_t_mae": 119.74,
+    "vacuum_t_mae": 246.5,
+    "overall_t_mae": 182.20144927536228,
+    "context_aware_error_reduction": "Oxide/open-air error is 119.7\u00b0C vs vacuum/sealed ampoule 246.5\u00b0C; conditioning by atmosphere reveals distinct physical regime"
+  },
+  "sample_traces": [
+    {
+      "record_id": "nt_pos_001",
+      "target": "Li1.3Ta0.3Mn0.4O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_002",
+      "target": "Li1.1Zr0.1Ta0.9Si1O5",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_003",
+      "target": "K0.44Mn0.78Ni0.22O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_004",
+      "target": "Na0.73Li0.36Ti0.73O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_005",
+      "target": "CsNbW2O9",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_006",
+      "target": "Li6.4La3Zr2Ga0.2O12",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_007",
+      "target": "Na0.5Er0.01Nb2Bi2.49O9",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_008",
+      "target": "Sr1.7La1.3Mn2O7",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_009",
+      "target": "Na0.55Mn0.8Fe0.1Ni0.1O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_010",
+      "target": "Na0.67Mn1O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_011",
+      "target": "Li1.2Mn0.6Nb0.2O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_012",
+      "target": "Li1.4Mn0.2Nb0.4O2",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_013",
+      "target": "Nb34Cu2O87",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_014",
+      "target": "Al0.12Fe0.28Cu0.6O0.9",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    },
+    {
+      "record_id": "nt_pos_015",
+      "target": "Fe3SnC",
+      "is_positive": true,
+      "scientific_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+      "scientific_label": "SUPPORTED_ROUTE",
+      "tier_outcomes": {
+        "C0": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C1": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C2": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C3": "SUPPORTED_BY_AVAILABLE_CHECKS",
+        "C4": "SUPPORTED_BY_AVAILABLE_CHECKS"
+      }
+    }
+  ]
+}

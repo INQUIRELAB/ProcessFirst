@@ -1,0 +1,5900 @@
+{
+  "benchmark_id": "fresh_independent_multiprocess_n160",
+  "created_at": "2026-11-29 04:15:49",
+  "leakage_audit": {
+    "source_pool": "nomad_unified_processes.parquet test_idx (never in train/val)",
+    "train_val_size": 73098,
+    "test_pool_size": 7924,
+    "r1_unseen_comp_count": 50,
+    "r1_zero_comp_overlap_train_val": true,
+    "r2_unseen_chemsys_count": 50,
+    "r2_zero_chemsys_overlap_train_val": true,
+    "zero_doi_overlap_r1_r2": true
+  },
+  "regime1_unseen_compositions": [
+    {
+      "process_id": "HTEM_12898",
+      "source_database": "HTEM",
+      "target_material": "HfOBaYZr",
+      "reduced_target": "BaYHfZrO",
+      "method_family": "physical_vapor_deposition_other",
+      "product_form": "thin_film",
+      "atmosphere_kind": "vacuum",
+      "primary_temperature_C": 800.0,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": 0.2778,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": null,
+      "precursor_names": [
+        "BaHf8Y2O3",
+        "BaZr8Y2O3"
+      ],
+      "group_key": "https://htem.nlr.gov/library/12898",
+      "norm_precursors": [
+        "BaHf8Y2O3",
+        "BaZr8Y2O3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Ba-Hf-O-Y-Zr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": null
+    },
+    {
+      "process_id": "HTEM_7203",
+      "source_database": "HTEM",
+      "target_material": "InSSn",
+      "reduced_target": "InSnS",
+      "method_family": "sputter_deposition",
+      "product_form": "thin_film",
+      "atmosphere_kind": "vacuum",
+      "primary_temperature_C": 150.0,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": 120.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": null,
+      "precursor_names": [
+        "In2S3",
+        "SnS"
+      ],
+      "group_key": "https://htem.nlr.gov/library/7203",
+      "norm_precursors": [
+        "In2S3",
+        "SnS"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "In-S-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": null
+    },
+    {
+      "process_id": "ALD_AL_1",
+      "source_database": "AtomicLimits_ALD",
+      "target_material": "LiOH",
+      "reduced_target": "LiHO",
+      "method_family": "atomic_layer_deposition",
+      "product_form": "thin_film",
+      "atmosphere_kind": "ald_pulsed_vacuum",
+      "primary_temperature_C": 300.0,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": 0.6,
+      "ops_flags": null,
+      "precursor_names": [
+        "Li(OtBu)",
+        "H2O"
+      ],
+      "group_key": "10.1039/c7ra07722j",
+      "norm_precursors": [
+        "Li(OtBu)",
+        "H2O"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "H-Li-O",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": null
+    },
+    {
+      "process_id": "ALD_AL_3275",
+      "source_database": "AtomicLimits_ALD",
+      "target_material": "CsI",
+      "reduced_target": "CsI",
+      "method_family": "atomic_layer_deposition",
+      "product_form": "thin_film",
+      "atmosphere_kind": "ald_pulsed_vacuum",
+      "primary_temperature_C": 350.0,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": 3.3,
+      "ops_flags": null,
+      "precursor_names": [
+        "Cs(N(SiMe3)2)",
+        "SnI4"
+      ],
+      "group_key": "10.1021/acs.chemmater.2c01202",
+      "norm_precursors": [
+        "Cs(N(SiMe3)2)",
+        "SnI4"
+      ],
+      "chem_family": "halide",
+      "chemsys": "Cs-I",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": null
+    },
+    {
+      "process_id": "SS_B:8362",
+      "source_database": "B",
+      "target_material": "LaZr2F11",
+      "reduced_target": "LaZr2F11",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 600.0,
+      "pre_heating_temperature_C": 600.0,
+      "primary_duration_min": 25920.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "LaF3",
+        "ZrF4"
+      ],
+      "group_key": "10.1016/j.jssc.2012.12.016",
+      "norm_precursors": [
+        "LaF3",
+        "ZrF4"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-La-Zr",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Purification",
+        "Starting",
+        "Purification"
+      ]
+    },
+    {
+      "process_id": "SS_B:14248",
+      "source_database": "B",
+      "target_material": "TaCuN2",
+      "reduced_target": "TaCuN2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 800.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "CuI",
+        "NaTaN2"
+      ],
+      "group_key": "10.1039/c3ee40621k",
+      "norm_precursors": [
+        "CuI",
+        "NaTaN2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Cu-N-Ta",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:21285",
+      "source_database": "B",
+      "target_material": "Ta44Ti29Ni27",
+      "reduced_target": "Ta44Ti29Ni27",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Ni",
+        "Ta",
+        "Ti"
+      ],
+      "group_key": "10.1016/j.jallcom.2007.06.061",
+      "norm_precursors": [
+        "Ni",
+        "Ta",
+        "Ti"
+      ],
+      "chem_family": "other",
+      "chemsys": "Ni-Ta-Ti",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Shaping",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:59697",
+      "source_database": "B",
+      "target_material": "Sr0.18Pr0.82Ni1O3",
+      "reduced_target": "Sr0.18Pr0.82Ni1O3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1350.0,
+      "pre_heating_temperature_C": 1050.0,
+      "primary_duration_min": 900.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "NiO",
+        "Pr2O3",
+        "SrCO3"
+      ],
+      "group_key": "10.1038/s41467-022-32065-x",
+      "norm_precursors": [
+        "NiO",
+        "Pr2O3",
+        "SrCO3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Ni-O-Pr-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Starting",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:65384",
+      "source_database": "B",
+      "target_material": "Bi9S1O16.5",
+      "reduced_target": "Bi9S1O16.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 926.85,
+      "pre_heating_temperature_C": 326.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Bi2O3",
+        "H2SO4"
+      ],
+      "group_key": "10.1016/s0167-2738(02)00418-6",
+      "norm_precursors": [
+        "Bi2O3",
+        "H2SO4"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Bi-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:1549",
+      "source_database": "B",
+      "target_material": "Er6Te2Ru",
+      "reduced_target": "Er6Te2Ru",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1000.0,
+      "pre_heating_temperature_C": 550.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Er",
+        "Er2Te3",
+        "Er3Ru"
+      ],
+      "group_key": "10.1016/s0925-8388(03)00456-0",
+      "norm_precursors": [
+        "Er",
+        "Er2Te3",
+        "Er3Ru"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Er-Ru-Te",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Shaping",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Shaping",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Starting",
+        "Purification"
+      ]
+    },
+    {
+      "process_id": "SS_B:53060",
+      "source_database": "B",
+      "target_material": "Ag0.01Bi1.99S3",
+      "reduced_target": "Ag0.01Bi1.99S3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 949.85,
+      "pre_heating_temperature_C": 399.85,
+      "primary_duration_min": 720.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ag",
+        "Bi",
+        "S"
+      ],
+      "group_key": "10.1007/s10854-022-09007-w",
+      "norm_precursors": [
+        "Ag",
+        "Bi",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Ag-Bi-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Reaction",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:25200",
+      "source_database": "B",
+      "target_material": "Li1.2Fe2F6.2",
+      "reduced_target": "Li1.2Fe2F6.2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "FeF2",
+        "FeF3",
+        "LiF"
+      ],
+      "group_key": "10.1149/1.3473809",
+      "norm_precursors": [
+        "FeF2",
+        "FeF3",
+        "LiF"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-Fe-Li",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:42691",
+      "source_database": "B",
+      "target_material": "Mn3Zn0.6Ge0.4N1",
+      "reduced_target": "Mn3Zn0.6Ge0.4N1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 900.0,
+      "pre_heating_temperature_C": 700.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Ge",
+        "Mn2N",
+        "Zn"
+      ],
+      "group_key": "10.1016/j.jallcom.2014.01.027",
+      "norm_precursors": [
+        "Ge",
+        "Mn2N",
+        "Zn"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Ge-Mn-N-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:71286",
+      "source_database": "B",
+      "target_material": "Ce4Ga",
+      "reduced_target": "Ce4Ga",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 349.85,
+      "pre_heating_temperature_C": 349.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Ce(NO3)3",
+        "Ga(NO3)3"
+      ],
+      "group_key": "10.1021/jp400285b",
+      "norm_precursors": [
+        "Ce(NO3)3",
+        "Ga(NO3)3"
+      ],
+      "chem_family": "other",
+      "chemsys": "Ce-Ga",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Purification",
+        "Heating",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_A:8047",
+      "source_database": "A",
+      "target_material": "Na16Ca5Si37O87",
+      "reduced_target": "Na16Ca5Si37O87",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 500.0,
+      "pre_heating_temperature_C": 500.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CaCO3",
+        "Na2CO3",
+        "SiO2"
+      ],
+      "group_key": "10.1016/j.jnoncrysol.2009.11.013",
+      "norm_precursors": [
+        "CaCO3",
+        "Na2CO3",
+        "SiO2"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Ca-Na-O-Si",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:54581",
+      "source_database": "B",
+      "target_material": "K2Mg(SO4)2",
+      "reduced_target": "K2Mg(SO4)2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Dy",
+        "K2SO4",
+        "MgSO4"
+      ],
+      "group_key": "10.1016/j.jlumin.2016.08.003",
+      "norm_precursors": [
+        "Dy",
+        "K2SO4",
+        "MgSO4"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "K-Mg-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Purification",
+        "Starting",
+        "Mixing",
+        "Reaction",
+        "Cooling",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Reaction"
+      ]
+    },
+    {
+      "process_id": "SS_A:14548",
+      "source_database": "A",
+      "target_material": "Bi0.1Pb0.9Se2",
+      "reduced_target": "Bi0.1Pb0.9Se2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "air",
+      "primary_temperature_C": 350.0,
+      "pre_heating_temperature_C": 350.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Bi2Se3",
+        "Pb",
+        "Se"
+      ],
+      "group_key": "10.1016/j.solidstatesciences.2010.10.003",
+      "norm_precursors": [
+        "Bi2Se3",
+        "Pb",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Bi-Pb-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "SolutionMixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:41224",
+      "source_database": "B",
+      "target_material": "Co1.5Cu1.5S4",
+      "reduced_target": "Co1.5Cu1.5S4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 799.85,
+      "pre_heating_temperature_C": 799.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Co",
+        "CuS"
+      ],
+      "group_key": "10.1103/physrevb.71.064505",
+      "norm_precursors": [
+        "Co",
+        "CuS"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Co-Cu-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:75993",
+      "source_database": "B",
+      "target_material": "B20CF",
+      "reduced_target": "B20CF",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1200.0,
+      "pre_heating_temperature_C": 1200.0,
+      "primary_duration_min": 30.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CrB2",
+        "CrFeSiNiBC"
+      ],
+      "group_key": "10.1007/s11106-020-00138-5",
+      "norm_precursors": [
+        "CrB2",
+        "CrFeSiNiBC"
+      ],
+      "chem_family": "halide",
+      "chemsys": "B-C-F",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:49737",
+      "source_database": "B",
+      "target_material": "Al0.95N1",
+      "reduced_target": "Al0.95N1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 2050.0,
+      "pre_heating_temperature_C": 2050.0,
+      "primary_duration_min": 240.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "AlN",
+        "C",
+        "CeO2",
+        "Si3N4"
+      ],
+      "group_key": "10.1021/cm301979y",
+      "norm_precursors": [
+        "AlN",
+        "C",
+        "CeO2",
+        "Si3N4"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Al-N",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Reaction",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Reaction",
+        "Starting",
+        "Heating",
+        "Purification",
+        "Heating",
+        "Reaction",
+        "Purification",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:40496",
+      "source_database": "B",
+      "target_material": "TbNi",
+      "reduced_target": "TbNi",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": 30240.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ni",
+        "Tb"
+      ],
+      "group_key": "10.1016/s0925-8388(03)00667-4",
+      "norm_precursors": [
+        "Ni",
+        "Tb"
+      ],
+      "chem_family": "other",
+      "chemsys": "Ni-Tb",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Reaction",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:12802",
+      "source_database": "A",
+      "target_material": "Sr1.66666667La1.33333333Mn2O7",
+      "reduced_target": "Sr1.66666667La1.33333333Mn2O7",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "La2O3",
+        "MnCO3",
+        "SrCO3"
+      ],
+      "group_key": "10.1016/j.mseb.2004.11.014",
+      "norm_precursors": [
+        "La2O3",
+        "MnCO3",
+        "SrCO3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "La-Mn-O-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:33759",
+      "source_database": "B",
+      "target_material": "Nd1Bi1S2O0.7F0.3",
+      "reduced_target": "Nd1Bi1S2O0.7F0.3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 800.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": 900.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Bi",
+        "Bi2O3",
+        "BiF3",
+        "Nd2S3",
+        "S"
+      ],
+      "group_key": "10.35848/1347-4065/abdc33",
+      "norm_precursors": [
+        "Bi",
+        "Bi2O3",
+        "BiF3",
+        "Nd2S3",
+        "S"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Bi-F-Nd-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Cooling",
+        "Purification",
+        "Purification",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:14085",
+      "source_database": "B",
+      "target_material": "Re(Te2Mo)2",
+      "reduced_target": "Re(Te2Mo)2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1200.0,
+      "pre_heating_temperature_C": 1200.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Mo",
+        "Re",
+        "Te"
+      ],
+      "group_key": "10.1088/1361-6668/ac8eed",
+      "norm_precursors": [
+        "Mo",
+        "Re",
+        "Te"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Mo-Re-Te",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Cooling",
+        "Cooling",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:2212",
+      "source_database": "B",
+      "target_material": "Fe1.3Cu10.7Sb4S13",
+      "reduced_target": "Fe1.3Cu10.7Sb4S13",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 699.85,
+      "pre_heating_temperature_C": 699.85,
+      "primary_duration_min": 1500.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "CuO",
+        "Fe",
+        "S",
+        "Sb"
+      ],
+      "group_key": "10.1021/acs.jpcc.6b12779",
+      "norm_precursors": [
+        "CuO",
+        "Fe",
+        "S",
+        "Sb"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Cu-Fe-S-Sb",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Purification",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Cooling",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Reaction",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:51809",
+      "source_database": "B",
+      "target_material": "Sn24P19.3I8",
+      "reduced_target": "Sn24P19.3I8",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 551.85,
+      "pre_heating_temperature_C": 501.85,
+      "primary_duration_min": 7200.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "P",
+        "Sn",
+        "SnI4"
+      ],
+      "group_key": "10.1016/j.jallcom.2011.12.171",
+      "norm_precursors": [
+        "P",
+        "Sn",
+        "SnI4"
+      ],
+      "chem_family": "halide",
+      "chemsys": "I-P-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:56481",
+      "source_database": "B",
+      "target_material": "CaHN",
+      "reduced_target": "CaHN",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ca3N2",
+        "H2",
+        "N2"
+      ],
+      "group_key": "10.1021/acs.jpcc.7b07268",
+      "norm_precursors": [
+        "Ca3N2",
+        "H2",
+        "N2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Ca-H-N",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:30377",
+      "source_database": "B",
+      "target_material": "Gd2.1Mg97.3Zn0.6",
+      "reduced_target": "Gd2.1Mg97.3Zn0.6",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 500.0,
+      "pre_heating_temperature_C": 500.0,
+      "primary_duration_min": 360.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Mg",
+        "Zn"
+      ],
+      "group_key": "10.1016/j.matdes.2021.109482",
+      "norm_precursors": [
+        "Mg",
+        "Zn"
+      ],
+      "chem_family": "other",
+      "chemsys": "Gd-Mg-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Reaction",
+        "Starting",
+        "Purification",
+        "Shaping",
+        "Mixing",
+        "Starting",
+        "Reaction",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:56170",
+      "source_database": "B",
+      "target_material": "Mg0.1Fe2Ni0.9O4",
+      "reduced_target": "Mg0.1Fe2Ni0.9O4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1150.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": 720.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Fe2O3",
+        "MgO",
+        "NiO"
+      ],
+      "group_key": "10.1016/j.jmmm.2017.02.055",
+      "norm_precursors": [
+        "Fe2O3",
+        "MgO",
+        "NiO"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Fe-Mg-Ni-O",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Cooling"
+      ]
+    },
+    {
+      "process_id": "SS_B:20840",
+      "source_database": "B",
+      "target_material": "Bi14SO24",
+      "reduced_target": "Bi14SO24",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 225.0,
+      "primary_duration_min": 600.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Bi2O3",
+        "H8S(NO2)2"
+      ],
+      "group_key": "10.1021/cm9706255",
+      "norm_precursors": [
+        "Bi2O3",
+        "H8S(NO2)2"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Bi-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_A:14623",
+      "source_database": "A",
+      "target_material": "Bi0.4Sb1.6Se3",
+      "reduced_target": "Bi0.4Sb1.6Se3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Bi",
+        "Sb",
+        "Se"
+      ],
+      "group_key": "10.1016/j.solidstatesciences.2013.04.015",
+      "norm_precursors": [
+        "Bi",
+        "Sb",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Bi-Sb-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:54403",
+      "source_database": "B",
+      "target_material": "Ni3(SnS)2",
+      "reduced_target": "Ni3(SnS)2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Ni",
+        "S",
+        "Sn"
+      ],
+      "group_key": "10.1103/physrevb.94.165131",
+      "norm_precursors": [
+        "Ni",
+        "S",
+        "Sn"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Ni-S-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:56495",
+      "source_database": "B",
+      "target_material": "NbF5",
+      "reduced_target": "NbF5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 655.0,
+      "pre_heating_temperature_C": 310.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "F2",
+        "Nb"
+      ],
+      "group_key": "10.1016/j.jfluchem.2018.09.010",
+      "norm_precursors": [
+        "F2",
+        "Nb"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-Nb",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Purification",
+        "Heating",
+        "Starting",
+        "Purification",
+        "Reaction",
+        "Starting",
+        "Mixing",
+        "Purification",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Starting",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Reaction",
+        "Reaction",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Reaction",
+        "Reaction",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:13580",
+      "source_database": "B",
+      "target_material": "Si1B0.5C1.5N0.5",
+      "reduced_target": "Si1B0.5C1.5N0.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1800.0,
+      "pre_heating_temperature_C": 1800.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "BN",
+        "C",
+        "Si"
+      ],
+      "group_key": "10.1016/j.msea.2007.11.012",
+      "norm_precursors": [
+        "BN",
+        "C",
+        "Si"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "B-C-N-Si",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Shaping",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:2825",
+      "source_database": "B",
+      "target_material": "Mn1.1Fe0.9Si0.33B0.057P0.613",
+      "reduced_target": "Mn1.1Fe0.9Si0.33B0.057P0.613",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1101.85,
+      "pre_heating_temperature_C": 1099.85,
+      "primary_duration_min": 300.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Fe",
+        "Fe3P",
+        "FeB",
+        "Mn2P",
+        "Si"
+      ],
+      "group_key": "10.1016/j.matlet.2018.11.039",
+      "norm_precursors": [
+        "Fe",
+        "Fe3P",
+        "FeB",
+        "Mn2P",
+        "Si"
+      ],
+      "chem_family": "other",
+      "chemsys": "B-Fe-Mn-P-Si",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Heating",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:2909",
+      "source_database": "B",
+      "target_material": "Nd1Fe1As1O0.86F0.14",
+      "reduced_target": "Nd1Fe1As1O0.86F0.14",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1200.0,
+      "pre_heating_temperature_C": 1200.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "FeAs",
+        "Nd",
+        "Nd2O3",
+        "NdF3"
+      ],
+      "group_key": "10.1103/physrevb.79.224523",
+      "norm_precursors": [
+        "FeAs",
+        "Nd",
+        "Nd2O3",
+        "NdF3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "As-F-Fe-Nd-O",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Shaping",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:65385",
+      "source_database": "B",
+      "target_material": "Bi15S1O25.5",
+      "reduced_target": "Bi15S1O25.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 926.85,
+      "pre_heating_temperature_C": 326.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Bi2O3",
+        "H2SO4"
+      ],
+      "group_key": "10.1016/s0167-2738(02)00418-6",
+      "norm_precursors": [
+        "Bi2O3",
+        "H2SO4"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Bi-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:22593",
+      "source_database": "B",
+      "target_material": "CuP2Se",
+      "reduced_target": "CuP2Se",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1000.0,
+      "pre_heating_temperature_C": 1000.0,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Cu",
+        "P",
+        "Se"
+      ],
+      "group_key": "10.1021/acs.inorgchem.6b01161",
+      "norm_precursors": [
+        "Cu",
+        "P",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Cu-P-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Starting",
+        "Mixing",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:22659",
+      "source_database": "B",
+      "target_material": "B2S3",
+      "reduced_target": "B2S3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 750.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "B",
+        "S"
+      ],
+      "group_key": "10.1016/s0022-3093(02)00917-1",
+      "norm_precursors": [
+        "B",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "B-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Cooling",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:21538",
+      "source_database": "B",
+      "target_material": "FeF2",
+      "reduced_target": "FeF2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Fe(HO)3",
+        "HF"
+      ],
+      "group_key": "10.1063/1.4798423",
+      "norm_precursors": [
+        "Fe(HO)3",
+        "HF"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-Fe",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Purification",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:19289",
+      "source_database": "A",
+      "target_material": "SrAlSiN3",
+      "reduced_target": "SrAlSiN3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1700.0,
+      "pre_heating_temperature_C": 1700.0,
+      "primary_duration_min": 5.1000000000000005,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "AlN",
+        "Eu2O3",
+        "Si3N4",
+        "Sr3N2"
+      ],
+      "group_key": "10.1149/2.008302jss",
+      "norm_precursors": [
+        "AlN",
+        "Eu2O3",
+        "Si3N4",
+        "Sr3N2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Al-N-Si-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Drying",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:64234",
+      "source_database": "B",
+      "target_material": "In9Ga9Cu82",
+      "reduced_target": "In9Ga9Cu82",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 676.85,
+      "pre_heating_temperature_C": 676.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Cu",
+        "Ga",
+        "In"
+      ],
+      "group_key": "10.1007/s10853-015-9651-3",
+      "norm_precursors": [
+        "Cu",
+        "Ga",
+        "In"
+      ],
+      "chem_family": "other",
+      "chemsys": "Cu-Ga-In",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Reaction",
+        "Starting",
+        "Starting",
+        "Reaction",
+        "Purification",
+        "Reaction",
+        "Reaction",
+        "Starting",
+        "Cooling",
+        "Heating",
+        "Reaction",
+        "Reaction",
+        "Heating",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:42049",
+      "source_database": "B",
+      "target_material": "Rb2W3O10",
+      "reduced_target": "Rb2W3O10",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1000.0,
+      "pre_heating_temperature_C": 810.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Rb2CO3",
+        "WO3"
+      ],
+      "group_key": "10.1039/c6ra03407a",
+      "norm_precursors": [
+        "Rb2CO3",
+        "WO3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "O-Rb-W",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Reaction",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Reaction",
+        "Cooling",
+        "Cooling",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:42972",
+      "source_database": "B",
+      "target_material": "SrZn2S2O",
+      "reduced_target": "SrZn2S2O",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1550.0,
+      "pre_heating_temperature_C": 1050.0,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "MnCO3",
+        "SrCO3",
+        "ZnS"
+      ],
+      "group_key": "10.1016/j.nanoen.2019.104329",
+      "norm_precursors": [
+        "MnCO3",
+        "SrCO3",
+        "ZnS"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "O-S-Sr-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Cooling",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:55029",
+      "source_database": "B",
+      "target_material": "Ba2GaSe4",
+      "reduced_target": "Ba2GaSe4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "BaSe",
+        "Ga2Se3",
+        "Se"
+      ],
+      "group_key": "10.1016/j.jssc.2016.02.014",
+      "norm_precursors": [
+        "BaSe",
+        "Ga2Se3",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Ba-Ga-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:53058",
+      "source_database": "B",
+      "target_material": "In0.01Bi1.99S3",
+      "reduced_target": "In0.01Bi1.99S3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 949.85,
+      "pre_heating_temperature_C": 399.85,
+      "primary_duration_min": 720.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Bi",
+        "In",
+        "S"
+      ],
+      "group_key": "10.1007/s10854-022-09007-w",
+      "norm_precursors": [
+        "Bi",
+        "In",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Bi-In-S",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Reaction",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:42267",
+      "source_database": "B",
+      "target_material": "UF4",
+      "reduced_target": "UF4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "HF",
+        "UO2"
+      ],
+      "group_key": "10.1016/j.jfluchem.2017.05.011",
+      "norm_precursors": [
+        "HF",
+        "UO2"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-U",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:6943",
+      "source_database": "B",
+      "target_material": "Na3B12H14N",
+      "reduced_target": "Na3B12H14N",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 249.85000000000002,
+      "pre_heating_temperature_C": 249.85000000000002,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Na(BH)6",
+        "NaH2N"
+      ],
+      "group_key": "10.1016/j.jpowsour.2018.06.054",
+      "norm_precursors": [
+        "Na(BH)6",
+        "NaH2N"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "B-H-N-Na",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:15746",
+      "source_database": "B",
+      "target_material": "MgB",
+      "reduced_target": "MgB",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 850.0,
+      "pre_heating_temperature_C": 200.0,
+      "primary_duration_min": 180.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "B",
+        "Mg"
+      ],
+      "group_key": "10.1007/s10909-014-1183-8",
+      "norm_precursors": [
+        "B",
+        "Mg"
+      ],
+      "chem_family": "other",
+      "chemsys": "B-Mg",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:52813",
+      "source_database": "B",
+      "target_material": "Ca2IrO4",
+      "reduced_target": "Ca2IrO4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1399.85,
+      "pre_heating_temperature_C": 1199.85,
+      "primary_duration_min": 720.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CaCO3",
+        "Ir"
+      ],
+      "group_key": "10.1007/s40831-022-00643-4",
+      "norm_precursors": [
+        "CaCO3",
+        "Ir"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Ca-Ir-O",
+      "unseen_comp": true,
+      "unseen_chemsys": false,
+      "ops_hist": [
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Mixing"
+      ]
+    }
+  ],
+  "regime2_unseen_chemical_systems": [
+    {
+      "process_id": "SS_B:79756",
+      "source_database": "B",
+      "target_material": "Ca1Fe1As1H0.2F0.8",
+      "reduced_target": "Ca1Fe1As1H0.2F0.8",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 999.85,
+      "pre_heating_temperature_C": 279.85,
+      "primary_duration_min": 4320.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CaAs",
+        "CaH2",
+        "Fe2As",
+        "LiAlH4"
+      ],
+      "group_key": "10.1063/1.4823505",
+      "norm_precursors": [
+        "CaAs",
+        "CaH2",
+        "Fe2As",
+        "LiAlH4"
+      ],
+      "chem_family": "halide",
+      "chemsys": "As-Ca-F-Fe-H",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Heating",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Shaping",
+        "Shaping",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:9208",
+      "source_database": "B",
+      "target_material": "Sr2LiH2N",
+      "reduced_target": "Sr2LiH2N",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 330.0,
+      "pre_heating_temperature_C": 180.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "LiH2N",
+        "SrH2"
+      ],
+      "group_key": "10.1016/j.jallcom.2010.02.011",
+      "norm_precursors": [
+        "LiH2N",
+        "SrH2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "H-Li-N-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:18322",
+      "source_database": "B",
+      "target_material": "Ta5Ge3",
+      "reduced_target": "Ta5Ge3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1000.0,
+      "pre_heating_temperature_C": 1000.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ge",
+        "Ta"
+      ],
+      "group_key": "10.1016/j.jallcom.2015.08.030",
+      "norm_precursors": [
+        "Ge",
+        "Ta"
+      ],
+      "chem_family": "other",
+      "chemsys": "Ge-Ta",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Reaction",
+        "Reaction",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:68675",
+      "source_database": "B",
+      "target_material": "Mg0.1Zn0.88In0.02O1",
+      "reduced_target": "Mg0.1Zn0.88In0.02O1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 950.0,
+      "pre_heating_temperature_C": 950.0,
+      "primary_duration_min": 360.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "In2O3",
+        "MgO",
+        "ZnO"
+      ],
+      "group_key": "10.1016/j.jallcom.2014.07.192",
+      "norm_precursors": [
+        "In2O3",
+        "MgO",
+        "ZnO"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "In-Mg-O-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Shaping",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Mixing",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:24068",
+      "source_database": "B",
+      "target_material": "KNiSO4F",
+      "reduced_target": "KNiSO4F",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 280.0,
+      "pre_heating_temperature_C": 280.0,
+      "primary_duration_min": 2700.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "KF",
+        "NiSO4"
+      ],
+      "group_key": "10.1021/cm302428w",
+      "norm_precursors": [
+        "KF",
+        "NiSO4"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "F-K-Ni-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:17737",
+      "source_database": "B",
+      "target_material": "Fe4.8Te2As1",
+      "reduced_target": "Fe4.8Te2As1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 750.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "As",
+        "Fe",
+        "Te"
+      ],
+      "group_key": "10.1088/2053-1583/ac34d9",
+      "norm_precursors": [
+        "As",
+        "Fe",
+        "Te"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "As-Fe-Te",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Mixing",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Purification",
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:19493",
+      "source_database": "B",
+      "target_material": "CoHg3(SCl2)2",
+      "reduced_target": "CoHg3(SCl2)2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 450.0,
+      "pre_heating_temperature_C": 200.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Co",
+        "HgCl",
+        "HgCl2",
+        "S"
+      ],
+      "group_key": "10.1038/srep17344",
+      "norm_precursors": [
+        "Co",
+        "HgCl",
+        "HgCl2",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Cl-Co-Hg-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Cooling",
+        "Cooling",
+        "Mixing",
+        "Purification",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Heating",
+        "Reaction",
+        "Heating",
+        "Reaction",
+        "Cooling"
+      ]
+    },
+    {
+      "process_id": "SS_B:10647",
+      "source_database": "B",
+      "target_material": "Sn20.5As22I8",
+      "reduced_target": "Sn20.5As22I8",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 501.85,
+      "pre_heating_temperature_C": 501.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "As",
+        "Sn",
+        "SnI4"
+      ],
+      "group_key": "10.1002/chem.200601772",
+      "norm_precursors": [
+        "As",
+        "Sn",
+        "SnI4"
+      ],
+      "chem_family": "halide",
+      "chemsys": "As-I-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:23125",
+      "source_database": "B",
+      "target_material": "Ti3.87Fe0.4Ni1.73N0.3",
+      "reduced_target": "Ti3.87Fe0.4Ni1.73N0.3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 999.85,
+      "pre_heating_temperature_C": 999.85,
+      "primary_duration_min": 3000.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Fe",
+        "Ni",
+        "Sn",
+        "Ti"
+      ],
+      "group_key": "10.1016/j.jallcom.2008.03.050",
+      "norm_precursors": [
+        "Fe",
+        "Ni",
+        "Sn",
+        "Ti"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Fe-N-Ni-Ti",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Starting",
+        "Shaping",
+        "Starting",
+        "Cooling",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Mixing",
+        "Starting",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:74602",
+      "source_database": "B",
+      "target_material": "Mn2.5Cr0.6Sn0.9",
+      "reduced_target": "Mn2.5Cr0.6Sn0.9",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 799.85,
+      "pre_heating_temperature_C": 799.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Cr",
+        "Mn",
+        "Sn"
+      ],
+      "group_key": "10.1088/1361-6463/ab6cd2",
+      "norm_precursors": [
+        "Cr",
+        "Mn",
+        "Sn"
+      ],
+      "chem_family": "other",
+      "chemsys": "Cr-Mn-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Purification",
+        "Mixing",
+        "Shaping",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:374",
+      "source_database": "A",
+      "target_material": "Li1Mn0.475Al0.05Ni0.475O2",
+      "reduced_target": "Li1Mn0.475Al0.05Ni0.475O2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "air",
+      "primary_temperature_C": 900.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": 720.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "AlH18(NO6)3",
+        "LiH3O2",
+        "MnH74C48O49",
+        "NiH14(CO2)4"
+      ],
+      "group_key": "10.1007/s10008-010-1151-4",
+      "norm_precursors": [
+        "AlH18(NO6)3",
+        "LiH3O2",
+        "MnH74C48O49",
+        "NiH14(CO2)4"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Al-Li-Mn-Ni-O",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "SolutionMixing",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Cooling"
+      ]
+    },
+    {
+      "process_id": "SS_B:57917",
+      "source_database": "B",
+      "target_material": "SrCu2CS2O3",
+      "reduced_target": "SrCu2CS2O3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1000.0,
+      "pre_heating_temperature_C": 1000.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Cu2O",
+        "Na2CO3",
+        "SrCO3"
+      ],
+      "group_key": "10.1149/1945-7111/abb0d8",
+      "norm_precursors": [
+        "Cu2O",
+        "Na2CO3",
+        "SrCO3"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "C-Cu-O-S-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Purification",
+        "Starting",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:58354",
+      "source_database": "B",
+      "target_material": "KPSe6",
+      "reduced_target": "KPSe6",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 317.0,
+      "pre_heating_temperature_C": 280.0,
+      "primary_duration_min": 120.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "CsSe",
+        "K2Se",
+        "P",
+        "Se"
+      ],
+      "group_key": "10.1021/acs.chemmater.5b00065",
+      "norm_precursors": [
+        "CsSe",
+        "K2Se",
+        "P",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "K-P-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Heating",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:50355",
+      "source_database": "B",
+      "target_material": "Yb4Sb2S11.25",
+      "reduced_target": "Yb4Sb2S11.25",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 800.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "S",
+        "Sb",
+        "Yb"
+      ],
+      "group_key": "10.1016/j.jssc.2012.01.020",
+      "norm_precursors": [
+        "S",
+        "Sb",
+        "Yb"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "S-Sb-Yb",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Reaction",
+        "Starting",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:76004",
+      "source_database": "B",
+      "target_material": "Cs8Ga11Cl",
+      "reduced_target": "Cs8Ga11Cl",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Cs",
+        "CsCl",
+        "Ga"
+      ],
+      "group_key": "10.1021/ic970904u",
+      "norm_precursors": [
+        "Cs",
+        "CsCl",
+        "Ga"
+      ],
+      "chem_family": "halide",
+      "chemsys": "Cl-Cs-Ga",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Cooling",
+        "Purification",
+        "Reaction",
+        "Cooling",
+        "Starting",
+        "Cooling",
+        "Cooling",
+        "Cooling",
+        "Heating",
+        "Cooling"
+      ]
+    },
+    {
+      "process_id": "SS_A:19203",
+      "source_database": "A",
+      "target_material": "MgAlSiN3",
+      "reduced_target": "MgAlSiN3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "inert",
+      "primary_temperature_C": 1800.0,
+      "pre_heating_temperature_C": 1800.0,
+      "primary_duration_min": 120.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "AlN",
+        "EuN",
+        "Mg3N2"
+      ],
+      "group_key": "10.1149/1.3525608",
+      "norm_precursors": [
+        "AlN",
+        "EuN",
+        "Mg3N2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Al-Mg-N-Si",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Drying",
+        "Mixing",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:76905",
+      "source_database": "B",
+      "target_material": "Nb4Cr0.28Si0.72Sb2Pd0.5",
+      "reduced_target": "Nb4Cr0.28Si0.72Sb2Pd0.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1100.0,
+      "pre_heating_temperature_C": 1100.0,
+      "primary_duration_min": 5760.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Cr",
+        "Nb",
+        "Pd",
+        "Sb"
+      ],
+      "group_key": "10.1021/ic010441z",
+      "norm_precursors": [
+        "Cr",
+        "Nb",
+        "Pd",
+        "Sb"
+      ],
+      "chem_family": "other",
+      "chemsys": "Cr-Nb-Pd-Sb-Si",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Shaping"
+      ]
+    },
+    {
+      "process_id": "SS_B:50753",
+      "source_database": "B",
+      "target_material": "Mg2ScSbO6",
+      "reduced_target": "Mg2ScSbO6",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1300.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Li2CO3",
+        "MgO",
+        "MnCO3",
+        "Sb2O5",
+        "Sc2O3"
+      ],
+      "group_key": "10.1016/j.jlumin.2022.119624",
+      "norm_precursors": [
+        "Li2CO3",
+        "MgO",
+        "MnCO3",
+        "Sb2O5",
+        "Sc2O3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Mg-O-Sb-Sc",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Heating",
+        "Mixing",
+        "Purification",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:24067",
+      "source_database": "B",
+      "target_material": "KCoSO4F",
+      "reduced_target": "KCoSO4F",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 280.0,
+      "pre_heating_temperature_C": 280.0,
+      "primary_duration_min": 2700.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CoSO4",
+        "KF"
+      ],
+      "group_key": "10.1021/cm302428w",
+      "norm_precursors": [
+        "CoSO4",
+        "KF"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Co-F-K-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:54048",
+      "source_database": "B",
+      "target_material": "Gd3InSe6",
+      "reduced_target": "Gd3InSe6",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 850.0,
+      "pre_heating_temperature_C": 850.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Gd",
+        "In",
+        "Se"
+      ],
+      "group_key": "10.1021/ic9914802",
+      "norm_precursors": [
+        "Gd",
+        "In",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Gd-In-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Purification",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:72015",
+      "source_database": "B",
+      "target_material": "CuBiPdS3",
+      "reduced_target": "CuBiPdS3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 700.0,
+      "pre_heating_temperature_C": 200.0,
+      "primary_duration_min": 100800.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Bi",
+        "Cu",
+        "Pd",
+        "S"
+      ],
+      "group_key": "10.1016/j.jallcom.2019.04.120",
+      "norm_precursors": [
+        "Bi",
+        "Cu",
+        "Pd",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Bi-Cu-Pd-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Heating",
+        "Cooling"
+      ]
+    },
+    {
+      "process_id": "SS_B:58361",
+      "source_database": "B",
+      "target_material": "RbZnInF3",
+      "reduced_target": "RbZnInF3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 750.0,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "InF3",
+        "RbZnF3"
+      ],
+      "group_key": "10.1016/s0022-2313(03)00013-9",
+      "norm_precursors": [
+        "InF3",
+        "RbZnF3"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-In-Rb-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Reaction",
+        "Mixing",
+        "Heating",
+        "Purification",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:14830",
+      "source_database": "B",
+      "target_material": "KMgH3N2",
+      "reduced_target": "KMgH3N2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 280.0,
+      "pre_heating_temperature_C": 190.0,
+      "primary_duration_min": 600.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "KH",
+        "Mg(H2N)2"
+      ],
+      "group_key": "10.1002/cssc.201100207",
+      "norm_precursors": [
+        "KH",
+        "Mg(H2N)2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "H-K-Mg-N",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Reaction",
+        "Reaction"
+      ]
+    },
+    {
+      "process_id": "SS_B:6314",
+      "source_database": "B",
+      "target_material": "KSnAs",
+      "reduced_target": "KSnAs",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1050.0,
+      "pre_heating_temperature_C": 1050.0,
+      "primary_duration_min": 4320.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "As",
+        "K",
+        "Sn"
+      ],
+      "group_key": "10.1039/c7tc01907f",
+      "norm_precursors": [
+        "As",
+        "K",
+        "Sn"
+      ],
+      "chem_family": "other",
+      "chemsys": "As-K-Sn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Cooling",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Cooling",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Reaction",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Purification"
+      ]
+    },
+    {
+      "process_id": "SS_B:68022",
+      "source_database": "B",
+      "target_material": "Sr9YbV7O28",
+      "reduced_target": "Sr9YbV7O28",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1099.85,
+      "pre_heating_temperature_C": 679.85,
+      "primary_duration_min": 9000.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "SrCO3",
+        "V2O5",
+        "Yb2O3"
+      ],
+      "group_key": "10.1021/cm048282f",
+      "norm_precursors": [
+        "SrCO3",
+        "V2O5",
+        "Yb2O3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "O-Sr-V-Yb",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Cooling",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:4365",
+      "source_database": "B",
+      "target_material": "Li1Mn0.5Fe0.5H1S1O5",
+      "reduced_target": "Li1Mn0.5Fe0.5H1S1O5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 250.0,
+      "pre_heating_temperature_C": 250.0,
+      "primary_duration_min": 7200.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "LiHO",
+        "Mn0.5Fe0.5S1O4"
+      ],
+      "group_key": "10.1039/c3ta15457b",
+      "norm_precursors": [
+        "LiHO",
+        "Mn0.5Fe0.5S1O4"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Fe-H-Li-Mn-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:50273",
+      "source_database": "B",
+      "target_material": "LaYbSe3",
+      "reduced_target": "LaYbSe3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 949.85,
+      "pre_heating_temperature_C": 949.85,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "La",
+        "Se",
+        "Yb"
+      ],
+      "group_key": "10.1016/j.jssc.2003.08.024",
+      "norm_precursors": [
+        "La",
+        "Se",
+        "Yb"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "La-Se-Yb",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Cooling",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:51148",
+      "source_database": "B",
+      "target_material": "Ag0.5Ge1Pb1.75S4",
+      "reduced_target": "Ag0.5Ge1Pb1.75S4",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 596.85,
+      "pre_heating_temperature_C": 596.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ag",
+        "Ge",
+        "PbS",
+        "S"
+      ],
+      "group_key": "10.1007/s11669-017-0563-6",
+      "norm_precursors": [
+        "Ag",
+        "Ge",
+        "PbS",
+        "S"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Ag-Ge-Pb-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Cooling",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Starting",
+        "Cooling",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Reaction",
+        "Cooling",
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:19535",
+      "source_database": "B",
+      "target_material": "BaHCl",
+      "reduced_target": "BaHCl",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 926.85,
+      "pre_heating_temperature_C": 650.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "BaCl2",
+        "BaH2"
+      ],
+      "group_key": "10.1016/j.jssc.2022.123253",
+      "norm_precursors": [
+        "BaCl2",
+        "BaH2"
+      ],
+      "chem_family": "halide",
+      "chemsys": "Ba-Cl-H",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Purification"
+      ]
+    },
+    {
+      "process_id": "SS_B:27659",
+      "source_database": "B",
+      "target_material": "Mn2.95Zn0.55Cu0.1Sn0.4N1",
+      "reduced_target": "Mn2.95Zn0.55Cu0.1Sn0.4N1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Cu",
+        "Mn2N",
+        "Sn",
+        "Zn"
+      ],
+      "group_key": "10.1063/1.4929363",
+      "norm_precursors": [
+        "Cu",
+        "Mn2N",
+        "Sn",
+        "Zn"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Cu-Mn-N-Sn-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Heating",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Purification",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:45594",
+      "source_database": "B",
+      "target_material": "Ti0.9Cr0.1Co1Sb1",
+      "reduced_target": "Ti0.9Cr0.1Co1Sb1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Co",
+        "Cr",
+        "Sb",
+        "Ti"
+      ],
+      "group_key": "10.1103/physrevb.77.045209",
+      "norm_precursors": [
+        "Co",
+        "Cr",
+        "Sb",
+        "Ti"
+      ],
+      "chem_family": "other",
+      "chemsys": "Co-Cr-Sb-Ti",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Heating",
+        "Shaping",
+        "Shaping",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Purification"
+      ]
+    },
+    {
+      "process_id": "SS_A:16815",
+      "source_database": "A",
+      "target_material": "Cu2As2O7",
+      "reduced_target": "Cu2As2O7",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": null,
+      "precursor_names": [
+        "As2O5",
+        "CuO"
+      ],
+      "group_key": "10.1021/cg049782o",
+      "norm_precursors": [
+        "As2O5",
+        "CuO"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "As-Cu-O",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": []
+    },
+    {
+      "process_id": "SS_B:69734",
+      "source_database": "B",
+      "target_material": "K0.38Mo1H1.64S2O0.82",
+      "reduced_target": "K0.38Mo1H1.64S2O0.82",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 850.0,
+      "pre_heating_temperature_C": 850.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "KS",
+        "Mo",
+        "MoS2"
+      ],
+      "group_key": "10.1039/d0dt00471e",
+      "norm_precursors": [
+        "KS",
+        "Mo",
+        "MoS2"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "H-K-Mo-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:60539",
+      "source_database": "B",
+      "target_material": "Zr1Re0.013Se2",
+      "reduced_target": "Zr1Re0.013Se2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Re",
+        "Se",
+        "Zr"
+      ],
+      "group_key": "10.1063/1.5115280",
+      "norm_precursors": [
+        "Re",
+        "Se",
+        "Zr"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Re-Se-Zr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:11429",
+      "source_database": "B",
+      "target_material": "Li6.5Ge0.5Sb0.5S5I1",
+      "reduced_target": "Li6.5Ge0.5Sb0.5S5I1",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 500.0,
+      "pre_heating_temperature_C": 260.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "GeS2",
+        "Li2S",
+        "LiI",
+        "S",
+        "Sb2S3"
+      ],
+      "group_key": "10.1016/j.apmt.2023.101770",
+      "norm_precursors": [
+        "GeS2",
+        "Li2S",
+        "LiI",
+        "S",
+        "Sb2S3"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Ge-I-Li-S-Sb",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:58360",
+      "source_database": "B",
+      "target_material": "KZnInF3",
+      "reduced_target": "KZnInF3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 750.0,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "InF3",
+        "KZnF3"
+      ],
+      "group_key": "10.1016/s0022-2313(03)00013-9",
+      "norm_precursors": [
+        "InF3",
+        "KZnF3"
+      ],
+      "chem_family": "halide",
+      "chemsys": "F-In-K-Zn",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Reaction",
+        "Mixing",
+        "Heating",
+        "Purification",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:72936",
+      "source_database": "B",
+      "target_material": "Mn11Cr17Mo3N",
+      "reduced_target": "Mn11Cr17Mo3N",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Cr",
+        "Fe",
+        "Mn",
+        "Mo"
+      ],
+      "group_key": "10.1016/j.powtec.2021.03.025",
+      "norm_precursors": [
+        "Cr",
+        "Fe",
+        "Mn",
+        "Mo"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "Cr-Mn-Mo-N",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Starting",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:50087",
+      "source_database": "B",
+      "target_material": "Pr1Mn1.5Co0.5Ge2",
+      "reduced_target": "Pr1Mn1.5Co0.5Ge2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Co",
+        "Ge",
+        "Mn",
+        "Pr"
+      ],
+      "group_key": "10.1016/s0038-1098(02)00478-7",
+      "norm_precursors": [
+        "Co",
+        "Ge",
+        "Mn",
+        "Pr"
+      ],
+      "chem_family": "other",
+      "chemsys": "Co-Ge-Mn-Pr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:3988",
+      "source_database": "A",
+      "target_material": "Sr2.996Sm0.004Sn2O7",
+      "reduced_target": "Sr2.996Sm0.004Sn2O7",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "air",
+      "primary_temperature_C": 800.0,
+      "pre_heating_temperature_C": 800.0,
+      "primary_duration_min": 60.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Sm2O3",
+        "SnO2",
+        "SrCO3"
+      ],
+      "group_key": "10.1016/j.actamat.2017.12.003",
+      "norm_precursors": [
+        "Sm2O3",
+        "SnO2",
+        "SrCO3"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "O-Sm-Sn-Sr",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "LiquidGrinding",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:8064",
+      "source_database": "B",
+      "target_material": "BaCoSO",
+      "reduced_target": "BaCoSO",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 940.0,
+      "pre_heating_temperature_C": 900.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "BaO",
+        "Co",
+        "S"
+      ],
+      "group_key": "10.1021/acs.inorgchem.5b02615",
+      "norm_precursors": [
+        "BaO",
+        "Co",
+        "S"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Ba-Co-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Cooling",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:54049",
+      "source_database": "B",
+      "target_material": "Gd3CrSe6",
+      "reduced_target": "Gd3CrSe6",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 850.0,
+      "pre_heating_temperature_C": 850.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Cr",
+        "Gd",
+        "Se"
+      ],
+      "group_key": "10.1021/ic9914802",
+      "norm_precursors": [
+        "Cr",
+        "Gd",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Cr-Gd-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Reaction",
+        "Cooling",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Starting",
+        "Purification",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:7510",
+      "source_database": "A",
+      "target_material": "Tl1Co2Se1.5S0.5",
+      "reduced_target": "Tl1Co2Se1.5S0.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 600.0,
+      "pre_heating_temperature_C": 600.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "Tl(CoS)2",
+        "Tl(CoSe)2"
+      ],
+      "group_key": "10.1016/j.jmmm.2009.10.040",
+      "norm_precursors": [
+        "Tl(CoS)2",
+        "Tl(CoSe)2"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "Co-S-Se-Tl",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:58359",
+      "source_database": "B",
+      "target_material": "CsMgInF3",
+      "reduced_target": "CsMgInF3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 750.0,
+      "pre_heating_temperature_C": 750.0,
+      "primary_duration_min": 1440.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "CsMgF3",
+        "InF3"
+      ],
+      "group_key": "10.1016/s0022-2313(03)00013-9",
+      "norm_precursors": [
+        "CsMgF3",
+        "InF3"
+      ],
+      "chem_family": "halide",
+      "chemsys": "Cs-F-In-Mg",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Starting",
+        "Heating",
+        "Starting",
+        "Reaction",
+        "Mixing",
+        "Heating",
+        "Purification",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:24014",
+      "source_database": "B",
+      "target_material": "PuN",
+      "reduced_target": "PuN",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 796.85,
+      "pre_heating_temperature_C": 796.85,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "precursor_names": [
+        "C",
+        "PuO2"
+      ],
+      "group_key": "10.1016/j.jnucmat.2008.01.020",
+      "norm_precursors": [
+        "C",
+        "PuO2"
+      ],
+      "chem_family": "nitride",
+      "chemsys": "N-Pu",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Starting",
+        "Starting",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:30329",
+      "source_database": "B",
+      "target_material": "TbH3",
+      "reduced_target": "TbH3",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 400.0,
+      "pre_heating_temperature_C": 400.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "H2",
+        "Tb"
+      ],
+      "group_key": "10.1016/j.jlumin.2020.117065",
+      "norm_precursors": [
+        "H2",
+        "Tb"
+      ],
+      "chem_family": "other",
+      "chemsys": "H-Tb",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Reaction",
+        "Mixing",
+        "Purification",
+        "Purification",
+        "Purification",
+        "Starting"
+      ]
+    },
+    {
+      "process_id": "SS_B:50329",
+      "source_database": "B",
+      "target_material": "Ba6Ru3C0.23Br1.54O12.69",
+      "reduced_target": "Ba6Ru3C0.23Br1.54O12.69",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1100.0,
+      "pre_heating_temperature_C": 1100.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "BaBr2",
+        "BaCO3",
+        "Ru"
+      ],
+      "group_key": "10.1016/j.jssc.2007.05.018",
+      "norm_precursors": [
+        "BaBr2",
+        "BaCO3",
+        "Ru"
+      ],
+      "chem_family": "oxide",
+      "chemsys": "Ba-Br-C-O-Ru",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Cooling",
+        "Mixing",
+        "Starting",
+        "Starting",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:8063",
+      "source_database": "B",
+      "target_material": "CaCoSO",
+      "reduced_target": "CaCoSO",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 940.0,
+      "pre_heating_temperature_C": 900.0,
+      "primary_duration_min": 2880.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "CaO",
+        "Co",
+        "S"
+      ],
+      "group_key": "10.1021/acs.inorgchem.5b02615",
+      "norm_precursors": [
+        "CaO",
+        "Co",
+        "S"
+      ],
+      "chem_family": "oxysulfide_or_sulfate",
+      "chemsys": "Ca-Co-O-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Starting",
+        "Cooling",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_A:14547",
+      "source_database": "A",
+      "target_material": "Ag0.1Pb0.9Se2",
+      "reduced_target": "Ag0.1Pb0.9Se2",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "air",
+      "primary_temperature_C": 350.0,
+      "pre_heating_temperature_C": 350.0,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "precursor_names": [
+        "Ag2Se",
+        "Pb",
+        "Se"
+      ],
+      "group_key": "10.1016/j.solidstatesciences.2010.10.003",
+      "norm_precursors": [
+        "Ag2Se",
+        "Pb",
+        "Se"
+      ],
+      "chem_family": "selenide_telluride",
+      "chemsys": "Ag-Pb-Se",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Mixing",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Cooling",
+        "SolutionMixing",
+        "Heating"
+      ]
+    },
+    {
+      "process_id": "SS_B:40560",
+      "source_database": "B",
+      "target_material": "HOsCS",
+      "reduced_target": "HOsCS",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": 1700.0,
+      "pre_heating_temperature_C": 1700.0,
+      "primary_duration_min": 300.0,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "precursor_names": [
+        "HCS",
+        "SiO2"
+      ],
+      "group_key": "10.1016/j.jeurceramsoc.2020.11.011",
+      "norm_precursors": [
+        "HCS",
+        "SiO2"
+      ],
+      "chem_family": "sulfide",
+      "chemsys": "C-H-Os-S",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Starting",
+        "Purification",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Shaping",
+        "Heating",
+        "Heating",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Mixing",
+        "Mixing",
+        "Heating",
+        "Mixing"
+      ]
+    },
+    {
+      "process_id": "SS_B:21505",
+      "source_database": "B",
+      "target_material": "Tl1I0.5Br0.5",
+      "reduced_target": "Tl1I0.5Br0.5",
+      "method_family": "bulk_solid_state",
+      "product_form": "bulk_powder",
+      "atmosphere_kind": "unspecified",
+      "primary_temperature_C": null,
+      "pre_heating_temperature_C": null,
+      "primary_duration_min": null,
+      "growth_pressure_mtorr": null,
+      "growth_per_cycle_A": null,
+      "ops_flags": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "precursor_names": [
+        "TlBr",
+        "TlI"
+      ],
+      "group_key": "10.1016/s0038-1098(00)00217-9",
+      "norm_precursors": [
+        "TlBr",
+        "TlI"
+      ],
+      "chem_family": "halide",
+      "chemsys": "Br-I-Tl",
+      "unseen_comp": true,
+      "unseen_chemsys": true,
+      "ops_hist": [
+        "Mixing",
+        "Starting",
+        "Mixing",
+        "Mixing",
+        "Cooling",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Mixing",
+        "Purification",
+        "Mixing",
+        "Starting",
+        "Heating",
+        "Mixing"
+      ]
+    }
+  ],
+  "regime3_same_target_different_processes": [
+    {
+      "target": "Al2O3",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "AlMe3",
+          "H2"
+        ],
+        "bulk_solid_state": [
+          "Al2O3"
+        ]
+      }
+    },
+    {
+      "target": "ZnO",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state",
+        "physical_vapor_deposition_other",
+        "pulsed_laser_deposition",
+        "sputter_deposition"
+      ],
+      "gt_precursors_by_method": {
+        "sputter_deposition": [
+          "ZnO",
+          "ZnO"
+        ],
+        "pulsed_laser_deposition": [
+          "ZnO"
+        ],
+        "physical_vapor_deposition_other": [
+          "ZnO"
+        ],
+        "atomic_layer_deposition": [
+          "ZnEt2",
+          "H2O"
+        ],
+        "bulk_solid_state": [
+          "Ag2O",
+          "ZnO"
+        ]
+      }
+    },
+    {
+      "target": "SrTiO3",
+      "processes_available": [
+        "bulk_solid_state",
+        "molecular_beam_epitaxy"
+      ],
+      "gt_precursors_by_method": {
+        "molecular_beam_epitaxy": [
+          "La",
+          "Ba",
+          "Sr",
+          "Ti"
+        ],
+        "bulk_solid_state": [
+          "SrCO3",
+          "TiO2"
+        ]
+      }
+    },
+    {
+      "target": "BaTiO3",
+      "processes_available": [
+        "bulk_solid_state",
+        "molecular_beam_epitaxy"
+      ],
+      "gt_precursors_by_method": {
+        "molecular_beam_epitaxy": [
+          "La",
+          "Ba",
+          "Sr",
+          "Ti"
+        ],
+        "bulk_solid_state": [
+          "BaTiO3"
+        ]
+      }
+    },
+    {
+      "target": "TiO2",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "Ti(NMe2)4",
+          "O2 plasma"
+        ],
+        "bulk_solid_state": [
+          "LiCl",
+          "LiNO3",
+          "TiSO5"
+        ]
+      }
+    },
+    {
+      "target": "HfO2",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "Hf(Cp)(NMe2)3",
+          "O2 plasma"
+        ],
+        "bulk_solid_state": [
+          "HfO2",
+          "Nb2O5"
+        ]
+      }
+    },
+    {
+      "target": "Ga2O3",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "GaMe3",
+          "O3"
+        ],
+        "bulk_solid_state": [
+          "Ga2O3",
+          "Sr2CO3"
+        ]
+      }
+    },
+    {
+      "target": "In2O3",
+      "processes_available": [
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "bulk_solid_state": [
+          "BaCO3",
+          "In2O3"
+        ]
+      }
+    },
+    {
+      "target": "WO3",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "W(CO)6",
+          "H2O"
+        ],
+        "bulk_solid_state": [
+          "Rh2O3",
+          "WO3"
+        ]
+      }
+    },
+    {
+      "target": "Fe2O3",
+      "processes_available": [
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "bulk_solid_state": [
+          "Fe2O3"
+        ]
+      }
+    },
+    {
+      "target": "Ag",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "Ag(hfac)(cod)"
+        ],
+        "bulk_solid_state": [
+          "Ag"
+        ]
+      }
+    },
+    {
+      "target": "AlN",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state",
+        "sputter_deposition"
+      ],
+      "gt_precursors_by_method": {
+        "sputter_deposition": [
+          "Al",
+          "Al"
+        ],
+        "atomic_layer_deposition": [
+          "AlMe3",
+          "NH3 plasma"
+        ],
+        "bulk_solid_state": [
+          "AlN",
+          "Eu2O3",
+          "Si3N4"
+        ]
+      }
+    },
+    {
+      "target": "As2S3",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "As(NMe2)3",
+          "H2S"
+        ],
+        "bulk_solid_state": [
+          "As",
+          "Er2S3",
+          "S"
+        ]
+      }
+    },
+    {
+      "target": "Au",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "H2 plasma"
+        ],
+        "bulk_solid_state": [
+          "AuCl3",
+          "NaBH4"
+        ]
+      }
+    },
+    {
+      "target": "B2O3",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "B(NMe2)3",
+          "O2 plasma"
+        ],
+        "bulk_solid_state": [
+          "B(HO)3"
+        ]
+      }
+    },
+    {
+      "target": "BSO",
+      "processes_available": [
+        "bulk_solid_state",
+        "molecular_beam_epitaxy"
+      ],
+      "gt_precursors_by_method": {
+        "molecular_beam_epitaxy": [
+          "La",
+          "Ba",
+          "Ti",
+          "Ba"
+        ],
+        "bulk_solid_state": [
+          "Ba3SiO5",
+          "Eu"
+        ]
+      }
+    },
+    {
+      "target": "Ba2SnO4",
+      "processes_available": [
+        "bulk_solid_state",
+        "molecular_beam_epitaxy"
+      ],
+      "gt_precursors_by_method": {
+        "molecular_beam_epitaxy": [
+          "La",
+          "Ba",
+          "Sn",
+          "Sn"
+        ],
+        "bulk_solid_state": [
+          "BaCO3",
+          "Sm2O3",
+          "SnO2"
+        ]
+      }
+    },
+    {
+      "target": "BaS",
+      "processes_available": [
+        "bulk_solid_state",
+        "sputter_deposition"
+      ],
+      "gt_precursors_by_method": {
+        "sputter_deposition": [
+          "BaS",
+          "Cu2S"
+        ],
+        "bulk_solid_state": [
+          "BaCO3",
+          "H6C2O",
+          "S"
+        ]
+      }
+    },
+    {
+      "target": "BaSnO3",
+      "processes_available": [
+        "bulk_solid_state",
+        "molecular_beam_epitaxy"
+      ],
+      "gt_precursors_by_method": {
+        "molecular_beam_epitaxy": [
+          "La",
+          "Ba",
+          "Ti",
+          "Ba",
+          "O3",
+          "Sr"
+        ],
+        "bulk_solid_state": [
+          "BaCO3",
+          "SnO2"
+        ]
+      }
+    },
+    {
+      "target": "BiClO",
+      "processes_available": [
+        "atomic_layer_deposition",
+        "bulk_solid_state"
+      ],
+      "gt_precursors_by_method": {
+        "atomic_layer_deposition": [
+          "BiCl3",
+          "O3"
+        ],
+        "bulk_solid_state": [
+          "Bi2O3",
+          "H4NCl"
+        ]
+      }
+    }
+  ],
+  "regime4_restricted_lab_environments": [
+    {
+      "target": "Sr0.4Pb0.6F2",
+      "gt_precursors": [
+        "PbF2",
+        "SrF2"
+      ],
+      "constraint_kind": "max_temp_C",
+      "max_temp_C": 550.0,
+      "form": "bulk_powder"
+    },
+    {
+      "target": "SnN",
+      "gt_precursors": [
+        "Sn",
+        "Sn"
+      ],
+      "constraint_kind": "substrate_ceiling",
+      "substrate_material": "Glass",
+      "form": "thin_film"
+    },
+    {
+      "target": "ZrTiNbVCr",
+      "gt_precursors": [
+        "Cr",
+        "Nb",
+        "Ti",
+        "V",
+        "Zr"
+      ],
+      "constraint_kind": "atmosphere",
+      "atmosphere_kind": "inert",
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Fe2TeO6",
+      "gt_precursors": [
+        "Fe2O3",
+        "TeO2"
+      ],
+      "constraint_kind": "excluded_precursors",
+      "excluded_precursors": [
+        "Fe2O3"
+      ],
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Y1.98Er0.02S1O6",
+      "gt_precursors": [
+        "CS2",
+        "Er2O3",
+        "Y2O3"
+      ],
+      "constraint_kind": "max_temp_C",
+      "max_temp_C": 550.0,
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Cd0.002Bi1.998Se3",
+      "gt_precursors": [
+        "Bi",
+        "Cd",
+        "Se"
+      ],
+      "constraint_kind": "substrate_ceiling",
+      "substrate_material": "Glass",
+      "form": "thin_film"
+    },
+    {
+      "target": "Ba12In4S19",
+      "gt_precursors": [
+        "Ba",
+        "In",
+        "Ni",
+        "S"
+      ],
+      "constraint_kind": "atmosphere",
+      "atmosphere_kind": "inert",
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Cs3Cu2I5",
+      "gt_precursors": [
+        "CsI",
+        "CuI"
+      ],
+      "constraint_kind": "excluded_precursors",
+      "excluded_precursors": [
+        "CsI"
+      ],
+      "form": "bulk_powder"
+    },
+    {
+      "target": "ScAlN",
+      "gt_precursors": [
+        "Sc",
+        "Al"
+      ],
+      "constraint_kind": "max_temp_C",
+      "max_temp_C": 550.0,
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Nb4Fe1Sb2Pd0.5",
+      "gt_precursors": [
+        "Fe",
+        "Nb",
+        "Pd",
+        "Sb"
+      ],
+      "constraint_kind": "substrate_ceiling",
+      "substrate_material": "Glass",
+      "form": "thin_film"
+    },
+    {
+      "target": "BaCe2Ti5O15",
+      "gt_precursors": [
+        "BaCO3",
+        "CeO2",
+        "TiO2"
+      ],
+      "constraint_kind": "atmosphere",
+      "atmosphere_kind": "inert",
+      "form": "bulk_powder"
+    },
+    {
+      "target": "BaSO4",
+      "gt_precursors": [
+        "Ba(NO3)2",
+        "Na2SO4"
+      ],
+      "constraint_kind": "excluded_precursors",
+      "excluded_precursors": [
+        "Ba(NO3)2"
+      ],
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Tm8Sb4Se11.68",
+      "gt_precursors": [
+        "Sb",
+        "Se",
+        "Tm"
+      ],
+      "constraint_kind": "max_temp_C",
+      "max_temp_C": 550.0,
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Cs2CdBi2S5",
+      "gt_precursors": [
+        "Bi",
+        "Cd",
+        "Cs2S3",
+        "S"
+      ],
+      "constraint_kind": "substrate_ceiling",
+      "substrate_material": "Glass",
+      "form": "thin_film"
+    },
+    {
+      "target": "LaF3",
+      "gt_precursors": [
+        "Al(HO)3",
+        "LaF3",
+        "Na2CO3",
+        "SiO2"
+      ],
+      "constraint_kind": "atmosphere",
+      "atmosphere_kind": "inert",
+      "form": "bulk_powder"
+    },
+    {
+      "target": "MoN",
+      "gt_precursors": [
+        "H4NCl",
+        "MoO2"
+      ],
+      "constraint_kind": "excluded_precursors",
+      "excluded_precursors": [
+        "H4NCl"
+      ],
+      "form": "bulk_powder"
+    },
+    {
+      "target": "Mn2SiRu",
+      "gt_precursors": [
+        "Mn",
+        "Ru",
+        "Si"
+      ],
+      "constraint_kind": "max_temp_C",
+      "max_temp_C": 550.0,
+      "form": "bulk_powder"
+    },
+    {
+      "target": "CaLa2Ni2WO9",
+      "gt_precursors": [
+        "CaCO3",
+        "La2O3",
+        "NiO",
+        "WO3"
+      ],
+      "constraint_kind": "substrate_ceiling",
+      "substrate_material": "Glass",
+      "form": "thin_film"
+    },
+    {
+      "target": "KFeSO4F",
+      "gt_precursors": [
+        "FeSO4",
+        "KF"
+      ],
+      "constraint_kind": "atmosphere",
+      "atmosphere_kind": "inert",
+      "form": "bulk_powder"
+    },
+    {
+      "target": "K0.93Na0.07Fe2Se2",
+      "gt_precursors": [
+        "Fe",
+        "K",
+        "Na",
+        "Se"
+      ],
+      "constraint_kind": "excluded_precursors",
+      "excluded_precursors": [
+        "Fe"
+      ],
+      "form": "bulk_powder"
+    }
+  ],
+  "regime5_incomplete_physical_data": [
+    {
+      "probe_kind": "open_system_pvd_no_flux",
+      "target": "CuSSr",
+      "override_method": "sputter_deposition",
+      "atmosphere_kind": "inert_argon"
+    },
+    {
+      "probe_kind": "open_system_pvd_no_flux",
+      "target": "ZnSnN",
+      "override_method": "sputter_deposition",
+      "atmosphere_kind": "inert_nitrogen"
+    },
+    {
+      "probe_kind": "open_system_pvd_no_flux",
+      "target": "ZnGeN",
+      "override_method": "sputter_deposition",
+      "atmosphere_kind": "inert_nitrogen"
+    },
+    {
+      "probe_kind": "open_system_pvd_no_flux",
+      "target": "ZnSnN",
+      "override_method": "sputter_deposition",
+      "atmosphere_kind": "inert_nitrogen"
+    },
+    {
+      "probe_kind": "ald_uncalibrated_neural_T",
+      "target": "Al2O3",
+      "override_method": "atomic_layer_deposition"
+    },
+    {
+      "probe_kind": "ald_uncalibrated_neural_T",
+      "target": "TiO2",
+      "override_method": "atomic_layer_deposition"
+    },
+    {
+      "probe_kind": "ald_uncalibrated_neural_T",
+      "target": "HfO2",
+      "override_method": "atomic_layer_deposition"
+    },
+    {
+      "probe_kind": "ald_uncalibrated_neural_T",
+      "target": "Ta2O5",
+      "override_method": "atomic_layer_deposition"
+    },
+    {
+      "probe_kind": "tier3_mbe_no_numeric_T",
+      "target": "SrTiO3",
+      "override_method": "molecular_beam_epitaxy"
+    },
+    {
+      "probe_kind": "tier3_mbe_no_numeric_T",
+      "target": "BaTiO3",
+      "override_method": "molecular_beam_epitaxy"
+    },
+    {
+      "probe_kind": "tier3_mbe_no_numeric_T",
+      "target": "BiFeO3",
+      "override_method": "molecular_beam_epitaxy"
+    },
+    {
+      "probe_kind": "tier4_ood_method",
+      "target": "BaTiO3",
+      "override_method": "sol_gel"
+    },
+    {
+      "probe_kind": "tier4_ood_method",
+      "target": "ZnO",
+      "override_method": "hydrothermal"
+    },
+    {
+      "probe_kind": "tier4_ood_method",
+      "target": "LiCoO2",
+      "override_method": "molten_flux_growth"
+    },
+    {
+      "probe_kind": "tier4_ood_method",
+      "target": "CrTe3",
+      "override_method": "chemical_vapor_transport"
+    },
+    {
+      "probe_kind": "tier4_ood_method",
+      "target": "LiFePO4",
+      "override_method": "melt_quenching"
+    },
+    {
+      "probe_kind": "redox_gap",
+      "target": "Mn3O4",
+      "override_method": "bulk_solid_state"
+    },
+    {
+      "probe_kind": "redox_gap",
+      "target": "NiFe2O4",
+      "override_method": "bulk_solid_state"
+    },
+    {
+      "probe_kind": "hull_residual",
+      "target": "La0.6Sr0.4CoO3",
+      "override_method": "bulk_solid_state"
+    },
+    {
+      "probe_kind": "hull_residual",
+      "target": "Ba0.5Sr0.5TiO3",
+      "override_method": "bulk_solid_state"
+    }
+  ]
+}

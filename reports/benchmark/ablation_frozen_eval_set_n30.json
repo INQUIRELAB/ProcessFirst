@@ -1,0 +1,576 @@
+[
+  {
+    "qid": "ab000",
+    "target": "V0.5Fe1Co1Ni2Mo0.2",
+    "reduced_target": "V0.5Fe1Co1Ni2Mo0.2",
+    "family": "other",
+    "chemsys": "Co-Fe-Mo-Ni-V",
+    "doi": "10.1016/j.actamat.2021.116982",
+    "year": 2021,
+    "truth_precursors": [
+      "Co",
+      "Fe",
+      "Mo",
+      "Ni",
+      "V"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 1.0,
+    "gate_status": "METALLIC_ALLOY_ACCEPTED",
+    "gate_classification": "metallic_alloy",
+    "balanced_rxn": "1 Co + 1 Fe + 0.2 Mo + 2 Ni + 0.5 V -> 1 V0.5Fe1Co1Ni2Mo0.2"
+  },
+  {
+    "qid": "ab001",
+    "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+    "reduced_target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+    "family": "oxide",
+    "chemsys": "Ba-Na-Nb-O-Ti",
+    "doi": "10.1016/j.matchemphys.2019.121794",
+    "year": 2019,
+    "truth_precursors": [
+      "BaCO3",
+      "Na2CO3",
+      "Nb2O5",
+      "TiO2"
+    ],
+    "truth_T_C": 1179.85,
+    "truth_time_h": 1.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.2 BaCO3 + 0.4 Na2CO3 + 0.4 Nb2O5 + 0.2 TiO2 -> 1 Ba0.2Na0.8Ti0.2Nb0.8O3 + 0.6 CO2"
+  },
+  {
+    "qid": "ab002",
+    "target": "ScSb",
+    "reduced_target": "ScSb",
+    "family": "other",
+    "chemsys": "Sb-Sc",
+    "doi": "10.1016/j.optmat.2022.112466",
+    "year": 2022,
+    "truth_precursors": [
+      "Sb",
+      "Sc"
+    ],
+    "truth_T_C": 750.0,
+    "truth_time_h": 12.0,
+    "gate_status": "PASS",
+    "gate_classification": "structurally_verified_phase",
+    "balanced_rxn": "1 Sb + 1 Sc -> 1 ScSb"
+  },
+  {
+    "qid": "ab003",
+    "target": "KVPO4F",
+    "reduced_target": "KVPO4F",
+    "family": "oxide",
+    "chemsys": "F-K-O-P-V",
+    "doi": "10.1016/j.ensm.2023.02.007",
+    "year": 2023,
+    "truth_precursors": [
+      "KF",
+      "VPO4"
+    ],
+    "truth_T_C": 750.0,
+    "truth_time_h": 8.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 KF + 1 VPO4 -> 1 KVPO4F"
+  },
+  {
+    "qid": "ab004",
+    "target": "CrTe3",
+    "reduced_target": "CrTe3",
+    "family": "selenide_telluride",
+    "chemsys": "Cr-Te",
+    "doi": "10.1088/1361-648x/ab73a7",
+    "year": 2020,
+    "truth_precursors": [
+      "Cr",
+      "Te"
+    ],
+    "truth_T_C": 850.0,
+    "truth_time_h": 30.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 Cr + 3 Te -> 1 CrTe3"
+  },
+  {
+    "qid": "ab005",
+    "target": "Ti1Fe0.5Se2",
+    "reduced_target": "Ti1Fe0.5Se2",
+    "family": "selenide_telluride",
+    "chemsys": "Fe-Se-Ti",
+    "doi": "10.1016/j.jallcom.2019.153016",
+    "year": 2019,
+    "truth_precursors": [
+      "Fe",
+      "TiSe2"
+    ],
+    "truth_T_C": 1000.0,
+    "truth_time_h": 168.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.5 Fe + 1 TiSe2 -> 1 Ti1Fe0.5Se2"
+  },
+  {
+    "qid": "ab006",
+    "target": "Ta1.5Ti0.75Ni0.75O6",
+    "reduced_target": "Ta1.5Ti0.75Ni0.75O6",
+    "family": "oxide",
+    "chemsys": "Ni-O-Ta-Ti",
+    "doi": "10.1016/j.jeurceramsoc.2019.11.086",
+    "year": 2019,
+    "truth_precursors": [
+      "NiO",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "truth_T_C": 1150.0,
+    "truth_time_h": 4.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.75 NiO + 0.75 Ta2O5 + 0.75 TiO2 -> 1 Ta1.5Ti0.75Ni0.75O6"
+  },
+  {
+    "qid": "ab007",
+    "target": "KLi2CO3F",
+    "reduced_target": "KLi2CO3F",
+    "family": "oxide",
+    "chemsys": "C-F-K-Li-O",
+    "doi": "10.1039/d2qi00625a",
+    "year": 2022,
+    "truth_precursors": [
+      "K2CO3",
+      "Li2CO3",
+      "LiF"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 48.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.5 K2CO3 + 0.5 Li2CO3 + 1 LiF -> 1 KLi2CO3F"
+  },
+  {
+    "qid": "ab008",
+    "target": "NaMgSi2O5F",
+    "reduced_target": "NaMgSi2O5F",
+    "family": "oxide",
+    "chemsys": "F-Mg-Na-O-Si",
+    "doi": "10.1016/j.clay.2022.106670",
+    "year": 2022,
+    "truth_precursors": [
+      "MgO",
+      "NaF",
+      "SiO2"
+    ],
+    "truth_T_C": 620.0,
+    "truth_time_h": 1.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 MgO + 1 NaF + 2 SiO2 -> 1 NaMgSi2O5F"
+  },
+  {
+    "qid": "ab009",
+    "target": "Li1Mg0.9Zn0.1P1O4",
+    "reduced_target": "Li1Mg0.9Zn0.1P1O4",
+    "family": "oxide",
+    "chemsys": "Li-Mg-O-P-Zn",
+    "doi": "10.1016/j.jallcom.2020.156212",
+    "year": 2020,
+    "truth_precursors": [
+      "Li2CO3",
+      "Mg5H12C4O19",
+      "PH6NO4",
+      "ZnO"
+    ],
+    "truth_T_C": 850.0,
+    "truth_time_h": 4.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.5 Li2CO3 + 0.18 Mg5H12C4O19 + 1 PH6NO4 + 0.1 ZnO -> 1 Li1Mg0.9Zn0.1P1O4 + 1.22 CO2 + 2.58 H2O + 1 NH3"
+  },
+  {
+    "qid": "ab010",
+    "target": "Ho1Mn0.45Fe0.55O3",
+    "reduced_target": "Ho1Mn0.45Fe0.55O3",
+    "family": "oxide",
+    "chemsys": "Fe-Ho-Mn-O",
+    "doi": "10.1016/j.jmmm.2020.166415",
+    "year": 2020,
+    "truth_precursors": [
+      "Fe3O4",
+      "Ho2O3",
+      "MnO2"
+    ],
+    "truth_T_C": 1099.85,
+    "truth_time_h": 24.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.1833 Fe3O4 + 0.5 Ho2O3 + 0.45 MnO2 -> 1 Ho1Mn0.45Fe0.55O3 + 0.06667 O2"
+  },
+  {
+    "qid": "ab011",
+    "target": "MnFe2Sn",
+    "reduced_target": "MnFe2Sn",
+    "family": "other",
+    "chemsys": "Fe-Mn-Sn",
+    "doi": "10.1063/1.5127671",
+    "year": 2020,
+    "truth_precursors": [
+      "Fe",
+      "Mn",
+      "Sn"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 72.0,
+    "gate_status": "METALLIC_ALLOY_ACCEPTED",
+    "gate_classification": "metallic_alloy",
+    "balanced_rxn": "2 Fe + 1 Mn + 1 Sn -> 1 MnFe2Sn"
+  },
+  {
+    "qid": "ab012",
+    "target": "LaAl15Rh4",
+    "reduced_target": "LaAl15Rh4",
+    "family": "other",
+    "chemsys": "Al-La-Rh",
+    "doi": "10.1016/j.jallcom.2019.04.026",
+    "year": 2019,
+    "truth_precursors": [
+      "Al",
+      "La",
+      "Rh"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 1440.0,
+    "gate_status": "METALLIC_ALLOY_ACCEPTED",
+    "gate_classification": "metallic_alloy",
+    "balanced_rxn": "15 Al + 1 La + 4 Rh -> 1 LaAl15Rh4"
+  },
+  {
+    "qid": "ab013",
+    "target": "Mn1.5Al1.5O4",
+    "reduced_target": "Mn1.5Al1.5O4",
+    "family": "oxide",
+    "chemsys": "Al-Mn-O",
+    "doi": "10.1007/s10948-020-05635-7",
+    "year": 2020,
+    "truth_precursors": [
+      "Al2O3",
+      "Mn2O3"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 48.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.75 Al2O3 + 0.75 Mn2O3 -> 1 Mn1.5Al1.5O4 + 0.25 O2"
+  },
+  {
+    "qid": "ab014",
+    "target": "Ge12Te13",
+    "reduced_target": "Ge12Te13",
+    "family": "selenide_telluride",
+    "chemsys": "Ge-Te",
+    "doi": "10.1016/j.ssnmr.2021.101751",
+    "year": 2021,
+    "truth_precursors": [
+      "Ge",
+      "Te"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 12.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "12 Ge + 13 Te -> 1 Ge12Te13"
+  },
+  {
+    "qid": "ab015",
+    "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+    "reduced_target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+    "family": "oxide",
+    "chemsys": "Eu-Gd-La-Nd-O-Sm-Zr",
+    "doi": "10.1016/j.jeurceramsoc.2023.01.029",
+    "year": 2023,
+    "truth_precursors": [
+      "Eu2O3",
+      "Gd2O3",
+      "La2O3",
+      "Nd2O3",
+      "Sm2O3",
+      "ZrO2"
+    ],
+    "truth_T_C": 1600.0,
+    "truth_time_h": 1008.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.2 Eu2O3 + 0.2 Gd2O3 + 0.2 La2O3 + 0.2 Nd2O3 + 0.2 Sm2O3 + 2 ZrO2 -> 1 La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7"
+  },
+  {
+    "qid": "ab016",
+    "target": "YbGdSi",
+    "reduced_target": "YbGdSi",
+    "family": "other",
+    "chemsys": "Gd-Si-Yb",
+    "doi": "10.1016/j.ceramint.2021.03.213",
+    "year": 2021,
+    "truth_precursors": [
+      "Gd",
+      "Si",
+      "Yb"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 8.0,
+    "gate_status": "UNKNOWN",
+    "gate_classification": "indeterminate_mixed_bonding",
+    "balanced_rxn": "1 Gd + 1 Si + 1 Yb -> 1 YbGdSi"
+  },
+  {
+    "qid": "ab017",
+    "target": "Li1.4Al0.4Ge1.6P3O12",
+    "reduced_target": "Li1.4Al0.4Ge1.6P3O12",
+    "family": "oxide",
+    "chemsys": "Al-Ge-Li-O-P",
+    "doi": "10.1149/2.1321902jes",
+    "year": 2019,
+    "truth_precursors": [
+      "Al(HO)3",
+      "GeO2",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 24.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.4 Al(HO)3 + 1.6 GeO2 + 0.7 Li2CO3 + 3 PH6NO4 -> 1 Li1.4Al0.4Ge1.6P3O12 + 0.7 CO2 + 5.1 H2O + 3 NH3"
+  },
+  {
+    "qid": "ab018",
+    "target": "Sn4Pt",
+    "reduced_target": "Sn4Pt",
+    "family": "other",
+    "chemsys": "Pt-Sn",
+    "doi": "10.1039/c9ta10097k",
+    "year": 2020,
+    "truth_precursors": [
+      "Pt",
+      "Sn"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 6.0,
+    "gate_status": "METALLIC_ALLOY_ACCEPTED",
+    "gate_classification": "metallic_alloy",
+    "balanced_rxn": "1 Pt + 4 Sn -> 1 Sn4Pt"
+  },
+  {
+    "qid": "ab019",
+    "target": "Ho(AlC)3",
+    "reduced_target": "Ho(AlC)3",
+    "family": "other",
+    "chemsys": "Al-C-Ho",
+    "doi": "10.1016/j.jmmm.2021.168445",
+    "year": 2021,
+    "truth_precursors": [
+      "Al",
+      "C",
+      "Ho"
+    ],
+    "truth_T_C": 1499.85,
+    "truth_time_h": 12.0,
+    "gate_status": "PASS",
+    "gate_classification": "structurally_verified_phase",
+    "balanced_rxn": "3 Al + 3 C + 1 Ho -> 1 Ho(AlC)3"
+  },
+  {
+    "qid": "ab020",
+    "target": "Nb18W16O93",
+    "reduced_target": "Nb18W16O93",
+    "family": "oxide",
+    "chemsys": "Nb-O-W",
+    "doi": "10.1016/j.jpowsour.2020.228898",
+    "year": 2020,
+    "truth_precursors": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "truth_T_C": 1199.85,
+    "truth_time_h": 72.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "9 Nb2O5 + 16 WO3 -> 1 Nb18W16O93"
+  },
+  {
+    "qid": "ab021",
+    "target": "Ti2Ag(PO4)3",
+    "reduced_target": "Ti2Ag(PO4)3",
+    "family": "oxide",
+    "chemsys": "Ag-O-P-Ti",
+    "doi": "10.1016/j.jece.2021.106939",
+    "year": 2021,
+    "truth_precursors": [
+      "AgNO3",
+      "PH9(NO2)2",
+      "TiO2"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 48.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 AgNO3 + 3 PH9(NO2)2 + 2 TiO2 -> 1 Ti2Ag(PO4)3 + 4.714 H2O + 5.857 NH3 + 1.143 NO2"
+  },
+  {
+    "qid": "ab022",
+    "target": "Cs2Ti6O13",
+    "reduced_target": "Cs2Ti6O13",
+    "family": "oxide",
+    "chemsys": "Cs-O-Ti",
+    "doi": "10.1039/d1dt00922b",
+    "year": 2021,
+    "truth_precursors": [
+      "Cs2CO3",
+      "TiO2"
+    ],
+    "truth_T_C": 1299.85,
+    "truth_time_h": 10.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 Cs2CO3 + 6 TiO2 -> 1 Cs2Ti6O13 + 1 CO2"
+  },
+  {
+    "qid": "ab023",
+    "target": "Li2Mo0.1W0.9O4",
+    "reduced_target": "Li2Mo0.1W0.9O4",
+    "family": "oxide",
+    "chemsys": "Li-Mo-O-W",
+    "doi": "10.1016/j.physb.2021.412880",
+    "year": 2021,
+    "truth_precursors": [
+      "Li2CO3",
+      "MoO3",
+      "WO3"
+    ],
+    "truth_T_C": 720.0,
+    "truth_time_h": 5.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 Li2CO3 + 0.1 MoO3 + 0.9 WO3 -> 1 Li2Mo0.1W0.9O4 + 1 CO2"
+  },
+  {
+    "qid": "ab024",
+    "target": "BaLaMnFeO6",
+    "reduced_target": "BaLaMnFeO6",
+    "family": "oxide",
+    "chemsys": "Ba-Fe-La-Mn-O",
+    "doi": "10.1063/1.5144153",
+    "year": 2020,
+    "truth_precursors": [
+      "BaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "truth_T_C": 1150.0,
+    "truth_time_h": 24.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 BaCO3 + 0.5 Fe2O3 + 0.5 La2O3 + 1 MnO2 -> 1 BaLaMnFeO6 + 1 CO2"
+  },
+  {
+    "qid": "ab025",
+    "target": "CsLiCrS2",
+    "reduced_target": "CsLiCrS2",
+    "family": "sulfide",
+    "chemsys": "Cr-Cs-Li-S",
+    "doi": "10.1039/c9dt03657a",
+    "year": 2019,
+    "truth_precursors": [
+      "CrS",
+      "Cs",
+      "Li",
+      "S"
+    ],
+    "truth_T_C": 919.85,
+    "truth_time_h": 12.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 CrS + 1 Cs + 1 Li + 1 S -> 1 CsLiCrS2"
+  },
+  {
+    "qid": "ab026",
+    "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+    "reduced_target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+    "family": "oxide",
+    "chemsys": "Ba-Bi-K-O-Ti-Zr",
+    "doi": "10.1016/j.materresbull.2019.02.004",
+    "year": 2019,
+    "truth_precursors": [
+      "BaCO3",
+      "Bi2O3",
+      "K2CO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_T_C": 1250.0,
+    "truth_time_h": 24.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "0.94 BaCO3 + 0.015 Bi2O3 + 0.015 K2CO3 + 0.85 TiO2 + 0.15 ZrO2 -> 1 K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3 + 0.955 CO2"
+  },
+  {
+    "qid": "ab027",
+    "target": "Ba4FeAgS6",
+    "reduced_target": "Ba4FeAgS6",
+    "family": "sulfide",
+    "chemsys": "Ag-Ba-Fe-S",
+    "doi": "10.1039/d2dt03209k",
+    "year": 2023,
+    "truth_precursors": [
+      "Ag",
+      "Ba",
+      "Fe",
+      "S"
+    ],
+    "truth_T_C": 749.85,
+    "truth_time_h": 12.0,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "1 Ag + 4 Ba + 1 Fe + 6 S -> 1 Ba4FeAgS6"
+  },
+  {
+    "qid": "ab028",
+    "target": "Zn(InS2)2",
+    "reduced_target": "ZnIn2S4",
+    "family": "sulfide",
+    "chemsys": "In-S-Zn",
+    "doi": "10.1002/pssr.202000085",
+    "year": 2020,
+    "truth_precursors": [
+      "In2S3",
+      "ZnS"
+    ],
+    "truth_T_C": 732.0,
+    "truth_time_h": 24.0,
+    "gate_status": "PASS",
+    "gate_classification": "strict_electronegative_polar",
+    "balanced_rxn": "1 In2S3 + 1 ZnS -> 1 Zn(InS2)2"
+  },
+  {
+    "qid": "ab029",
+    "target": "Nb0.25Cu3.1Sn0.9S4",
+    "reduced_target": "Nb0.25Cu3.1Sn0.9S4",
+    "family": "sulfide",
+    "chemsys": "Cu-Nb-S-Sn",
+    "doi": "10.1016/j.jssc.2022.122960",
+    "year": 2022,
+    "truth_precursors": [
+      "Cu",
+      "Nb",
+      "S",
+      "Sn"
+    ],
+    "truth_T_C": 1099.85,
+    "truth_time_h": 0.6666666666666666,
+    "gate_status": "PASS",
+    "gate_classification": "ionic_or_mixed_valence_pass",
+    "balanced_rxn": "3.1 Cu + 0.25 Nb + 4 S + 0.9 Sn -> 1 Nb0.25Cu3.1Sn0.9S4"
+  }
+]

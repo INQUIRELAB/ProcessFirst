@@ -1,0 +1,2644 @@
+[
+  {
+    "record_id": "B:2382",
+    "raw_id": 2382,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ga0.03Cu1.95S1",
+    "reduced_target": "Ga0.03Cu1.95S1",
+    "family": "sulfide",
+    "chemsys": "Cu-Ga-S",
+    "doi": "10.1002/aelm.201900486",
+    "truth_precursors": [
+      "Cu",
+      "Ga",
+      "S"
+    ],
+    "truth_T_C": 1109.8,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1.95 Cu + 0.03 Ga + 1 S == 1 Cu1.95Ga0.03S",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1109.85 \u00b0C."
+    ],
+    "qid": "ib001"
+  },
+  {
+    "record_id": "B:28814",
+    "raw_id": 28814,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "AlBW",
+    "reduced_target": "AlBW",
+    "family": "other",
+    "chemsys": "Al-B-W",
+    "doi": "10.1016/j.jeurceramsoc.2020.10.066",
+    "truth_precursors": [
+      "Al",
+      "B",
+      "W"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 2.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Al + 1 B + 1 W == 1 WAlB",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib002"
+  },
+  {
+    "record_id": "B:76840",
+    "raw_id": 76840,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Mn5.5Fe30Co29Cu5.5Ni30",
+    "reduced_target": "Mn5.5Fe30Co29Cu5.5Ni30",
+    "family": "other",
+    "chemsys": "Co-Cu-Fe-Mn-Ni",
+    "doi": "10.1016/j.apmt.2019.04.014",
+    "truth_precursors": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Mn",
+      "Ni"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "29 Co + 5.5 Cu + 30 Fe + 5.5 Mn + 30 Ni == 1 Fe30Ni30Co29Mn5.5Cu5.5",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib003"
+  },
+  {
+    "record_id": "B:41938",
+    "raw_id": 41938,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La3CrAs5",
+    "reduced_target": "La3CrAs5",
+    "family": "other",
+    "chemsys": "As-Cr-La",
+    "doi": "10.1016/j.jallcom.2022.164214",
+    "truth_precursors": [
+      "As",
+      "Cr",
+      "LaAs"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 0.7,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "2 As + 1 Cr + 3 LaAs == 1 La3CrAs5",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib004"
+  },
+  {
+    "record_id": "B:45714",
+    "raw_id": 45714,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "SrAl2Pt",
+    "reduced_target": "SrAl2Pt",
+    "family": "other",
+    "chemsys": "Al-Pt-Sr",
+    "doi": "10.1002/chem.201901867",
+    "truth_precursors": [
+      "Al",
+      "Pt",
+      "Sr"
+    ],
+    "truth_T_C": 1299.8,
+    "truth_time_h": 0.3,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 Al + 1 Pt + 1 Sr == 1 SrPtAl2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1299.85 \u00b0C."
+    ],
+    "qid": "ib005"
+  },
+  {
+    "record_id": "B:1009",
+    "raw_id": 1009,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Cr9Fe9Co9Ni9Ag",
+    "reduced_target": "Cr9Fe9Co9Ni9Ag",
+    "family": "other",
+    "chemsys": "Ag-Co-Cr-Fe-Ni",
+    "doi": "10.1016/j.jmst.2020.08.065",
+    "truth_precursors": [
+      "Ag",
+      "Co",
+      "Cr",
+      "Fe",
+      "Ni"
+    ],
+    "truth_T_C": 1100.0,
+    "truth_time_h": 0.1,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "10 Ag + 90 Co + 90 Cr + 90 Fe + 90 Ni == 1 (CoCrFeNi)90Ag10",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1100.0 \u00b0C."
+    ],
+    "qid": "ib006"
+  },
+  {
+    "record_id": "B:18054",
+    "raw_id": 18054,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "ZrSbIr",
+    "reduced_target": "ZrSbIr",
+    "family": "other",
+    "chemsys": "Ir-Sb-Zr",
+    "doi": "10.1088/1361-6463/ac1dd8",
+    "truth_precursors": [
+      "Ir",
+      "Sb",
+      "Zr"
+    ],
+    "truth_T_C": 1199.8,
+    "truth_time_h": 0.1,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Ir + 1 Sb + 1 Zr == 1 ZrIrSb",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1199.85 \u00b0C."
+    ],
+    "qid": "ib007"
+  },
+  {
+    "record_id": "B:55316",
+    "raw_id": 55316,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Eu3Sb4Se9",
+    "reduced_target": "Eu3Sb4Se9",
+    "family": "selenide_telluride",
+    "chemsys": "Eu-Sb-Se",
+    "doi": "10.1063/5.0032920",
+    "truth_precursors": [
+      "Eu",
+      "Sb",
+      "Se"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 20.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "3 Eu + 4 Sb + 9 Se == 1 Eu3Sb4Se9",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib008"
+  },
+  {
+    "record_id": "B:14859",
+    "raw_id": 14859,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Zr1Ti1Nb1Al1Mo0.8W0.2",
+    "reduced_target": "Zr1Ti1Nb1Al1Mo0.8W0.2",
+    "family": "other",
+    "chemsys": "Al-Mo-Nb-Ti-W-Zr",
+    "doi": "10.1016/j.jallcom.2021.163129",
+    "truth_precursors": [
+      "Al",
+      "Mo",
+      "Nb",
+      "Ti",
+      "W",
+      "Zr"
+    ],
+    "truth_T_C": 1499.8,
+    "truth_time_h": 1.5,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Al + 0.8 Mo + 1 Nb + 1 Ti + 0.2 W + 1 Zr == 1 AlMo0.8NbTiW0.2Zr",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1499.85 \u00b0C."
+    ],
+    "qid": "ib009"
+  },
+  {
+    "record_id": "B:21060",
+    "raw_id": 21060,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Mn2.8Ni0.2Sn1C1",
+    "reduced_target": "Mn2.8Ni0.2Sn1C1",
+    "family": "other",
+    "chemsys": "C-Mn-Ni-Sn",
+    "doi": "10.1016/j.jallcom.2020.154548",
+    "truth_precursors": [
+      "C",
+      "Mn",
+      "Ni",
+      "Sn"
+    ],
+    "truth_T_C": 799.9,
+    "truth_time_h": 120.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 C + 2.8 Mn + 0.2 Ni + 1 Sn == 1 Mn2.8Ni0.2SnC",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 799.85 \u00b0C."
+    ],
+    "qid": "ib010"
+  },
+  {
+    "record_id": "B:7492",
+    "raw_id": 7492,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr2TlCl5",
+    "reduced_target": "Sr2TlCl5",
+    "family": "halide",
+    "chemsys": "Cl-Sr-Tl",
+    "doi": "10.1016/j.radmeas.2020.106328",
+    "truth_precursors": [
+      "SrCl2",
+      "TlCl"
+    ],
+    "truth_T_C": 319.9,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 SrCl2 + 1 TlCl == 1 TlSr2Cl5",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 319.85 \u00b0C."
+    ],
+    "qid": "ib011"
+  },
+  {
+    "record_id": "B:54873",
+    "raw_id": 54873,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sm25Zr2Fe20Co48Cu5",
+    "reduced_target": "Sm25Zr2Fe20Co48Cu5",
+    "family": "other",
+    "chemsys": "Co-Cu-Fe-Sm-Zr",
+    "doi": "10.1016/j.jallcom.2021.162684",
+    "truth_precursors": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Sm",
+      "Zr"
+    ],
+    "truth_T_C": 1189.8,
+    "truth_time_h": 5.0,
+    "primary_stage_name": "annealing",
+    "balanced_reaction": "48 Co + 5 Cu + 20 Fe + 25 Sm + 2 Zr == 1 Sm25Co48Fe20Cu5Zr2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 300.0 \u00b0C."
+    ],
+    "qid": "ib012"
+  },
+  {
+    "record_id": "B:3764",
+    "raw_id": 3764,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Tm(Al10V)2",
+    "reduced_target": "Tm(Al10V)2",
+    "family": "other",
+    "chemsys": "Al-Tm-V",
+    "doi": "10.1016/j.jallcom.2020.156184",
+    "truth_precursors": [
+      "Al",
+      "Tm",
+      "V"
+    ],
+    "truth_T_C": 1050.0,
+    "truth_time_h": 5.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "20 Al + 1 Tm + 2 V == 1 TmV2Al20",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1050.0 \u00b0C."
+    ],
+    "qid": "ib013"
+  },
+  {
+    "record_id": "B:67494",
+    "raw_id": 67494,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Cu0.01Ge0.98Bi0.01Te1",
+    "reduced_target": "Cu0.01Ge0.98Bi0.01Te1",
+    "family": "selenide_telluride",
+    "chemsys": "Bi-Cu-Ge-Te",
+    "doi": "10.1016/j.actamat.2021.117406",
+    "truth_precursors": [
+      "Bi",
+      "Cu",
+      "Ge",
+      "Te"
+    ],
+    "truth_T_C": 1049.8,
+    "truth_time_h": 5.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.01 Bi + 0.01 Cu + 0.98 Ge + 1 Te == 1 Cu0.01Bi0.01Ge0.98Te",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1049.85 \u00b0C."
+    ],
+    "qid": "ib014"
+  },
+  {
+    "record_id": "B:2358",
+    "raw_id": 2358,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Al11Fe19Si20",
+    "reduced_target": "Al11Fe19Si20",
+    "family": "other",
+    "chemsys": "Al-Fe-Si",
+    "doi": "10.1088/2053-1591/acd438",
+    "truth_precursors": [
+      "Al",
+      "Fe",
+      "Si"
+    ],
+    "truth_T_C": 939.9,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "22 Al + 38 Fe + 40 Si == 1 Fe38Al22Si40",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 939.85 \u00b0C."
+    ],
+    "qid": "ib015"
+  },
+  {
+    "record_id": "B:72400",
+    "raw_id": 72400,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ti2FeS4",
+    "reduced_target": "Ti2FeS4",
+    "family": "sulfide",
+    "chemsys": "Fe-S-Ti",
+    "doi": "10.1016/j.jmmm.2019.165285",
+    "truth_precursors": [
+      "Fe",
+      "S",
+      "Ti"
+    ],
+    "truth_T_C": 499.9,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Fe + 4 S + 2 Ti == 1 FeTi2S4",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 499.85 \u00b0C."
+    ],
+    "qid": "ib016"
+  },
+  {
+    "record_id": "B:4286",
+    "raw_id": 4286,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Fe0.01Bi2Te3",
+    "reduced_target": "Fe0.01Bi2Te3",
+    "family": "selenide_telluride",
+    "chemsys": "Bi-Fe-Te",
+    "doi": "10.1016/j.jallcom.2020.156153",
+    "truth_precursors": [
+      "Bi",
+      "Fe",
+      "Te"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 48.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 Bi + 0.01 Fe + 3 Te == 1 Fe0.01Bi2Te3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib017"
+  },
+  {
+    "record_id": "B:78003",
+    "raw_id": 78003,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "BaZnSnS4",
+    "reduced_target": "BaZnSnS4",
+    "family": "sulfide",
+    "chemsys": "Ba-S-Sn-Zn",
+    "doi": "10.1039/D1TC01806J",
+    "truth_precursors": [
+      "Ba",
+      "S",
+      "Sn",
+      "ZnS"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Ba + 3 S + 1 Sn + 1 ZnS == 1 BaZnSnS4",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 950.0 \u00b0C."
+    ],
+    "qid": "ib018"
+  },
+  {
+    "record_id": "B:66499",
+    "raw_id": 66499,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Na2ZrCl6",
+    "reduced_target": "Na2ZrCl6",
+    "family": "halide",
+    "chemsys": "Cl-Na-Zr",
+    "doi": "10.1016/j.ensm.2021.01.026",
+    "truth_precursors": [
+      "NaCl",
+      "ZrCl4"
+    ],
+    "truth_T_C": 400.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 NaCl + 1 ZrCl4 == 1 Na2ZrCl6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 400.0 \u00b0C."
+    ],
+    "qid": "ib019"
+  },
+  {
+    "record_id": "B:16182",
+    "raw_id": 16182,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "AgBiTeSe",
+    "reduced_target": "AgBiTeSe",
+    "family": "selenide_telluride",
+    "chemsys": "Ag-Bi-Se-Te",
+    "doi": "10.1039/D1CP03676A",
+    "truth_precursors": [
+      "Ag",
+      "Bi",
+      "Se",
+      "Te"
+    ],
+    "truth_T_C": 499.9,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Ag + 1 Bi + 1 Se + 1 Te == 1 BiAgSeTe",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 499.85 \u00b0C."
+    ],
+    "qid": "ib020"
+  },
+  {
+    "record_id": "B:31279",
+    "raw_id": 31279,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "ZrCrCu",
+    "reduced_target": "ZrCrCu",
+    "family": "other",
+    "chemsys": "Cr-Cu-Zr",
+    "doi": "10.1016/j.msea.2021.141919",
+    "truth_precursors": [
+      "Cr",
+      "Cu",
+      "Zr"
+    ],
+    "truth_T_C": 1180.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Cr + 1 Cu + 1 Zr == 1 CuCrZr",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1180.0 \u00b0C."
+    ],
+    "qid": "ib021"
+  },
+  {
+    "record_id": "B:33557",
+    "raw_id": 33557,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "LiTh4F17",
+    "reduced_target": "LiTh4F17",
+    "family": "halide",
+    "chemsys": "F-Li-Th",
+    "doi": "10.1016/j.jallcom.2020.157112",
+    "truth_precursors": [
+      "LiF",
+      "ThF4"
+    ],
+    "truth_T_C": 1149.8,
+    "truth_time_h": 48.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 LiF + 4 ThF4 == 1 LiTh4F17",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1149.85 \u00b0C."
+    ],
+    "qid": "ib022"
+  },
+  {
+    "record_id": "B:73846",
+    "raw_id": 73846,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Zn0.75Fe0.25Cu2Sn1S4",
+    "reduced_target": "Zn0.75Fe0.25Cu2Sn1S4",
+    "family": "sulfide",
+    "chemsys": "Cu-Fe-S-Sn-Zn",
+    "doi": "10.1016/j.jallcom.2022.164359",
+    "truth_precursors": [
+      "Cu2S",
+      "FeS",
+      "SnS2",
+      "ZnS"
+    ],
+    "truth_T_C": 750.0,
+    "truth_time_h": 3.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Cu2S + 0.25 FeS + 1 SnS2 + 0.75 ZnS == 1 Cu2(Zn0.75Fe0.25)SnS4",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 750.0 \u00b0C."
+    ],
+    "qid": "ib023"
+  },
+  {
+    "record_id": "B:69662",
+    "raw_id": 69662,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ti10Al9Si",
+    "reduced_target": "Ti10Al9Si",
+    "family": "other",
+    "chemsys": "Al-Si-Ti",
+    "doi": "10.1016/j.jallcom.2019.05.047",
+    "truth_precursors": [
+      "Al",
+      "Si",
+      "Ti"
+    ],
+    "truth_T_C": 850.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "45 Al + 5 Si + 50 Ti == 1 Ti50Al45Si5",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 850.0 \u00b0C."
+    ],
+    "qid": "ib024"
+  },
+  {
+    "record_id": "B:5610",
+    "raw_id": 5610,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "BaVSe3",
+    "reduced_target": "BaVSe3",
+    "family": "selenide_telluride",
+    "chemsys": "Ba-Se-V",
+    "doi": "10.1039/D2NJ04129D",
+    "truth_precursors": [
+      "Ba",
+      "Se",
+      "V"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 100.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 Ba + 3 Se + 1 V == 1 BaVSe3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 950.0 \u00b0C."
+    ],
+    "qid": "ib025"
+  },
+  {
+    "record_id": "B:8442",
+    "raw_id": 8442,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "U3Si",
+    "reduced_target": "U3Si",
+    "family": "other",
+    "chemsys": "Si-U",
+    "doi": "10.1016/j.anucene.2019.05.028",
+    "truth_precursors": [
+      "Si",
+      "U"
+    ],
+    "truth_T_C": 999.9,
+    "truth_time_h": 0.2,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Si + 3 U == 1 U3Si",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 999.85 \u00b0C."
+    ],
+    "qid": "ib026"
+  },
+  {
+    "record_id": "B:77244",
+    "raw_id": 77244,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "CaErMgNi9",
+    "reduced_target": "CaErMgNi9",
+    "family": "other",
+    "chemsys": "Ca-Er-Mg-Ni",
+    "doi": "10.1016/j.jallcom.2019.04.236",
+    "truth_precursors": [
+      "Ca",
+      "Er",
+      "Mg",
+      "Ni"
+    ],
+    "truth_T_C": 899.9,
+    "truth_time_h": 8.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Ca + 1 Er + 1 Mg + 9 Ni == 1 ErCaMgNi9",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 899.85 \u00b0C."
+    ],
+    "qid": "ib027"
+  },
+  {
+    "record_id": "B:51513",
+    "raw_id": 51513,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "CaAsPd",
+    "reduced_target": "CaAsPd",
+    "family": "other",
+    "chemsys": "As-Ca-Pd",
+    "doi": "10.1039/D0QI00284D",
+    "truth_precursors": [
+      "As",
+      "Ca",
+      "Pd"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 240.0,
+    "primary_stage_name": "annealing",
+    "balanced_reaction": "1 As + 1 Ca + 1 Pd == 1 CaPdAs",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 850.0 \u00b0C."
+    ],
+    "qid": "ib028"
+  },
+  {
+    "record_id": "B:53058",
+    "raw_id": 53058,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "In0.01Bi1.99S3",
+    "reduced_target": "In0.01Bi1.99S3",
+    "family": "sulfide",
+    "chemsys": "Bi-In-S",
+    "doi": "10.1007/s10854-022-09007-w",
+    "truth_precursors": [
+      "Bi",
+      "In",
+      "S"
+    ],
+    "truth_T_C": 949.9,
+    "truth_time_h": 8.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1.99 Bi + 0.01 In + 3 S == 1 Bi1.99In0.01S3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 949.85 \u00b0C."
+    ],
+    "qid": "ib029"
+  },
+  {
+    "record_id": "B:61655",
+    "raw_id": 61655,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba0.91Ca0.09Zr0.2Ti0.8O3",
+    "reduced_target": "Ba0.91Ca0.09Zr0.2Ti0.8O3",
+    "family": "oxide",
+    "chemsys": "Ba-Ca-O-Ti-Zr",
+    "doi": "10.1016/j.ceramint.2020.12.013",
+    "truth_precursors": [
+      "BaCO3",
+      "BaTiO3",
+      "CaCO3",
+      "ZrO2"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.11 BaCO3 + 0.8 BaTiO3 + 0.09 CaCO3 + 0.2 ZrO2 == 1 (Ba0.91Ca0.09)(Zr0.2Ti0.8)O3 + 0.2 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib030"
+  },
+  {
+    "record_id": "B:43119",
+    "raw_id": 43119,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Nd10Mo2O21",
+    "reduced_target": "Nd10Mo2O21",
+    "family": "oxide",
+    "chemsys": "Mo-Nd-O",
+    "doi": "10.1039/C8QI01142G",
+    "truth_precursors": [
+      "MoO3",
+      "Nd2O3"
+    ],
+    "truth_T_C": 1650.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 MoO3 + 5 Nd2O3 == 1 Nd10Mo2O21",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1650.0 \u00b0C."
+    ],
+    "qid": "ib031"
+  },
+  {
+    "record_id": "B:7973",
+    "raw_id": 7973,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba0.25Sr0.25Ca0.25Ti1Pb0.25O3",
+    "reduced_target": "Ba0.25Sr0.25Ca0.25Ti1Pb0.25O3",
+    "family": "oxide",
+    "chemsys": "Ba-Ca-O-Pb-Sr-Ti",
+    "doi": "10.1016/j.jeurceramsoc.2020.11.030",
+    "truth_precursors": [
+      "BaCO3",
+      "CaCO3",
+      "PbO",
+      "SrCO3",
+      "TiO2"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.25 BaCO3 + 0.25 CaCO3 + 0.25 PbO + 0.25 SrCO3 + 1 TiO2 == 1 (Pb0.25Ba0.25Sr0.25Ca0.25)TiO3 + 0.75 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib032"
+  },
+  {
+    "record_id": "B:44120",
+    "raw_id": 44120,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba1Ti0.3Fe11.4Co0.3O19",
+    "reduced_target": "Ba1Ti0.3Fe11.4Co0.3O19",
+    "family": "oxide",
+    "chemsys": "Ba-Co-Fe-O-Ti",
+    "doi": "10.1016/j.jmmm.2022.169523",
+    "truth_precursors": [
+      "BaCO3",
+      "Co2O3",
+      "Fe2O3",
+      "TiO2"
+    ],
+    "truth_T_C": 1315.0,
+    "truth_time_h": 2.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "1 BaCO3 + 0.15 Co2O3 + 5.7 Fe2O3 + 0.3 TiO2 == 1 BaCo0.3Ti0.3Fe11.4O19 + 1 CO2 + 0.075 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1310.0 \u00b0C."
+    ],
+    "qid": "ib033"
+  },
+  {
+    "record_id": "B:4039",
+    "raw_id": 4039,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "RbPrNb2O7",
+    "reduced_target": "RbPrNb2O7",
+    "family": "oxide",
+    "chemsys": "Nb-O-Pr-Rb",
+    "doi": "10.1016/j.actamat.2020.09.066",
+    "truth_precursors": [
+      "Nb2O5",
+      "Pr6O11",
+      "Rb2CO3"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 Nb2O5 + 0.167 Pr6O11 + 0.5 Rb2CO3 == 1 RbPrNb2O7 + 0.5 CO2 + 0.167 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib034"
+  },
+  {
+    "record_id": "B:78048",
+    "raw_id": 78048,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Er0.907Mn3.093O6",
+    "reduced_target": "Er0.907Mn3.093O6",
+    "family": "oxide",
+    "chemsys": "Er-Mn-O",
+    "doi": "10.1016/j.jssc.2019.04.004",
+    "truth_precursors": [
+      "Er2O3",
+      "Mn2O3"
+    ],
+    "truth_T_C": 1396.8,
+    "truth_time_h": 2.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.454 Er2O3 + 1.546 Mn2O3 == 1 Er0.907Mn3.093O6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1396.85 \u00b0C."
+    ],
+    "qid": "ib035"
+  },
+  {
+    "record_id": "B:34979",
+    "raw_id": 34979,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca0.3La0.7Mn0.95Ni0.05O3",
+    "reduced_target": "Ca0.3La0.7Mn0.95Ni0.05O3",
+    "family": "oxide",
+    "chemsys": "Ca-La-Mn-Ni-O",
+    "doi": "10.1016/j.jmmm.2022.170255",
+    "truth_precursors": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "NiO"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.3 CaCO3 + 0.35 La2O3 + 0.95 MnO2 + 0.05 NiO == 1 La0.7Ca0.3Mn0.95Ni0.05O3 + 0.3 CO2 + 0.15 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib036"
+  },
+  {
+    "record_id": "B:39756",
+    "raw_id": 39756,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La3Fe5O12",
+    "reduced_target": "La3Fe5O12",
+    "family": "oxide",
+    "chemsys": "Fe-La-O",
+    "doi": "10.1016/j.matpr.2021.12.084",
+    "truth_precursors": [
+      "Fe2O3",
+      "La2O3"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "2.5 Fe2O3 + 1.5 La2O3 == 1 La3Fe5O12",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib037"
+  },
+  {
+    "record_id": "B:11029",
+    "raw_id": 11029,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Na2Fe0.2Co0.8Si1O4",
+    "reduced_target": "Na2Fe0.2Co0.8Si1O4",
+    "family": "oxide",
+    "chemsys": "Co-Fe-Na-O-Si",
+    "doi": "10.1016/j.electacta.2021.138935",
+    "truth_precursors": [
+      "Co3O4",
+      "FeH4(CO3)2",
+      "Na2CO3",
+      "SiO2"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 24.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.267 Co3O4 + 0.2 FeC2O4\u00b72H2O + 1 Na2CO3 + 1 SiO2 == 1 Na2Co0.8Fe0.2SiO4 + 1.4 CO2 + 0.4 H2O + 0.033 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib038"
+  },
+  {
+    "record_id": "B:39413",
+    "raw_id": 39413,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba1Ca1Al0.06Co3.94O7",
+    "reduced_target": "Ba1Ca1Al0.06Co3.94O7",
+    "family": "oxide",
+    "chemsys": "Al-Ba-Ca-Co-O",
+    "doi": "10.1007/s10854-022-09353-9",
+    "truth_precursors": [
+      "Al2O3",
+      "BaCO3",
+      "CaCO3",
+      "Co3O4"
+    ],
+    "truth_T_C": 1100.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.03 Al2O3 + 1 BaCO3 + 1 CaCO3 + 1.313 Co3O4 == 1 CaBaCo3.94Al0.06O7 + 2 CO2 + 0.172 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1100.0 \u00b0C."
+    ],
+    "qid": "ib039"
+  },
+  {
+    "record_id": "B:23114",
+    "raw_id": 23114,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ti0.9Tc0.1O2",
+    "reduced_target": "Ti0.9Tc0.1O2",
+    "family": "oxide",
+    "chemsys": "O-Tc-Ti",
+    "doi": "10.1007/s10967-021-07737-5",
+    "truth_precursors": [
+      "TcO2",
+      "TiO2"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 8.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.1 TcO2 + 0.9 TiO2 == 1 Ti0.9Tc0.1O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib040"
+  },
+  {
+    "record_id": "B:54614",
+    "raw_id": 54614,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "TbCd4B3O10",
+    "reduced_target": "TbCd4B3O10",
+    "family": "oxide",
+    "chemsys": "B-Cd-O-Tb",
+    "doi": "10.1039/D2CE00080F",
+    "truth_precursors": [
+      "B(HO)3",
+      "CdCO3",
+      "Tb4O7"
+    ],
+    "truth_T_C": 1170.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "4 CdCO3 + 3 H3BO3 + 0.25 Tb4O7 == 1 Cd4TbO(BO3)3 + 4 CO2 + 4.5 H2O + 0.125 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1170.0 \u00b0C."
+    ],
+    "qid": "ib041"
+  },
+  {
+    "record_id": "B:70226",
+    "raw_id": 70226,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr0.85Li0.15Pd3O4",
+    "reduced_target": "Sr0.85Li0.15Pd3O4",
+    "family": "oxide",
+    "chemsys": "Li-O-Pd-Sr",
+    "doi": "10.1088/1361-648X/abcf60",
+    "truth_precursors": [
+      "Li2CO3",
+      "PdO",
+      "SrCO3"
+    ],
+    "truth_T_C": 700.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.075 Li2CO3 + 0.038 O2 + 3 PdO + 0.85 SrCO3 == 1 Sr0.85Li0.15Pd3O4 + 0.925 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 700.0 \u00b0C."
+    ],
+    "qid": "ib042"
+  },
+  {
+    "record_id": "B:12071",
+    "raw_id": 12071,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba3Ca4SiB3ClO13",
+    "reduced_target": "Ba3Ca4SiB3ClO13",
+    "family": "oxide",
+    "chemsys": "B-Ba-Ca-Cl-O-Si",
+    "doi": "10.1039/C9QI00670B",
+    "truth_precursors": [
+      "B(HO)3",
+      "BaCO3",
+      "BaH4(ClO)2",
+      "CaCO3",
+      "SiO2"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2.5 BaCO3 + 0.5 BaCl2\u00b72H2O + 4 CaCO3 + 3 H3BO3 + 1 SiO2 == 1 Ba3Ca4(BO3)3(SiO4)Cl + 6.5 CO2 + 5.5 H2O",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib043"
+  },
+  {
+    "record_id": "B:65976",
+    "raw_id": 65976,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca0.97Mn1Bi0.03O3",
+    "reduced_target": "Ca0.97Mn1Bi0.03O3",
+    "family": "oxide",
+    "chemsys": "Bi-Ca-Mn-O",
+    "doi": "10.1016/j.materresbull.2021.111359",
+    "truth_precursors": [
+      "Bi2O3",
+      "CaCO3",
+      "MnO2"
+    ],
+    "truth_T_C": 1199.8,
+    "truth_time_h": 36.0,
+    "primary_stage_name": "annealing",
+    "balanced_reaction": "0.015 Bi2O3 + 0.97 CaCO3 + 1 MnO2 == 1 Bi0.03Ca0.97MnO3 + 0.97 CO2 + 0.007 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 999.85 \u00b0C."
+    ],
+    "qid": "ib044"
+  },
+  {
+    "record_id": "B:12669",
+    "raw_id": 12669,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Li0.95Co1O2",
+    "reduced_target": "Li0.95Co1O2",
+    "family": "oxide",
+    "chemsys": "Co-Li-O",
+    "doi": "10.1088/2053-1591/ab4050",
+    "truth_precursors": [
+      "Co3O4",
+      "Li2CO3"
+    ],
+    "truth_T_C": 979.9,
+    "truth_time_h": 24.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.333 Co3O4 + 0.475 Li2CO3 + 0.096 O2 == 1 Li0.95CoO2 + 0.475 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 899.85 \u00b0C."
+    ],
+    "qid": "ib045"
+  },
+  {
+    "record_id": "B:47280",
+    "raw_id": 47280,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr0.5Ca0.5Zr0.15Ti0.85O3",
+    "reduced_target": "Sr0.5Ca0.5Zr0.15Ti0.85O3",
+    "family": "oxide",
+    "chemsys": "Ca-O-Sr-Ti-Zr",
+    "doi": "10.1039/C9TC04738G",
+    "truth_precursors": [
+      "CaCO3",
+      "SrCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_T_C": 1520.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.5 CaCO3 + 0.5 SrCO3 + 0.85 TiO2 + 0.15 ZrO2 == 1 Ca0.5Sr0.5Ti0.85Zr0.15O3 + 1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1520.0 \u00b0C."
+    ],
+    "qid": "ib046"
+  },
+  {
+    "record_id": "B:72931",
+    "raw_id": 72931,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Nd2TiCoO6",
+    "reduced_target": "Nd2TiCoO6",
+    "family": "oxide",
+    "chemsys": "Co-Nd-O-Ti",
+    "doi": "10.1016/j.jmmm.2019.165338",
+    "truth_precursors": [
+      "CoO",
+      "Nd2O3",
+      "TiO2"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 6.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 CoO + 1 Nd2O3 + 1 TiO2 == 1 Nd2CoTiO6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib047"
+  },
+  {
+    "record_id": "B:6036",
+    "raw_id": 6036,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Zr0.1Mn0.9Bi1O3",
+    "reduced_target": "Zr0.1Mn0.9Bi1O3",
+    "family": "oxide",
+    "chemsys": "Bi-Mn-O-Zr",
+    "doi": "10.1016/j.mseb.2022.116225",
+    "truth_precursors": [
+      "Bi2O3",
+      "Mn2O3",
+      "ZrO2"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 8.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.5 Bi2O3 + 0.45 Mn2O3 + 0.1 ZrO2 == 1 BiMn0.9Zr0.1O3 + 0.025 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib048"
+  },
+  {
+    "record_id": "B:76539",
+    "raw_id": 76539,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba0.7Ti0.7Mn0.3Bi0.3O3",
+    "reduced_target": "Ba0.7Ti0.7Mn0.3Bi0.3O3",
+    "family": "oxide",
+    "chemsys": "Ba-Bi-Mn-O-Ti",
+    "doi": "10.1016/j.matchemphys.2021.124302",
+    "truth_precursors": [
+      "BaCO3",
+      "BiH10N3O14",
+      "MnH8(NO5)2",
+      "TiO2"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.7 BaCO3 + 0.3 Bi(NO3)3\u00b75H2O + 0.3 Mn(NO3)2\u00b74H2O + 0.7 TiO2 == 1 Ba0.7Bi0.3Ti0.7Mn0.3O3 + 0.7 CO2 + 2.7 H2O + 1.5 NO2 + 0.3 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 950.0 \u00b0C."
+    ],
+    "qid": "ib049"
+  },
+  {
+    "record_id": "B:40170",
+    "raw_id": 40170,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba3Eu1Al2O7.5",
+    "reduced_target": "Ba3Eu1Al2O7.5",
+    "family": "oxide",
+    "chemsys": "Al-Ba-Eu-O",
+    "doi": "10.1016/j.jlumin.2023.119768",
+    "truth_precursors": [
+      "Al(HO)3",
+      "BaCO3",
+      "Eu2O3"
+    ],
+    "truth_T_C": 1500.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "2 Al(OH)3 + 3 BaCO3 + 0.5 Eu2O3 == 1 Ba3EuAl2O7.5 + 3 CO2 + 3 H2O",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1500.0 \u00b0C."
+    ],
+    "qid": "ib050"
+  },
+  {
+    "record_id": "B:3065",
+    "raw_id": 3065,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La0.7Mn0.4Fe0.6Pb0.3O3",
+    "reduced_target": "La0.7Mn0.4Fe0.6Pb0.3O3",
+    "family": "oxide",
+    "chemsys": "Fe-La-Mn-O-Pb",
+    "doi": "10.1016/j.ceramint.2021.10.197",
+    "truth_precursors": [
+      "Fe2O3",
+      "HPbCO4",
+      "La2O3",
+      "MnO2"
+    ],
+    "truth_T_C": 1050.0,
+    "truth_time_h": 24.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.3 Fe2O3 + 0.35 La2O3 + 0.4 MnO2 + 0.15 Pb(CO3)2Pb(OH)2 == 1 La0.7Pb0.3Mn0.4Fe0.6O3 + 0.3 CO2 + 0.15 H2O + 0.1 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1050.0 \u00b0C."
+    ],
+    "qid": "ib051"
+  },
+  {
+    "record_id": "B:71942",
+    "raw_id": 71942,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Nb12W11O63",
+    "reduced_target": "Nb12W11O63",
+    "family": "oxide",
+    "chemsys": "Nb-O-W",
+    "doi": "10.1016/j.electacta.2019.135380",
+    "truth_precursors": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "truth_T_C": 1160.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "6 Nb2O5 + 11 WO3 == 1 Nb12W11O63",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1160.0 \u00b0C."
+    ],
+    "qid": "ib052"
+  },
+  {
+    "record_id": "B:65409",
+    "raw_id": 65409,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "KLi2Bi(PO4)2",
+    "reduced_target": "KLi2Bi(PO4)2",
+    "family": "oxide",
+    "chemsys": "Bi-K-Li-O-P",
+    "doi": "10.1039/D0QI00778A",
+    "truth_precursors": [
+      "Bi2O3",
+      "K2CO3",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.5 Bi2O3 + 0.5 K2CO3 + 1 Li2CO3 + 2 NH4H2PO4 == 1 Li2KBi(PO4)2 + 1.5 CO2 + 3 H2O + 2 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib053"
+  },
+  {
+    "record_id": "B:76221",
+    "raw_id": 76221,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Hf0.25Zr0.75O2",
+    "reduced_target": "Hf0.25Zr0.75O2",
+    "family": "oxide",
+    "chemsys": "Hf-O-Zr",
+    "doi": "10.1007/s12034-022-02887-y",
+    "truth_precursors": [
+      "HfO2",
+      "ZrO2"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 4.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.25 HfO2 + 0.75 ZrO2 == 1 Hf0.25Zr0.75O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib054"
+  },
+  {
+    "record_id": "B:65684",
+    "raw_id": 65684,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Tb2MoO6",
+    "reduced_target": "Tb2MoO6",
+    "family": "oxide",
+    "chemsys": "Mo-O-Tb",
+    "doi": "10.1016/j.ceramint.2022.07.088",
+    "truth_precursors": [
+      "MoH8(NO2)2",
+      "Tb2O3"
+    ],
+    "truth_T_C": 1500.0,
+    "truth_time_h": 20.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 (NH4)2MoO4 + 1 Tb2O3 == 1 Tb2MoO6 + 1 H2O + 2 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1500.0 \u00b0C."
+    ],
+    "qid": "ib055"
+  },
+  {
+    "record_id": "B:27920",
+    "raw_id": 27920,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca2Al1.3Fe0.7O5",
+    "reduced_target": "Ca2Al1.3Fe0.7O5",
+    "family": "oxide",
+    "chemsys": "Al-Ca-Fe-O",
+    "doi": "10.1111/jace.16384",
+    "truth_precursors": [
+      "Al2O3",
+      "Ca(HO)2",
+      "Fe2O3"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 3.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.65 Al2O3 + 2 Ca(OH)2 + 0.35 Fe2O3 == 1 Ca2(Al1.3Fe0.7)O5 + 2 H2O",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib056"
+  },
+  {
+    "record_id": "B:79481",
+    "raw_id": 79481,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca0.35La0.26Pr0.39Mn1O3",
+    "reduced_target": "Ca0.35La0.26Pr0.39Mn1O3",
+    "family": "oxide",
+    "chemsys": "Ca-La-Mn-O-Pr",
+    "doi": "10.1016/j.apsusc.2021.151131",
+    "truth_precursors": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "Pr6O11"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 48.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.35 CaCO3 + 0.13 La2O3 + 1 MnO2 + 0.065 Pr6O11 == 1 (La0.4Pr0.6)0.65Ca0.35MnO3 + 0.35 CO2 + 0.228 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib057"
+  },
+  {
+    "record_id": "B:5530",
+    "raw_id": 5530,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La1Mg0.4Ti0.4Fe0.2O3",
+    "reduced_target": "La1Mg0.4Ti0.4Fe0.2O3",
+    "family": "oxide",
+    "chemsys": "Fe-La-Mg-O-Ti",
+    "doi": "10.1016/j.jssc.2021.122085",
+    "truth_precursors": [
+      "Fe2O3",
+      "La2O3",
+      "MgO",
+      "TiO2"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "annealing",
+    "balanced_reaction": "0.1 Fe2O3 + 0.5 La2O3 + 0.4 MgO + 0.4 TiO2 == 1 LaTi0.4Mg0.4Fe0.2O3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 600.0 \u00b0C."
+    ],
+    "qid": "ib058"
+  },
+  {
+    "record_id": "B:52688",
+    "raw_id": 52688,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La0.1Zr0.57Ti0.43Pb0.86O2.86",
+    "reduced_target": "La0.1Zr0.57Ti0.43Pb0.86O2.86",
+    "family": "oxide",
+    "chemsys": "La-O-Pb-Ti-Zr",
+    "doi": "10.1007/s10832-021-00254-7",
+    "truth_precursors": [
+      "La2O3",
+      "PbO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 5.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.05 La2O3 + 0.86 PbO + 0.43 TiO2 + 0.57 ZrO2 == 1 Pb0.86La0.10Zr0.57Ti0.43O2.86 + 0.075 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib059"
+  },
+  {
+    "record_id": "B:47205",
+    "raw_id": 47205,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ti0.2V0.8O2",
+    "reduced_target": "Ti0.2V0.8O2",
+    "family": "oxide",
+    "chemsys": "O-Ti-V",
+    "doi": "10.1016/j.tsf.2022.139210",
+    "truth_precursors": [
+      "TiO2",
+      "V2O5"
+    ],
+    "truth_T_C": 599.9,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.2 TiO2 + 0.4 V2O5 == 1 Ti0.2V0.8O2 + 0.2 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 599.85 \u00b0C."
+    ],
+    "qid": "ib060"
+  },
+  {
+    "record_id": "B:39940",
+    "raw_id": 39940,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba1Ce0.7Sm0.13Y0.07Zr0.1O3",
+    "reduced_target": "Ba1Ce0.7Sm0.13Y0.07Zr0.1O3",
+    "family": "oxide",
+    "chemsys": "Ba-Ce-O-Sm-Y-Zr",
+    "doi": "10.1016/j.materresbull.2021.111446",
+    "truth_precursors": [
+      "BaCO3",
+      "CeO2",
+      "Sm2O3",
+      "Y2O3",
+      "ZrO2"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "1 BaCO3 + 0.7 CeO2 + 0.05 O2 + 0.065 Sm2O3 + 0.035 Y2O3 + 0.1 ZrO2 == 1 BaCe0.7Zr0.1Y0.07Sm0.13O3 + 1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib061"
+  },
+  {
+    "record_id": "B:32288",
+    "raw_id": 32288,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "GeBiSbO6",
+    "reduced_target": "GeBiSbO6",
+    "family": "oxide",
+    "chemsys": "Bi-Ge-O-Sb",
+    "doi": "10.1016/j.ceramint.2019.11.237",
+    "truth_precursors": [
+      "Bi2O3",
+      "GeO2",
+      "Sb2O3"
+    ],
+    "truth_T_C": 1000.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.5 Bi2O3 + 1 GeO2 + 0.5 O2 + 0.5 Sb2O3 == 1 BiGeSbO6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1000.0 \u00b0C."
+    ],
+    "qid": "ib062"
+  },
+  {
+    "record_id": "B:1705",
+    "raw_id": 1705,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr0.5Sm0.5Fe0.8Cu0.2O3",
+    "reduced_target": "Sr0.5Sm0.5Fe0.8Cu0.2O3",
+    "family": "oxide",
+    "chemsys": "Cu-Fe-O-Sm-Sr",
+    "doi": "10.1039/D1SE01054A",
+    "truth_precursors": [
+      "CuO",
+      "Fe2O3",
+      "Sm2O3",
+      "SrCO3"
+    ],
+    "truth_T_C": 1000.0,
+    "truth_time_h": 4.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.2 CuO + 0.4 Fe2O3 + 0.175 O2 + 0.25 Sm2O3 + 0.5 SrCO3 == 1 Sm0.5Sr0.5Fe0.8Cu0.2O3 + 0.5 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1000.0 \u00b0C."
+    ],
+    "qid": "ib063"
+  },
+  {
+    "record_id": "B:48994",
+    "raw_id": 48994,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba3FeCoRuO9",
+    "reduced_target": "Ba3FeCoRuO9",
+    "family": "oxide",
+    "chemsys": "Ba-Co-Fe-O-Ru",
+    "doi": "10.1016/j.jmmm.2023.170372",
+    "truth_precursors": [
+      "BaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "RuO2"
+    ],
+    "truth_T_C": 1099.8,
+    "truth_time_h": 48.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "3 BaCO3 + 0.333 Co3O4 + 0.5 Fe2O3 + 0.583 O2 + 1 RuO2 == 1 Ba3CoFeRuO9 + 3 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1099.85 \u00b0C."
+    ],
+    "qid": "ib064"
+  },
+  {
+    "record_id": "B:61937",
+    "raw_id": 61937,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Y1Er0.1Lu0.9O3",
+    "reduced_target": "Y1Er0.1Lu0.9O3",
+    "family": "oxide",
+    "chemsys": "Er-Lu-O-Y",
+    "doi": "10.1016/j.jlumin.2021.118347",
+    "truth_precursors": [
+      "Er2O3",
+      "Lu2O3",
+      "Y2O3"
+    ],
+    "truth_T_C": 1600.0,
+    "truth_time_h": 20.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.05 Er2O3 + 0.45 Lu2O3 + 0.5 Y2O3 == 1 (Er0.05Lu0.45Y0.5)2O3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1600.0 \u00b0C."
+    ],
+    "qid": "ib065"
+  },
+  {
+    "record_id": "B:62265",
+    "raw_id": 62265,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "La0.85Gd0.15Ti0.1Fe0.9O3",
+    "reduced_target": "La0.85Gd0.15Ti0.1Fe0.9O3",
+    "family": "oxide",
+    "chemsys": "Fe-Gd-La-O-Ti",
+    "doi": "10.1016/j.mseb.2020.114810",
+    "truth_precursors": [
+      "Fe2O3",
+      "Gd2O3",
+      "La2O3",
+      "TiO2"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.45 Fe2O3 + 0.075 Gd2O3 + 0.425 La2O3 + 0.1 TiO2 == 1 La0.85Gd0.15Fe0.9Ti0.1O3 + 0.025 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib066"
+  },
+  {
+    "record_id": "B:30989",
+    "raw_id": 30989,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba0.1Gd0.9Mn1O3",
+    "reduced_target": "Ba0.1Gd0.9Mn1O3",
+    "family": "oxide",
+    "chemsys": "Ba-Gd-Mn-O",
+    "doi": "10.1007/s10948-022-06159-y",
+    "truth_precursors": [
+      "BaCO3",
+      "Gd2O3",
+      "Mn2O3"
+    ],
+    "truth_T_C": 1250.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "annealing",
+    "balanced_reaction": "0.1 BaCO3 + 0.45 Gd2O3 + 0.5 Mn2O3 + 0.025 O2 == 1 Gd0.9Ba0.1MnO3 + 0.1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 500.0 \u00b0C."
+    ],
+    "qid": "ib067"
+  },
+  {
+    "record_id": "B:25369",
+    "raw_id": 25369,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr0.13La0.57Nd0.1Mn1Ag0.2O3",
+    "reduced_target": "Sr0.13La0.57Nd0.1Mn1Ag0.2O3",
+    "family": "oxide",
+    "chemsys": "Ag-La-Mn-Nd-O-Sr",
+    "doi": "10.1007/s10909-019-02190-x",
+    "truth_precursors": [
+      "AgO",
+      "La2O3",
+      "MnO2",
+      "Nd2O3",
+      "SrCO3"
+    ],
+    "truth_T_C": 1400.0,
+    "truth_time_h": 24.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.2 AgO + 0.285 La2O3 + 1 MnO2 + 0.05 Nd2O3 + 0.13 SrCO3 == 1 La0.57Nd0.1Sr0.13Ag0.2MnO3 + 0.13 CO2 + 0.168 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1400.0 \u00b0C."
+    ],
+    "qid": "ib068"
+  },
+  {
+    "record_id": "B:75461",
+    "raw_id": 75461,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sr1In1.2Fe10.8O19",
+    "reduced_target": "Sr1In1.2Fe10.8O19",
+    "family": "oxide",
+    "chemsys": "Fe-In-O-Sr",
+    "doi": "10.1016/j.materresbull.2021.111236",
+    "truth_precursors": [
+      "Fe2O3",
+      "In2O3",
+      "SrCO3"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 6.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "5.4 Fe2O3 + 0.6 In2O3 + 1 SrCO3 == 1 SrFe10.8In1.2O19 + 1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib069"
+  },
+  {
+    "record_id": "B:3164",
+    "raw_id": 3164,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Li1.25Al0.5Ge1.5Mo0.25P2.75O12",
+    "reduced_target": "Li1.25Al0.5Ge1.5Mo0.25P2.75O12",
+    "family": "oxide",
+    "chemsys": "Al-Ge-Li-Mo-O-P",
+    "doi": "10.1016/j.matchemphys.2022.127291",
+    "truth_precursors": [
+      "Al2O3",
+      "GeO2",
+      "Li2CO3",
+      "MoO3",
+      "PH6NO4"
+    ],
+    "truth_T_C": 1450.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.25 Al2O3 + 1.5 GeO2 + 0.625 Li2CO3 + 0.25 MoO3 + 2.75 NH4H2PO4 == 1 Li1.25Al0.5Ge1.5P2.75Mo0.25O12 + 0.625 CO2 + 4.125 H2O + 2.75 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1450.0 \u00b0C."
+    ],
+    "qid": "ib070"
+  },
+  {
+    "record_id": "B:46779",
+    "raw_id": 46779,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Y2.997Ga5Bi0.003O12",
+    "reduced_target": "Y2.997Ga5Bi0.003O12",
+    "family": "oxide",
+    "chemsys": "Bi-Ga-O-Y",
+    "doi": "10.1039/D1TC01922H",
+    "truth_precursors": [
+      "Bi2O3",
+      "Ga2O3",
+      "Y2O3"
+    ],
+    "truth_T_C": 1500.0,
+    "truth_time_h": 4.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.002 Bi2O3 + 2.5 Ga2O3 + 1.498 Y2O3 == 1 Y2.997Bi0.003Ga5O12",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1500.0 \u00b0C."
+    ],
+    "qid": "ib071"
+  },
+  {
+    "record_id": "B:36389",
+    "raw_id": 36389,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Er0.8Nb0.2Bi3O6.2",
+    "reduced_target": "Er0.8Nb0.2Bi3O6.2",
+    "family": "oxide",
+    "chemsys": "Bi-Er-Nb-O",
+    "doi": "10.1016/j.matpr.2019.12.092",
+    "truth_precursors": [
+      "Bi2O3",
+      "Er2O3",
+      "Nb2O5"
+    ],
+    "truth_T_C": 799.9,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1.5 Bi2O3 + 0.4 Er2O3 + 0.1 Nb2O5 == 1 Bi3Er0.8Nb0.2O6.2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 799.85 \u00b0C."
+    ],
+    "qid": "ib072"
+  },
+  {
+    "record_id": "B:32357",
+    "raw_id": 32357,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Mn1.28Fe0.15Co1.28Cu0.29O4",
+    "reduced_target": "Mn1.28Fe0.15Co1.28Cu0.29O4",
+    "family": "oxide",
+    "chemsys": "Co-Cu-Fe-Mn-O",
+    "doi": "10.1016/j.jeurceramsoc.2022.02.008",
+    "truth_precursors": [
+      "CuO",
+      "Fe2O3",
+      "Mn1.5Co1.5O4"
+    ],
+    "truth_T_C": 1100.0,
+    "truth_time_h": 5.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.29 CuO + 0.075 Fe2O3 + 0.853 Mn1.5Co1.5O4 + 0.036 O2 == 1 Mn1.28Co1.28Fe0.15Cu0.29O4",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1100.0 \u00b0C."
+    ],
+    "qid": "ib073"
+  },
+  {
+    "record_id": "B:60440",
+    "raw_id": 60440,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Nd0.25Dy0.75Fe1O3",
+    "reduced_target": "Nd0.25Dy0.75Fe1O3",
+    "family": "oxide",
+    "chemsys": "Dy-Fe-Nd-O",
+    "doi": "10.1016/j.ceramint.2020.06.126",
+    "truth_precursors": [
+      "Dy2O3",
+      "Fe2O3",
+      "Nd2O3"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 16.7,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.375 Dy2O3 + 0.5 Fe2O3 + 0.125 Nd2O3 == 1 Dy0.75Nd0.25FeO3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib074"
+  },
+  {
+    "record_id": "B:13849",
+    "raw_id": 13849,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca0.1Mn0.1Fe0.9Bi0.9O3",
+    "reduced_target": "Ca0.1Mn0.1Fe0.9Bi0.9O3",
+    "family": "oxide",
+    "chemsys": "Bi-Ca-Fe-Mn-O",
+    "doi": "10.1016/j.matchemphys.2020.122719",
+    "truth_precursors": [
+      "Bi2O3",
+      "CaO",
+      "Fe2O3",
+      "MnO2"
+    ],
+    "truth_T_C": 840.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.45 Bi2O3 + 0.1 CaO + 0.45 Fe2O3 + 0.1 MnO2 == 1 Bi0.90Ca0.10Fe0.90Mn0.10O3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 840.0 \u00b0C."
+    ],
+    "qid": "ib075"
+  },
+  {
+    "record_id": "B:27692",
+    "raw_id": 27692,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca3Yb3Ce7Ta2O26.5",
+    "reduced_target": "Ca3Yb3Ce7Ta2O26.5",
+    "family": "oxide",
+    "chemsys": "Ca-Ce-O-Ta-Yb",
+    "doi": "10.1016/j.ceramint.2020.02.103",
+    "truth_precursors": [
+      "CaCO3",
+      "CeO2",
+      "Ta2O5",
+      "Yb2O3"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 2.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "3 CaCO3 + 7 CeO2 + 1 Ta2O5 + 1.5 Yb2O3 == 1 Ca3Yb3Ce7Ta2O26.5 + 3 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib076"
+  },
+  {
+    "record_id": "B:21656",
+    "raw_id": 21656,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "TaIn(PbO3)2",
+    "reduced_target": "TaIn(PbO3)2",
+    "family": "oxide",
+    "chemsys": "In-O-Pb-Ta",
+    "doi": "10.1016/j.matpr.2020.06.062",
+    "truth_precursors": [
+      "PbO",
+      "TaInO4"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "1 InTaO4 + 2 PbO == 1 Pb2InTaO6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 600.0 \u00b0C."
+    ],
+    "qid": "ib077"
+  },
+  {
+    "record_id": "B:33950",
+    "raw_id": 33950,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "BaY(CoO3)2",
+    "reduced_target": "BaY(CoO3)2",
+    "family": "oxide",
+    "chemsys": "Ba-Co-O-Y",
+    "doi": "10.1016/j.tca.2021.178886",
+    "truth_precursors": [
+      "BaCO3",
+      "Co",
+      "Y2O3"
+    ],
+    "truth_T_C": 1149.8,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 BaCO3 + 2 Co + 1.75 O2 + 0.5 Y2O3 == 1 YBaCo2O6 + 1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1149.85 \u00b0C."
+    ],
+    "qid": "ib078"
+  },
+  {
+    "record_id": "B:35136",
+    "raw_id": 35136,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Rb0.95Nb1.375Mo0.625O5.79",
+    "reduced_target": "Rb0.95Nb1.375Mo0.625O5.79",
+    "family": "oxide",
+    "chemsys": "Mo-Nb-O-Rb",
+    "doi": "10.1016/j.jssc.2022.123083",
+    "truth_precursors": [
+      "MoO3",
+      "Nb2O5",
+      "RbNO3"
+    ],
+    "truth_T_C": 500.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.625 MoO3 + 0.688 Nb2O5 + 0.95 RbNO3 == 1 Rb0.95Nb1.375Mo0.625O5.79 + 0.95 NO2 + 0.236 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 500.0 \u00b0C."
+    ],
+    "qid": "ib079"
+  },
+  {
+    "record_id": "B:43533",
+    "raw_id": 43533,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca3Mn1Co0.8Ni0.2O6",
+    "reduced_target": "Ca3Mn1Co0.8Ni0.2O6",
+    "family": "oxide",
+    "chemsys": "Ca-Co-Mn-Ni-O",
+    "doi": "10.1016/j.jmmm.2019.165264",
+    "truth_precursors": [
+      "CaCO3",
+      "Co3O4",
+      "MnO2",
+      "NiO"
+    ],
+    "truth_T_C": 1275.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "3 CaCO3 + 0.267 Co3O4 + 1 MnO2 + 0.2 NiO == 1 Ca3Co0.8Ni0.2MnO6 + 3 CO2 + 0.133 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib080"
+  },
+  {
+    "record_id": "B:42898",
+    "raw_id": 42898,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ho2MoO6",
+    "reduced_target": "Ho2MoO6",
+    "family": "oxide",
+    "chemsys": "Ho-Mo-O",
+    "doi": "10.1016/j.jre.2022.03.016",
+    "truth_precursors": [
+      "Ho2O3",
+      "MoO3"
+    ],
+    "truth_T_C": 1300.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "1 Ho2O3 + 1 MoO3 == 1 Ho2MoO6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1300.0 \u00b0C."
+    ],
+    "qid": "ib081"
+  },
+  {
+    "record_id": "B:12805",
+    "raw_id": 12805,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba4.75Ce0.25Si8O21",
+    "reduced_target": "Ba4.75Ce0.25Si8O21",
+    "family": "oxide",
+    "chemsys": "Ba-Ce-O-Si",
+    "doi": "10.1039/C9CP05576B",
+    "truth_precursors": [
+      "BaCO3",
+      "CeO2",
+      "SiO2"
+    ],
+    "truth_T_C": 1249.8,
+    "truth_time_h": 8.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "4.75 BaCO3 + 0.25 CeO2 + 8 SiO2 == 1 (Ba0.95Ce0.05)5Si8O21 + 4.75 CO2 + 0.125 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1249.85 \u00b0C."
+    ],
+    "qid": "ib082"
+  },
+  {
+    "record_id": "B:46071",
+    "raw_id": 46071,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "FeSiO3",
+    "reduced_target": "FeSiO3",
+    "family": "oxide",
+    "chemsys": "Fe-O-Si",
+    "doi": "10.1016/j.pepi.2019.106297",
+    "truth_precursors": [
+      "Fe2SiO4",
+      "SiO2"
+    ],
+    "truth_T_C": 1026.8,
+    "truth_time_h": 40.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.5 Fe2SiO4 + 0.5 SiO2 == 1 FeSiO3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1026.85 \u00b0C."
+    ],
+    "qid": "ib083"
+  },
+  {
+    "record_id": "B:29673",
+    "raw_id": 29673,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Rb2CaPO4F",
+    "reduced_target": "Rb2CaPO4F",
+    "family": "oxide",
+    "chemsys": "Ca-F-O-P-Rb",
+    "doi": "10.1039/C9NJ01051C",
+    "truth_precursors": [
+      "CaCO3",
+      "PH6NO4",
+      "Rb2CO3",
+      "RbF"
+    ],
+    "truth_T_C": 800.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 CaCO3 + 1 NH4H2PO4 + 0.5 Rb2CO3 + 1 RbF == 1 Rb2CaPO4F + 1.5 CO2 + 1.5 H2O + 1 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 800.0 \u00b0C."
+    ],
+    "qid": "ib084"
+  },
+  {
+    "record_id": "B:48747",
+    "raw_id": 48747,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ta0.025Ti0.95Al0.025O2",
+    "reduced_target": "Ta0.025Ti0.95Al0.025O2",
+    "family": "oxide",
+    "chemsys": "Al-O-Ta-Ti",
+    "doi": "10.1007/s10854-022-08482-5",
+    "truth_precursors": [
+      "Al2O3",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 2.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.012 Al2O3 + 0.012 Ta2O5 + 0.95 TiO2 == 1 (Al0.5Ta0.5)0.05Ti0.95O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 600.0 \u00b0C."
+    ],
+    "qid": "ib085"
+  },
+  {
+    "record_id": "B:17252",
+    "raw_id": 17252,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Li2Sn0.9Bi0.1O3",
+    "reduced_target": "Li2Sn0.9Bi0.1O3",
+    "family": "oxide",
+    "chemsys": "Bi-Li-O-Sn",
+    "doi": "10.1016/j.ijhydene.2022.02.116",
+    "truth_precursors": [
+      "Bi2O3",
+      "Li2CO3",
+      "SnO2"
+    ],
+    "truth_T_C": 849.9,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.05 Bi2O3 + 1 Li2CO3 + 0.025 O2 + 0.9 SnO2 == 1 Li2Sn0.9Bi0.1O3 + 1 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 849.85 \u00b0C."
+    ],
+    "qid": "ib086"
+  },
+  {
+    "record_id": "B:41491",
+    "raw_id": 41491,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca0.25La1.75Mn1Fe1O6",
+    "reduced_target": "Ca0.25La1.75Mn1Fe1O6",
+    "family": "oxide",
+    "chemsys": "Ca-Fe-La-Mn-O",
+    "doi": "10.1007/s10948-022-06174-z",
+    "truth_precursors": [
+      "CaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "truth_T_C": 1250.0,
+    "truth_time_h": 72.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.25 CaCO3 + 0.5 Fe2O3 + 0.875 La2O3 + 1 MnO2 == 1 La1.75Ca0.25MnFeO6 + 0.25 CO2 + 0.188 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1250.0 \u00b0C."
+    ],
+    "qid": "ib087"
+  },
+  {
+    "record_id": "B:52532",
+    "raw_id": 52532,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Cs2V2Cd(ClO3)2",
+    "reduced_target": "Cs2V2Cd(ClO3)2",
+    "family": "oxide",
+    "chemsys": "Cd-Cl-Cs-O-V",
+    "doi": "10.1039/C9DT02099C",
+    "truth_precursors": [
+      "CdO",
+      "Cs2CO3",
+      "CsCl",
+      "V2O5"
+    ],
+    "truth_T_C": 550.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "1 CdO + 2 CsCl + 1 V2O5 == 1 Cs2CdV2O6Cl2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 550.0 \u00b0C."
+    ],
+    "qid": "ib088"
+  },
+  {
+    "record_id": "B:73896",
+    "raw_id": 73896,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "KCrCu(PO4)2",
+    "reduced_target": "KCrCu(PO4)2",
+    "family": "oxide",
+    "chemsys": "Cr-Cu-K-O-P",
+    "doi": "10.1016/j.molstruc.2022.132640",
+    "truth_precursors": [
+      "Cr2O3",
+      "CuO",
+      "K2CO3",
+      "PH9(NO2)2"
+    ],
+    "truth_T_C": 600.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 (NH4)2HPO4 + 0.5 Cr2O3 + 1 CuO + 0.5 K2CO3 == 1 KCuCr(PO4)2 + 0.5 CO2 + 3 H2O + 4 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 600.0 \u00b0C."
+    ],
+    "qid": "ib089"
+  },
+  {
+    "record_id": "B:78928",
+    "raw_id": 78928,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Mn1.71Zn0.42Fe1.1Co2.77O8",
+    "reduced_target": "Mn1.71Zn0.42Fe1.1Co2.77O8",
+    "family": "oxide",
+    "chemsys": "Co-Fe-Mn-O-Zn",
+    "doi": "10.1016/j.sna.2021.113156",
+    "truth_precursors": [
+      "Co2O3",
+      "Fe2O3",
+      "Mn3O4",
+      "ZnO"
+    ],
+    "truth_T_C": 850.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "1.385 Co2O3 + 0.55 Fe2O3 + 0.57 Mn3O4 + 0.42 ZnO == 1 Co2.77Mn1.71Fe1.10Zn0.42O8 + 0.252 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 850.0 \u00b0C."
+    ],
+    "qid": "ib090"
+  },
+  {
+    "record_id": "B:6192",
+    "raw_id": 6192,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Na0.94Ti0.15Mn0.3Fe0.16Cu0.1Ni0.29O2",
+    "reduced_target": "Na0.94Ti0.15Mn0.3Fe0.16Cu0.1Ni0.29O2",
+    "family": "oxide",
+    "chemsys": "Cu-Fe-Mn-Na-Ni-O-Ti",
+    "doi": "10.1016/j.cej.2021.128704",
+    "truth_precursors": [
+      "CuO",
+      "Fe2O3",
+      "MnO2",
+      "Na2CO3",
+      "NiO",
+      "TiO2"
+    ],
+    "truth_T_C": 950.0,
+    "truth_time_h": 15.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.1 CuO + 0.08 Fe2O3 + 0.3 MnO2 + 0.47 Na2CO3 + 0.29 NiO + 0.15 TiO2 == 1 Na0.94Ni0.29Cu0.1Fe0.16Mn0.3Ti0.15O2 + 0.47 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 950.0 \u00b0C."
+    ],
+    "qid": "ib091"
+  },
+  {
+    "record_id": "B:11015",
+    "raw_id": 11015,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca3Ti2Ga2SiO12",
+    "reduced_target": "Ca3Ti2Ga2SiO12",
+    "family": "oxide",
+    "chemsys": "Ca-Ga-O-Si-Ti",
+    "doi": "10.1016/j.jeurceramsoc.2020.10.051",
+    "truth_precursors": [
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "TiO2"
+    ],
+    "truth_T_C": 1470.0,
+    "truth_time_h": 6.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "3 CaCO3 + 1 Ga2O3 + 1 SiO2 + 2 TiO2 == 1 Ca3Ti2SiGa2O12 + 3 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1470.0 \u00b0C."
+    ],
+    "qid": "ib092"
+  },
+  {
+    "record_id": "B:73272",
+    "raw_id": 73272,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Dy1Ti0.5Mn0.5O3",
+    "reduced_target": "Dy1Ti0.5Mn0.5O3",
+    "family": "oxide",
+    "chemsys": "Dy-Mn-O-Ti",
+    "doi": "10.1007/s10854-022-08976-2",
+    "truth_precursors": [
+      "Dy2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.5 Dy2O3 + 0.5 MnO2 + 0.5 TiO2 == 1 DyTi0.5Mn0.5O3 + 0.25 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib093"
+  },
+  {
+    "record_id": "B:62923",
+    "raw_id": 62923,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "VAgMoO6",
+    "reduced_target": "VAgMoO6",
+    "family": "oxide",
+    "chemsys": "Ag-Mo-O-V",
+    "doi": "10.1007/s00339-023-06836-2",
+    "truth_precursors": [
+      "Ag2O",
+      "MoO3",
+      "V2O5"
+    ],
+    "truth_T_C": 450.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "calcination",
+    "balanced_reaction": "0.5 Ag2O + 1 MoO3 + 0.5 V2O5 == 1 AgMoVO6",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 450.0 \u00b0C."
+    ],
+    "qid": "ib094"
+  },
+  {
+    "record_id": "B:51484",
+    "raw_id": 51484,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "K0.05Li1.12Mn0.57Nb0.02Ni0.24O2",
+    "reduced_target": "K0.05Li1.12Mn0.57Nb0.02Ni0.24O2",
+    "family": "oxide",
+    "chemsys": "K-Li-Mn-Nb-Ni-O",
+    "doi": "10.1039/D1NR06824E",
+    "truth_precursors": [
+      "K2CO3",
+      "Li2CO3",
+      "MnO2",
+      "Nb2O5",
+      "NiCO3"
+    ],
+    "truth_T_C": 900.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.025 K2CO3 + 0.56 Li2CO3 + 0.57 MnO2 + 0.01 Nb2O5 + 0.24 NiCO3 == 1 Li1.12K0.05Mn0.57Ni0.24Nb0.02O2 + 0.825 CO2 + 0.007 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 900.0 \u00b0C."
+    ],
+    "qid": "ib095"
+  },
+  {
+    "record_id": "B:12822",
+    "raw_id": 12822,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ba1Ca1Zr0.05Ti0.84Sn0.11O3",
+    "reduced_target": "Ba1Ca1Zr0.05Ti0.84Sn0.11O3",
+    "family": "oxide",
+    "chemsys": "Ba-Ca-O-Sn-Ti-Zr",
+    "doi": "10.1088/1361-6463/ac0bda",
+    "truth_precursors": [
+      "BaCO3",
+      "CaCO3",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "1 BaCO3 + 1 CaCO3 + 0.11 SnO2 + 0.84 TiO2 + 0.05 ZrO2 == 1 (BaCa)(Sn0.11Zr0.05Ti0.84)O3 + 2 CO2 + 0.5 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib096"
+  },
+  {
+    "record_id": "B:11217",
+    "raw_id": 11217,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Sm0.1Ti0.8Fe0.2Bi0.1Pb0.8O3",
+    "reduced_target": "Sm0.1Ti0.8Fe0.2Bi0.1Pb0.8O3",
+    "family": "oxide",
+    "chemsys": "Bi-Fe-O-Pb-Sm-Ti",
+    "doi": "10.1007/s10853-022-07254-0",
+    "truth_precursors": [
+      "Bi2O3",
+      "FeCO3",
+      "Sm2O3",
+      "TiPbO3"
+    ],
+    "truth_T_C": 1200.0,
+    "truth_time_h": 10.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.05 Bi2O3 + 0.2 FeCO3 + 0.05 O2 + 0.8 PbTiO3 + 0.05 Sm2O3 == 1 (Pb0.8Sm0.1Bi0.1)(Fe0.2Ti0.8)O3 + 0.2 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1200.0 \u00b0C."
+    ],
+    "qid": "ib097"
+  },
+  {
+    "record_id": "B:65098",
+    "raw_id": 65098,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Pr0.25Bi0.75O1.5",
+    "reduced_target": "Pr0.25Bi0.75O1.5",
+    "family": "oxide",
+    "chemsys": "Bi-O-Pr",
+    "doi": "10.1016/j.ssi.2020.115284",
+    "truth_precursors": [
+      "Bi2O3",
+      "Pr6O11"
+    ],
+    "truth_T_C": 850.0,
+    "truth_time_h": 24.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "0.375 Bi2O3 + 0.042 Pr6O11 == 1 Bi0.75Pr0.25O1.5 + 0.042 O2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 850.0 \u00b0C."
+    ],
+    "qid": "ib098"
+  },
+  {
+    "record_id": "B:39612",
+    "raw_id": 39612,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "Ca3Ta1Al1.5Ga1.5Si2O14",
+    "reduced_target": "Ca3Ta1Al1.5Ga1.5Si2O14",
+    "family": "oxide",
+    "chemsys": "Al-Ca-Ga-O-Si-Ta",
+    "doi": "10.1016/j.jcrysgro.2020.125525",
+    "truth_precursors": [
+      "Al2O3",
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "Ta2O5"
+    ],
+    "truth_T_C": 1350.0,
+    "truth_time_h": 40.0,
+    "primary_stage_name": "sintering",
+    "balanced_reaction": "0.75 Al2O3 + 3 CaCO3 + 0.75 Ga2O3 + 2 SiO2 + 0.5 Ta2O5 == 1 Ca3Ta(Ga0.5Al0.5)3Si2O14 + 3 CO2",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1350.0 \u00b0C."
+    ],
+    "qid": "ib099"
+  },
+  {
+    "record_id": "B:8375",
+    "raw_id": 8375,
+    "source_dataset": "B_lee2025_impurity",
+    "target": "SrNb2V2O11",
+    "reduced_target": "SrNb2V2O11",
+    "family": "oxide",
+    "chemsys": "Nb-O-Sr-V",
+    "doi": "10.1039/C9TC00410F",
+    "truth_precursors": [
+      "Nb2O5",
+      "SrCO3",
+      "VH4NO3"
+    ],
+    "truth_T_C": 700.0,
+    "truth_time_h": 12.0,
+    "primary_stage_name": "synthesis_reaction",
+    "balanced_reaction": "2 NH4VO3 + 1 Nb2O5 + 1 SrCO3 == 1 SrNb2V2O11 + 1 CO2 + 1 H2O + 2 NH3",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "synthesis_method": "bulk_solid_state",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 700.0 \u00b0C."
+    ],
+    "qid": "ib100"
+  }
+]

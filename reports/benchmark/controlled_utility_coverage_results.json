@@ -1,0 +1,1464 @@
+{
+  "summary": {
+    "benchmark_date": "2026-11-22 06:26:55",
+    "total_targets": 30,
+    "static_baseline": {
+      "n_recommended": 30,
+      "coverage": 1.0,
+      "n_physically_admissible": 16,
+      "admissibility_rate": 0.533,
+      "exact_match_count": 13,
+      "exact_match_rate": 0.433,
+      "mean_recall": 0.654,
+      "n_impaired": 14
+    },
+    "iterative_planner": {
+      "n_recommended": 30,
+      "coverage": 1.0,
+      "n_physically_admissible": 30,
+      "admissibility_rate": 1.0,
+      "exact_match_count": 18,
+      "exact_match_rate": 0.6,
+      "mean_recall": 0.781,
+      "n_repaired": 6,
+      "repair_rate_on_impaired": 0.429
+    },
+    "coverage_analysis": [
+      {
+        "target_coverage": 0.5,
+        "actual_coverage": 0.5,
+        "n_retained": 15,
+        "physical_admissibility_rate": 1.0,
+        "exact_match_rate": 0.533,
+        "mean_precursor_recall": 0.711,
+        "mean_composite_score": 0.763,
+        "n_repaired_retained": 9
+      },
+      {
+        "target_coverage": 0.6,
+        "actual_coverage": 0.6,
+        "n_retained": 18,
+        "physical_admissibility_rate": 1.0,
+        "exact_match_rate": 0.5,
+        "mean_precursor_recall": 0.722,
+        "mean_composite_score": 0.751,
+        "n_repaired_retained": 10
+      },
+      {
+        "target_coverage": 0.7,
+        "actual_coverage": 0.7,
+        "n_retained": 21,
+        "physical_admissibility_rate": 1.0,
+        "exact_match_rate": 0.524,
+        "mean_precursor_recall": 0.73,
+        "mean_composite_score": 0.743,
+        "n_repaired_retained": 11
+      },
+      {
+        "target_coverage": 0.8,
+        "actual_coverage": 0.8,
+        "n_retained": 24,
+        "physical_admissibility_rate": 1.0,
+        "exact_match_rate": 0.542,
+        "mean_precursor_recall": 0.753,
+        "mean_composite_score": 0.737,
+        "n_repaired_retained": 13
+      },
+      {
+        "target_coverage": 1.0,
+        "actual_coverage": 1.0,
+        "n_retained": 30,
+        "physical_admissibility_rate": 1.0,
+        "exact_match_rate": 0.6,
+        "mean_precursor_recall": 0.781,
+        "mean_composite_score": 0.724,
+        "n_repaired_retained": 18
+      }
+    ]
+  },
+  "results": [
+    {
+      "qid": "ab000",
+      "target": "V0.5Fe1Co1Ni2Mo0.2",
+      "family": "other",
+      "truth_precursors": [
+        "Co",
+        "Fe",
+        "Mo",
+        "Ni",
+        "V"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V2O5"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Elemental metal Co subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Fe subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Mo subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Ni subject to spontaneous uncontrolled oxidation in air"
+        ],
+        "exact_match": false,
+        "recall": 0.8,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of V0.5Fe1Co1Ni2Mo0.2."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.656,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 11.797
+      }
+    },
+    {
+      "qid": "ab001",
+      "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Na2CO3",
+        "Nb2O5",
+        "TiO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor BaCO3 causes pellet rupture without loose-powder calcination stage",
+          "Gas-evolving precursor Na2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 3.202
+      }
+    },
+    {
+      "qid": "ab002",
+      "target": "ScSb",
+      "family": "other",
+      "truth_precursors": [
+        "Sb",
+        "Sc"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Sb",
+          "Sc2O3"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.5,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Sb",
+          "Sc"
+        ],
+        "delta_G_normalized_kJ_mol": -213.04,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of ScSb."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.831,
+        "is_pareto_nondominated": true,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.545
+      }
+    },
+    {
+      "qid": "ab003",
+      "target": "KVPO4F",
+      "family": "oxide",
+      "truth_precursors": [
+        "KF",
+        "VPO4"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "K2CO3",
+          "V2O3"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor K2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "KF",
+          "PH6NO4",
+          "V2O5"
+        ],
+        "delta_G_normalized_kJ_mol": -547.49,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of KVPO4F."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.85,
+        "is_pareto_nondominated": true,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.5,
+        "execution_time_s": 2.43
+      }
+    },
+    {
+      "qid": "ab004",
+      "target": "CrTe3",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Cr",
+        "Te"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "CrTe3"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Cr",
+          "Te"
+        ],
+        "delta_G_normalized_kJ_mol": -112.43,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of CrTe3.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile Te."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.831,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.623
+      }
+    },
+    {
+      "qid": "ab005",
+      "target": "Ti1Fe0.5Se2",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Fe",
+        "TiSe2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "FeSe",
+          "TiSe2"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.5,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Ti1Fe0.5Se2.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile Se."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.725,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.5,
+        "execution_time_s": 2.033
+      }
+    },
+    {
+      "qid": "ab006",
+      "target": "Ta1.5Ti0.75Ni0.75O6",
+      "family": "oxide",
+      "truth_precursors": [
+        "NiO",
+        "Ta2O5",
+        "TiO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.543
+      }
+    },
+    {
+      "qid": "ab007",
+      "target": "KLi2CO3F",
+      "family": "oxide",
+      "truth_precursors": [
+        "K2CO3",
+        "Li2CO3",
+        "LiF"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "CO2",
+          "K2CO3",
+          "Li2CO3"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor K2CO3 causes pellet rupture without loose-powder calcination stage",
+          "Gas-evolving precursor Li2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.6666666666666666,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "KF",
+          "Li2CO3"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.681,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "execution_time_s": 2.522
+      }
+    },
+    {
+      "qid": "ab008",
+      "target": "NaMgSi2O5F",
+      "family": "oxide",
+      "truth_precursors": [
+        "MgO",
+        "NaF",
+        "SiO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "MgCO3",
+          "Na2CO3",
+          "SiO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor MgCO3 causes pellet rupture without loose-powder calcination stage",
+          "Gas-evolving precursor Na2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "MgO",
+          "NaF",
+          "SiO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.72,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.7
+      }
+    },
+    {
+      "qid": "ab009",
+      "target": "Li1Mg0.9Zn0.1P1O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "Mg5H12C4O19",
+        "PH6NO4",
+        "ZnO"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Li2CO3",
+          "MgCO3",
+          "ZnO"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor Li2CO3 causes pellet rupture without loose-powder calcination stage",
+          "Gas-evolving precursor MgCO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.5,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Li2CO3",
+          "MgCO3",
+          "ZnC2O4",
+          "NH4H2PO4"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.717,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.5,
+        "execution_time_s": 3.323
+      }
+    },
+    {
+      "qid": "ab010",
+      "target": "Ho1Mn0.45Fe0.55O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "Fe3O4",
+        "Ho2O3",
+        "MnO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "FeO",
+          "Ho2O3",
+          "MnO"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "FeO",
+          "Ho2O3",
+          "MnO"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Ho1Mn0.45Fe0.55O3."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "execution_time_s": 2.922
+      }
+    },
+    {
+      "qid": "ab011",
+      "target": "MnFe2Sn",
+      "family": "other",
+      "truth_precursors": [
+        "Fe",
+        "Mn",
+        "Sn"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Elemental metal Fe subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Mn subject to spontaneous uncontrolled oxidation in air"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of MnFe2Sn."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.689,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.647
+      }
+    },
+    {
+      "qid": "ab012",
+      "target": "LaAl15Rh4",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "La",
+        "Rh"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of LaAl15Rh4."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.656,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.526
+      }
+    },
+    {
+      "qid": "ab013",
+      "target": "Mn1.5Al1.5O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al2O3",
+        "Mn2O3"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Al2O3",
+          "MnO"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.5,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Al2O3",
+          "MnO"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Mn1.5Al1.5O4."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.5,
+        "execution_time_s": 2.662
+      }
+    },
+    {
+      "qid": "ab014",
+      "target": "Ge12Te13",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Ge",
+        "Te"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "GeTe"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Ge",
+          "Te"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Ge12Te13.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile Te."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.656,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.744
+      }
+    },
+    {
+      "qid": "ab015",
+      "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+      "family": "oxide",
+      "truth_precursors": [
+        "Eu2O3",
+        "Gd2O3",
+        "La2O3",
+        "Nd2O3",
+        "Sm2O3",
+        "ZrO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "EuO",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.8333333333333334,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "EuO",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.8333333333333334,
+        "execution_time_s": 1.677
+      }
+    },
+    {
+      "qid": "ab016",
+      "target": "YbGdSi",
+      "family": "other",
+      "truth_precursors": [
+        "Gd",
+        "Si",
+        "Yb"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of YbGdSi."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.725,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.587
+      }
+    },
+    {
+      "qid": "ab017",
+      "target": "Li1.4Al0.4Ge1.6P3O12",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al(HO)3",
+        "GeO2",
+        "Li2CO3",
+        "PH6NO4"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Al2O3",
+          "GeO",
+          "Li2CO3"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor Li2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.25,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Al2O3",
+          "GeO",
+          "Li2CO3",
+          "NH4H2PO4"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.717,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.5,
+        "execution_time_s": 3.142
+      }
+    },
+    {
+      "qid": "ab018",
+      "target": "Sn4Pt",
+      "family": "other",
+      "truth_precursors": [
+        "Pt",
+        "Sn"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "delta_G_normalized_kJ_mol": -108.92,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Sn4Pt."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.831,
+        "is_pareto_nondominated": true,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.36
+      }
+    },
+    {
+      "qid": "ab019",
+      "target": "Ho(AlC)3",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "C",
+        "Ho"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "delta_G_normalized_kJ_mol": -201.91,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Ho(AlC)3."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.831,
+        "is_pareto_nondominated": true,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.718
+      }
+    },
+    {
+      "qid": "ab020",
+      "target": "Nb18W16O93",
+      "family": "oxide",
+      "truth_precursors": [
+        "Nb2O5",
+        "WO3"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 4.571
+      }
+    },
+    {
+      "qid": "ab021",
+      "target": "Ti2Ag(PO4)3",
+      "family": "oxide",
+      "truth_precursors": [
+        "AgNO3",
+        "PH9(NO2)2",
+        "TiO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Ag2O",
+          "TiO2"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "AgC2O4",
+          "TiO2",
+          "NH4H2PO4"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.717,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "execution_time_s": 2.791
+      }
+    },
+    {
+      "qid": "ab022",
+      "target": "Cs2Ti6O13",
+      "family": "oxide",
+      "truth_precursors": [
+        "Cs2CO3",
+        "TiO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor Cs2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.704
+      }
+    },
+    {
+      "qid": "ab023",
+      "target": "Li2Mo0.1W0.9O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "MoO3",
+        "WO3"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Li2CO3",
+          "MoO2",
+          "WO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor Li2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Li2CO3",
+          "MoO2",
+          "WO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Li2Mo0.1W0.9O4."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.3333333333333333,
+        "execution_time_s": 3.397
+      }
+    },
+    {
+      "qid": "ab024",
+      "target": "BaLaMnFeO6",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Fe2O3",
+        "La2O3",
+        "MnO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor BaCO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.841
+      }
+    },
+    {
+      "qid": "ab025",
+      "target": "CsLiCrS2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "CrS",
+        "Cs",
+        "Li",
+        "S"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Cr",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Elemental metal Cr subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Cs subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Li subject to spontaneous uncontrolled oxidation in air",
+          "Elemental chalcogen/pnictide S volatilizes rapidly in open flow"
+        ],
+        "exact_match": false,
+        "recall": 0.75,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Cr",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of CsLiCrS2.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile S."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.75,
+        "execution_time_s": 3.113
+      }
+    },
+    {
+      "qid": "ab026",
+      "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "K2CO3",
+        "TiO2",
+        "ZrO2"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Gas-evolving precursor BaCO3 causes pellet rupture without loose-powder calcination stage",
+          "Gas-evolving precursor K2CO3 causes pellet rupture without loose-powder calcination stage"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [],
+        "was_repaired": false,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "OPERATIONAL_READY",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.229
+      }
+    },
+    {
+      "qid": "ab027",
+      "target": "Ba4FeAgS6",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Ag",
+        "Ba",
+        "Fe",
+        "S"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "physically_admissible": false,
+        "has_impairment": true,
+        "impairments": [
+          "Elemental metal Ba subject to spontaneous uncontrolled oxidation in air",
+          "Elemental metal Fe subject to spontaneous uncontrolled oxidation in air",
+          "Elemental chalcogen/pnictide S volatilizes rapidly in open flow"
+        ],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.4
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Ba4FeAgS6.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile S."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 2.399
+      }
+    },
+    {
+      "qid": "ab028",
+      "target": "Zn(InS2)2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "In2S3",
+        "ZnS"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "In2S3",
+          "ZnS"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": true,
+        "recall": 1.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "In",
+          "S",
+          "Zn"
+        ],
+        "delta_G_normalized_kJ_mol": -544.37,
+        "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Zn(InS2)2.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile S."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.867,
+        "is_pareto_nondominated": true,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": false,
+        "recall": 0.0,
+        "execution_time_s": 1.808
+      }
+    },
+    {
+      "qid": "ab029",
+      "target": "Nb0.25Cu3.1Sn0.9S4",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Cu",
+        "Nb",
+        "S",
+        "Sn"
+      ],
+      "static_baseline": {
+        "decision": "recommend",
+        "precursors": [
+          "CuS",
+          "Nb2S5",
+          "SnS"
+        ],
+        "physically_admissible": true,
+        "has_impairment": false,
+        "impairments": [],
+        "exact_match": false,
+        "recall": 0.0,
+        "composite_score": 0.65
+      },
+      "iterative_planner": {
+        "decision": "recommend",
+        "precursors": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "delta_G_normalized_kJ_mol": null,
+        "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+        "refinements_applied": [
+          "Switched reaction atmosphere from air to inert argon to prevent spontaneous oxidation of Nb0.25Cu3.1Sn0.9S4.",
+          "Switched containment from open_flow to sealed evacuated quartz ampoule to suppress vapor loss of volatile S."
+        ],
+        "was_repaired": true,
+        "composite_score": 0.693,
+        "is_pareto_nondominated": false,
+        "laboratory_readiness_status": "HAZARD_REVIEW_REQUIRED",
+        "physically_admissible": true,
+        "exact_match": true,
+        "recall": 1.0,
+        "execution_time_s": 1.618
+      }
+    }
+  ]
+}

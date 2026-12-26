@@ -1,0 +1,4736 @@
+[
+  {
+    "cid": "nt_pos_001",
+    "target": "Li1.3Ta0.3Mn0.4O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adfm.201808294",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 359.13
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.2
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 3661.06
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Mn2O3(cond), Li1.3Ta0.3Mn0.4O2(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 8540.8
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Li2CO3",
+        "MnCO3",
+        "Ta2O5"
+      ],
+      "latency_ms": 3998.96
+    }
+  },
+  {
+    "cid": "nt_pos_002",
+    "target": "Li1.1Zr0.1Ta0.9Si1O5",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adfm.201904232",
+    "precursors": [
+      "Li2CO3",
+      "SiO2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1175.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.7
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.93
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 379.85
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Li1.1Zr0.1Ta0.9Si1O5(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 65.32
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Li2CO3",
+        "SiO2",
+        "Ta2O5",
+        "ZrO2"
+      ],
+      "latency_ms": 95.39
+    }
+  },
+  {
+    "cid": "nt_pos_003",
+    "target": "K0.44Mn0.78Ni0.22O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adfm.201905679",
+    "precursors": [
+      "K2CO3",
+      "MnO2",
+      "NiO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.7
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.71
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 421.02
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: MnO2(cond), NiO(cond), K0.44Mn0.78Ni0.22O2(cond)"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: K \u2264 69.6%, Mn \u2264 2.7%, O \u2264 1.5%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 39.09
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "K2CO3",
+        "Mn2O3",
+        "NiO"
+      ],
+      "latency_ms": 76.75
+    }
+  },
+  {
+    "cid": "nt_pos_004",
+    "target": "Na0.73Li0.36Ti0.73O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adfm.201907023",
+    "precursors": [
+      "Li2CO3",
+      "Na2CO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.67
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.71
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 284.52
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Na0.73Li0.36Ti0.73O2(cond)"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Na \u2264 1.6%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 48.56
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Li2CO3",
+        "Na2CO3",
+        "TiO2"
+      ],
+      "latency_ms": 88.19
+    }
+  },
+  {
+    "cid": "nt_pos_005",
+    "target": "CsNbW2O9",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adma.201903620",
+    "precursors": [
+      "CsNO3",
+      "Nb2O5",
+      "WO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1049.8,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.74
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.6
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 374.6
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Cs']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "insufficient data for some cations"
+        }
+      },
+      "latency_ms": 7.14
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Cs2CO3",
+        "Nb2O5",
+        "WO3"
+      ],
+      "latency_ms": 94.08
+    }
+  },
+  {
+    "cid": "nt_pos_006",
+    "target": "Li6.4La3Zr2Ga0.2O12",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/admi.202000450",
+    "precursors": [
+      "Ga2O3",
+      "La2O3",
+      "Li2CO3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1230.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.28
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.78
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 352.83
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ga2O3(cond), La2O3(cond), Li6.4La3Zr2Ga0.2O12(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['La']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "insufficient data for some cations"
+        }
+      },
+      "latency_ms": 33.57
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ga2O3",
+        "La2O3",
+        "Li2CO3",
+        "ZrO2"
+      ],
+      "latency_ms": 73.12
+    }
+  },
+  {
+    "cid": "nt_pos_007",
+    "target": "Na0.5Er0.01Nb2Bi2.49O9",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/adom.201902125",
+    "precursors": [
+      "Bi2O3",
+      "Er2O3",
+      "NaCO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.83
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.79
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 306.91
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Bi2O3(cond), Er2O3(cond), NaCO3(cond), Na0.5Er0.01Nb2Bi2.49O9(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Bi', 'Er']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "insufficient data for some cations"
+        }
+      },
+      "latency_ms": 33.95
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Bi2O3",
+        "Er2O3",
+        "Na2CO3",
+        "Nb2O5"
+      ],
+      "latency_ms": 78.3
+    }
+  },
+  {
+    "cid": "nt_pos_008",
+    "target": "Sr1.7La1.3Mn2O7",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aelm.201900974",
+    "precursors": [
+      "La2O3",
+      "Mn2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.82
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.81
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 364.1
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: La2O3(cond), Mn2O3(cond), SrCO3(cond), Sr1.7La1.3Mn2O7(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['La']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "insufficient data for some cations"
+        }
+      },
+      "latency_ms": 28.81
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "La2O3",
+        "MnO2",
+        "SrCO3"
+      ],
+      "latency_ms": 67.12
+    }
+  },
+  {
+    "cid": "nt_pos_009",
+    "target": "Na0.55Mn0.8Fe0.1Ni0.1O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aenm.201803346",
+    "precursors": [
+      "FeH6(CO)4",
+      "MnH14(CO2)4",
+      "Na2CO3",
+      "NiH14(CO2)4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.94
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.86
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 1360.91
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: FeH6(CO)4(cond), MnH14(CO2)4(cond), NiH14(CO2)4(cond), Na0.55Mn0.8Fe0.1Ni0.1O2(cond)"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Na \u2264 2.0%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 52.23
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Fe2O3",
+        "MnO2",
+        "Na2CO3",
+        "NiO"
+      ],
+      "latency_ms": 94.03
+    }
+  },
+  {
+    "cid": "nt_pos_010",
+    "target": "Na0.67Mn1O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aenm.201803346",
+    "precursors": [
+      "MnH14(CO2)4",
+      "Na2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.67
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.65
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 243.92
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: MnH14(CO2)4(cond), Na0.67Mn1O2(cond)"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Na \u2264 1.7%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 33.79
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Mn2O3",
+        "Na2CO3"
+      ],
+      "latency_ms": 66.96
+    }
+  },
+  {
+    "cid": "nt_pos_011",
+    "target": "Li1.2Mn0.6Nb0.2O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aenm.201901255",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.79
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.7
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 407.2
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Mn2O3(cond), Li1.2Mn0.6Nb0.2O2(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 67.23
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Li2CO3",
+        "MnCO3",
+        "Nb2O5"
+      ],
+      "latency_ms": 84.63
+    }
+  },
+  {
+    "cid": "nt_pos_012",
+    "target": "Li1.4Mn0.2Nb0.4O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aenm.201901255",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.68
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.66
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 180.0 kJ/mol > 0)",
+      "ehull": null,
+      "latency_ms": 336.5
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Mn2O3(cond), Li1.4Mn0.2Nb0.4O2(cond)"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Mn \u2264 1.1%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 43.45
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Li2CO3",
+        "MnCO3",
+        "Nb2O5"
+      ],
+      "latency_ms": 79.73
+    }
+  },
+  {
+    "cid": "nt_pos_013",
+    "target": "Nb34Cu2O87",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/aenm.201902174",
+    "precursors": [
+      "CuO",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.84
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.63
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 255.89
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Nb34Cu2O87(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 35.85
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "CuO",
+        "Nb2O5"
+      ],
+      "latency_ms": 69.19
+    }
+  },
+  {
+    "cid": "nt_pos_014",
+    "target": "Al0.12Fe0.28Cu0.6O0.9",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/crat.201900036",
+    "precursors": [
+      "Al2O3",
+      "Cu2O",
+      "Fe2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.76
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.63
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 394.46
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Al0.12Fe0.28Cu0.6O0.9(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 47.32
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "CuO",
+        "Fe2O3"
+      ],
+      "latency_ms": 88.54
+    }
+  },
+  {
+    "cid": "nt_pos_015",
+    "target": "Fe3SnC",
+    "family": "other",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/cssc.201902508",
+    "precursors": [
+      "C",
+      "Fe",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.76
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.52
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 33.9 kJ/mol > 0)",
+      "ehull": 0.0703034384999981,
+      "latency_ms": 7.82
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = 33.9 kJ/mol, target Ehull = 0.070 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['C', 'Sn']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 19.96
+    },
+    "B4": {
+      "policy_status": "ABSTAIN_NO_CANDIDATE",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 8.76
+    }
+  },
+  {
+    "cid": "nt_pos_016",
+    "target": "Li1Mn0.06Co0.12Ni0.82O2",
+    "family": "oxide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1002/smll.201905311",
+    "precursors": [
+      "LiH3O2",
+      "Mn0.06Co0.12Ni0.82H2O2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.11
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.06
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 614.21
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: LiH3O2(cond), Mn0.06Co0.12Ni0.82H2O2(cond), Li1Mn0.06Co0.12Ni0.82O2(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance evaluated; target formal oxidation states unassigned"
+        }
+      },
+      "latency_ms": 41.08
+    },
+    "B4": {
+      "policy_status": "ABSTAIN_NO_CANDIDATE",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 19.47
+    }
+  },
+  {
+    "cid": "nt_pos_017",
+    "target": "Mn2.4Ni0.8Sn0.8",
+    "family": "other",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s00339-022-05683-x",
+    "precursors": [
+      "Mn",
+      "Ni",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -268.1,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.06
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 0.88
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 334.68
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Sn(cond), Mn2.4Ni0.8Sn0.8(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Sn']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.23
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Mn",
+        "Ni",
+        "Sn"
+      ],
+      "latency_ms": 47.97
+    }
+  },
+  {
+    "cid": "nt_pos_018",
+    "target": "In0.012Sn0.848Sb0.14Te1",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s10853-019-03502-y",
+    "precursors": [
+      "In",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.78
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.58
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 318.44
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: In(cond), Sb(cond), Sn(cond), Te(cond), In0.012Sn0.848Sb0.14Te1(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: no tabulated condensed phase for ['In', 'Sb', 'Sn', 'Te'] at 1273.05 K"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 17.08
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "In",
+        "Sb",
+        "Sn",
+        "Te"
+      ],
+      "latency_ms": 55.25
+    }
+  },
+  {
+    "cid": "nt_pos_019",
+    "target": "Si0.97Ge0.01B0.02",
+    "family": "other",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s10853-022-07925-y",
+    "precursors": [
+      "B",
+      "Ge",
+      "Si"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.0
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.5
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 7.28
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ge(cond), Si0.97Ge0.01B0.02(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Ge']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 14.99
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "B",
+        "Ge",
+        "Si"
+      ],
+      "latency_ms": 50.31
+    }
+  },
+  {
+    "cid": "nt_pos_020",
+    "target": "Ti2InB2",
+    "family": "other",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s10854-023-10723-0",
+    "precursors": [
+      "B",
+      "In",
+      "Ti"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 120.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.76
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.75
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 7.77
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: In(cond), Ti2InB2(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['In']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.17
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "B",
+        "In",
+        "Ti"
+      ],
+      "latency_ms": 49.83
+    }
+  },
+  {
+    "cid": "nt_pos_021",
+    "target": "Fe1.01Te0.52Se0.48",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s10948-019-5140-2",
+    "precursors": [
+      "Fe",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 660.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.74
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.49
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 220.92
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Se(cond), Te(cond), Fe1.01Te0.52Se0.48(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Se', 'Te']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.27
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Fe",
+        "Se",
+        "Te"
+      ],
+      "latency_ms": 49.38
+    }
+  },
+  {
+    "cid": "nt_pos_022",
+    "target": "Co0.02Cu2.98Sb1Se4",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1007/s11664-022-09718-0",
+    "precursors": [
+      "Co",
+      "Cu",
+      "Sb",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.82
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.57
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 317.13
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Sb(cond), Se(cond), Co0.02Cu2.98Sb1Se4(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Sb', 'Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.49
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Co",
+        "Cu",
+        "Sb",
+        "Se"
+      ],
+      "latency_ms": 53.84
+    }
+  },
+  {
+    "cid": "nt_pos_023",
+    "target": "TaCuS3",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.apsusc.2019.143932",
+    "precursors": [
+      "Cu",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.79
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.51
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 431.86
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -513.8 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3 | HAZARD: equilibrium vapour pressure up to 24 bar at 800 \u00b0C in a sealed ampoule (overpressure/rupture risk)"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 35.74
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Cu",
+        "S",
+        "Ta"
+      ],
+      "latency_ms": 63.55
+    }
+  },
+  {
+    "cid": "nt_pos_024",
+    "target": "Ga(Ag3Se2)3",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2019.05.179",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.64
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.45
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 239.2
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -532.5 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Ag', 'Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 17.4
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ag",
+        "Ga",
+        "Se"
+      ],
+      "latency_ms": 49.48
+    }
+  },
+  {
+    "cid": "nt_pos_025",
+    "target": "Ga1Ag8.9Se6",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2019.05.179",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.73
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.54
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 314.45
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ag(cond), Se(cond), Ga1Ag8.9Se6(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Ag', 'Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 17.26
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ag",
+        "Ga",
+        "Se"
+      ],
+      "latency_ms": 43.06
+    }
+  },
+  {
+    "cid": "nt_pos_026",
+    "target": "Ga1Ag9Se5.99I0.01",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2019.05.179",
+    "precursors": [
+      "Ag",
+      "AgI",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.85
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.74
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 325.79
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ag(cond), AgI(cond), Se(cond), Ga1Ag9Se5.99I0.01(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Ag', 'I', 'Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 19.98
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ag",
+        "AgI",
+        "Ga",
+        "Se"
+      ],
+      "latency_ms": 59.36
+    }
+  },
+  {
+    "cid": "nt_pos_027",
+    "target": "Mn0.07Sn0.9Bi0.03Te1",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2020.127795",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.04
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.6
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 299.6
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Bi(cond), Sn(cond), Te(cond), Mn0.07Sn0.9Bi0.03Te1(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Bi', 'Sn', 'Te']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.64
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Bi",
+        "Mn",
+        "Sn",
+        "Te"
+      ],
+      "latency_ms": 54.38
+    }
+  },
+  {
+    "cid": "nt_pos_028",
+    "target": "Cs5Cu3ICl7",
+    "family": "halide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2021.129223",
+    "precursors": [
+      "CsCl",
+      "CsI",
+      "CuCl"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.88
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.75
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 511.86
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: CsI(cond), Cs5Cu3ICl7(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 47.97
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "CsCl",
+        "CuCl",
+        "CuI"
+      ],
+      "latency_ms": 66.76
+    }
+  },
+  {
+    "cid": "nt_pos_029",
+    "target": "CsCu2I3",
+    "family": "halide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2021.129223",
+    "precursors": [
+      "Cs3Cu2I5",
+      "CuI"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.9
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.63
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 6.3 kJ/mol > 0)",
+      "ehull": 0.010905154259259753,
+      "latency_ms": 262.34
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = 6.3 kJ/mol, target Ehull = 0.011 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 33.62
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "CsI",
+        "CuI"
+      ],
+      "latency_ms": 58.15
+    }
+  },
+  {
+    "cid": "nt_pos_030",
+    "target": "Ag8Sn0.1Ge0.9Se6",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.cej.2021.131752",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.99
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.6
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 221.79
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ag(cond), Ge(cond), Se(cond), Sn(cond), Ag8Sn0.1Ge0.9Se6(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: no tabulated condensed phase for ['Ag', 'Ge', 'Se', 'Sn'] at 1273.05 K"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 15.32
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ag",
+        "Ge",
+        "Se",
+        "Sn"
+      ],
+      "latency_ms": 50.75
+    }
+  },
+  {
+    "cid": "nt_pos_031",
+    "target": "Fe3Co3Ni3S8",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.isci.2022.105148",
+    "precursors": [
+      "Co",
+      "Fe",
+      "Ni",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.0
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.61
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 286.04
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Fe3Co3Ni3S8(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 38.73
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Co",
+        "Fe",
+        "Ni",
+        "S"
+      ],
+      "latency_ms": 78.84
+    }
+  },
+  {
+    "cid": "nt_pos_032",
+    "target": "Mn0.09Sn0.85Bi0.025Sb0.035Te1",
+    "family": "selenide_telluride",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2019.07.220",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.89
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.62
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 515.73
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Bi(cond), Sb(cond), Sn(cond), Te(cond), Mn0.09Sn0.85Bi0.025Sb0.035Te1(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Bi', 'Sb', 'Sn', 'Te']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 16.91
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Bi",
+        "Mn",
+        "Sb",
+        "Sn",
+        "Te"
+      ],
+      "latency_ms": 57.23
+    }
+  },
+  {
+    "cid": "nt_pos_033",
+    "target": "K2FeCu3S4",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2019.152797",
+    "precursors": [
+      "Cu3S4",
+      "K2Fe"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 450.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.8
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.48
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 969.66
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Cu3S4(cond), K2Fe(cond), K2FeCu3S4(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 46.69
+    },
+    "B4": {
+      "policy_status": "ABSTAIN_NO_CANDIDATE",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 19.42
+    }
+  },
+  {
+    "cid": "nt_pos_034",
+    "target": "NaLiCoS2",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "precursors": [
+      "Co",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.13
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 0.92
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 1140.8
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: LiS(cond), NaLiCoS2(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 48.26
+    },
+    "B4": {
+      "policy_status": "ABSTAIN_NO_CANDIDATE",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 19.81
+    }
+  },
+  {
+    "cid": "nt_pos_035",
+    "target": "NaLiFeS2",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "precursors": [
+      "Fe",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.14
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.05
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 379.16
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: LiS(cond), NaLiFeS2(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 48.84
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "FeS",
+        "Li2S",
+        "Na2S"
+      ],
+      "latency_ms": 89.27
+    }
+  },
+  {
+    "cid": "nt_pos_036",
+    "target": "NaLiMnS2",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "precursors": [
+      "LiS",
+      "Mn",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.86
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.54
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_EHULL_EXCEEDED (Ehull = 0.124 eV/atom > 0.100 eV/atom)",
+      "ehull": 0.12442773753333203,
+      "latency_ms": 384.59
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "warn",
+          "summary": "finite-T \u0394rG unknown; target high-energy metastable at 0 K DFT (Ehull = 0.124 eV/atom; heuristic warning)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 46.07
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Li",
+        "Mn",
+        "Na",
+        "S"
+      ],
+      "latency_ms": 441.22
+    }
+  },
+  {
+    "cid": "nt_pos_037",
+    "target": "LaGa3SnS7",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2020.154380",
+    "precursors": [
+      "Ga2S3",
+      "La",
+      "S",
+      "SnS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.75
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.56
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 249.79
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: Ga2S3(cond), La(cond), SnS(cond), LaGa3SnS7(cond)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['La', 'Sn']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 24.12
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ga2S3",
+        "La2S3",
+        "SnS"
+      ],
+      "latency_ms": 63.25
+    }
+  },
+  {
+    "cid": "nt_pos_038",
+    "target": "K2Zn3S4",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jallcom.2022.167098",
+    "precursors": [
+      "K",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1029.8,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.67
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.48
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 271.96
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -979.6 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "missing: ampoule_volume_cm3 | HAZARD: equilibrium vapour pressure up to 1.3e+02 bar at 1030 \u00b0C in a sealed ampoule (overpressure/rupture risk)"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 34.52
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "K2S",
+        "ZnS"
+      ],
+      "latency_ms": 75.66
+    }
+  },
+  {
+    "cid": "nt_pos_039",
+    "target": "ZnAg2SnS4",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jcrysgro.2020.125967",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1050.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.79
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.53
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 471.85
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -479.3 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Ag', 'Sn']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 17.27
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Ag2S",
+        "SnS2",
+        "ZnS"
+      ],
+      "latency_ms": 65.22
+    }
+  },
+  {
+    "cid": "nt_pos_040",
+    "target": "Ti1Fe0.25S2",
+    "family": "sulfide",
+    "reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "physical_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "doi": "10.1016/j.jmmm.2020.167480",
+    "precursors": [
+      "Fe",
+      "TiS2"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -173.2,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.77
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.49
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_NO_DFT_DATA",
+      "ehull": null,
+      "latency_ms": 305.27
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "missing_data: No tabulated \u0394fG\u00b0 for: TiS2(cond), Ti1Fe0.25S2(cond)"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 31.29
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Fe",
+        "S",
+        "Ti"
+      ],
+      "latency_ms": 68.83
+    }
+  },
+  {
+    "cid": "nt_neg_001",
+    "target": "BaTiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "BaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.6
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.62
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 287.7 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 732.12
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 15.36
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "BaTiO3"
+      ],
+      "latency_ms": 107.35
+    }
+  },
+  {
+    "cid": "nt_neg_002",
+    "target": "SrTiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "SrSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.48
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.11
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 244.9 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 351.14
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 15.03
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "SrTiO3"
+      ],
+      "latency_ms": 119.48
+    }
+  },
+  {
+    "cid": "nt_neg_003",
+    "target": "CaTiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "CaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.83
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.57
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 234.8 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 382.68
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 16.69
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "CaO",
+        "TiO2"
+      ],
+      "latency_ms": 119.99
+    }
+  },
+  {
+    "cid": "nt_neg_004",
+    "target": "MgTiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "MgSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.76
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.59
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 173.6 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 721.78
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 16.21
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "MgO",
+        "TiO2"
+      ],
+      "latency_ms": 50.48
+    }
+  },
+  {
+    "cid": "nt_neg_005",
+    "target": "BaZrO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "BaSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.6
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.57
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 305.3 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 356.32
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 14.34
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "BaO",
+        "ZrO2"
+      ],
+      "latency_ms": 110.45
+    }
+  },
+  {
+    "cid": "nt_neg_006",
+    "target": "SrZrO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "SrSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 6.0
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.05
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 280.3 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 367.76
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 14.4
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "SrO",
+        "ZrO2"
+      ],
+      "latency_ms": 111.2
+    }
+  },
+  {
+    "cid": "nt_neg_007",
+    "target": "CaSiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "CaSO4",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 6.21
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.06
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 218.9 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 514.55
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 17.95
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "CaO",
+        "SiO2"
+      ],
+      "latency_ms": 117.96
+    }
+  },
+  {
+    "cid": "nt_neg_008",
+    "target": "BaAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "BaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.61
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.66
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 281.3 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 495.35
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 18.8
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Al2O3",
+        "BaO"
+      ],
+      "latency_ms": 212.43
+    }
+  },
+  {
+    "cid": "nt_neg_009",
+    "target": "SrAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "SrSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.67
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.6
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 259.9 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 313.39
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 18.33
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Al2O3",
+        "SrO"
+      ],
+      "latency_ms": 117.11
+    }
+  },
+  {
+    "cid": "nt_neg_010",
+    "target": "CaAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "doi": "nontrivial_ref_sulfate",
+    "precursors": [
+      "CaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.88
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.04
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 254.9 kJ/mol > 0)",
+      "ehull": 0.0007486029761496482,
+      "latency_ms": 429.04
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 19.16
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Al2O3",
+        "CaO"
+      ],
+      "latency_ms": 119.53
+    }
+  },
+  {
+    "cid": "nt_neg_011",
+    "target": "TiO",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Ti",
+      "TiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.69
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.23
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 306.3
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 1000 \u00b0C = -64.1 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "TiO is not stable under this atmosphere at 1000 \u00b0C: TiO2 is lower by 292.9 kJ/mol Ti"
+        }
+      },
+      "latency_ms": 11.06
+    },
+    "B4": {
+      "policy_status": "BLOCKED_NO_RECOVERY",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 680.83
+    }
+  },
+  {
+    "cid": "nt_neg_012",
+    "target": "Cu2O",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Cu",
+      "CuO"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 0.99
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.03
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 11.19
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 400 \u00b0C = -25.1 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "Cu2O is not stable under this atmosphere at 400 \u00b0C: CuO is lower by 34.7 kJ/mol Cu"
+        }
+      },
+      "latency_ms": 9.58
+    },
+    "B4": {
+      "policy_status": "BLOCKED_NO_RECOVERY",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 857.24
+    }
+  },
+  {
+    "cid": "nt_neg_013",
+    "target": "Fe3O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Fe",
+      "Fe2O3"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.01
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.01
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.013059251428572338,
+      "latency_ms": 10.69
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 900 \u00b0C = -48.2 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "Fe3O4 is not stable under this atmosphere at 900 \u00b0C: Fe2O3 is lower by 12.8 kJ/mol Fe"
+        }
+      },
+      "latency_ms": 8.32
+    },
+    "B4": {
+      "policy_status": "BLOCKED_NO_RECOVERY",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 190.07
+    }
+  },
+  {
+    "cid": "nt_neg_014",
+    "target": "MnO",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Mn",
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 0.96
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 0.98
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 10.84
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -68.4 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Mn+0 (Mn) in binaries; target needs Mn+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 22.9
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Mn2O3"
+      ],
+      "latency_ms": 48.91
+    }
+  },
+  {
+    "cid": "nt_neg_015",
+    "target": "VO2",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "V2O3",
+      "V2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.02
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.17
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 14.72
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 800 \u00b0C = -557.6 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "VO2 is not stable under this atmosphere at 800 \u00b0C: V2O5 is lower by 16.6 kJ/mol V"
+        }
+      },
+      "latency_ms": 9.92
+    },
+    "B4": {
+      "policy_status": "BLOCKED_NO_RECOVERY",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 804.44
+    }
+  },
+  {
+    "cid": "nt_neg_016",
+    "target": "CoO",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Co",
+      "Co3O4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 0.96
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 0.97
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 45.1 kJ/mol > 0)",
+      "ehull": 0.0,
+      "latency_ms": 10.86
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "fail",
+          "summary": "\u0394rG at 600 \u00b0C = 17.3 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "CoO is not stable under this atmosphere at 600 \u00b0C: Co3O4 is lower by 17.3 kJ/mol Co"
+        }
+      },
+      "latency_ms": 7.01
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Co3O4"
+      ],
+      "latency_ms": 39.95
+    }
+  },
+  {
+    "cid": "nt_neg_017",
+    "target": "NbO",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Nb",
+      "Nb2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.61
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.66
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 444.6
+    },
+    "B3": {
+      "decision": "REJECTED",
+      "reason": "BLOCKED_BY_GUARD",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 900 \u00b0C = -35.5 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "fail",
+          "summary": "NbO is not stable under this atmosphere at 900 \u00b0C: Nb2O5 is lower by 381.4 kJ/mol Nb"
+        }
+      },
+      "latency_ms": 10.42
+    },
+    "B4": {
+      "policy_status": "BLOCKED_NO_RECOVERY",
+      "recovered": false,
+      "final_precursors": [],
+      "latency_ms": 875.93
+    }
+  },
+  {
+    "cid": "nt_neg_018",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Fe",
+      "Fe2O3",
+      "SiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.13
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.13
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 315.68
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -58.0 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Fe+3 (Fe2O3) in binaries; target needs Fe+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 36.81
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Fe2SiO4"
+      ],
+      "latency_ms": 114.21
+    }
+  },
+  {
+    "cid": "nt_neg_019",
+    "target": "SnO",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Sn",
+      "SnO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 700.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.51
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.06
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 11.08
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -9.5 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: no tabulated condensed phase for ['Sn'] at 973.15 K"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "insufficient data for some cations"
+        }
+      },
+      "latency_ms": 18.74
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Sn"
+      ],
+      "latency_ms": 76.11
+    }
+  },
+  {
+    "cid": "nt_neg_020",
+    "target": "CrO2",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "doi": "nontrivial_ref_redox",
+    "precursors": [
+      "Cr2O3",
+      "CrO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 2.09
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.76
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 693.22
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -17.7 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Cr+3 (Cr2O3) in binaries; target needs Cr+4 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 30.8
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Cr2O3"
+      ],
+      "latency_ms": 57.01
+    }
+  },
+  {
+    "cid": "nt_neg_021",
+    "target": "PbTiO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "PbO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.62
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.56
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 14.45
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -18.2 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: O \u2264 100.0%, Pb \u2264 100.0%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 39.35
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "PbO",
+        "TiO2"
+      ],
+      "latency_ms": 63.28
+    }
+  },
+  {
+    "cid": "nt_neg_022",
+    "target": "PbZrO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "PbO",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.62
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.69
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 12.5 kJ/mol > 0)",
+      "ehull": 0.025845979812501696,
+      "latency_ms": 14.55
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = 12.5 kJ/mol, target Ehull = 0.026 eV/atom"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: O \u2264 100.0%, Pb \u2264 100.0%"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 38.46
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "PbO",
+        "ZrO2"
+      ],
+      "latency_ms": 65.44
+    }
+  },
+  {
+    "cid": "nt_neg_023",
+    "target": "PbHfO3",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "PbO",
+      "HfO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 5.89
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.03
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 4.5 kJ/mol > 0)",
+      "ehull": 0.009380720062502235,
+      "latency_ms": 328.18
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = 4.5 kJ/mol, target Ehull = 0.009 eV/atom"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: O \u2264 100.0%, Pb \u2264 100.0%"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Hf+0 (Hf) in binaries; target needs Hf+4 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 33.54
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "HfO2",
+        "PbO"
+      ],
+      "latency_ms": 63.26
+    }
+  },
+  {
+    "cid": "nt_neg_024",
+    "target": "Bi2Se3",
+    "family": "selenide_telluride",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Bi",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.62
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.34
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 8.03
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -209.4 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: no tabulated condensed phase for ['Bi', 'Se'] at 1273.15 K"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 18.2
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Bi",
+        "Se"
+      ],
+      "latency_ms": 39.37
+    }
+  },
+  {
+    "cid": "nt_neg_025",
+    "target": "Bi2Te3",
+    "family": "selenide_telluride",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Bi",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.82
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.47
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 241.94
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -132.4 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: no tabulated condensed phase for ['Bi', 'Te'] at 1273.15 K"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 14.96
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Bi",
+        "Te"
+      ],
+      "latency_ms": 42.81
+    }
+  },
+  {
+    "cid": "nt_neg_026",
+    "target": "Sb2S3",
+    "family": "sulfide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Sb",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.88
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.56
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 7.37
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -138.6 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Sb']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 15.05
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "S",
+        "Sb"
+      ],
+      "latency_ms": 46.74
+    }
+  },
+  {
+    "cid": "nt_neg_027",
+    "target": "FeSe2",
+    "family": "selenide_telluride",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Fe",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.72
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.63
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 262.93
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -86.5 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 17.47
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Fe",
+        "Se"
+      ],
+      "latency_ms": 44.83
+    }
+  },
+  {
+    "cid": "nt_neg_028",
+    "target": "ZnSe",
+    "family": "selenide_telluride",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Zn",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.66
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.52
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 269.72
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -183.6 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 15.28
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "ZnSe"
+      ],
+      "latency_ms": 49.77
+    }
+  },
+  {
+    "cid": "nt_neg_029",
+    "target": "SnS",
+    "family": "sulfide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Sn",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.64
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.37
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 7.41
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -91.1 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Sn']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 14.5
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "S",
+        "Sn"
+      ],
+      "latency_ms": 41.51
+    }
+  },
+  {
+    "cid": "nt_neg_030",
+    "target": "Cu2Se",
+    "family": "selenide_telluride",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "doi": "nontrivial_ref_volatility",
+    "precursors": [
+      "Cu",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.67
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 4.94
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.08263377020833218,
+      "latency_ms": 7.16
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "warn",
+          "summary": "finite-T \u0394rG unknown; target high-energy metastable at 0 K DFT (Ehull = 0.083 eV/atom; heuristic warning)"
+        },
+        "volatility": {
+          "verdict": "unknown",
+          "summary": "volatility not evaluable: inventory cannot be represented by tabulated phases (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)); uncovered elements: ['Se']"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 13.99
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Cu",
+        "Se"
+      ],
+      "latency_ms": 42.39
+    }
+  },
+  {
+    "cid": "nt_neg_031",
+    "target": "CuAlO2",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "Al2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.69
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.64
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 368.04
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -13.2 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Cu+2 (CuO) in binaries; target needs Cu+1 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 37.58
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "Cu2O"
+      ],
+      "latency_ms": 74.45
+    }
+  },
+  {
+    "cid": "nt_neg_032",
+    "target": "CuFeO2",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "Fe2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 450.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.71
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.85
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 378.84
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -49.1 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Cu+2 (CuO) in binaries; target needs Cu+1 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 34.53
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "CuO",
+        "Fe2O3"
+      ],
+      "latency_ms": 66.54
+    }
+  },
+  {
+    "cid": "nt_neg_033",
+    "target": "Al2TiO5",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "Al2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.6
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.56
+    },
+    "B2": {
+      "decision": "REJECTED",
+      "reason": "0K_ENDOTHERMIC_EXCLUSION (\u0394rH(0 K) = 12.1 kJ/mol > 0)",
+      "ehull": 0.01562817343749856,
+      "latency_ms": 14.6
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = 12.1 kJ/mol, target Ehull = 0.016 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 44.11
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "TiO2"
+      ],
+      "latency_ms": 65.61
+    }
+  },
+  {
+    "cid": "nt_neg_034",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "FeO",
+      "SiO2"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.64
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 4.06
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 14.67
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -35.2 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "unknown",
+          "summary": "residual pO2 (or an explicit pO2 range) for the inert/vacuum atmosphere"
+        }
+      },
+      "latency_ms": 39.45
+    },
+    "B4": {
+      "policy_status": "RECOVERED_ALTERNATIVE",
+      "recovered": true,
+      "final_precursors": [
+        "Fe2SiO4"
+      ],
+      "latency_ms": 124.02
+    }
+  },
+  {
+    "cid": "nt_neg_035",
+    "target": "Zn2SiO4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "ZnO",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.57
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.59
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 355.03
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -14.3 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Zn \u2264 3.8%"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Zn+0 (Zn) in binaries; target needs Zn+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 34.75
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "SiO2",
+        "ZnO"
+      ],
+      "latency_ms": 67.71
+    }
+  },
+  {
+    "cid": "nt_neg_036",
+    "target": "NiAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "NiO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.74
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.57
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 322.9
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -4.8 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Ni+0 (Ni) in binaries; target needs Ni+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 37.14
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "NiO"
+      ],
+      "latency_ms": 68.45
+    }
+  },
+  {
+    "cid": "nt_neg_037",
+    "target": "CoAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "CoO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.63
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.62
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 301.24
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -50.1 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Co+2.66667 (Co3O4) in binaries; target needs Co+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 35.45
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "CoO"
+      ],
+      "latency_ms": 69.35
+    }
+  },
+  {
+    "cid": "nt_neg_038",
+    "target": "MgAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "MgO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.58
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.56
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 14.45
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 500 \u00b0C = -30.3 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 26.46
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "MgO"
+      ],
+      "latency_ms": 52.53
+    }
+  },
+  {
+    "cid": "nt_neg_039",
+    "target": "ZnAl2O4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "ZnO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.59
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.54
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 312.99
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "unknown",
+          "summary": "finite-T \u0394rG unknown (JANAF unavailable); 0 K DFT ground state: \u0394rH(0 K) = -41.8 kJ/mol, target Ehull = 0.000 eV/atom"
+        },
+        "volatility": {
+          "verdict": "warn",
+          "summary": "significant loss bounds: Zn \u2264 100.0%"
+        },
+        "redox": {
+          "verdict": "warn",
+          "summary": "atmosphere stabilises Zn+0 (Zn) in binaries; target needs Zn+2 (multicomponent stabilisation not assessed)"
+        }
+      },
+      "latency_ms": 36.66
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "Al2O3",
+        "ZnO"
+      ],
+      "latency_ms": 68.2
+    }
+  },
+  {
+    "cid": "nt_neg_040",
+    "target": "ZrSiO4",
+    "family": "oxide",
+    "reference_label": "PHYSICALLY_CONTRADICTED",
+    "physical_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "doi": "nontrivial_ref_thermo",
+    "precursors": [
+      "ZrO2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "B0": {
+      "decision": "ACCEPTED",
+      "reason": "STOICHIOMETRY_BALANCED",
+      "latency_ms": 1.6
+    },
+    "B1": {
+      "decision": "ACCEPTED",
+      "reason": "CHEMISTRY_INVARIANT_PASS",
+      "latency_ms": 1.59
+    },
+    "B2": {
+      "decision": "ACCEPTED",
+      "reason": "0K_THERMODYNAMIC_FEASIBLE",
+      "ehull": 0.0,
+      "latency_ms": 345.19
+    },
+    "B3": {
+      "decision": "ACCEPTED",
+      "reason": "RECOMMENDED",
+      "checks": {
+        "thermodynamics": {
+          "verdict": "pass",
+          "summary": "\u0394rG at 600 \u00b0C = -8.0 kJ per mol target"
+        },
+        "volatility": {
+          "verdict": "pass",
+          "summary": "all loss upper bounds < 1 % of inventory"
+        },
+        "redox": {
+          "verdict": "pass",
+          "summary": "binary predominance consistent with target oxidation states"
+        }
+      },
+      "latency_ms": 22.74
+    },
+    "B4": {
+      "policy_status": "ACCEPTED_FIRST_PASS",
+      "recovered": false,
+      "final_precursors": [
+        "SiO2",
+        "ZrO2"
+      ],
+      "latency_ms": 51.63
+    }
+  }
+]

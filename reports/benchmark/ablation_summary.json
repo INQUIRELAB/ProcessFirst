@@ -1,0 +1,1886 @@
+{
+  "benchmark_metadata": {
+    "n_targets": 30,
+    "target_set": "reports/benchmark/ablation_frozen_eval_set_n30.json",
+    "model": "Qwen/Qwen3.5-9B",
+    "adapter": "checkpoints/llm/qwen35_9b_lora_expert",
+    "timestamp": "2026-11-05 16:04:07"
+  },
+  "arm_metrics": {
+    "Arm_A_LLM_only": {
+      "n_total": 30,
+      "n_recommendations": 9,
+      "n_abstentions": 21,
+      "recommendation_coverage": 0.3,
+      "recommendation_coverage_ci": [
+        0.1333,
+        0.4667
+      ],
+      "abstention_rate": 0.7,
+      "exact_precursor_match_recs": 0.2222,
+      "exact_precursor_match_recs_count": "2/9",
+      "exact_precursor_match_recs_ci": [
+        0.0,
+        0.5556
+      ],
+      "exact_precursor_match_all": 0.0667,
+      "exact_precursor_match_all_count": "2/30",
+      "exact_precursor_match_all_ci": [
+        0.0,
+        0.1667
+      ],
+      "mean_precursor_recall": 0.4167,
+      "mean_precursor_recall_ci": [
+        0.1667,
+        0.6667
+      ],
+      "median_abs_T_error_C": 150.0,
+      "mean_abs_T_error_C": 206.6,
+      "balance_failures": 1,
+      "guard_blocked_count": 4,
+      "physically_admissible_recs": 5,
+      "admissibility_rate_recs": 0.5556,
+      "thermo_unknown_count": 5,
+      "volatility_unknown_count": 3,
+      "redox_unknown_count": 3,
+      "known_violations_count": 3,
+      "known_violations_sample": [
+        "ScSb: serious unresolved thermodynamic disadvantage - finite-T \u0394rG unknown; known thermodynamic disadvanta",
+        "KVPO4F: balance failure (KCO3+V2O5+PbO: cannot form KVPO4F with element conservation (even allowing common gases))",
+        "Mn1.5Al1.5O4: thermodynamics not evaluated"
+      ],
+      "mean_seconds_per_target": 2.36,
+      "total_seconds": 70.85,
+      "mean_prompt_tokens": 204.7,
+      "mean_completion_tokens": 65.2,
+      "total_tokens": 8097
+    },
+    "Arm_B_LLM_plus_precursor_expert": {
+      "n_total": 30,
+      "n_recommendations": 28,
+      "n_abstentions": 2,
+      "recommendation_coverage": 0.9333,
+      "recommendation_coverage_ci": [
+        0.8333,
+        1.0
+      ],
+      "abstention_rate": 0.0667,
+      "exact_precursor_match_recs": 0.6071,
+      "exact_precursor_match_recs_count": "17/28",
+      "exact_precursor_match_recs_ci": [
+        0.4286,
+        0.7857
+      ],
+      "exact_precursor_match_all": 0.5667,
+      "exact_precursor_match_all_count": "17/30",
+      "exact_precursor_match_all_ci": [
+        0.4,
+        0.7333
+      ],
+      "mean_precursor_recall": 0.8006,
+      "mean_precursor_recall_ci": [
+        0.6935,
+        0.8988
+      ],
+      "median_abs_T_error_C": 174.0,
+      "mean_abs_T_error_C": 188.5,
+      "balance_failures": 2,
+      "guard_blocked_count": 7,
+      "physically_admissible_recs": 21,
+      "admissibility_rate_recs": 0.75,
+      "thermo_unknown_count": 23,
+      "volatility_unknown_count": 17,
+      "redox_unknown_count": 15,
+      "known_violations_count": 11,
+      "known_violations_sample": [
+        "KLi2CO3F: thermodynamics not evaluated",
+        "KLi2CO3F: the balanced reaction consumes ['CO2', 'H2O'] but the atmosphere/containment supplies only ['O2']",
+        "NaMgSi2O5F: thermodynamics not evaluated",
+        "NaMgSi2O5F: the balanced reaction consumes ['H2O'] but the atmosphere/containment supplies only no reactive gas",
+        "Li1Mg0.9Zn0.1P1O4: balance failure (Li2CO3+MgO+ZnO: cannot form Li1Mg0.9Zn0.1P1O4 with element conservation (even allowing common gases))",
+        "Ho(AlC)3: thermodynamics not evaluated",
+        "Ho(AlC)3: the balanced reaction consumes ['CO'] but the atmosphere/containment supplies only no reactive gas",
+        "Ti2Ag(PO4)3: balance failure (AgNO3+H3BO3+TiO2: cannot form Ti2Ag(PO4)3 with element conservation (even allowing common gases))",
+        "CsLiCrS2: failed check - volatility: significant loss bounds: S \u2264 100.0% | HAZARD: equilibrium vapour pressure",
+        "CsLiCrS2: inventory after guaranteed losses cannot form the target (limiting S)"
+      ],
+      "mean_seconds_per_target": 2.88,
+      "total_seconds": 86.43,
+      "mean_prompt_tokens": 388.7,
+      "mean_completion_tokens": 80.3,
+      "total_tokens": 14069
+    },
+    "Arm_C_LLM_plus_physics_checks": {
+      "n_total": 30,
+      "n_recommendations": 2,
+      "n_abstentions": 28,
+      "recommendation_coverage": 0.0667,
+      "recommendation_coverage_ci": [
+        0.0,
+        0.1667
+      ],
+      "abstention_rate": 0.9333,
+      "exact_precursor_match_recs": 0.5,
+      "exact_precursor_match_recs_count": "1/2",
+      "exact_precursor_match_recs_ci": [
+        0.0,
+        1.0
+      ],
+      "exact_precursor_match_all": 0.0333,
+      "exact_precursor_match_all_count": "1/30",
+      "exact_precursor_match_all_ci": [
+        0.0,
+        0.1
+      ],
+      "mean_precursor_recall": 0.8333,
+      "mean_precursor_recall_ci": [
+        0.6667,
+        1.0
+      ],
+      "median_abs_T_error_C": 179.9,
+      "mean_abs_T_error_C": 179.9,
+      "balance_failures": 0,
+      "guard_blocked_count": 0,
+      "physically_admissible_recs": 2,
+      "admissibility_rate_recs": 1.0,
+      "thermo_unknown_count": 2,
+      "volatility_unknown_count": 0,
+      "redox_unknown_count": 0,
+      "known_violations_count": 0,
+      "known_violations_sample": [],
+      "mean_seconds_per_target": 3.4,
+      "total_seconds": 101.89,
+      "mean_prompt_tokens": 443.9,
+      "mean_completion_tokens": 94.3,
+      "total_tokens": 16146
+    },
+    "Arm_D_full_planner": {
+      "n_total": 30,
+      "n_recommendations": 23,
+      "n_abstentions": 5,
+      "recommendation_coverage": 0.7667,
+      "recommendation_coverage_ci": [
+        0.6,
+        0.9
+      ],
+      "abstention_rate": 0.1667,
+      "exact_precursor_match_recs": 0.6957,
+      "exact_precursor_match_recs_count": "16/23",
+      "exact_precursor_match_recs_ci": [
+        0.4783,
+        0.8696
+      ],
+      "exact_precursor_match_all": 0.5333,
+      "exact_precursor_match_all_count": "16/30",
+      "exact_precursor_match_all_ci": [
+        0.3667,
+        0.7
+      ],
+      "mean_precursor_recall": 0.8478,
+      "mean_precursor_recall_ci": [
+        0.7355,
+        0.9457
+      ],
+      "median_abs_T_error_C": 145.0,
+      "mean_abs_T_error_C": 152.1,
+      "balance_failures": 0,
+      "guard_blocked_count": 0,
+      "physically_admissible_recs": 23,
+      "admissibility_rate_recs": 1.0,
+      "thermo_unknown_count": 23,
+      "volatility_unknown_count": 16,
+      "redox_unknown_count": 14,
+      "known_violations_count": 0,
+      "known_violations_sample": [],
+      "mean_seconds_per_target": 57.17,
+      "total_seconds": 1715.24,
+      "mean_prompt_tokens": 56504.9,
+      "mean_completion_tokens": 1408.1,
+      "total_tokens": 1737391
+    }
+  },
+  "paired_per_target": [
+    {
+      "qid": "ab000",
+      "target": "V0.5Fe1Co1Ni2Mo0.2",
+      "family": "other",
+      "truth_precursors": [
+        "Co",
+        "Fe",
+        "Mo",
+        "Ni",
+        "V"
+      ],
+      "truth_T_C": 600.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "request_missing_information",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab001",
+      "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Na2CO3",
+        "Nb2O5",
+        "TiO2"
+      ],
+      "truth_T_C": 1179.85,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "TiO2",
+          "Nb2O5"
+        ],
+        "T_C": 950.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 229.8499999999999,
+        "admissible": true
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "T_C": 950.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 229.8499999999999,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "TiO2",
+          "Nb2O5"
+        ],
+        "T_C": 950.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 229.8499999999999,
+        "admissible": true
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "T_C": 993.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 186.8499999999999,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab002",
+      "target": "ScSb",
+      "family": "other",
+      "truth_precursors": [
+        "Sb",
+        "Sc"
+      ],
+      "truth_T_C": 750.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Sc2O3",
+          "Sb"
+        ],
+        "T_C": 1450.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 700.0,
+        "admissible": false
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Sc",
+          "Sb"
+        ],
+        "T_C": 1050.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 300.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Sb",
+          "Sc"
+        ],
+        "T_C": 1074.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 324.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab003",
+      "target": "KVPO4F",
+      "family": "oxide",
+      "truth_precursors": [
+        "KF",
+        "VPO4"
+      ],
+      "truth_T_C": 750.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "KCO3",
+          "V2O5",
+          "PbO"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.0,
+        "abs_dT": 150.0,
+        "admissible": false
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "KF",
+          "VPO4"
+        ],
+        "T_C": 850.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 100.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab004",
+      "target": "CrTe3",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Cr",
+        "Te"
+      ],
+      "truth_T_C": 850.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cr",
+          "Te"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 50.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cr",
+          "Te"
+        ],
+        "T_C": 859.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 9.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab005",
+      "target": "Ti1Fe0.5Se2",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Fe",
+        "TiSe2"
+      ],
+      "truth_T_C": 1000.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 100.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "T_C": 1040.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 40.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab006",
+      "target": "Ta1.5Ti0.75Ni0.75O6",
+      "family": "oxide",
+      "truth_precursors": [
+        "NiO",
+        "Ta2O5",
+        "TiO2"
+      ],
+      "truth_T_C": 1150.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Ta2O5",
+          "TiO2",
+          "NiO"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 250.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "T_C": 1118.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 32.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab007",
+      "target": "KLi2CO3F",
+      "family": "oxide",
+      "truth_precursors": [
+        "K2CO3",
+        "Li2CO3",
+        "LiF"
+      ],
+      "truth_T_C": 600.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "K2CO3",
+          "LiF"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.6666666666666666,
+        "abs_dT": 300.0,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "KF",
+          "Li2CO3"
+        ],
+        "T_C": 850.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 250.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab008",
+      "target": "NaMgSi2O5F",
+      "family": "oxide",
+      "truth_precursors": [
+        "MgO",
+        "NaF",
+        "SiO2"
+      ],
+      "truth_T_C": 620.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "MgF2",
+          "Na2CO3",
+          "SiO2"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 280.0,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab009",
+      "target": "Li1Mg0.9Zn0.1P1O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "Mg5H12C4O19",
+        "PH6NO4",
+        "ZnO"
+      ],
+      "truth_T_C": 850.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "LiCO3",
+          "MgO",
+          "ZnO",
+          "H3PO4"
+        ],
+        "T_C": 850.0,
+        "exact": false,
+        "recall": 0.25,
+        "abs_dT": 0.0,
+        "admissible": true
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Li2CO3",
+          "MgO",
+          "ZnO"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 50.0,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Li2CO3",
+          "MgO",
+          "PH6NO4",
+          "ZnO"
+        ],
+        "T_C": 995.0,
+        "exact": false,
+        "recall": 0.75,
+        "abs_dT": 145.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab010",
+      "target": "Ho1Mn0.45Fe0.55O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "Fe3O4",
+        "Ho2O3",
+        "MnO2"
+      ],
+      "truth_T_C": 1099.85,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Hoxide (or Carbonates)",
+          "Manganese binary oxide",
+          "Iron binary oxide"
+        ],
+        "T_C": 950.0,
+        "exact": false,
+        "recall": 0.0,
+        "abs_dT": 149.8499999999999,
+        "admissible": false
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Fe2O3",
+          "Ho2O3",
+          "Mn2O3"
+        ],
+        "T_C": 1150.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 50.15000000000009,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Fe2O3",
+          "Ho2O3",
+          "Mn2O3"
+        ],
+        "T_C": 1210.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 110.15000000000009,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab011",
+      "target": "MnFe2Sn",
+      "family": "other",
+      "truth_precursors": [
+        "Fe",
+        "Mn",
+        "Sn"
+      ],
+      "truth_T_C": 800.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "T_C": 945.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 145.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab012",
+      "target": "LaAl15Rh4",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "La",
+        "Rh"
+      ],
+      "truth_T_C": 600.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "T_C": 1150.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 550.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "request_missing_information",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab013",
+      "target": "Mn1.5Al1.5O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al2O3",
+        "Mn2O3"
+      ],
+      "truth_T_C": 1200.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "MnCO3",
+          "Al(OH)3"
+        ],
+        "T_C": 950.0,
+        "exact": false,
+        "recall": 0.0,
+        "abs_dT": 250.0,
+        "admissible": false
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al2O3",
+          "MnO"
+        ],
+        "T_C": 1100.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 100.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al2O3",
+          "MnO"
+        ],
+        "T_C": 1146.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 54.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab014",
+      "target": "Ge12Te13",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Ge",
+        "Te"
+      ],
+      "truth_T_C": 950.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Ge",
+          "Te"
+        ],
+        "T_C": 850.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 100.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Ge",
+          "Te"
+        ],
+        "T_C": 854.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 96.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab015",
+      "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+      "family": "oxide",
+      "truth_precursors": [
+        "Eu2O3",
+        "Gd2O3",
+        "La2O3",
+        "Nd2O3",
+        "Sm2O3",
+        "ZrO2"
+      ],
+      "truth_T_C": 1600.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "Eu2O3",
+          "Gd2O3",
+          "ZrO2"
+        ],
+        "T_C": 1450.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 150.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Eu2O3",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "T_C": 1490.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 110.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab016",
+      "target": "YbGdSi",
+      "family": "other",
+      "truth_precursors": [
+        "Gd",
+        "Si",
+        "Yb"
+      ],
+      "truth_T_C": 1200.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "T_C": 1150.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 50.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "T_C": 1270.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 70.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab017",
+      "target": "Li1.4Al0.4Ge1.6P3O12",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al(HO)3",
+        "GeO2",
+        "Li2CO3",
+        "PH6NO4"
+      ],
+      "truth_T_C": 900.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al2O3",
+          "GeO2",
+          "Li2CO3",
+          "NH4H2PO4"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.75,
+        "abs_dT": 0.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al2O3",
+          "GeO2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "T_C": 1186.0,
+        "exact": false,
+        "recall": 0.75,
+        "abs_dT": 286.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab018",
+      "target": "Sn4Pt",
+      "family": "other",
+      "truth_precursors": [
+        "Pt",
+        "Sn"
+      ],
+      "truth_T_C": 600.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 300.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "T_C": 754.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 154.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab019",
+      "target": "Ho(AlC)3",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "C",
+        "Ho"
+      ],
+      "truth_T_C": 1499.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Al",
+          "Ho"
+        ],
+        "T_C": 950.0,
+        "exact": false,
+        "recall": 0.6666666666666666,
+        "abs_dT": 549.8499999999999,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab020",
+      "target": "Nb18W16O93",
+      "family": "oxide",
+      "truth_precursors": [
+        "Nb2O5",
+        "WO3"
+      ],
+      "truth_T_C": 1199.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 299.8499999999999,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "T_C": 1021.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 178.8499999999999,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab021",
+      "target": "Ti2Ag(PO4)3",
+      "family": "oxide",
+      "truth_precursors": [
+        "AgNO3",
+        "PH9(NO2)2",
+        "TiO2"
+      ],
+      "truth_T_C": 900.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "TiO2",
+          "Ag2CO3",
+          "(NH4)H2PO4"
+        ],
+        "T_C": 950.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 50.0,
+        "admissible": true
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "AgNO3",
+          "H3BO3",
+          "TiO2"
+        ],
+        "T_C": 850.0,
+        "exact": false,
+        "recall": 0.6666666666666666,
+        "abs_dT": 50.0,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Ag2O",
+          "PH6NO4",
+          "TiO2"
+        ],
+        "T_C": 893.0,
+        "exact": false,
+        "recall": 0.3333333333333333,
+        "abs_dT": 7.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab022",
+      "target": "Cs2Ti6O13",
+      "family": "oxide",
+      "truth_precursors": [
+        "Cs2CO3",
+        "TiO2"
+      ],
+      "truth_T_C": 1299.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "T_C": 950.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 349.8499999999999,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "T_C": 1005.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 294.8499999999999,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab023",
+      "target": "Li2Mo0.1W0.9O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "MoO3",
+        "WO3"
+      ],
+      "truth_T_C": 720.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "LiCO3",
+          "WO3",
+          "MoO3"
+        ],
+        "T_C": 850.0,
+        "exact": false,
+        "recall": 0.6666666666666666,
+        "abs_dT": 130.0,
+        "admissible": true
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 180.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "recommendation",
+        "precursors": [
+          "LiCO3",
+          "WO3",
+          "MoO3"
+        ],
+        "T_C": 850.0,
+        "exact": false,
+        "recall": 0.6666666666666666,
+        "abs_dT": 130.0,
+        "admissible": true
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "T_C": 781.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 61.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab024",
+      "target": "BaLaMnFeO6",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Fe2O3",
+        "La2O3",
+        "MnO2"
+      ],
+      "truth_T_C": 1150.0,
+      "Arm_A": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "La2O3",
+          "MnO2",
+          "Fe2O3"
+        ],
+        "T_C": 950.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 200.0,
+        "admissible": true
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "T_C": 1050.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 100.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "T_C": 1226.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 76.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab025",
+      "target": "CsLiCrS2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "CrS",
+        "Cs",
+        "Li",
+        "S"
+      ],
+      "truth_T_C": 919.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cr",
+          "Cs2S3",
+          "Li2S"
+        ],
+        "T_C": 900.0,
+        "exact": false,
+        "recall": 0.0,
+        "abs_dT": 19.850000000000023,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab026",
+      "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "K2CO3",
+        "TiO2",
+        "ZrO2"
+      ],
+      "truth_T_C": 1250.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "T_C": 1050.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 200.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "T_C": 1008.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 242.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab027",
+      "target": "Ba4FeAgS6",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Ag",
+        "Ba",
+        "Fe",
+        "S"
+      ],
+      "truth_T_C": 749.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Ag",
+          "BaS",
+          "Fe"
+        ],
+        "T_C": 950.0,
+        "exact": false,
+        "recall": 0.5,
+        "abs_dT": 200.14999999999998,
+        "admissible": false
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      }
+    },
+    {
+      "qid": "ab028",
+      "target": "Zn(InS2)2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "In2S3",
+        "ZnS"
+      ],
+      "truth_T_C": 732.0,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "In2S3",
+          "ZnS"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 168.0,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "In2S3",
+          "ZnS"
+        ],
+        "T_C": 1008.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 276.0,
+        "admissible": true
+      }
+    },
+    {
+      "qid": "ab029",
+      "target": "Nb0.25Cu3.1Sn0.9S4",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Cu",
+        "Nb",
+        "S",
+        "Sn"
+      ],
+      "truth_T_C": 1099.85,
+      "Arm_A": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_B": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "T_C": 900.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 199.8499999999999,
+        "admissible": true
+      },
+      "Arm_C": {
+        "outcome": "abstain",
+        "precursors": [],
+        "T_C": null,
+        "exact": null,
+        "recall": null,
+        "abs_dT": null,
+        "admissible": null
+      },
+      "Arm_D": {
+        "outcome": "recommendation",
+        "precursors": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "T_C": 749.0,
+        "exact": true,
+        "recall": 1.0,
+        "abs_dT": 350.8499999999999,
+        "admissible": true
+      }
+    }
+  ],
+  "component_contributions": {
+    "precursor_expert_contribution": {
+      "exact_match_all_delta_B_minus_A": 0.5,
+      "exact_match_recs_delta_B_minus_A": 0.3849,
+      "precursor_recall_delta_B_minus_A": 0.3839,
+      "summary": "Effect of adding the ML precursor selection expert to the LLM."
+    },
+    "physics_checks_contribution": {
+      "admissibility_delta_C_minus_A": 0.4444,
+      "abstention_rate_delta_C_minus_A": 0.2333,
+      "balance_failures_prevented": 1,
+      "summary": "Effect of physical evaluation and feedback on route safety and consistency."
+    },
+    "deliberative_loop_contribution": {
+      "exact_match_all_delta_D_minus_B": -0.0334,
+      "admissibility_delta_D_minus_B": 0.25,
+      "summary": "Effect of full iterative planning combining precursor expert, physics tools, and revision."
+    }
+  }
+}

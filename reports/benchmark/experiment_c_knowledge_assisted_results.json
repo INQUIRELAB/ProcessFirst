@@ -1,0 +1,1717 @@
+{
+  "summary": {
+    "experiment": "Experiment C: Knowledge-Assisted Synthesis Planning",
+    "planning_mode": "MODE_B_PHYSICS_PLUS_MECHANISM_TRANSFER",
+    "total_targets": 30,
+    "n_recommended": 30,
+    "coverage": 1.0,
+    "exact_precursor_match_count": 19,
+    "exact_precursor_match_rate": 0.6333333333333333,
+    "mean_precursor_recall": 0.7972222222222222,
+    "physical_admissibility_rate": 0.8666666666666667,
+    "stoichiometric_balance_rate": 1.0,
+    "atmosphere_soundness_rate": 0.8666666666666667,
+    "containment_soundness_rate": 1.0,
+    "temperature_MAE_C": 177.97333333333336,
+    "temperature_within_150C_rate": 0.5333333333333333,
+    "temperature_within_20pct_rate": 0.6666666666666666,
+    "authentic_free_energy_computed_count": 6,
+    "analogue_knowledge_selected_count": 25,
+    "reference_doi_leakage_count": 0
+  },
+  "detailed_results": [
+    {
+      "qid": "ab000",
+      "target": "V0.5Fe1Co1Ni2Mo0.2",
+      "family": "other",
+      "truth_precursors": [
+        "Co",
+        "Fe",
+        "Mo",
+        "Ni",
+        "V"
+      ],
+      "predicted_precursors": [
+        "Co",
+        "Fe",
+        "Mo",
+        "Ni",
+        "V"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Al2VCr2Fe55Co6Si2Ni8B5Mo4(P3C2)3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 903.9,
+      "truth_T_C": 600.0,
+      "T_error_C": 303.9,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1007/s13204-022-02716-y",
+          "target": "Al2VCr2Fe55Co6Si2Ni8B5Mo4(P3C2)3",
+          "temperature_C": null,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Al2VCr2Fe55Co6Si2Ni8B5Mo4(P3C2)3 (DOI: 10.1007/s13204-022-02716-y, T=None \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 7.343793153762817
+    },
+    {
+      "qid": "ab001",
+      "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Na2CO3",
+        "Nb2O5",
+        "TiO2"
+      ],
+      "predicted_precursors": [
+        "BaCO3",
+        "Na2CO3",
+        "Nb2O5",
+        "TiO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_SrMoO4",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 950.0,
+      "truth_T_C": 1179.85,
+      "T_error_C": 229.8499999999999,
+      "within_150C": false,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/0022-4596(72)90184-7",
+          "target": "SrMoO4",
+          "citation": "L. H. Brixner et al., J. Solid State Chem. 5, 247 (1972)",
+          "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+          "shared_features": [
+            "Compatible redox environment (reducing_h2_ar) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "volatility": {
+              "volatile_target_elements": [
+                "Na"
+              ],
+              "source_containment": "open_flow",
+              "issue": "Target contains volatile elements (Na) not present in source mechanism; requires closed containment or sacrificial bed."
+            },
+            "temperature_scaling": {
+              "source_nominal_T_C": 1100.0,
+              "source_Tammann_T_C": 1174.8,
+              "target_Tammann_T_C": 1101.8,
+              "recommended_shift_C": -73.0,
+              "recommended_target_T_C": 1027.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Ba0.2Na0.8Ti0.2Nb0.8O3 (T_melt \u2248 2477 \u00b0C [element upper bound (Nb Tm=2750 K)], T_Tammann \u2248 1102 \u00b0C) vs SrMoO4 (T_melt \u2248 2623 \u00b0C [element upper bound (Mo Tm=2896 K)], T_Tammann \u2248 1175 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.6335299015045166
+    },
+    {
+      "qid": "ab002",
+      "target": "ScSb",
+      "family": "other",
+      "truth_precursors": [
+        "Sb",
+        "Sc"
+      ],
+      "predicted_precursors": [
+        "Sb",
+        "Sc"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "RECIPE_TRANSFORMER",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1074.4,
+      "truth_T_C": 750.0,
+      "T_error_C": 324.4000000000001,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": -213.04,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "CALCULATED_SUPPORT_ONLY",
+      "claim_source_match": "THEORETICALLY_SUPPORTED_ROUTE",
+      "literature_citations": [],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.219245672225952
+    },
+    {
+      "qid": "ab003",
+      "target": "KVPO4F",
+      "family": "oxide",
+      "truth_precursors": [
+        "KF",
+        "VPO4"
+      ],
+      "predicted_precursors": [
+        "KF",
+        "VPO4"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_K1V1P1O4.36F0.64",
+      "decision": "recommend",
+      "physically_admissible": false,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": false,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 670.0,
+      "truth_T_C": 750.0,
+      "T_error_C": 80.0,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": -70.16,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/aenm.201801591",
+          "target": "K1V1P1O4.36F0.64",
+          "temperature_C": 750.0,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue K1V1P1O4.36F0.64 (DOI: 10.1002/aenm.201801591, T=750.0 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.647143602371216
+    },
+    {
+      "qid": "ab004",
+      "target": "CrTe3",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Cr",
+        "Te"
+      ],
+      "predicted_precursors": [
+        "Cr",
+        "Te"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Cr0.04Ge0.94Sb2Te4",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 879.4,
+      "truth_T_C": 850.0,
+      "T_error_C": 29.399999999999977,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": -112.43,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/zaac.201500574",
+          "target": "Cr0.04Ge0.94Sb2Te4",
+          "temperature_C": 900.0,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Cr0.04Ge0.94Sb2Te4 (DOI: 10.1002/zaac.201500574, T=900.0 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.3055782318115234
+    },
+    {
+      "qid": "ab005",
+      "target": "Ti1Fe0.5Se2",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Fe",
+        "TiSe2"
+      ],
+      "predicted_precursors": [
+        "Fe",
+        "Se",
+        "Ti"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.5,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Ti0.02Fe1Se1",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 1039.5,
+      "truth_T_C": 1000.0,
+      "T_error_C": 39.5,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.ssc.2014.10.027",
+          "target": "Ti0.02Fe1Se1",
+          "temperature_C": null,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Ti0.02Fe1Se1 (DOI: 10.1016/j.ssc.2014.10.027, T=None \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.3361666202545166
+    },
+    {
+      "qid": "ab006",
+      "target": "Ta1.5Ti0.75Ni0.75O6",
+      "family": "oxide",
+      "truth_precursors": [
+        "NiO",
+        "Ta2O5",
+        "TiO2"
+      ],
+      "predicted_precursors": [
+        "NiO",
+        "Ta2O5",
+        "TiO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_NaNbO3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1118.1,
+      "truth_T_C": 1150.0,
+      "T_error_C": 31.90000000000009,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.jeurceramsoc.2014.01.035",
+          "target": "NaNbO3",
+          "citation": "J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014)",
+          "transfer_verdict": "TRANSFER_PHYSICALLY_PLAUSIBLE",
+          "shared_features": [
+            "Compatible redox environment (air) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1260.0,
+              "source_Tammann_T_C": 1101.8,
+              "target_Tammann_T_C": 1371.8,
+              "recommended_shift_C": 270.0,
+              "recommended_target_T_C": 1530.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Ta1.5Ti0.75Ni0.75O6 (T_melt \u2248 3017 \u00b0C [element upper bound (Ta Tm=3290 K)], T_Tammann \u2248 1372 \u00b0C) vs NaNbO3 (T_melt \u2248 2477 \u00b0C [element upper bound (Nb Tm=2750 K)], T_Tammann \u2248 1102 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.536107301712036
+    },
+    {
+      "qid": "ab007",
+      "target": "KLi2CO3F",
+      "family": "oxide",
+      "truth_precursors": [
+        "K2CO3",
+        "Li2CO3",
+        "LiF"
+      ],
+      "predicted_precursors": [
+        "KF",
+        "Li2CO3"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.3333333333333333,
+      "candidate_source": "RECIPE_TRANSFORMER",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 850.0,
+      "truth_T_C": 600.0,
+      "T_error_C": 250.0,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "UNRESOLVED_DATA",
+      "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+      "literature_citations": [],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.5125315189361572
+    },
+    {
+      "qid": "ab008",
+      "target": "NaMgSi2O5F",
+      "family": "oxide",
+      "truth_precursors": [
+        "MgO",
+        "NaF",
+        "SiO2"
+      ],
+      "predicted_precursors": [
+        "MgO",
+        "NaF",
+        "SiO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_NaLiMg2Si4(O5F)2",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1194.5,
+      "truth_T_C": 620.0,
+      "T_error_C": 574.5,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.mseb.2012.01.007",
+          "target": "NaLiMg2Si4(O5F)2",
+          "temperature_C": null,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue NaLiMg2Si4(O5F)2 (DOI: 10.1016/j.mseb.2012.01.007, T=None \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.2729251384735107
+    },
+    {
+      "qid": "ab009",
+      "target": "Li1Mg0.9Zn0.1P1O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "Mg5H12C4O19",
+        "PH6NO4",
+        "ZnO"
+      ],
+      "predicted_precursors": [
+        "Li2CO3",
+        "MgCO3",
+        "ZnC2O4",
+        "NH4H2PO4"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.5,
+      "candidate_source": "CHEMICAL_REASONING_PHOSPHATE_DECOMPOSITION",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 819.6,
+      "truth_T_C": 850.0,
+      "T_error_C": 30.399999999999977,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "UNRESOLVED_DATA",
+      "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+      "literature_citations": [],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.0325822830200195
+    },
+    {
+      "qid": "ab010",
+      "target": "Ho1Mn0.45Fe0.55O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "Fe3O4",
+        "Ho2O3",
+        "MnO2"
+      ],
+      "predicted_precursors": [
+        "FeO",
+        "Ho2O3",
+        "MnO"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.3333333333333333,
+      "candidate_source": "MECHANISM_TRANSFER_BaTiO3",
+      "decision": "recommend",
+      "physically_admissible": false,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": false,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1205.6,
+      "truth_T_C": 1099.85,
+      "T_error_C": 105.75,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1111/j.1151-2916.1979.tb19077.x",
+          "target": "BaTiO3",
+          "citation": "H. Nishiyama et al., J. Am. Ceram. Soc. 62, 538 (1979)",
+          "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+          "shared_features": [],
+          "differences": {
+            "redox": {
+              "source_atmosphere": "air",
+              "target_requirement": "reducing_H2_Ar",
+              "issue": "Target contains sensitive low-valent cations (Requires mixed valence stabilized under forming gas (reducing 5% H2/Ar)); source air atmosphere will over-oxidize the target."
+            },
+            "temperature_scaling": {
+              "source_nominal_T_C": 1200.0,
+              "source_Tammann_T_C": 675.9,
+              "target_Tammann_T_C": 632.4,
+              "recommended_shift_C": -43.5,
+              "recommended_target_T_C": 1156.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Ho1Mn0.45Fe0.55O3 (T_melt \u2248 1538 \u00b0C [element upper bound (Fe Tm=1811 K)], T_Tammann \u2248 632 \u00b0C) vs BaTiO3 (T_melt \u2248 1625 \u00b0C [experimental table (get_precursor_melting_point_K)], T_Tammann \u2248 676 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.0722265243530273
+    },
+    {
+      "qid": "ab011",
+      "target": "MnFe2Sn",
+      "family": "other",
+      "truth_precursors": [
+        "Fe",
+        "Mn",
+        "Sn"
+      ],
+      "predicted_precursors": [
+        "Fe",
+        "Mn",
+        "Sn"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Mn2.8Fe0.2Sn1C1",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 872.2,
+      "truth_T_C": 800.0,
+      "T_error_C": 72.20000000000005,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.jallcom.2020.154548",
+          "target": "Mn2.8Fe0.2Sn1C1",
+          "temperature_C": 799.85,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Mn2.8Fe0.2Sn1C1 (DOI: 10.1016/j.jallcom.2020.154548, T=799.85 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.7657299041748047
+    },
+    {
+      "qid": "ab012",
+      "target": "LaAl15Rh4",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "La",
+        "Rh"
+      ],
+      "predicted_precursors": [
+        "Al",
+        "La",
+        "Rh"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_La2(Al3Rh)3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1104.5,
+      "truth_T_C": 600.0,
+      "T_error_C": 504.5,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1007/s10909-013-0907-5",
+          "target": "La2(Al3Rh)3",
+          "temperature_C": null,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue La2(Al3Rh)3 (DOI: 10.1007/s10909-013-0907-5, T=None \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.321040630340576
+    },
+    {
+      "qid": "ab013",
+      "target": "Mn1.5Al1.5O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al2O3",
+        "Mn2O3"
+      ],
+      "predicted_precursors": [
+        "Al2O3",
+        "MnO"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.5,
+      "candidate_source": "MECHANISM_TRANSFER_BaTiO3",
+      "decision": "recommend",
+      "physically_admissible": false,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": false,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1245.7,
+      "truth_T_C": 1200.0,
+      "T_error_C": 45.700000000000045,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1111/j.1151-2916.1979.tb19077.x",
+          "target": "BaTiO3",
+          "citation": "H. Nishiyama et al., J. Am. Ceram. Soc. 62, 538 (1979)",
+          "transfer_verdict": "TRANSFER_PHYSICALLY_PLAUSIBLE",
+          "shared_features": [
+            "Compatible redox environment (air) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1200.0,
+              "source_Tammann_T_C": 675.9,
+              "target_Tammann_T_C": 486.4,
+              "recommended_shift_C": -189.5,
+              "recommended_target_T_C": 1010.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Mn1.5Al1.5O4 (T_melt \u2248 1246 \u00b0C [element upper bound (Mn Tm=1519 K)], T_Tammann \u2248 486 \u00b0C) vs BaTiO3 (T_melt \u2248 1625 \u00b0C [experimental table (get_precursor_melting_point_K)], T_Tammann \u2248 676 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.0338780879974365
+    },
+    {
+      "qid": "ab014",
+      "target": "Ge12Te13",
+      "family": "selenide_telluride",
+      "truth_precursors": [
+        "Ge",
+        "Te"
+      ],
+      "predicted_precursors": [
+        "Ge",
+        "Te"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Ge4TeSe3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 977.0,
+      "truth_T_C": 950.0,
+      "T_error_C": 27.0,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/adfm.201902332",
+          "target": "Ge4TeSe3",
+          "temperature_C": 1100.0,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Ge4TeSe3 (DOI: 10.1002/adfm.201902332, T=1100.0 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.4206252098083496
+    },
+    {
+      "qid": "ab015",
+      "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+      "family": "oxide",
+      "truth_precursors": [
+        "Eu2O3",
+        "Gd2O3",
+        "La2O3",
+        "Nd2O3",
+        "Sm2O3",
+        "ZrO2"
+      ],
+      "predicted_precursors": [
+        "EuO",
+        "Gd2O3",
+        "La2O3",
+        "Nd2O3",
+        "Sm2O3",
+        "ZrO2"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.8333333333333334,
+      "candidate_source": "MECHANISM_TRANSFER_BaTiO3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1488.9,
+      "truth_T_C": 1600.0,
+      "T_error_C": 111.09999999999991,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1111/j.1151-2916.1979.tb19077.x",
+          "target": "BaTiO3",
+          "citation": "H. Nishiyama et al., J. Am. Ceram. Soc. 62, 538 (1979)",
+          "transfer_verdict": "TRANSFER_PHYSICALLY_PLAUSIBLE",
+          "shared_features": [
+            "Compatible redox environment (air) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1200.0,
+              "source_Tammann_T_C": 675.9,
+              "target_Tammann_T_C": 790.9,
+              "recommended_shift_C": 115.0,
+              "recommended_target_T_C": 1315.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7 (T_melt \u2248 1855 \u00b0C [element upper bound (Zr Tm=2128 K)], T_Tammann \u2248 791 \u00b0C) vs BaTiO3 (T_melt \u2248 1625 \u00b0C [experimental table (get_precursor_melting_point_K)], T_Tammann \u2248 676 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.477069139480591
+    },
+    {
+      "qid": "ab016",
+      "target": "YbGdSi",
+      "family": "other",
+      "truth_precursors": [
+        "Gd",
+        "Si",
+        "Yb"
+      ],
+      "predicted_precursors": [
+        "Gd",
+        "Si",
+        "Yb"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Yb30Gd14.5Ti0.5Si1",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1085.0,
+      "truth_T_C": 1200.0,
+      "T_error_C": 115.0,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1088/2053-1591/ac6fbc",
+          "target": "Yb30Gd14.5Ti0.5Si1",
+          "temperature_C": 900.0,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Yb30Gd14.5Ti0.5Si1 (DOI: 10.1088/2053-1591/ac6fbc, T=900.0 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.450798988342285
+    },
+    {
+      "qid": "ab017",
+      "target": "Li1.4Al0.4Ge1.6P3O12",
+      "family": "oxide",
+      "truth_precursors": [
+        "Al(HO)3",
+        "GeO2",
+        "Li2CO3",
+        "PH6NO4"
+      ],
+      "predicted_precursors": [
+        "Al2O3",
+        "GeO2",
+        "Li2CO3",
+        "PH8(NO2)2"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.5,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Li1.5Al0.5Ge1.5P3O12",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1255.9,
+      "truth_T_C": 900.0,
+      "T_error_C": 355.9000000000001,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/adfm.202001444",
+          "target": "Li1.5Al0.5Ge1.5P3O12",
+          "temperature_C": 1350.0,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Li1.5Al0.5Ge1.5P3O12 (DOI: 10.1002/adfm.202001444, T=1350.0 \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.1943259239196777
+    },
+    {
+      "qid": "ab018",
+      "target": "Sn4Pt",
+      "family": "other",
+      "truth_precursors": [
+        "Pt",
+        "Sn"
+      ],
+      "predicted_precursors": [
+        "Pt",
+        "Sn"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "KNOWLEDGE_ANALOGUE_Sn2Pt",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 753.7,
+      "truth_T_C": 600.0,
+      "T_error_C": 153.70000000000005,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": -108.92,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "LITERATURE_SUPPORTED_CONDITIONS",
+      "claim_source_match": "RELATED_EXPERIMENTAL_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.cattod.2012.07.044",
+          "target": "Sn2Pt",
+          "temperature_C": null,
+          "atmosphere": null,
+          "is_analog_transfer": true,
+          "notes": "Adapted from chemical analogue Sn2Pt (DOI: 10.1016/j.cattod.2012.07.044, T=None \u00b0C)"
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.016061782836914
+    },
+    {
+      "qid": "ab019",
+      "target": "Ho(AlC)3",
+      "family": "other",
+      "truth_precursors": [
+        "Al",
+        "C",
+        "Ho"
+      ],
+      "predicted_precursors": [
+        "Al",
+        "C",
+        "Ho"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "RECIPE_TRANSFORMER",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1277.1,
+      "truth_T_C": 1499.85,
+      "T_error_C": 222.75,
+      "within_150C": false,
+      "within_20pct": true,
+      "delta_G_kJ_mol": -201.91,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "CALCULATED_SUPPORT_ONLY",
+      "claim_source_match": "THEORETICALLY_SUPPORTED_ROUTE",
+      "literature_citations": [],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.39812970161438
+    },
+    {
+      "qid": "ab020",
+      "target": "Nb18W16O93",
+      "family": "oxide",
+      "truth_precursors": [
+        "Nb2O5",
+        "WO3"
+      ],
+      "predicted_precursors": [
+        "Nb2O5",
+        "WO3"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_SrMoO4",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1020.6,
+      "truth_T_C": 1199.85,
+      "T_error_C": 179.2499999999999,
+      "within_150C": false,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/0022-4596(72)90184-7",
+          "target": "SrMoO4",
+          "citation": "L. H. Brixner et al., J. Solid State Chem. 5, 247 (1972)",
+          "transfer_verdict": "TRANSFER_PHYSICALLY_PLAUSIBLE",
+          "shared_features": [
+            "Compatible redox environment (reducing_h2_ar) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1100.0,
+              "source_Tammann_T_C": 1174.8,
+              "target_Tammann_T_C": 1574.3,
+              "recommended_shift_C": 399.5,
+              "recommended_target_T_C": 1500.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Nb18W16O93 (T_melt \u2248 3422 \u00b0C [element upper bound (W Tm=3695 K)], T_Tammann \u2248 1574 \u00b0C) vs SrMoO4 (T_melt \u2248 2623 \u00b0C [element upper bound (Mo Tm=2896 K)], T_Tammann \u2248 1175 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 5.3409576416015625
+    },
+    {
+      "qid": "ab021",
+      "target": "Ti2Ag(PO4)3",
+      "family": "oxide",
+      "truth_precursors": [
+        "AgNO3",
+        "PH9(NO2)2",
+        "TiO2"
+      ],
+      "predicted_precursors": [
+        "AgC2O4",
+        "TiO2",
+        "NH4H2PO4"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.3333333333333333,
+      "candidate_source": "CHEMICAL_REASONING_PHOSPHATE_DECOMPOSITION",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 849.6,
+      "truth_T_C": 900.0,
+      "T_error_C": 50.39999999999998,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "UNRESOLVED_DATA",
+      "claim_source_match": "UNVERIFIED_HYPOTHESIS",
+      "literature_citations": [],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.82114577293396
+    },
+    {
+      "qid": "ab022",
+      "target": "Cs2Ti6O13",
+      "family": "oxide",
+      "truth_precursors": [
+        "Cs2CO3",
+        "TiO2"
+      ],
+      "predicted_precursors": [
+        "Cs2CO3",
+        "TiO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_NaNbO3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1005.1,
+      "truth_T_C": 1299.85,
+      "T_error_C": 294.7499999999999,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/j.jeurceramsoc.2014.01.035",
+          "target": "NaNbO3",
+          "citation": "J. Koruza & B. Mali\u010d, J. Eur. Ceram. Soc. 34, 1955 (2014)",
+          "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+          "shared_features": [
+            "Compatible redox environment (air) preserves target cation oxidation states.",
+            "Both source and target manage volatile species (Cs) via controlled containment."
+          ],
+          "differences": {
+            "alkali_volatility_scaling": "Cs+ has significantly higher vapor pressure than Na+ at sintering temperatures; requires ~50-80 \u00b0C lower sintering temperature or higher sacrificial packing density.",
+            "temperature_scaling": {
+              "source_nominal_T_C": 1260.0,
+              "source_Tammann_T_C": 1101.8,
+              "target_Tammann_T_C": 697.4,
+              "recommended_shift_C": -404.4,
+              "recommended_target_T_C": 856.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Cs2Ti6O13 (T_melt \u2248 1668 \u00b0C [element upper bound (Ti Tm=1941 K)], T_Tammann \u2248 697 \u00b0C) vs NaNbO3 (T_melt \u2248 2477 \u00b0C [element upper bound (Nb Tm=2750 K)], T_Tammann \u2248 1102 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.4950528144836426
+    },
+    {
+      "qid": "ab023",
+      "target": "Li2Mo0.1W0.9O4",
+      "family": "oxide",
+      "truth_precursors": [
+        "Li2CO3",
+        "MoO3",
+        "WO3"
+      ],
+      "predicted_precursors": [
+        "Li2CO3",
+        "MoO2",
+        "WO2"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.3333333333333333,
+      "candidate_source": "MECHANISM_TRANSFER_SrMoO4",
+      "decision": "recommend",
+      "physically_admissible": false,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": false,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 781.7,
+      "truth_T_C": 720.0,
+      "T_error_C": 61.700000000000045,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/0022-4596(72)90184-7",
+          "target": "SrMoO4",
+          "citation": "L. H. Brixner et al., J. Solid State Chem. 5, 247 (1972)",
+          "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+          "shared_features": [
+            "Compatible redox environment (reducing_h2_ar) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "volatility": {
+              "volatile_target_elements": [
+                "Li"
+              ],
+              "source_containment": "open_flow",
+              "issue": "Target contains volatile elements (Li) not present in source mechanism; requires closed containment or sacrificial bed."
+            },
+            "temperature_scaling": {
+              "source_nominal_T_C": 1100.0,
+              "source_Tammann_T_C": 1174.8,
+              "target_Tammann_T_C": 1574.3,
+              "recommended_shift_C": 399.5,
+              "recommended_target_T_C": 1500.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Li2Mo0.1W0.9O4 (T_melt \u2248 3422 \u00b0C [element upper bound (W Tm=3695 K)], T_Tammann \u2248 1574 \u00b0C) vs SrMoO4 (T_melt \u2248 2623 \u00b0C [element upper bound (Mo Tm=2896 K)], T_Tammann \u2248 1175 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.1370739936828613
+    },
+    {
+      "qid": "ab024",
+      "target": "BaLaMnFeO6",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Fe2O3",
+        "La2O3",
+        "MnO2"
+      ],
+      "predicted_precursors": [
+        "BaCO3",
+        "Fe2O3",
+        "La2O3",
+        "MnO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_SrMoO4",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1226.4,
+      "truth_T_C": 1150.0,
+      "T_error_C": 76.40000000000009,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1016/0022-4596(72)90184-7",
+          "target": "SrMoO4",
+          "citation": "L. H. Brixner et al., J. Solid State Chem. 5, 247 (1972)",
+          "transfer_verdict": "TRANSFER_PHYSICALLY_PLAUSIBLE",
+          "shared_features": [
+            "Compatible redox environment (reducing_h2_ar) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1100.0,
+              "source_Tammann_T_C": 1174.8,
+              "target_Tammann_T_C": 632.4,
+              "recommended_shift_C": -542.4,
+              "recommended_target_T_C": 558.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: BaLaMnFeO6 (T_melt \u2248 1538 \u00b0C [element upper bound (Fe Tm=1811 K)], T_Tammann \u2248 632 \u00b0C) vs SrMoO4 (T_melt \u2248 2623 \u00b0C [element upper bound (Mo Tm=2896 K)], T_Tammann \u2248 1175 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.595052480697632
+    },
+    {
+      "qid": "ab025",
+      "target": "CsLiCrS2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "CrS",
+        "Cs",
+        "Li",
+        "S"
+      ],
+      "predicted_precursors": [
+        "Cr",
+        "Cs",
+        "Li",
+        "S"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.75,
+      "candidate_source": "MECHANISM_TRANSFER_CuInS2",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 850.0,
+      "truth_T_C": 919.85,
+      "T_error_C": 69.85000000000002,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/crat.201300229",
+          "target": "CuInS2",
+          "citation": "S. Mehdaoui et al., Cryst. Res. Technol. 48, 229 (2013)",
+          "transfer_verdict": "TRANSFER_SUPPORTED_BY_EVIDENCE",
+          "shared_features": [
+            "Compatible redox environment (vacuum) preserves target cation oxidation states.",
+            "Both source and target manage volatile species (Cs, Li, S) via controlled containment."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1120.0,
+              "source_Tammann_T_C": 405.7,
+              "target_Tammann_T_C": 816.9,
+              "recommended_shift_C": 411.2,
+              "recommended_target_T_C": 1531.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: CsLiCrS2 (T_melt \u2248 1907 \u00b0C [element upper bound (Cr Tm=2180 K)], T_Tammann \u2248 817 \u00b0C) vs CuInS2 (T_melt \u2248 1085 \u00b0C [element upper bound (Cu Tm=1358 K)], T_Tammann \u2248 406 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 3.176300287246704
+    },
+    {
+      "qid": "ab026",
+      "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+      "family": "oxide",
+      "truth_precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "K2CO3",
+        "TiO2",
+        "ZrO2"
+      ],
+      "predicted_precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "K2CO3",
+        "TiO2",
+        "ZrO2"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_BaTiO3",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "air",
+      "predicted_containment": "open_flow",
+      "pred_primary_T_C": 1008.0,
+      "truth_T_C": 1250.0,
+      "T_error_C": 242.0,
+      "within_150C": false,
+      "within_20pct": true,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1111/j.1151-2916.1979.tb19077.x",
+          "target": "BaTiO3",
+          "citation": "H. Nishiyama et al., J. Am. Ceram. Soc. 62, 538 (1979)",
+          "transfer_verdict": "TRANSFER_REQUIRES_ADAPTATION",
+          "shared_features": [
+            "Compatible redox environment (air) preserves target cation oxidation states."
+          ],
+          "differences": {
+            "volatility": {
+              "volatile_target_elements": [
+                "K",
+                "Bi"
+              ],
+              "source_containment": "open_flow",
+              "issue": "Target contains volatile elements (K, Bi) not present in source mechanism; requires closed containment or sacrificial bed."
+            },
+            "temperature_scaling": {
+              "source_nominal_T_C": 1200.0,
+              "source_Tammann_T_C": 675.9,
+              "target_Tammann_T_C": 790.9,
+              "recommended_shift_C": 115.0,
+              "recommended_target_T_C": 1315.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3 (T_melt \u2248 1855 \u00b0C [element upper bound (Zr Tm=2128 K)], T_Tammann \u2248 791 \u00b0C) vs BaTiO3 (T_melt \u2248 1625 \u00b0C [experimental table (get_precursor_melting_point_K)], T_Tammann \u2248 676 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "calcination",
+        "powder_calcination",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.5242090225219727
+    },
+    {
+      "qid": "ab027",
+      "target": "Ba4FeAgS6",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Ag",
+        "Ba",
+        "Fe",
+        "S"
+      ],
+      "predicted_precursors": [
+        "Ag",
+        "Ba",
+        "Fe",
+        "S"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_CuInS2",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 1012.9,
+      "truth_T_C": 749.85,
+      "T_error_C": 263.04999999999995,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/crat.201300229",
+          "target": "CuInS2",
+          "citation": "S. Mehdaoui et al., Cryst. Res. Technol. 48, 229 (2013)",
+          "transfer_verdict": "TRANSFER_SUPPORTED_BY_EVIDENCE",
+          "shared_features": [
+            "Compatible redox environment (vacuum) preserves target cation oxidation states.",
+            "Both source and target manage volatile species (S) via controlled containment."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1120.0,
+              "source_Tammann_T_C": 405.7,
+              "target_Tammann_T_C": 632.4,
+              "recommended_shift_C": 226.7,
+              "recommended_target_T_C": 1347.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Ba4FeAgS6 (T_melt \u2248 1538 \u00b0C [element upper bound (Fe Tm=1811 K)], T_Tammann \u2248 632 \u00b0C) vs CuInS2 (T_melt \u2248 1085 \u00b0C [element upper bound (Cu Tm=1358 K)], T_Tammann \u2248 406 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.719325304031372
+    },
+    {
+      "qid": "ab028",
+      "target": "Zn(InS2)2",
+      "family": "sulfide",
+      "truth_precursors": [
+        "In2S3",
+        "ZnS"
+      ],
+      "predicted_precursors": [
+        "In",
+        "S",
+        "Zn"
+      ],
+      "exact_match": false,
+      "precursor_recall": 0.0,
+      "candidate_source": "MECHANISM_TRANSFER_CuInS2",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 875.0,
+      "truth_T_C": 732.0,
+      "T_error_C": 143.0,
+      "within_150C": true,
+      "within_20pct": true,
+      "delta_G_kJ_mol": -544.37,
+      "scientific_status": "THERMODYNAMICALLY_FAVORABLE",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/crat.201300229",
+          "target": "CuInS2",
+          "citation": "S. Mehdaoui et al., Cryst. Res. Technol. 48, 229 (2013)",
+          "transfer_verdict": "TRANSFER_SUPPORTED_BY_EVIDENCE",
+          "shared_features": [
+            "Compatible redox environment (vacuum) preserves target cation oxidation states.",
+            "Both source and target manage volatile species (Zn, S) via controlled containment.",
+            "Target is thermodynamically stable or near hull (Ehull = 0.000 eV/atom)."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1120.0,
+              "source_Tammann_T_C": 405.7,
+              "target_Tammann_T_C": 73.2,
+              "recommended_shift_C": -332.5,
+              "recommended_target_T_C": 788.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Zn(InS2)2 (T_melt \u2248 420 \u00b0C [element upper bound (Zn Tm=693 K)], T_Tammann \u2248 73 \u00b0C) vs CuInS2 (T_melt \u2248 1085 \u00b0C [element upper bound (Cu Tm=1358 K)], T_Tammann \u2248 406 \u00b0C)."
+            }
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.6021218299865723
+    },
+    {
+      "qid": "ab029",
+      "target": "Nb0.25Cu3.1Sn0.9S4",
+      "family": "sulfide",
+      "truth_precursors": [
+        "Cu",
+        "Nb",
+        "S",
+        "Sn"
+      ],
+      "predicted_precursors": [
+        "Cu",
+        "Nb",
+        "S",
+        "Sn"
+      ],
+      "exact_match": true,
+      "precursor_recall": 1.0,
+      "candidate_source": "MECHANISM_TRANSFER_CuInS2",
+      "decision": "recommend",
+      "physically_admissible": true,
+      "stoichiometrically_balanced": true,
+      "atmosphere_sound": true,
+      "containment_sound": true,
+      "predicted_atmosphere": "inert_argon",
+      "predicted_containment": "sealed_ampoule",
+      "pred_primary_T_C": 748.5,
+      "truth_T_C": 1099.85,
+      "T_error_C": 351.3499999999999,
+      "within_150C": false,
+      "within_20pct": false,
+      "delta_G_kJ_mol": null,
+      "scientific_status": "INSUFFICIENT_PHYSICAL_DATA",
+      "evidence_status": "TRANSFERRED_MECHANISTIC_ANALOGY",
+      "claim_source_match": "MODEL_ADAPTED_PRECEDENT",
+      "literature_citations": [
+        {
+          "doi": "10.1002/crat.201300229",
+          "target": "CuInS2",
+          "citation": "S. Mehdaoui et al., Cryst. Res. Technol. 48, 229 (2013)",
+          "transfer_verdict": "TRANSFER_SUPPORTED_BY_EVIDENCE",
+          "shared_features": [
+            "Compatible redox environment (vacuum) preserves target cation oxidation states.",
+            "Both source and target manage volatile species (S) via controlled containment."
+          ],
+          "differences": {
+            "temperature_scaling": {
+              "source_nominal_T_C": 1120.0,
+              "source_Tammann_T_C": 405.7,
+              "target_Tammann_T_C": 1101.8,
+              "recommended_shift_C": 696.1,
+              "recommended_target_T_C": 1816.0,
+              "explanation": "Tammann temperature shift derived from refractory melting scales: Nb0.25Cu3.1Sn0.9S4 (T_melt \u2248 2477 \u00b0C [element upper bound (Nb Tm=2750 K)], T_Tammann \u2248 1102 \u00b0C) vs CuInS2 (T_melt \u2248 1085 \u00b0C [element upper bound (Cu Tm=1358 K)], T_Tammann \u2248 406 \u00b0C)."
+            },
+            "materials_project": "0 K DFT ground state entry unavailable; thermodynamic feasibility unvalidated at DFT level."
+          },
+          "is_analog_transfer": true
+        }
+      ],
+      "leakage_detected": false,
+      "stage_names": [
+        "pre_reaction_soak",
+        "synthesis_reaction",
+        "controlled_cooling"
+      ],
+      "execution_time_s": 2.286205530166626
+    }
+  ]
+}

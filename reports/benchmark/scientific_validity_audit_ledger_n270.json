@@ -1,0 +1,4416 @@
+[
+  {
+    "cid": "pos_001",
+    "target": "Ba2Li0.12Nd0.96Nb4Fe1O15",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.12.179."
+  },
+  {
+    "cid": "pos_002",
+    "target": "BaEu2ZnO5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2020.121489."
+  },
+  {
+    "cid": "pos_003",
+    "target": "Ba0.85Ca0.15Zr0.05Ti0.95O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmat.2021.08.006."
+  },
+  {
+    "cid": "pos_004",
+    "target": "Na1Zr0.05Ti0.2Mn0.3Ni0.45O2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.157533."
+  },
+  {
+    "cid": "pos_005",
+    "target": "GdMn2O5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1674-1056/28/2/027502."
+  },
+  {
+    "cid": "pos_006",
+    "target": "Li1.2Ti0.4Mn0.4O2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D0TA03358H."
+  },
+  {
+    "cid": "pos_007",
+    "target": "Ba1Nb3.6O10",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.154306."
+  },
+  {
+    "cid": "pos_008",
+    "target": "La0.04Zr0.552Ti0.08Sn0.368Pb0.94O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1111/jace.16878."
+  },
+  {
+    "cid": "pos_009",
+    "target": "Na0.67Ti0.15Mn0.52Ni0.33O2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmst.2020.06.055."
+  },
+  {
+    "cid": "pos_010",
+    "target": "Ba12Nb9SbO36",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2022.06.240."
+  },
+  {
+    "cid": "pos_011",
+    "target": "Ba2SrGaO4F",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2019.05.024."
+  },
+  {
+    "cid": "pos_012",
+    "target": "Ba1La1Sc0.1In0.9O4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1134/S1023193521080127."
+  },
+  {
+    "cid": "pos_013",
+    "target": "LiMoPO6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C9DT03451J."
+  },
+  {
+    "cid": "pos_014",
+    "target": "Ca6.25V7Pb4.25O28",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ssi.2020.115518."
+  },
+  {
+    "cid": "pos_015",
+    "target": "K0.12Na0.54Nb4Ag0.34As1O13",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.solidstatesciences.2022.107106."
+  },
+  {
+    "cid": "pos_016",
+    "target": "Zn0.96Cu0.04Mo1O4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2023.169348."
+  },
+  {
+    "cid": "pos_017",
+    "target": "Sr0.95Ti1Bi0.05O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1007/s10854-023-10039-z."
+  },
+  {
+    "cid": "pos_018",
+    "target": "La0.9Nd0.1Gd1Zr2O7",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.05.305."
+  },
+  {
+    "cid": "pos_019",
+    "target": "Li3.2Si0.2P0.8O4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2TA07825B."
+  },
+  {
+    "cid": "pos_020",
+    "target": "YVSnBi2O9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2020.07.270."
+  },
+  {
+    "cid": "pos_021",
+    "target": "Ti0.97Nb2Zn1Ge0.03O8",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2020.09.008."
+  },
+  {
+    "cid": "pos_022",
+    "target": "Ti0.01Mo0.99O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2022.08.244."
+  },
+  {
+    "cid": "pos_023",
+    "target": "Gd2.88Ho0.03Tm0.09Al2Ga3O12",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jcrysgro.2022.126948."
+  },
+  {
+    "cid": "pos_024",
+    "target": "BaGa2Fe10O19",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.168483."
+  },
+  {
+    "cid": "pos_025",
+    "target": "Ba3Y2O6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2022.06.198."
+  },
+  {
+    "cid": "pos_026",
+    "target": "K2Sr(PO3)4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C9DT02842K."
+  },
+  {
+    "cid": "pos_027",
+    "target": "Sr0.2Ca0.1La0.5Pr0.2Mn1O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.154292."
+  },
+  {
+    "cid": "pos_028",
+    "target": "La0.75Gd0.25Fe1O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2022.02.271."
+  },
+  {
+    "cid": "pos_029",
+    "target": "Ba0.95Ca0.045Zr0.12Ti0.875Sn0.01O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2023.01.051."
+  },
+  {
+    "cid": "pos_030",
+    "target": "Na3.89Ca0.67Ti0.77Al0.23P3O12",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.molstruc.2023.135129."
+  },
+  {
+    "cid": "pos_031",
+    "target": "Pr2Mo2O9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C9DT01192G."
+  },
+  {
+    "cid": "pos_032",
+    "target": "Ca0.5Pr0.5Mn0.9V0.1O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.167738."
+  },
+  {
+    "cid": "pos_033",
+    "target": "Mg0.75Nb1.5Bi1.5O6.75",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2021.07.187."
+  },
+  {
+    "cid": "pos_034",
+    "target": "Sm0.08Sc0.03Fe0.97Bi0.92O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.03.132."
+  },
+  {
+    "cid": "pos_035",
+    "target": "Na0.1Sr9.8Eu0.1P6O24F2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.151906."
+  },
+  {
+    "cid": "pos_036",
+    "target": "Li6.4La3Zr1.6Ta0.4O12",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jpowsour.2020.228379."
+  },
+  {
+    "cid": "pos_037",
+    "target": "Rb2Mo3O10",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2022.122953."
+  },
+  {
+    "cid": "pos_038",
+    "target": "Ca0.37La0.43Ti0.94Ni0.06O3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.apcatb.2019.117950."
+  },
+  {
+    "cid": "pos_039",
+    "target": "YbNb(PbO3)2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.matpr.2020.05.743."
+  },
+  {
+    "cid": "pos_040",
+    "target": "K0.55W1O3.275",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ssc.2020.114107."
+  },
+  {
+    "cid": "pos_041",
+    "target": "Sr0.1Ca0.6La0.6Fe12.4Co0.4O19",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/2053-1591/ab89da."
+  },
+  {
+    "cid": "pos_042",
+    "target": "Ce7Nd3Ta2O23.5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2019.12.136."
+  },
+  {
+    "cid": "pos_043",
+    "target": "Li0.35Ti0.15Mn0.05Zn0.3Fe2.15O4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.05.102."
+  },
+  {
+    "cid": "pos_044",
+    "target": "Eu0.005Y0.995Br1O1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/5.0049826."
+  },
+  {
+    "cid": "pos_045",
+    "target": "Ba0.37Nb2Pb0.63O6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/1.5067243."
+  },
+  {
+    "cid": "pos_046",
+    "target": "Zn1.7In1Cu1.3S4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D1DT03218F."
+  },
+  {
+    "cid": "pos_047",
+    "target": "K3Re(PS4)2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2022.100885."
+  },
+  {
+    "cid": "pos_048",
+    "target": "SrLiSbS3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2DT01698B."
+  },
+  {
+    "cid": "pos_049",
+    "target": "In2Ag2GeS6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2QI00795A."
+  },
+  {
+    "cid": "pos_050",
+    "target": "CuBiPdS3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.04.120."
+  },
+  {
+    "cid": "pos_051",
+    "target": "Zn0.6Cd0.4Cu2Sn1S4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1367-2630/ac8b9f."
+  },
+  {
+    "cid": "pos_052",
+    "target": "Li6.96Si1.71Sn1.55P0.8S12",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ssi.2020.115458."
+  },
+  {
+    "cid": "pos_053",
+    "target": "Cu3Sb1S3.25",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C8TC05301D."
+  },
+  {
+    "cid": "pos_054",
+    "target": "Sr(BiS2)2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2022.123250."
+  },
+  {
+    "cid": "pos_055",
+    "target": "MnCu2SnS4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1134/S0020168521100034."
+  },
+  {
+    "cid": "pos_056",
+    "target": "La6Cd0.75Ga2S11.5Cl2.5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D0CE01852J."
+  },
+  {
+    "cid": "pos_057",
+    "target": "MnCu2GeS4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D1DT02535J."
+  },
+  {
+    "cid": "pos_058",
+    "target": "Na2Ga4S7",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2DT00295G."
+  },
+  {
+    "cid": "pos_059",
+    "target": "Ag2SnS3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jcrysgro.2020.125967."
+  },
+  {
+    "cid": "pos_060",
+    "target": "Ag8GeS6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jpcs.2022.110828."
+  },
+  {
+    "cid": "pos_061",
+    "target": "Ba7(Fe3S7)2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1007/s10948-021-05829-7."
+  },
+  {
+    "cid": "pos_062",
+    "target": "Na10Sn(SbS6)2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2020.127692."
+  },
+  {
+    "cid": "pos_063",
+    "target": "Cu1.9Sn0.38Ge0.62S3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D1SE00914A."
+  },
+  {
+    "cid": "pos_064",
+    "target": "Ba2FeS3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.157839."
+  },
+  {
+    "cid": "pos_065",
+    "target": "Ce3Ge2S8I",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2019.03.034."
+  },
+  {
+    "cid": "pos_066",
+    "target": "Cu13.5Sb4S13",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2021.100590."
+  },
+  {
+    "cid": "pos_067",
+    "target": "Li6.5Ge0.5Sb0.5S5I1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.apmt.2023.101770."
+  },
+  {
+    "cid": "pos_068",
+    "target": "Ta2Ni3S8",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2022.166752."
+  },
+  {
+    "cid": "pos_069",
+    "target": "Na3.1Ge0.1Sb0.9S4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2022.165229."
+  },
+  {
+    "cid": "pos_070",
+    "target": "K2Ba3Ge3S9Cl2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2021.162602."
+  },
+  {
+    "cid": "pos_071",
+    "target": "Mn1.06Te1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.nanoen.2020.105649."
+  },
+  {
+    "cid": "pos_072",
+    "target": "Zn0.04Ge0.9Bi0.06Te1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D0TA08700A."
+  },
+  {
+    "cid": "pos_073",
+    "target": "Cu3TeSe",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1007/s11669-023-01032-4."
+  },
+  {
+    "cid": "pos_074",
+    "target": "Cr4.8Te8",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1361-648X/abf388."
+  },
+  {
+    "cid": "pos_075",
+    "target": "Ge0.927Bi0.049Te1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1038/s41467-022-33330-9."
+  },
+  {
+    "cid": "pos_076",
+    "target": "Y0.015Cu0.01Bi1.985Te2.7Se0.3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2023.100986."
+  },
+  {
+    "cid": "pos_077",
+    "target": "Ba1Cu5.74Te6.54Se0.46",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C9DT01616C."
+  },
+  {
+    "cid": "pos_078",
+    "target": "Li4.37Ga0.89Sn0.24Se4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2DT02843C."
+  },
+  {
+    "cid": "pos_079",
+    "target": "SrZnSnSe4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2021.122092."
+  },
+  {
+    "cid": "pos_080",
+    "target": "MnBi4Te7",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1002/adma.202001815."
+  },
+  {
+    "cid": "pos_081",
+    "target": "Cu2SnTe3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jssc.2020.121566."
+  },
+  {
+    "cid": "pos_082",
+    "target": "Fe1.04Te1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jpcs.2019.109311."
+  },
+  {
+    "cid": "pos_083",
+    "target": "Sb0.03Te1Pb0.97",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2NR04419F."
+  },
+  {
+    "cid": "pos_084",
+    "target": "Er(CuTe)3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.mtphys.2020.100180."
+  },
+  {
+    "cid": "pos_085",
+    "target": "Co0.1Bi2Se3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1007/s10948-019-5006-7."
+  },
+  {
+    "cid": "pos_086",
+    "target": "Fe1.087Te1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.physb.2019.411875."
+  },
+  {
+    "cid": "pos_087",
+    "target": "Cd0.0384Cu0.08Sn0.8256Sb0.096Te0.96Se0.04",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2022.139916."
+  },
+  {
+    "cid": "pos_088",
+    "target": "Zn2In3Cu3Te8",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmat.2020.09.005."
+  },
+  {
+    "cid": "pos_089",
+    "target": "Bi0.42Sb1.58Te3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D0TA09795K."
+  },
+  {
+    "cid": "pos_090",
+    "target": "Bi0.005Te1Pb0.995",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/5.0013039."
+  },
+  {
+    "cid": "pos_091",
+    "target": "Nb0.9Bi1.2Se3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ssc.2020.114051."
+  },
+  {
+    "cid": "pos_092",
+    "target": "Cr0.91Sb0.1Te0.9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/5.0080124."
+  },
+  {
+    "cid": "pos_093",
+    "target": "Dy0.1Bi1.9Se3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1361-6463/ac128f."
+  },
+  {
+    "cid": "pos_094",
+    "target": "Zn0.02Sn0.68Te1Pb0.3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2020.155181."
+  },
+  {
+    "cid": "pos_095",
+    "target": "Fe1Te0.5Se0.45Br0.05",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.152683."
+  },
+  {
+    "cid": "pos_096",
+    "target": "Sr3Fe2F12",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2020.166516."
+  },
+  {
+    "cid": "pos_097",
+    "target": "SrFeF5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/5.0139748."
+  },
+  {
+    "cid": "pos_098",
+    "target": "Li3InCl6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1007/s12598-021-01804-2."
+  },
+  {
+    "cid": "pos_099",
+    "target": "Cs2BaBr4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.radmeas.2020.106260."
+  },
+  {
+    "cid": "pos_100",
+    "target": "Cs4PbI6",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jlumin.2023.119701."
+  },
+  {
+    "cid": "pos_101",
+    "target": "Cs3Cu2I5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.cej.2021.129223."
+  },
+  {
+    "cid": "pos_102",
+    "target": "BaMnF4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2019.165782."
+  },
+  {
+    "cid": "pos_103",
+    "target": "Cs3ZnCl5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.35848/1347-4065/ab9655."
+  },
+  {
+    "cid": "pos_104",
+    "target": "Fe3Pb5F19",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jmmm.2021.168540."
+  },
+  {
+    "cid": "pos_105",
+    "target": "Cs3Bi2I9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jhazmat.2020.123279."
+  },
+  {
+    "cid": "pos_106",
+    "target": "Re0.1B2Os0.9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2019.04.202."
+  },
+  {
+    "cid": "pos_107",
+    "target": "Mg17Al3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.06.221."
+  },
+  {
+    "cid": "pos_108",
+    "target": "U3Ni3Sb4",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1063/1.5128593."
+  },
+  {
+    "cid": "pos_109",
+    "target": "Ti2.4Al1Mo0.6C2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.ceramint.2021.05.276."
+  },
+  {
+    "cid": "pos_110",
+    "target": "GeB2Mo5",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1361-6668/abdf3e."
+  },
+  {
+    "cid": "pos_111",
+    "target": "Mn3Zn0.5Sn0.5C1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.mtcomm.2022.104459."
+  },
+  {
+    "cid": "pos_112",
+    "target": "Mg2V(NiSb)3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D2TA04593A."
+  },
+  {
+    "cid": "pos_113",
+    "target": "Mg1Co1.5Ni1.5C1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jallcom.2019.153621."
+  },
+  {
+    "cid": "pos_114",
+    "target": "TiAlZnFeNi",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.vacuum.2023.111878."
+  },
+  {
+    "cid": "pos_115",
+    "target": "Nb0.8Co1Sb1",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D0NR04957C."
+  },
+  {
+    "cid": "pos_116",
+    "target": "EuSnP",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/C9DT00449A."
+  },
+  {
+    "cid": "pos_117",
+    "target": "Al1Cr0.1B1Mo0.9",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.jeurceramsoc.2022.10.075."
+  },
+  {
+    "cid": "pos_118",
+    "target": "Zr2NiP2",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1016/j.cplett.2022.139896."
+  },
+  {
+    "cid": "pos_119",
+    "target": "Ag17Pd3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1039/D1CP05046J."
+  },
+  {
+    "cid": "pos_120",
+    "target": "ErIn3",
+    "original_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audited_reference_label": "EXPERIMENTALLY_SUPPORTED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Published solid-state ceramic route from DOI 10.1088/1361-648X/ad0674."
+  },
+  {
+    "cid": "neg_001",
+    "target": "Ba2Li0.12Nd0.96Nb4Fe1O15",
+    "precursors": [
+      "Fe2O3",
+      "Li2CO3",
+      "Nb2O5",
+      "Nd2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_002",
+    "target": "BaEu2ZnO5",
+    "precursors": [
+      "Eu2O3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaO' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_003",
+    "target": "Ba0.85Ca0.15Zr0.05Ti0.95O3",
+    "precursors": [
+      "CaCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_004",
+    "target": "Na1Zr0.05Ti0.2Mn0.3Ni0.45O2",
+    "precursors": [
+      "Na2CO3",
+      "NiO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'MnO2' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Mn']."
+  },
+  {
+    "cid": "neg_005",
+    "target": "GdMn2O5",
+    "precursors": [
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Gd2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Gd"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Gd']."
+  },
+  {
+    "cid": "neg_006",
+    "target": "Li1.2Ti0.4Mn0.4O2",
+    "precursors": [
+      "Mn2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Li2O' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Li"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Li']."
+  },
+  {
+    "cid": "neg_007",
+    "target": "Ba1Nb3.6O10",
+    "precursors": [
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_008",
+    "target": "La0.04Zr0.552Ti0.08Sn0.368Pb0.94O3",
+    "precursors": [
+      "Pb3O4",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'La2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "La"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['La']."
+  },
+  {
+    "cid": "neg_009",
+    "target": "Na0.67Ti0.15Mn0.52Ni0.33O2",
+    "precursors": [
+      "NaCO3",
+      "NiO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'MnO2' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Mn']."
+  },
+  {
+    "cid": "neg_010",
+    "target": "Ba12Nb9SbO36",
+    "precursors": [
+      "Nb2O5",
+      "Sb2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_011",
+    "target": "Ba2SrGaO4F",
+    "precursors": [
+      "Ga2O3",
+      "SrCO3",
+      "SrF2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_012",
+    "target": "Ba1La1Sc0.1In0.9O4",
+    "precursors": [
+      "In2O3",
+      "La2O3",
+      "Sc2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_013",
+    "target": "LiMoPO6",
+    "precursors": [
+      "MoO3",
+      "PH6NO4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Li2CO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Li"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Li']."
+  },
+  {
+    "cid": "neg_014",
+    "target": "Ca6.25V7Pb4.25O28",
+    "precursors": [
+      "PbO",
+      "V2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'CaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ca"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ca']."
+  },
+  {
+    "cid": "neg_015",
+    "target": "K0.12Na0.54Nb4Ag0.34As1O13",
+    "precursors": [
+      "As2O5",
+      "K2CO3",
+      "Na2CO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'AgNO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ag"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ag']."
+  },
+  {
+    "cid": "neg_016",
+    "target": "Zn0.96Cu0.04Mo1O4",
+    "precursors": [
+      "MoO3",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'CuO' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Cu']."
+  },
+  {
+    "cid": "neg_017",
+    "target": "Sr0.95Ti1Bi0.05O3",
+    "precursors": [
+      "SrCO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Bi2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Bi']."
+  },
+  {
+    "cid": "neg_018",
+    "target": "La0.9Nd0.1Gd1Zr2O7",
+    "precursors": [
+      "La2O3",
+      "Nd2O3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Gd2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Gd"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Gd']."
+  },
+  {
+    "cid": "neg_019",
+    "target": "Li3.2Si0.2P0.8O4",
+    "precursors": [
+      "PH9(NO2)2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Li2CO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Li"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Li']."
+  },
+  {
+    "cid": "neg_020",
+    "target": "YVSnBi2O9",
+    "precursors": [
+      "SnO2",
+      "V2O5",
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Bi2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Bi']."
+  },
+  {
+    "cid": "neg_021",
+    "target": "Ti0.97Nb2Zn1Ge0.03O8",
+    "precursors": [
+      "Nb2O5",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'GeO2' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ge"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ge']."
+  },
+  {
+    "cid": "neg_022",
+    "target": "Ti0.01Mo0.99O3",
+    "precursors": [
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'MoO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mo"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Mo']."
+  },
+  {
+    "cid": "neg_023",
+    "target": "Gd2.88Ho0.03Tm0.09Al2Ga3O12",
+    "precursors": [
+      "Ga2O3",
+      "Gd2O3",
+      "Ho2O3",
+      "Tm2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Al2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Al"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Al']."
+  },
+  {
+    "cid": "neg_024",
+    "target": "BaGa2Fe10O19",
+    "precursors": [
+      "Fe2O3",
+      "Ga2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_025",
+    "target": "Ba3Y2O6",
+    "precursors": [
+      "Y2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_026",
+    "target": "K2Sr(PO3)4",
+    "precursors": [
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'K2CO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "K"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['K']."
+  },
+  {
+    "cid": "neg_027",
+    "target": "Sr0.2Ca0.1La0.5Pr0.2Mn1O3",
+    "precursors": [
+      "La2O3",
+      "MnO2",
+      "Pr6O11",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'CaCO3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ca"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ca']."
+  },
+  {
+    "cid": "neg_028",
+    "target": "La0.75Gd0.25Fe1O3",
+    "precursors": [
+      "Gd2O3",
+      "La2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Fe2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Fe']."
+  },
+  {
+    "cid": "neg_029",
+    "target": "Ba0.95Ca0.045Zr0.12Ti0.875Sn0.01O3",
+    "precursors": [
+      "CaO",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'BaO' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Ba']."
+  },
+  {
+    "cid": "neg_030",
+    "target": "Na3.89Ca0.67Ti0.77Al0.23P3O12",
+    "precursors": [
+      "CaCO3",
+      "Na2CO3",
+      "PH9(NO2)2",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "STOICHIOMETRIC_DEFICIT",
+    "intended_description": "Omitted essential precursor 'Al2O3' leaving required cation unsupplied.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_STOICHIOMETRIC_DEFICIT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Al"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Legitimate stoichiometric negative: missing essential element(s) ['Al']."
+  },
+  {
+    "cid": "neg_031",
+    "target": "Pr2Mo2O9",
+    "precursors": [
+      "MoO3",
+      "Pr2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_032",
+    "target": "Ca0.5Pr0.5Mn0.9V0.1O3",
+    "precursors": [
+      "CaCO3",
+      "MnO2",
+      "Pr6O11",
+      "V2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_033",
+    "target": "Mg0.75Nb1.5Bi1.5O6.75",
+    "precursors": [
+      "Bi2O3",
+      "MgO",
+      "Nb2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_034",
+    "target": "Sm0.08Sc0.03Fe0.97Bi0.92O3",
+    "precursors": [
+      "Bi2O3",
+      "Fe2O3",
+      "Sc2O3",
+      "Sm2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_035",
+    "target": "Na0.1Sr9.8Eu0.1P6O24F2",
+    "precursors": [
+      "Eu2O3",
+      "H5NF2",
+      "NaF",
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_GAS_BOUNDARY_CONTRADICTION",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [],
+    "confounding_factor": "NONTRIVIAL_PHYSICAL_CONSTRAINT",
+    "audit_notes": "Reaction strictly requires environmental reactant: []."
+  },
+  {
+    "cid": "neg_036",
+    "target": "Li6.4La3Zr1.6Ta0.4O12",
+    "precursors": [
+      "La2O3",
+      "LiH3O2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_GAS_BOUNDARY_CONTRADICTION",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [],
+    "confounding_factor": "NONTRIVIAL_PHYSICAL_CONSTRAINT",
+    "audit_notes": "Reaction strictly requires environmental reactant: []."
+  },
+  {
+    "cid": "neg_037",
+    "target": "Rb2Mo3O10",
+    "precursors": [
+      "MoO3",
+      "Rb2CO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_038",
+    "target": "Ca0.37La0.43Ti0.94Ni0.06O3",
+    "precursors": [
+      "CaCO3",
+      "La2O3",
+      "NiH18(NO6)3",
+      "TiO2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_039",
+    "target": "YbNb(PbO3)2",
+    "precursors": [
+      "Nb2O5",
+      "PbO",
+      "Yb2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_040",
+    "target": "K0.55W1O3.275",
+    "precursors": [
+      "K2CO3",
+      "WO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_041",
+    "target": "Sr0.1Ca0.6La0.6Fe12.4Co0.4O19",
+    "precursors": [
+      "CaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "La2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_042",
+    "target": "Ce7Nd3Ta2O23.5",
+    "precursors": [
+      "CeO2",
+      "Nd2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_043",
+    "target": "Li0.35Ti0.15Mn0.05Zn0.3Fe2.15O4",
+    "precursors": [
+      "Fe2O3",
+      "Li2CO3",
+      "Mn3O4",
+      "TiO2",
+      "ZnO"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_044",
+    "target": "Eu0.005Y0.995Br1O1",
+    "precursors": [
+      "Eu2O3",
+      "H4BrN",
+      "Y2O3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_GAS_BOUNDARY_CONTRADICTION",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [],
+    "confounding_factor": "NONTRIVIAL_PHYSICAL_CONSTRAINT",
+    "audit_notes": "Reaction strictly requires environmental reactant: []."
+  },
+  {
+    "cid": "neg_045",
+    "target": "Ba0.37Nb2Pb0.63O6",
+    "precursors": [
+      "BaCO3",
+      "Nb2O5",
+      "PbO"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified oxide synthesis in sealed vacuum ampoule without environmental oxygen supply.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_046",
+    "target": "Zn1.7In1Cu1.3S4",
+    "precursors": [
+      "Cu",
+      "In",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_047",
+    "target": "K3Re(PS4)2",
+    "precursors": [
+      "K",
+      "P",
+      "Re2S3",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_048",
+    "target": "SrLiSbS3",
+    "precursors": [
+      "Li",
+      "S",
+      "Sb",
+      "Sr"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_049",
+    "target": "In2Ag2GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "In",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_050",
+    "target": "CuBiPdS3",
+    "precursors": [
+      "Bi",
+      "Cu",
+      "Pd",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_051",
+    "target": "Zn0.6Cd0.4Cu2Sn1S4",
+    "precursors": [
+      "Cd",
+      "Cu",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_052",
+    "target": "Li6.96Si1.71Sn1.55P0.8S12",
+    "precursors": [
+      "Li2S",
+      "P2S5",
+      "SiS2",
+      "SnS2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_053",
+    "target": "Cu3Sb1S3.25",
+    "precursors": [
+      "Cu",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_054",
+    "target": "Sr(BiS2)2",
+    "precursors": [
+      "Bi",
+      "S",
+      "Sr"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_055",
+    "target": "MnCu2SnS4",
+    "precursors": [
+      "Cu",
+      "MnSn",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_056",
+    "target": "La6Cd0.75Ga2S11.5Cl2.5",
+    "precursors": [
+      "CdS",
+      "Ga2S3",
+      "La2S3",
+      "LaCl3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_057",
+    "target": "MnCu2GeS4",
+    "precursors": [
+      "Cu",
+      "Ge",
+      "Mn",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_058",
+    "target": "Na2Ga4S7",
+    "precursors": [
+      "Ga",
+      "Na",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_059",
+    "target": "Ag2SnS3",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_060",
+    "target": "Ag8GeS6",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "S"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "ATMOSPHERIC_GAS_BOUNDARY",
+    "intended_description": "Specified non-oxide chalcogenide/halide synthesis in open air, exposing to atmospheric oxygen.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "STRONG_PHYSICAL_RISK",
+    "audit_category": "BALANCED_UNDER_SPECIFIED_CONDITIONS",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "missing_elements": [],
+    "confounding_factor": "NO_CONSERVATION_DEFECT",
+    "audit_notes": "Reaction is stoichiometrically self-contained (zero O2 consumed). Sealed vacuum represents reduction risk, not a proven elemental impossibility."
+  },
+  {
+    "cid": "neg_061",
+    "target": "Ba7(Fe3S7)2",
+    "precursors": [
+      "Fe2O3",
+      "Fe",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'BaS'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ba']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_062",
+    "target": "Na10Sn(SbS6)2",
+    "precursors": [
+      "Fe2O3",
+      "S",
+      "Sb",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'Na2S'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Na"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Na']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_063",
+    "target": "Cu1.9Sn0.38Ge0.62S3",
+    "precursors": [
+      "Fe2O3",
+      "GeS2",
+      "S",
+      "SnS2"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'Cu2S'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_064",
+    "target": "Ba2FeS3",
+    "precursors": [
+      "Fe2O3",
+      "FeS"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'BaS'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ba']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_065",
+    "target": "Ce3Ge2S8I",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "I",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Ce'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ce"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ce']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_066",
+    "target": "Cu13.5Sb4S13",
+    "precursors": [
+      "CaCO3",
+      "S",
+      "Sb"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cu'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_067",
+    "target": "Li6.5Ge0.5Sb0.5S5I1",
+    "precursors": [
+      "Fe2O3",
+      "Li2S",
+      "LiI",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'GeS2'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ge"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ge']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_068",
+    "target": "Ta2Ni3S8",
+    "precursors": [
+      "CaCO3",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Ni'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ni']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_069",
+    "target": "Na3.1Ge0.1Sb0.9S4",
+    "precursors": [
+      "Fe2O3",
+      "Na2H18SO9",
+      "S",
+      "Sb2S3"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'GeS2'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ge"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ge']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_070",
+    "target": "K2Ba3Ge3S9Cl2",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "KCl",
+      "S"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Ba'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ba']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_071",
+    "target": "Mn1.06Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Mn'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Mn']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_072",
+    "target": "Zn0.04Ge0.9Bi0.06Te1",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_073",
+    "target": "Cu3TeSe",
+    "precursors": [
+      "CaCO3",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cu'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_074",
+    "target": "Cr4.8Te8",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cr'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cr"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cr']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_075",
+    "target": "Ge0.927Bi0.049Te1",
+    "precursors": [
+      "CaCO3",
+      "Ge",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_076",
+    "target": "Y0.015Cu0.01Bi1.985Te2.7Se0.3",
+    "precursors": [
+      "CaCO3",
+      "Cu",
+      "Se",
+      "Te",
+      "Y"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_077",
+    "target": "Ba1Cu5.74Te6.54Se0.46",
+    "precursors": [
+      "CaCO3",
+      "Cu",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Ba'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ba']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_078",
+    "target": "Li4.37Ga0.89Sn0.24Se4",
+    "precursors": [
+      "CaCO3",
+      "Li2Se",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Ga'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ga"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Ga']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_079",
+    "target": "SrZnSnSe4",
+    "precursors": [
+      "Fe2O3",
+      "SnSe",
+      "SrSe",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'Se'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "PROVEN_CONTRADICTION",
+    "audit_category": "GENUINE_VALENCY_CONTRADICTION",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [],
+    "confounding_factor": "NONTRIVIAL_PHYSICAL_CONSTRAINT",
+    "audit_notes": "Precursors satisfy elemental presence but cannot balance target valency without secondary phase."
+  },
+  {
+    "cid": "neg_080",
+    "target": "MnBi4Te7",
+    "precursors": [
+      "CaCO3",
+      "Mn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_081",
+    "target": "Cu2SnTe3",
+    "precursors": [
+      "CaCO3",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cu'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_082",
+    "target": "Fe1.04Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Fe'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Fe']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_083",
+    "target": "Sb0.03Te1Pb0.97",
+    "precursors": [
+      "CaCO3",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Pb'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Pb"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Pb']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_084",
+    "target": "Er(CuTe)3",
+    "precursors": [
+      "CaCO3",
+      "Er",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cu'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_085",
+    "target": "Co0.1Bi2Se3",
+    "precursors": [
+      "Fe2O3",
+      "Co"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'Fe2O3' in place of 'Bi2Se3'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi",
+      "Se"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi', 'Se']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_086",
+    "target": "Fe1.087Te1",
+    "precursors": [
+      "CaCO3",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Fe'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Fe']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_087",
+    "target": "Cd0.0384Cu0.08Sn0.8256Sb0.096Te0.96Se0.04",
+    "precursors": [
+      "CaCO3",
+      "Cu2Se",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cd'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cd"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cd']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_088",
+    "target": "Zn2In3Cu3Te8",
+    "precursors": [
+      "CaCO3",
+      "In",
+      "Te",
+      "Zn"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Cu'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Cu']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_089",
+    "target": "Bi0.42Sb1.58Te3",
+    "precursors": [
+      "CaCO3",
+      "Sb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_090",
+    "target": "Bi0.005Te1Pb0.995",
+    "precursors": [
+      "CaCO3",
+      "Pb",
+      "Te"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "INCOMPATIBLE_CATION_VALENCY",
+    "intended_description": "Substituted incompatible precursor 'CaCO3' in place of 'Bi'.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed valency test, but missing target element(s) ['Bi']. Confounded by stoichiometry."
+  },
+  {
+    "cid": "neg_091",
+    "target": "Nb0.9Bi1.2Se3",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi",
+      "Se",
+      "Nb"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Bi', 'Se', 'Nb']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_092",
+    "target": "Cr0.91Sb0.1Te0.9",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Te",
+      "Cr",
+      "Sb"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Te', 'Cr', 'Sb']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_093",
+    "target": "Dy0.1Bi1.9Se3",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Bi",
+      "Se",
+      "Dy"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Bi', 'Se', 'Dy']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_094",
+    "target": "Zn0.02Sn0.68Te1Pb0.3",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Te",
+      "Pb",
+      "Zn",
+      "Sn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Te', 'Pb', 'Zn', 'Sn']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_095",
+    "target": "Fe1Te0.5Se0.45Br0.05",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Br",
+      "Se",
+      "Te",
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Br', 'Se', 'Te', 'Fe']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_096",
+    "target": "Sr3Fe2F12",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "F",
+      "Sr",
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['F', 'Sr', 'Fe']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_097",
+    "target": "SrFeF5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "F",
+      "Sr",
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['F', 'Sr', 'Fe']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_098",
+    "target": "Li3InCl6",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cl",
+      "In",
+      "Li"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Cl', 'In', 'Li']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_099",
+    "target": "Cs2BaBr4",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Br",
+      "Cs",
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Br', 'Cs', 'Ba']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_100",
+    "target": "Cs4PbI6",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "I",
+      "Cs",
+      "Pb"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['I', 'Cs', 'Pb']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_101",
+    "target": "Cs3Cu2I5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "I",
+      "Cs",
+      "Cu"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['I', 'Cs', 'Cu']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_102",
+    "target": "BaMnF4",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mn",
+      "F",
+      "Ba"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Mn', 'F', 'Ba']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_103",
+    "target": "Cs3ZnCl5",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Cl",
+      "Cs",
+      "Zn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['Cl', 'Cs', 'Zn']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_104",
+    "target": "Fe3Pb5F19",
+    "precursors": [
+      "SiO2",
+      "Pt"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['SiO2', 'Pt'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "F",
+      "Pb",
+      "Fe"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['F', 'Pb', 'Fe']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_105",
+    "target": "Cs3Bi2I9",
+    "precursors": [
+      "Al2O3",
+      "Au"
+    ],
+    "atmosphere": "vacuum",
+    "containment": "sealed_ampoule",
+    "intended_category": "THERMODYNAMIC_IMPOSSIBILITY",
+    "intended_description": "Proposed non-spontaneous reduction using noble metal precursors ['Al2O3', 'Au'].",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "I",
+      "Bi",
+      "Cs"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed thermodynamic impossibility, but missing target elements ['I', 'Bi', 'Cs']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_106",
+    "target": "Re0.1B2Os0.9",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Os",
+      "B",
+      "Re"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Os', 'B', 'Re']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_107",
+    "target": "Mg17Al3",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Al",
+      "Mg"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Al', 'Mg']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_108",
+    "target": "U3Ni3Sb4",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni",
+      "Sb",
+      "U"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ni', 'Sb', 'U']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_109",
+    "target": "Ti2.4Al1Mo0.6C2",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Al",
+      "Mo",
+      "C",
+      "Ti"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Al', 'Mo', 'C', 'Ti']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_110",
+    "target": "GeB2Mo5",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "B",
+      "Mo",
+      "Ge"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['B', 'Mo', 'Ge']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_111",
+    "target": "Mn3Zn0.5Sn0.5C1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Mn",
+      "Zn",
+      "C"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Mn', 'Zn', 'C']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_112",
+    "target": "Mg2V(NiSb)3",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni",
+      "Mg",
+      "Sb",
+      "V"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ni', 'Mg', 'Sb', 'V']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_113",
+    "target": "Mg1Co1.5Ni1.5C1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni",
+      "Mg",
+      "C",
+      "Co"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ni', 'Mg', 'C', 'Co']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_114",
+    "target": "TiAlZnFeNi",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni",
+      "Al",
+      "Zn",
+      "Ti"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ni', 'Al', 'Zn', 'Ti']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_115",
+    "target": "Nb0.8Co1Sb1",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Co",
+      "Nb",
+      "Sb"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Co', 'Nb', 'Sb']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_116",
+    "target": "EuSnP",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Eu",
+      "P",
+      "Sn"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Eu', 'P', 'Sn']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_117",
+    "target": "Al1Cr0.1B1Mo0.9",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Al",
+      "B",
+      "Cr",
+      "Mo"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Al', 'B', 'Cr', 'Mo']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_118",
+    "target": "Zr2NiP2",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ni",
+      "P",
+      "Zr"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ni', 'P', 'Zr']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_119",
+    "target": "Ag17Pd3",
+    "precursors": [
+      "Se",
+      "Pb",
+      "SnCl2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['Se', 'Pb', 'SnCl2'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Ag",
+      "Pd"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Ag', 'Pd']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "neg_120",
+    "target": "ErIn3",
+    "precursors": [
+      "S",
+      "Fe",
+      "Bi2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "intended_category": "VOLATILITY_CONTAINMENT_CONFLICT",
+    "intended_description": "Volatile elemental/halide precursors ['S', 'Fe', 'Bi2O3'] heated to 1150 \u00b0C in open crucible.",
+    "original_reference_label": "PHYSICALLY_CONTRADICTED",
+    "audited_reference_label": "INVALID_TEST_CONSTRUCTION",
+    "audit_category": "CONFOUNDED_BY_MISSING_ELEMENT",
+    "is_stoichiometrically_balanced": false,
+    "is_gas_boundary_compliant": false,
+    "missing_elements": [
+      "Er",
+      "In"
+    ],
+    "confounding_factor": "TESTS_ONLY_STOICHIOMETRY",
+    "audit_notes": "Claimed volatility breach, but missing target elements ['Er', 'In']. Stoichiometrically unbalanceable."
+  },
+  {
+    "cid": "unres_001",
+    "target": "Co5Ge7",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Experimental phase stable at ~806-811 \u00b0C; static DFT 0 K Ehull = 0.568 eV/atom decomposes at 0 K."
+  },
+  {
+    "cid": "unres_002",
+    "target": "Sr3Nb2CoO9",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.jssc.2014.05.012): computed Ehull ~ 0.258 eV/atom. Complex B-site ordering and oxygen vacancy distribution"
+  },
+  {
+    "cid": "unres_003",
+    "target": "Ba3GaSe4Cl",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1021/acs.inorgchem.8b01234): computed Ehull ~ 0.219 eV/atom. Mixed anion chalcohalide with ambiguous site occupancy"
+  },
+  {
+    "cid": "unres_004",
+    "target": "AgBiTeSe",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1021/ja0638702): computed Ehull ~ 0.189 eV/atom. Disordered high-entropy rocksalt chalcogenide"
+  },
+  {
+    "cid": "unres_005",
+    "target": "Fe7S8",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1007/s00269-005-0012-3): computed Ehull ~ 0.126 eV/atom. Pyrrhotite non-stoichiometric vacancy ordered superstructures"
+  },
+  {
+    "cid": "unres_006",
+    "target": "FePS3",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1039/C8TC04314C): computed Ehull ~ 0.126 eV/atom. Layered thiophosphate with van der Waals gap and weak inter-layer bonding"
+  },
+  {
+    "cid": "unres_007",
+    "target": "LaMnO3",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0022-4596(81)90045-8): computed Ehull ~ 0.126 eV/atom. Jahn-Teller distorted perovskite with extensive cation/oxygen non-stoichiometry"
+  },
+  {
+    "cid": "unres_008",
+    "target": "LaFeSi",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.jallcom.2008.01.045): computed Ehull ~ 0.123 eV/atom. Ternary silicide near magnetic phase instability"
+  },
+  {
+    "cid": "unres_009",
+    "target": "CuGe2P3",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.jssc.2016.02.019): computed Ehull ~ 0.121 eV/atom. Defect chalcopyrite-derived tetrahedral pnictide"
+  },
+  {
+    "cid": "unres_010",
+    "target": "CoSe",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.jallcom.2010.04.112): computed Ehull ~ 0.121 eV/atom. NiAs-type hexagonal selenide with variable selenium non-stoichiometry"
+  },
+  {
+    "cid": "unres_011",
+    "target": "Li2FeS2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1021/cm048876p): computed Ehull ~ 0.116 eV/atom. Metastable anti-Ce2O2S structure synthesized at high temperature"
+  },
+  {
+    "cid": "unres_012",
+    "target": "BaCuSeF",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1021/ja037746z): computed Ehull ~ 0.112 eV/atom. Layered oxychalcogenide/halide with complex 2D charge transport"
+  },
+  {
+    "cid": "unres_013",
+    "target": "Mg8Al4Cu2Si7",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.intermet.2009.07.011): computed Ehull ~ 0.103 eV/atom. Quaternary intermetallic precipitation phase with variable site occupancy"
+  },
+  {
+    "cid": "unres_014",
+    "target": "Bi2Sn2O7",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1021/cm020942x): computed Ehull ~ 0.142 eV/atom. Metastable alpha/beta/gamma polymorphic transformations"
+  },
+  {
+    "cid": "unres_015",
+    "target": "FeSb2O4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.jssc.2005.10.015): computed Ehull ~ 0.138 eV/atom. Schafarzikite-type mixed-valence iron antimonite"
+  },
+  {
+    "cid": "unres_016",
+    "target": "Fe2TeO6",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/j.materresbull.2011.08.021): computed Ehull ~ 0.115 eV/atom. Trirutile tellurate with complex magnetic and oxidation equilibria"
+  },
+  {
+    "cid": "unres_017",
+    "target": "La2NiO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/S0167-2738(02)00453-9): computed Ehull ~ 0.110 eV/atom. K2NiF4-type oxide with large interstitial oxygen excess (La2NiO4+delta)"
+  },
+  {
+    "cid": "unres_018",
+    "target": "Pr2CuO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0921-4534(89)90123-5): computed Ehull ~ 0.118 eV/atom. T'-phase cuprate requiring sensitive post-annealing reduction"
+  },
+  {
+    "cid": "unres_019",
+    "target": "Nd2CuO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0038-1098(89)90342-9): computed Ehull ~ 0.114 eV/atom. Electron-doped parent cuprate with narrow phase stability window"
+  },
+  {
+    "cid": "unres_020",
+    "target": "Sm2CuO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0921-4534(90)90345-T): computed Ehull ~ 0.122 eV/atom. T'-phase cuprate with high convex hull energy in 0 K DFT"
+  },
+  {
+    "cid": "unres_021",
+    "target": "Eu2CuO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0921-4534(91)90456-M): computed Ehull ~ 0.128 eV/atom. Metastable square-planar coordinated cuprate phase"
+  },
+  {
+    "cid": "unres_022",
+    "target": "Gd2CuO4",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0921-4534(92)90567-N): computed Ehull ~ 0.135 eV/atom. Boundary member of lanthanide cuprate series"
+  },
+  {
+    "cid": "unres_023",
+    "target": "Y2Cu2O5",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0022-4596(89)90012-7): computed Ehull ~ 0.105 eV/atom. Blue cuprate phase with low-dimensional quantum spin interactions"
+  },
+  {
+    "cid": "unres_024",
+    "target": "Sr2CuO3",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1007/BF01323548): computed Ehull ~ 0.108 eV/atom. 1D spin-chain cuprate with corner-sharing CuO4 squares"
+  },
+  {
+    "cid": "unres_025",
+    "target": "Ca2CuO3",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1103/PhysRevB.56.R8499): computed Ehull ~ 0.112 eV/atom. Linear chain cuprate stabilized by alkaline earth coordination"
+  },
+  {
+    "cid": "unres_026",
+    "target": "SrCuO2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0022-4596(69)90012-4): computed Ehull ~ 0.115 eV/atom. Zig-zag chain cuprate unstable relative to disproportionation at 0 K"
+  },
+  {
+    "cid": "unres_027",
+    "target": "BaCuO2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0022-4596(77)90022-8): computed Ehull ~ 0.120 eV/atom. Giant cubic sphere complex with extensive Cu/O vacancy disorder"
+  },
+  {
+    "cid": "unres_028",
+    "target": "LiCoO2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0025-5408(80)90186-0): computed Ehull ~ 0.102 eV/atom. High-temperature layered R-3m polymorph vs low-temperature spinel"
+  },
+  {
+    "cid": "unres_029",
+    "target": "LiNiO2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/S0167-2738(97)00216-7): computed Ehull ~ 0.109 eV/atom. Jahn-Teller active layered oxide with off-stoichiometric Ni on Li sites"
+  },
+  {
+    "cid": "unres_030",
+    "target": "NaCoO2",
+    "original_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audited_reference_label": "SCIENTIFICALLY_UNRESOLVED",
+    "audit_category": "BENCHMARK_REFERENCE_STANDARD",
+    "is_stoichiometrically_balanced": true,
+    "is_gas_boundary_compliant": true,
+    "confounding_factor": null,
+    "audit_notes": "Literature phase (DOI 10.1016/0025-5408(73)90104-5): computed Ehull ~ 0.115 eV/atom. Non-stoichiometric sodium cobaltate with complex Na-ion order"
+  }
+]

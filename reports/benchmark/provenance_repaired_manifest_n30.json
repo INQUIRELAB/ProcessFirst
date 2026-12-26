@@ -1,0 +1,5830 @@
+[
+  {
+    "qid": "ab000",
+    "record_id": "B:47587",
+    "raw_id": 47587,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.actamat.2021.116982",
+    "publisher_title": "Mechanical properties and deformation mechanisms of a Ni2Co1Fe1V0.5Mo0.2 medium-entropy alloy at elevated temperatures",
+    "publisher_journal": "Acta Materialia",
+    "publisher_year": 2021,
+    "target": "V0.5Fe1Co1Ni2Mo0.2",
+    "target_raw": "Ni2Co1Fe1V0.5Mo0.2",
+    "family": "other",
+    "chemsys": "Co-Fe-Mo-Ni-V",
+    "literature_precursors": [
+      "Co",
+      "Fe",
+      "Mo",
+      "Ni",
+      "V"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Co + 1 Fe + 0.2 Mo + 2 Ni + 0.5 V == 1 Ni2Co1Fe1V0.5Mo0.2",
+    "synthesis_method": "arc_or_induction_melting",
+    "thermal_stages": [
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melted",
+        "subject": "High purity ( > 99.5 % ) Ni , Co , Fe and V Mo powders",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": 1.0,
+        "act_token": "heated",
+        "subject": "The boron nitride crucible",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "held",
+        "subject": "The liquid alloy",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "preheated",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "drops",
+        "subject": "the strain hardening capability",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "adding",
+        "subject": "This result",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "the cracks",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "globules",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melting",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 600.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Co + 1 Fe + 0.2 Mo + 2 Ni + 0.5 V == 1 Ni2Co1Fe1V0.5Mo0.2'; attributed primary synthesis_reaction at 600.0 \u00b0C.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Vacuum induction melting of medium-entropy alloy ingot; 600 \u00b0C is tensile test condition."
+    ]
+  },
+  {
+    "qid": "ab001",
+    "record_id": "B:49212",
+    "raw_id": 49212,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.matchemphys.2019.121794",
+    "publisher_title": "Evidence of the stable existence of a morphotropic phase boundary in the BaTiO3\u2013NaNbO3 system",
+    "publisher_journal": "Materials Chemistry and Physics",
+    "publisher_year": 2019,
+    "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+    "target_raw": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+    "family": "oxide",
+    "chemsys": "Ba-Na-Nb-O-Ti",
+    "literature_precursors": [
+      "BaCO3",
+      "Na2CO3",
+      "Nb2O5",
+      "TiO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.2 BaCO3 + 0.4 Na2CO3 + 0.4 Nb2O5 + 0.2 TiO2 == 1 Ba0.2Na0.8Ti0.2Nb0.8O3 + 0.6 CO2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Ba0.3Na0.7Ti0.3Nb0.7O3 ( BTNN30/70 ) and Ba0.2Na0.8Ti0.2Nb0.8O3 ( BTNN20/80 ) powders",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "processed",
+        "subject": "These powders",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milling",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 1179.85,
+        "temperature_range": null,
+        "time_h": 1.0,
+        "act_token": "calcined",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The total apparent density of the",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "Microstructural and chemical analysis",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "Structural characterizations",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "polished",
+        "subject": "Dielectric characterizations",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "performed",
+        "subject": "P \u00d7 E measurements",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1179.85,
+    "primary_stage_name": "calcination",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.2 BaCO3 + 0.4 Na2CO3 + 0.4 Nb2O5 + 0.2 TiO2 == 1 Ba0.2Na0.8Ti0.2Nb0.8O3 + 0.6 CO2'; attributed primary calcination at 1179.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1179.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab002",
+    "record_id": "B:49636",
+    "raw_id": 49636,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.optmat.2022.112466",
+    "publisher_title": "Spectral characteristics and electronic structure of semimetallic ScSb and YSb",
+    "publisher_journal": "Optical Materials",
+    "publisher_year": 2022,
+    "target": "ScSb",
+    "target_raw": "ScSb",
+    "family": "other",
+    "chemsys": "Sb-Sc",
+    "literature_precursors": [
+      "Sb",
+      "Sc"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Sb + 1 Sc == 1 ScSb",
+    "synthesis_method": "arc_or_induction_melting",
+    "thermal_stages": [
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melted",
+        "subject": "The high purity constituent elements ( 99.99 % )",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": 750.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "annealed",
+        "subject": "the melted ingots",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "extracted",
+        "subject": "Small values of the Fermi level DOS in ScSb and YSb",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "made",
+        "subject": "the dominant contribution to the optical conductivity of the studied compounds",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": null,
+    "primary_stage_name": null,
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "No valid synthesis heating stage with temperature recorded.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Arc-melted elemental ingots; 750 \u00b0C is post-solidification ingot annealing."
+    ]
+  },
+  {
+    "qid": "ab003",
+    "record_id": "B:30300",
+    "raw_id": 30300,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.ensm.2023.02.007",
+    "publisher_title": "Effects of cation and anion substitution in KVPO4F for K-ion batteries",
+    "publisher_journal": "Energy Storage Materials",
+    "publisher_year": 2023,
+    "target": "KVPO4F",
+    "target_raw": "KVPO4F",
+    "family": "oxide",
+    "chemsys": "F-K-O-P-V",
+    "literature_precursors": [
+      "KF",
+      "VPO4"
+    ],
+    "precursor_evidence_type": "extracted_precursors_list",
+    "balanced_reaction": null,
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "created",
+        "subject": "detours in the synthesis reaction pathways",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "reacted",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "y samples",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "V2O3 ( Sigma - Aldrich ) , Ti2O3 ( Sigma - Aldrich ) , NH4H2PO4 ( Alfa Aesar ) , and carbon black ( 5 wt% of the total mixture , Super P , Timcal )",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "V2O3 ( Sigma - Aldrich ) , Ti2O3 ( Sigma - Aldrich ) , NH4H2PO4 ( Alfa Aesar ) , and carbon black ( 5 wt% of the total mixture , Super P , Timcal )",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 350.0,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "treated",
+        "subject": "The powder mixture",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pelletized",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 650.0,
+        "temperature_range": null,
+        "time_h": 8.0,
+        "act_token": "sintered",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The stoichiometric KVPO4F",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "VPO4",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "The precursors",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 12.0,
+        "act_token": "milling",
+        "subject": "The precursors",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The precursors",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pelletized",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 750.0,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "sintered",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "the VPO4",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pelletized",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 650.0,
+        "temperature_range": null,
+        "time_h": 8.0,
+        "act_token": "sintered",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "as more Ti content",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "X - ray absorption near - edge structure ( XANES ) spectra associated with the V and Ti K - edges",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "addition",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "the pre - edge peaks associated with all the",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "a solid solution of KVPO4F1 yOy",
+        "provenance_path": "B:conditions_forDOI[24]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "extracted",
+        "subject": "K",
+        "provenance_path": "B:conditions_forDOI[25]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "we",
+        "provenance_path": "B:conditions_forDOI[26]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "-",
+        "subject": "precursor set ( 1 )",
+        "provenance_path": "B:conditions_forDOI[27]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "precursor set ( 1 )",
+        "provenance_path": "B:conditions_forDOI[28]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heating",
+        "subject": "KF",
+        "provenance_path": "B:conditions_forDOI[29]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 400.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heating",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[30]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "reacted",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[31]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heating",
+        "subject": "this VPO4 phase",
+        "provenance_path": "B:conditions_forDOI[32]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixing",
+        "subject": "KF",
+        "provenance_path": "B:conditions_forDOI[33]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "we",
+        "provenance_path": "B:conditions_forDOI[34]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 750.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "Conditions pooled across publication without reaction-specific isolation (5 candidate synthesis operations detected).",
+    "eligibility_status": "VERIFIED_MATERIAL_ONLY",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Material verified from publication, but conditions pooled across paper (5 potential heating stages). Reaction-level isolation insufficient."
+    ]
+  },
+  {
+    "qid": "ab004",
+    "record_id": "B:30926",
+    "raw_id": 30926,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1088/1361-648x/ab73a7",
+    "publisher_title": "Single crystal growth and ferromagnetism of Cr-doped Sb\n                    <sub>4</sub>\n                    Te\n                    <sub>3</sub>",
+    "publisher_journal": "Journal of Physics: Condensed Matter",
+    "publisher_year": 2020,
+    "target": "CrTe3",
+    "target_raw": "CrTe3",
+    "family": "selenide_telluride",
+    "chemsys": "Cr-Te",
+    "literature_precursors": [
+      "Cr",
+      "Te"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Cr + 3 Te == 1 CrTe3",
+    "synthesis_method": "unknown",
+    "thermal_stages": [
+      {
+        "stage_type": "crystal_growth",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grown",
+        "subject": "The single crystals of ( Sb1 - xCrx)4Te3",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Polycrystalline CrTe3",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 30.0,
+        "act_token": "heated",
+        "subject": "The quartz tubes",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 450.0,
+        "temperature_range": [
+          2.0,
+          450.0
+        ],
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The quartz tubes",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "Silver plate - shaped single crystals with typical dimension of 1.5\u00d71.5\u00d70.1 mm^3",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "composed",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 850.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Cr + 3 Te == 1 CrTe3'; attributed primary synthesis_reaction at 850.0 \u00b0C.",
+    "eligibility_status": "EXTRACTION_CORRUPTION",
+    "eligibility_reasons": [
+      "Paper 10.1088/1361-648X/ab73a7 grows Cr-doped Sb4Te3; CrTe3 was an extracted ghost phase."
+    ]
+  },
+  {
+    "qid": "ab005",
+    "record_id": "B:11946",
+    "raw_id": 11946,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jallcom.2019.153016",
+    "publisher_title": "Thermal disorder in the Fe0.5TiSe2",
+    "publisher_journal": "Journal of Alloys and Compounds",
+    "publisher_year": 2020,
+    "target": "Ti1Fe0.5Se2",
+    "target_raw": "Fe0.5TiSe2",
+    "family": "selenide_telluride",
+    "chemsys": "Fe-Se-Ti",
+    "literature_precursors": [
+      "Fe",
+      "TiSe2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.5 Fe + 1 TiSe2 == 1 Fe0.5TiSe2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1000.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heating",
+        "subject": "The crystal structure of Fe0.5TiSe2",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Polycrystalline Fe0.5TiSe2",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Polycrystalline TiSe2",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "The appropriate amount of titanium and a small excess of chalcogen",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": 168.0,
+        "act_token": "annealed",
+        "subject": "The appropriate amount of titanium and a small excess of chalcogen",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "The samples",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "The samples",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "annealed",
+        "subject": "The samples",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "A secondary phase of metallic iron ( with Im-3 m space group )",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": 900.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "annealing",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dissolved",
+        "subject": "The ratio of iron content extracted and",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "the structural analysis",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1000.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.5 Fe + 1 TiSe2 == 1 Fe0.5TiSe2'; attributed primary synthesis_reaction at 1000.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1000.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab006",
+    "record_id": "B:29577",
+    "raw_id": 29577,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jeurceramsoc.2019.11.086",
+    "publisher_title": "Structure, bond characteristics and microwave dielectric properties of new A0.75Ti0.75Ta1.5O6 (A Ni, Co, Zn and Mg) ceramics based on complex chemical bond theory",
+    "publisher_journal": "Journal of the European Ceramic Society",
+    "publisher_year": 2020,
+    "target": "Ta1.5Ti0.75Ni0.75O6",
+    "target_raw": "Ni0.75Ti0.75Ta1.5O6",
+    "family": "oxide",
+    "chemsys": "Ni-O-Ta-Ti",
+    "literature_precursors": [
+      "NiO",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.75 NiO + 0.75 Ta2O5 + 0.75 TiO2 == 1 Ni0.75Ti0.75Ta1.5O6",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "All samples",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ball",
+        "subject": "the stoichiometric powder mixtures",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "milled",
+        "subject": "the stoichiometric powder mixtures",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "the slurry",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sieved",
+        "subject": "the slurry",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "the synthetic powders",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1150.0,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "sintered",
+        "subject": "the green pellets",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "decomposition",
+        "subject": "the binary expression of Ni0.75Ti0.75Ta1.5O6 compound after",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 1150.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.75 NiO + 0.75 Ta2O5 + 0.75 TiO2 == 1 Ni0.75Ti0.75Ta1.5O6'; attributed primary sintering at 1150.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1150.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab007",
+    "record_id": "B:52097",
+    "raw_id": 52097,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1039/d2qi00625a",
+    "publisher_title": "KLi\n                    <sub>2</sub>\n                    CO\n                    <sub>3</sub>\n                    F: a beryllium-free KBBF-type deep-UV carbonate with an enhanced interlayer interaction and large birefringence",
+    "publisher_journal": "Inorganic Chemistry Frontiers",
+    "publisher_year": 2022,
+    "target": "KLi2CO3F",
+    "target_raw": "KLi2CO3F",
+    "family": "oxide",
+    "chemsys": "C-F-K-Li-O",
+    "literature_precursors": [
+      "K2CO3",
+      "Li2CO3",
+      "LiF"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.5 K2CO3 + 0.5 Li2CO3 + 1 LiF == 1 KLi2CO3F",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Single crystals of KLi2CO3F",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melted",
+        "subject": "A mixture of K2CO3 ( 0.276 g , 0.002 mol ) , Li2CO3 ( 0.296 g , 0.004 mol ) and LiF ( 0.156 g , 0.006 mol ) in a molar ratio of 1 : 2 : 3",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "held",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 400.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The polycrystalline powder of KLi2CO3F",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "K2CO3 , Li2CO3 , and LiF with a molar ratio of 1 : 2 : 2",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 425.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 48.0,
+        "act_token": "sintered",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grindings",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 25.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the products",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The pure phase powder",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The structural involution from KBBF to KLi2CO3F",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "replaced",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 600.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.5 K2CO3 + 0.5 Li2CO3 + 1 LiF == 1 KLi2CO3F'; attributed primary synthesis_reaction at 600.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 600.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab008",
+    "record_id": "B:22667",
+    "raw_id": 22667,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.clay.2022.106670",
+    "publisher_title": "Synthesis and ionic conductivity of novel high charged tetrasilisic type micas",
+    "publisher_journal": "Applied Clay Science",
+    "publisher_year": 2022,
+    "target": "NaMgSi2O5F",
+    "target_raw": "Na4(Mg4)Si8O20F4",
+    "family": "oxide",
+    "chemsys": "F-Mg-Na-O-Si",
+    "literature_precursors": [
+      "MgO",
+      "NaF",
+      "SiO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "4 MgO + 4 NaF + 8 SiO2 == 1 Na4(Mg4)Si8O20F4",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "The reagent Li2CO3 ( FUJIFILM Wako Pure Chemical , Japan , > 99.0 % ) , MgO ( FUJIFILM Wako Pure Chemical , Japan , > 98.0 % ) , SiO2 ( FUJIFILM Wako Pure Chemical , Japan , > 99.9 % ) and NaF ( FUJIFILM Wako Pure Chemical , Japan , > 99.0 % )",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "compacted",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressing",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 620.0,
+        "temperature_range": null,
+        "time_h": 1.0,
+        "act_token": "calcined",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fired",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "firing",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 620.0,
+    "primary_stage_name": "calcination",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '4 MgO + 4 NaF + 8 SiO2 == 1 Na4(Mg4)Si8O20F4'; attributed primary calcination at 620.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 620.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab009",
+    "record_id": "B:24958",
+    "raw_id": 24958,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jallcom.2020.156212",
+    "publisher_title": "Influence of CaO\u2013B2O3\u2013SiO2 crystallizable glass on microstructure and microwave dielectric of LiMg0.9Zn0.1PO4 ceramics for LTCC substrate applications",
+    "publisher_journal": "Journal of Alloys and Compounds",
+    "publisher_year": 2020,
+    "target": "Li1Mg0.9Zn0.1P1O4",
+    "target_raw": "LiMg0.9Zn0.1PO4",
+    "family": "oxide",
+    "chemsys": "Li-Mg-O-P-Zn",
+    "literature_precursors": [
+      "Li2CO3",
+      "Mg5H12C4O19",
+      "PH6NO4",
+      "ZnO"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.18 (MgCO3)4Mg(OH)2\u00b75H2O + 0.5 Li2CO3 + 1 NH4H2PO4 + 0.1 ZnO == 1 LiMg0.9Zn0.1PO4 + 1.22 CO2 + 2.58 H2O + 1 NH3",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fired",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 0.25,
+        "act_token": "sintered",
+        "subject": "The LiMg0.9Zn0.1PO4 - 15 wt% CBS2 glass composite",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The LTCC green tape based on the optimized LiMg0.9Zn0.1PO4 - CBS2 glass composite composition",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "laminated",
+        "subject": "Tapes with Ag conductor paste printed",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fired",
+        "subject": "Tapes with Ag conductor paste printed",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "Preparation",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "LiMg0.9Zn0.1PO4 ceramic powder",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "calcining",
+        "subject": "LiMg0.9Zn0.1PO4 ceramic powder",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milled",
+        "subject": "The calcined powder",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The calcined powder",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "The glass corresponding to 40 mol% CaO-15 mol% B2O3 - 45 mol% SiO2 ( CBS1 ) and 45 mol% CaO-25 mol% B2O3 - 30 mol% SiO2 ( CBS2 )",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "quenched",
+        "subject": "The melt glass",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "milled",
+        "subject": "The melt glass",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The melt glass",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milled",
+        "subject": "5,10.15,20 )",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "The powder",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 0.25,
+        "act_token": "sintered",
+        "subject": "The pellets",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "1",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 0.25,
+        "act_token": "sintered",
+        "subject": "1",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "substituted",
+        "subject": "+",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "CBS2 glass",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 700.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "2",
+        "provenance_path": "B:conditions_forDOI[24]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 700.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fired",
+        "subject": "all the diffraction peaks the composite",
+        "provenance_path": "B:conditions_forDOI[25]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "firing",
+        "subject": "The CaSiO3 and CaB2O4 phases",
+        "provenance_path": "B:conditions_forDOI[26]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 0.25,
+        "act_token": "sintered",
+        "subject": "4",
+        "provenance_path": "B:conditions_forDOI[27]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "the grain morphology of the LiMg0.9Zn0.1PO4 specimens",
+        "provenance_path": "B:conditions_forDOI[28]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "the grain morphology of the LiMg0.9Zn0.1PO4 specimens",
+        "provenance_path": "B:conditions_forDOI[29]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "4(E - F",
+        "provenance_path": "B:conditions_forDOI[30]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 50.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "3 that the \u0394T ( Tc - Tg ) of CBS1 glass the \u0394T ( Tc - Tg ) of CBS1 glass",
+        "provenance_path": "B:conditions_forDOI[31]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 72.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[32]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "firing",
+        "subject": "the shrinkage rate",
+        "provenance_path": "B:conditions_forDOI[33]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The shrinkage rate",
+        "provenance_path": "B:conditions_forDOI[34]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[35]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[36]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "the permittivity values of LiMg0.9Zn0.1PO4 ceramic",
+        "provenance_path": "B:conditions_forDOI[37]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[38]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "the samples",
+        "provenance_path": "B:conditions_forDOI[39]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "permittivity values of samples",
+        "provenance_path": "B:conditions_forDOI[40]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The \u03c4f value of LiMg0.9Zn0.1PO4 - x wt% CBS2 CBS2",
+        "provenance_path": "B:conditions_forDOI[41]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "the relatively high density and compact microstructure of the",
+        "provenance_path": "B:conditions_forDOI[42]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "the ceramic of LiMg0.9Zn0.1PO4 with 15 wt% CBS2 glass",
+        "provenance_path": "B:conditions_forDOI[43]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 850.0,
+        "temperature_range": null,
+        "time_h": 0.25,
+        "act_token": "sintered",
+        "subject": "the ceramic of LiMg0.9Zn0.1PO4 with 15 wt% CBS2 glass",
+        "provenance_path": "B:conditions_forDOI[44]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "samples of different dimensions",
+        "provenance_path": "B:conditions_forDOI[45]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "The optimal fine slurry",
+        "provenance_path": "B:conditions_forDOI[46]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "laminated",
+        "subject": "Ten - layer green tapes printed with testing patterns of Ag pastes",
+        "provenance_path": "B:conditions_forDOI[47]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fired",
+        "subject": "Ten - layer green tapes printed with testing patterns of Ag pastes",
+        "provenance_path": "B:conditions_forDOI[48]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "A more detailed microstructure of the",
+        "provenance_path": "B:conditions_forDOI[49]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[50]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[51]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The shrinkage rate of the green tape",
+        "provenance_path": "B:conditions_forDOI[52]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "The shrinkage rate of the green tape sintered sample",
+        "provenance_path": "B:conditions_forDOI[53]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The shrinkage rate of the green tape sintered sample",
+        "provenance_path": "B:conditions_forDOI[54]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 850.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "Conditions pooled across publication without reaction-specific isolation (14 candidate synthesis operations detected).",
+    "eligibility_status": "VERIFIED_MATERIAL_ONLY",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Material verified from publication, but conditions pooled across paper (14 potential heating stages). Reaction-level isolation insufficient."
+    ]
+  },
+  {
+    "qid": "ab010",
+    "record_id": "B:66870",
+    "raw_id": 66870,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jmmm.2020.166415",
+    "publisher_title": "Near room temperature spin reorientation and temperature evolution of magnetic structure in Mn substituted HoFeO3",
+    "publisher_journal": "Journal of Magnetism and Magnetic Materials",
+    "publisher_year": 2020,
+    "target": "Ho1Mn0.45Fe0.55O3",
+    "target_raw": "HoFe0.55Mn0.45O3",
+    "family": "oxide",
+    "chemsys": "Fe-Ho-Mn-O",
+    "literature_precursors": [
+      "Fe3O4",
+      "Ho2O3",
+      "MnO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.183 Fe3O4 + 0.5 Ho2O3 + 0.45 MnO2 == 1 HoFe0.55Mn0.45O3 + 0.067 O2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Polycrystalline samples of HoFe0.55Mn0.45O3 (",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "ground",
+        "subject": "The stoichiometric amounts of Ho2O3 , MnO2 and Fe3O4",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 799.85,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "treated",
+        "subject": "heat",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grinding",
+        "subject": "heat",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "the powders",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1099.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "the powders",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "carried",
+        "subject": "The magnetization measurements",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "The magnetization measurements",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "The magnetic and crystal structure refinement",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "the sample",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 1099.85,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.183 Fe3O4 + 0.5 Ho2O3 + 0.45 MnO2 == 1 HoFe0.55Mn0.45O3 + 0.067 O2'; attributed primary sintering at 1099.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1099.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab011",
+    "record_id": "B:16209",
+    "raw_id": 16209,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1063/1.5127671",
+    "publisher_title": "Electronic, magnetic, and structural properties of Fe2MnSn Heusler alloy",
+    "publisher_journal": "AIP Advances",
+    "publisher_year": 2020,
+    "target": "MnFe2Sn",
+    "target_raw": "Fe2MnSn",
+    "family": "other",
+    "chemsys": "Fe-Mn-Sn",
+    "literature_precursors": [
+      "Fe",
+      "Mn",
+      "Sn"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "2 Fe + 1 Mn + 1 Sn == 1 Fe2MnSn",
+    "synthesis_method": "arc_or_induction_melting",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Polycrystalline ingots with the nominal compositions Fe2MnSn and Fe2Mn1.25Sn0.75",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "arc",
+        "subject": "Polycrystalline ingots with the nominal compositions Fe2MnSn and Fe2Mn1.25Sn0.75",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "Polycrystalline ingots with the nominal compositions Fe2MnSn and Fe2Mn1.25Sn0.75",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melted",
+        "subject": "the ingots",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melting",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": 72.0,
+        "act_token": "annealed",
+        "subject": "The arc - melted ingots",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "quenching",
+        "subject": "The arc - melted ingots",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": null,
+    "primary_stage_name": null,
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "No valid synthesis heating stage with temperature recorded.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Electric arc melting of Heusler alloy ingots; 800 \u00b0C is homogenization vacuum anneal."
+    ]
+  },
+  {
+    "qid": "ab012",
+    "record_id": "B:16404",
+    "raw_id": 16404,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jallcom.2019.04.026",
+    "publisher_title": "New ternary aluminides RERh4Al15 (RE\u00a0= La, Ce, Pr, Sm, Gd)",
+    "publisher_journal": "Journal of Alloys and Compounds",
+    "publisher_year": 2019,
+    "target": "LaAl15Rh4",
+    "target_raw": "LaRh4Al15",
+    "family": "other",
+    "chemsys": "Al-La-Rh",
+    "literature_precursors": [
+      "Al",
+      "La",
+      "Rh"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "15 Al + 1 La + 4 Rh == 1 LaRh4Al15",
+    "synthesis_method": "molten_flux_growth",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The aluminum - rich intermetallic rare earth",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Polycrystalline samples of RE4.91Rh19.64Al75.45 ( RE = La , Ce Pr , Sm , Gd ) composition",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melting",
+        "subject": "Polycrystalline samples of RE4.91Rh19.64Al75.45 ( RE = La , Ce Pr , Sm , Gd ) composition",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "Polycrystalline samples of RE4.91Rh19.64Al75.45 ( RE = La , Ce Pr , Sm , Gd ) composition",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "Polycrystalline samples of RE4.91Rh19.64Al75.45 ( RE = La , Ce Pr , Sm , Gd ) composition",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "added",
+        "subject": "a small excess of aluminum",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "remelted",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "melted",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": 1440.0,
+        "act_token": "annealed",
+        "subject": "the melted ingots",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "melting",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "quenched",
+        "subject": "the melted ingots",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "single - phase samples",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "gathered",
+        "subject": "Atomic coordinates and isotropic - equivalent displacement parameters as well as important interatomic distances for both the compounds",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "separated",
+        "subject": "The next - nearest RE atoms",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "occupied",
+        "subject": "\u223c31 % atoms",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "quenched",
+        "subject": "spin - flip scattering",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": null,
+    "primary_stage_name": null,
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "No valid synthesis heating stage with temperature recorded.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Molten aluminum flux crystal growth; 600 \u00b0C is flux growth/dissolution temperature."
+    ]
+  },
+  {
+    "qid": "ab013",
+    "record_id": "B:42747",
+    "raw_id": 42747,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1007/s10948-020-05635-7",
+    "publisher_title": "Interplay Between Cation Distribution and Magnetic Properties in MgM0.5Mn1.5O4 (M = Al, Ga) and Al1.5Mn1.5O4 Spinels",
+    "publisher_journal": "Journal of Superconductivity and Novel Magnetism",
+    "publisher_year": 2020,
+    "target": "Mn1.5Al1.5O4",
+    "target_raw": "Al1.5Mn1.5O4",
+    "family": "oxide",
+    "chemsys": "Al-Mn-O",
+    "literature_precursors": [
+      "Al2O3",
+      "Mn2O3"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.75 Al2O3 + 0.75 Mn2O3 == 1 Al1.5Mn1.5O4 + 0.25 O2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "The polycrystalline samples of Al1.5Mn1.5O4 , MgAl0.5Mn1.5O4 and MgGa0.5Mn1.5O4",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The polycrystalline compounds of Al1.5Mn1.5O4 , MgAl0.5Mn1.5O4 , and MgGa0.5Mn1.5O4",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "Mn2O3",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": 1000.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "annealed",
+        "subject": "Mn2O3",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "The powder obtained",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": 1000.0,
+        "temperature_range": null,
+        "time_h": 48.0,
+        "act_token": "annealed",
+        "subject": "The powder obtained",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1200.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The powder obtained",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "Changes of magnetization as a function of temperature ( 2 - 300 K ) through zero - field",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "recorded",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "distributed",
+        "subject": "the manganese and aluminum atoms",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "distributed",
+        "subject": "aluminum and manganese cations of the Al1.5Mn1.5O4 compound",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "distributed",
+        "subject": "The ( Al^3 + or Ga^3 + ) ions",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "distributed",
+        "subject": "The manganese and magnesium ions",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "a low occupancy rate of Al^3 + ions in A the sites compared with those of Ga^3 + ions in the same sites",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "produced",
+        "subject": "almost all the Mn^2 + ions",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "extracted",
+        "subject": "the magnetic transition temperatures TC",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1200.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.75 Al2O3 + 0.75 Mn2O3 == 1 Al1.5Mn1.5O4 + 0.25 O2'; attributed primary synthesis_reaction at 1200.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1200.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab014",
+    "record_id": "B:10775",
+    "raw_id": 10775,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.ssnmr.2021.101751",
+    "publisher_title": "125Te NMR for structural investigations in phase change materials: Optimization of experimental conditions coupled to NMR shift prediction",
+    "publisher_journal": "Solid State Nuclear Magnetic Resonance",
+    "publisher_year": 2021,
+    "target": "Ge12Te13",
+    "target_raw": "Ge48Te52",
+    "family": "selenide_telluride",
+    "chemsys": "Ge-Te",
+    "literature_precursors": [
+      "Ge",
+      "Te"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "48 Ge + 52 Te == 1 Ge48Te52",
+    "synthesis_method": "melt_quenching",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "addition",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "A stoichiometric GeTe sample ( Ge50Te50 ) and a GeTe sample with a 4 at.% Te excess ( Ge48Te52 )",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 950.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The ampoule containing Ge - Te powders",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the tubes",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dilution",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "lost",
+        "subject": "the signal",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 950.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '48 Ge + 52 Te == 1 Ge48Te52'; attributed primary synthesis_reaction at 950.0 \u00b0C.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Bulk chalcogenide melt-quench (melted at 950 \u00b0C into liquid, then water ice quenched)."
+    ]
+  },
+  {
+    "qid": "ab015",
+    "record_id": "B:44619",
+    "raw_id": 44619,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jeurceramsoc.2023.01.029",
+    "publisher_title": "Reactive flash sintering of high-entropy oxide (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7: Microstructural evolution and aqueous durability",
+    "publisher_journal": "Journal of the European Ceramic Society",
+    "publisher_year": 2023,
+    "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+    "target_raw": "(La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7",
+    "family": "oxide",
+    "chemsys": "Eu-Gd-La-Nd-O-Sm-Zr",
+    "literature_precursors": [
+      "Eu2O3",
+      "Gd2O3",
+      "La2O3",
+      "Nd2O3",
+      "Sm2O3",
+      "ZrO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.2 Eu2O3 + 0.2 Gd2O3 + 0.2 La2O3 + 0.2 Nd2O3 + 0.2 Sm2O3 + 2 ZrO2 == 1 (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "the densification rate of ( La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 by flash",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1600.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ball",
+        "subject": "The slurry",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "milled",
+        "subject": "The slurry",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "the slurries",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "The dried powders",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "-",
+        "subject": "the samples",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 800.0,
+        "temperature_range": null,
+        "time_h": 2.0,
+        "act_token": "sintered",
+        "subject": "the samples",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "held",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the furnace",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "FS-30 s",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "that sample",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressureless",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1600.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "samples",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "The pattern of sample FS-(-10 )",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "A closer look at the XRD pattern of flash",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The XRD patterns of sample with the same original powder mixtures",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressureless",
+        "subject": "The XRD patterns of sample with the same original powder mixtures sintered by conventional",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": 1600.0,
+        "temperature_range": null,
+        "time_h": 1.0,
+        "act_token": "sintering",
+        "subject": "The XRD patterns of sample with the same original powder mixtures sintered by conventional pressureless",
+        "provenance_path": "B:conditions_forDOI[24]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "crystal_growth",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "isothermal grain growth process of flash",
+        "provenance_path": "B:conditions_forDOI[25]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[26]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[27]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressureless",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[28]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[29]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[30]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[31]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "( La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 compared with that of the conventionally",
+        "provenance_path": "B:conditions_forDOI[32]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "( La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 compared with that of the conventionally sintered ones",
+        "provenance_path": "B:conditions_forDOI[33]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "A static leaching test",
+        "provenance_path": "B:conditions_forDOI[34]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": 90.0,
+        "temperature_range": null,
+        "time_h": 1008.0,
+        "act_token": "conducted",
+        "subject": "The measurements",
+        "provenance_path": "B:conditions_forDOI[35]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The normalized leaching rates ( LR ) of Nd , Gd and Zr based on the geometrical surface area",
+        "provenance_path": "B:conditions_forDOI[36]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "the LR Nd , LR Gd and LR Zr of all samples",
+        "provenance_path": "B:conditions_forDOI[37]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "it",
+        "provenance_path": "B:conditions_forDOI[38]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "the flash sintered samples",
+        "provenance_path": "B:conditions_forDOI[39]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[40]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[41]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "made",
+        "subject": "La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 samples La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 and Gd2Zr2O7",
+        "provenance_path": "B:conditions_forDOI[42]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[43]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 1600.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.2 Eu2O3 + 0.2 Gd2O3 + 0.2 La2O3 + 0.2 Nd2O3 + 0.2 Sm2O3 + 2 ZrO2 == 1 (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7'; attributed primary sintering at 1600.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1600.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab016",
+    "record_id": "B:47720",
+    "raw_id": 47720,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.ceramint.2021.03.213",
+    "publisher_title": "Environmental effects on degradation behavior in YbGdSi ternary system at elevated temperatures",
+    "publisher_journal": "Ceramics International",
+    "publisher_year": 2021,
+    "target": "YbGdSi",
+    "target_raw": "YbGdSi",
+    "family": "other",
+    "chemsys": "Gd-Si-Yb",
+    "literature_precursors": [
+      "Gd",
+      "Si",
+      "Yb"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Gd + 1 Si + 1 Yb == 1 YbGdSi",
+    "synthesis_method": "unknown",
+    "thermal_stages": [
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1200.0,
+        "temperature_range": null,
+        "time_h": 8.0,
+        "act_token": "exposure",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 1200.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "addition",
+        "subject": "8 h",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fabricated",
+        "subject": "Yb - Gd - Si ternary silicides",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "the rate of weight gain",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heat",
+        "subject": "the weight of the sample",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "exposure",
+        "subject": "the weight of the sample",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heat",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "exposure",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heat",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "exposure",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "conducted",
+        "subject": "the evacuation",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "similar microstructures",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "steam",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "exposure",
+        "subject": "XRD patterns before and after",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1200.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Gd + 1 Si + 1 Yb == 1 YbGdSi'; attributed primary synthesis_reaction at 1200.0 \u00b0C.",
+    "eligibility_status": "EXTRACTION_CORRUPTION",
+    "eligibility_reasons": [
+      "Paper 10.1016/j.ceramint.2021.03.213 investigates Yb-Gd silicate oxide coatings; extractor omitted oxygen."
+    ]
+  },
+  {
+    "qid": "ab017",
+    "record_id": "B:12186",
+    "raw_id": 12186,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1149/2.1321902jes",
+    "publisher_title": "Free-Standing PEO/LiTFSI/LAGP Composite Electrolyte Membranes for Applications to Flexible Solid-State Lithium-Based Batteries",
+    "publisher_journal": "Journal of The Electrochemical Society",
+    "publisher_year": 2019,
+    "target": "Li1.4Al0.4Ge1.6P3O12",
+    "target_raw": "Li1.4Al0.4Ge1.6(PO4)3 (LAGP)",
+    "family": "oxide",
+    "chemsys": "Al-Ge-Li-O-P",
+    "literature_precursors": [
+      "Al(HO)3",
+      "GeO2",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.4 Al(OH)3 + 1.6 GeO2 + 0.7 Li2CO3 + 3 NH4H2PO4 == 1 Li1.4Al0.4Ge1.6(PO4)3 + 0.7 CO2 + 5.1 H2O + 3 NH3",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "Addition",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesize",
+        "subject": "Solid reaction method",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 2.0,
+        "act_token": "mixed",
+        "subject": "The reactants",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": 6.0,
+        "act_token": "heated",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The mixture",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 3.0,
+        "act_token": "milled",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milled",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 900.0,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "fired",
+        "subject": "The milled material",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "raised",
+        "subject": "The temperature",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The temperature",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "milled",
+        "subject": "The as - synthesized LAGP powders",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "All the major peaks of the",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "Addition",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 900.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.4 Al(OH)3 + 1.6 GeO2 + 0.7 Li2CO3 + 3 NH4H2PO4 == 1 Li1.4Al0.4Ge1.6(PO4)3 + 0.7 CO2 + 5.1 H2O + 3 NH3'; attributed primary synthesis_reaction at 900.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 900.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab018",
+    "record_id": "B:33753",
+    "raw_id": 33753,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1039/c9ta10097k",
+    "publisher_title": "Efficient hydrogen evolution reaction with platinum stannide PtSn\n                    <sub>4</sub>\n                    <i>via</i>\n                    surface oxidation",
+    "publisher_journal": "Journal of Materials Chemistry A",
+    "publisher_year": 2020,
+    "target": "Sn4Pt",
+    "target_raw": "PtSn4",
+    "family": "other",
+    "chemsys": "Pt-Sn",
+    "literature_precursors": [
+      "Pt",
+      "Sn"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Pt + 4 Sn == 1 PtSn4",
+    "synthesis_method": "molten_flux_growth",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "exposure",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "stored",
+        "subject": "The thickness of the tin - oxide layer ( SnO + SnO2 ) formed on the sample",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "decomposition",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "treatment",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "polishing",
+        "subject": "its value for the pristine surface",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Single crystals of PtSn4",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "High - purity Pt foil ( 99.99 % ) and Sn ingots ( 99.999 % )",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 600.0,
+        "temperature_range": null,
+        "time_h": 6.0,
+        "act_token": "heated",
+        "subject": "The mixed elements",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "kept",
+        "subject": "The mixed elements",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 350.0,
+        "temperature_range": null,
+        "time_h": 5.0,
+        "act_token": "cooled",
+        "subject": "The mixed elements",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 250.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "removed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "etched",
+        "subject": "the excess Sn flux",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 600.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Pt + 4 Sn == 1 PtSn4'; attributed primary synthesis_reaction at 600.0 \u00b0C.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Platinum stannide grown from molten Sn self-flux; 600 \u00b0C is flux decanting temperature."
+    ]
+  },
+  {
+    "qid": "ab019",
+    "record_id": "B:55682",
+    "raw_id": 55682,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jmmm.2021.168445",
+    "publisher_title": "Magnetic phase transition and magnetic properties in rare-earth-based RAl3C3 layered carbides",
+    "publisher_journal": "Journal of Magnetism and Magnetic Materials",
+    "publisher_year": 2021,
+    "target": "Ho(AlC)3",
+    "target_raw": "HoAl3C3",
+    "family": "other",
+    "chemsys": "Al-C-Ho",
+    "literature_precursors": [
+      "Al",
+      "C",
+      "Ho"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "3 Al + 3 C + 1 Ho == 1 HoAl3C3",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Nd , Gd , Tb , Dy , Ho , Er and Tm )",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Nd , Gd , Tb , Dy , Ho , Er and Tm ) phases",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressureless",
+        "subject": "Nd , Gd , Tb , Dy , Ho , Er and Tm ) phases",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "Nd , Gd , Tb , Dy , Ho , Er and Tm ) phases",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mechanically",
+        "subject": "The raw powders , graphite ( 99.999 % ) , Al ( 99.8 % ) , R ( 99.5 % ) powders ,",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milled",
+        "subject": "The raw powders , graphite ( 99.999 % ) , Al ( 99.8 % ) , R ( 99.5 % ) powders ,",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1499.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The mixed powders",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "held",
+        "subject": "The mixed powders",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The temperature - dependent and field - dependent magnetization data",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "carried",
+        "subject": "X - ray powder diffraction ( XRD ) measurements",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "out",
+        "subject": "X - ray powder diffraction ( XRD ) measurements",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "collected",
+        "subject": "XRD data",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "DyAl3C3 samples",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressing",
+        "subject": "DyAl3C3 samples",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "DyAl3C3 samples",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressureless",
+        "subject": "DyAl3C3 samples",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "DyAl3C3 samples",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The lattice parameters a , c and unit volumes V",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1499.85,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '3 Al + 3 C + 1 Ho == 1 HoAl3C3'; attributed primary synthesis_reaction at 1499.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 1499.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab020",
+    "record_id": "B:61557",
+    "raw_id": 61557,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jpowsour.2020.228898",
+    "publisher_title": "Enhanced lithiation dynamics in nanostructured Nb18W16O93 anodes",
+    "publisher_journal": "Journal of Power Sources",
+    "publisher_year": 2021,
+    "target": "Nb18W16O93",
+    "target_raw": "Nb18W16O93",
+    "family": "oxide",
+    "chemsys": "Nb-O-W",
+    "literature_precursors": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "9 Nb2O5 + 16 WO3 == 1 Nb18W16O93",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesis",
+        "subject": "Control of the grain sizes in the Nb18W16O93 powders",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grinded",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "milling",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 1199.85,
+        "temperature_range": null,
+        "time_h": 72.0,
+        "act_token": "calcined",
+        "subject": "the obtained precursor mixture",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "2",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 0.14,
+        "temperature_range": [
+          0.0,
+          0.14
+        ],
+        "time_h": 72.0,
+        "act_token": "calcined",
+        "subject": "The FWHM of the ( 001 ) peaks of powders",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcination",
+        "subject": "This",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcination",
+        "subject": "The degree of agglomeration",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "STEM analysis",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The specific surface areas of 2 h , 20 h and 72 h -",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Nb18W16O93 particles",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 72.0,
+        "act_token": "calcined",
+        "subject": "similar charge - discharge curves with well - defined plateaus",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "this",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "which",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "we",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 72.0,
+        "act_token": "calcined",
+        "subject": "the voltage plateau",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "the smallest particles ( 2 h -",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The cycle life",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The specific capacity of 2 h -",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "20 h and 72 h -",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cycling",
+        "subject": "comparison of CV data before and",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "the capacity retention at 15 C ( 94 % , 200 cycles )",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "the pseudocapacity ratio of 72 h -",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The grain size of 72 h -",
+        "provenance_path": "B:conditions_forDOI[24]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "the pseudocapacity contribution for a sweep rate of 0.5 mV s-1 ( 50.0 % , 45.6 % , 38.0 % for respectively 2 h , 20 h and 72 h -",
+        "provenance_path": "B:conditions_forDOI[25]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "we",
+        "provenance_path": "B:conditions_forDOI[26]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "S8 and Table S4 , the Li+ diffusion coefficient of Nb18W16O93",
+        "provenance_path": "B:conditions_forDOI[27]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 72.0,
+        "act_token": "calcined",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[28]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[29]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 1199.85,
+    "primary_stage_name": "calcination",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '9 Nb2O5 + 16 WO3 == 1 Nb18W16O93'; attributed primary calcination at 1199.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 1199.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab021",
+    "record_id": "B:73442",
+    "raw_id": 73442,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jece.2021.106939",
+    "publisher_title": "Self-supported Ag nanoparticles on AgTi2(PO4)3 for hazardous dyes reduction in industrial wastewater",
+    "publisher_journal": "Journal of Environmental Chemical Engineering",
+    "publisher_year": 2022,
+    "target": "Ti2Ag(PO4)3",
+    "target_raw": "AgTi2(PO4)3",
+    "family": "oxide",
+    "chemsys": "Ag-O-P-Ti",
+    "literature_precursors": [
+      "AgNO3",
+      "PH9(NO2)2",
+      "TiO2"
+    ],
+    "precursor_evidence_type": "extracted_precursors_list",
+    "balanced_reaction": null,
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "self - supported Ag NPs",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "Synthesis",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "Fine powder of AgTi2(PO4)3 ( 22.08 wt% of silver content )",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 1.0,
+        "act_token": "ground",
+        "subject": ", stoichiometric AgNO3 ( Sigma - Aldrich , \u2265 99.0 % ) , TiO2 ( Sigma - Aldrich , \u2265 99.0 % ) , and ( NH4)2HPO4 ( Riedel - de Ha\u00ebn , \u2265 99.0 % )",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pretreated",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "reground",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 900.0,
+        "temperature_range": [
+          600.0,
+          900.0
+        ],
+        "time_h": 48.0,
+        "act_token": "calcined",
+        "subject": "the pretreated powder",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "the final sample",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 900.0,
+    "primary_stage_name": "calcination",
+    "conditions_scope": "paper",
+    "source_evidence_snippet": "Conditions pooled across publication without reaction-specific isolation (1 candidate synthesis operations detected).",
+    "eligibility_status": "VERIFIED_MATERIAL_ONLY",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Material verified from publication, but conditions pooled across paper (1 potential heating stages). Reaction-level isolation insufficient."
+    ]
+  },
+  {
+    "qid": "ab022",
+    "record_id": "B:25095",
+    "raw_id": 25095,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1039/d1dt00922b",
+    "publisher_title": "Alkali hexatitanate photocatalysts with various morphologies for selective reduction of carbon dioxide with water",
+    "publisher_journal": "Dalton Transactions",
+    "publisher_year": 2021,
+    "target": "Cs2Ti6O13",
+    "target_raw": "Cs2Ti6O13",
+    "family": "oxide",
+    "chemsys": "Cs-O-Ti",
+    "literature_precursors": [
+      "Cs2CO3",
+      "TiO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Cs2CO3 + 6 TiO2 == 1 Cs2Ti6O13 + 1 CO2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Na , K , Rb , and Cs )",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "an Ag / KTO photocatalyst consisting of rod - like KTO crystals with a suitable length and width",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "Alkali titanate ( A2Ti6O13 , ATO ) samples except for the Cs2Ti6O13 CTO ) sample",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 0.33,
+        "act_token": "mixed",
+        "subject": "These precursors",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1299.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "held",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 499.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "It",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "washed",
+        "subject": "The obtained powder",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The obtained powder",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 0.5,
+        "act_token": "mixed",
+        "subject": "The precursors K2CO3 or Cs2CO3 ( Wako Pure chemical industries , Ltd ) and TiO2",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The precursors K2CO3 or Cs2CO3 ( Wako Pure chemical industries , Ltd ) and TiO2",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "e.g. , NTO(50%NaCl , 1273 K ) for Na2Ti6O13",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "no pure materials desired",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "The precursors",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 999.85,
+        "temperature_range": null,
+        "time_h": 10.0,
+        "act_token": "calcined",
+        "subject": "The precursors mixed with each corresponding alkaline chloride ( the flux ratio : 70 % )",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fabricated",
+        "subject": "1Aa - c , three kinds of alkali hexatitanate , NTO(70%NaCl , 1273 K ) , KTO(70%KCl , 1273 K ) , and RTO(70%RbCl , 1273 K )",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "1Ad , the XRD pattern of the CTO sample",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "several KTO(70%KCl ) samples",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "the samples",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "5B. The band at 370 - 410 nm assignable to TiO2",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "the sample",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "The sample",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": "This",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 999.85,
+    "primary_stage_name": "calcination",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Cs2CO3 + 6 TiO2 == 1 Cs2Ti6O13 + 1 CO2'; attributed primary calcination at 999.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary calcination temperature attributed at 999.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab023",
+    "record_id": "B:80019",
+    "raw_id": 80019,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.physb.2021.412880",
+    "publisher_title": "Heat capacity of lithium tungsten oxide doped by molybdenum (Li2W0.9Mo0.1O4) in the temperature range 319\u2013910\u00a0K by DSC",
+    "publisher_journal": "Physica B: Condensed Matter",
+    "publisher_year": 2021,
+    "target": "Li2Mo0.1W0.9O4",
+    "target_raw": "Li2W0.9Mo0.1O4",
+    "family": "oxide",
+    "chemsys": "Li-Mo-O-W",
+    "literature_precursors": [
+      "Li2CO3",
+      "MoO3",
+      "WO3"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Li2CO3 + 0.1 MoO3 + 0.9 WO3 == 1 Li2W0.9Mo0.1O4 + 1 CO2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "volatilized",
+        "subject": "CO2",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 720.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 5.0,
+        "act_token": "calcined",
+        "subject": "the mixture",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The temperature dependence of the heat capacity of binary oxides",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 720.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Li2CO3 + 0.1 MoO3 + 0.9 WO3 == 1 Li2W0.9Mo0.1O4 + 1 CO2'; attributed primary synthesis_reaction at 720.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary synthesis_reaction temperature attributed at 720.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab024",
+    "record_id": "B:49862",
+    "raw_id": 49862,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1063/1.5144153",
+    "publisher_title": "Analysis of the magnetic and magnetocaloric properties of ALaFeMnO6 (A\u2009=\u2009Sr, Ba, and Ca) double perovskites",
+    "publisher_journal": "Journal of Applied Physics",
+    "publisher_year": 2020,
+    "target": "BaLaMnFeO6",
+    "target_raw": "BaLaMnFeO6",
+    "family": "oxide",
+    "chemsys": "Ba-Fe-La-Mn-O",
+    "literature_precursors": [
+      "BaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 BaCO3 + 0.5 Fe2O3 + 0.5 La2O3 + 1 MnO2 == 1 BaLaMnFeO6 + 1 CO2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Polycrystalline samples of La2MnFeO6 and ALaMnFeO6 ( ALMFO ) compounds",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "High - purity oxides or carbonates La2O3 , Fe2O3 , MnO2 , SrCO3 , BaCO3 , and CaCO3",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "The mixtures",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "calcined",
+        "subject": "homogeneous powders",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1100.0,
+        "temperature_range": [
+          50.0,
+          1100.0
+        ],
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The LMFO powder",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "regrinding",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1050.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "ALMFO powders",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "All of them",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1150.0,
+        "temperature_range": [
+          1070.0,
+          1150.0
+        ],
+        "time_h": 24.0,
+        "act_token": "sintered",
+        "subject": "All of them",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "a rhombohedral structure ( R-3c )",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "prepared",
+        "subject": ".",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 1150.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 BaCO3 + 0.5 Fe2O3 + 0.5 La2O3 + 1 MnO2 == 1 BaLaMnFeO6 + 1 CO2'; attributed primary sintering at 1150.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1150.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab025",
+    "record_id": "B:77364",
+    "raw_id": 77364,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1039/c9dt03657a",
+    "publisher_title": "New layered chromium chalcogenides CsLiCrSe\n                    <sub>2</sub>\n                    , RbLiCrS\n                    <sub>2</sub>\n                    and CsLiCrS\n                    <sub>2</sub>\n                    : structures and properties",
+    "publisher_journal": "Dalton Transactions",
+    "publisher_year": 2019,
+    "target": "CsLiCrS2",
+    "target_raw": "CsLiCrS2",
+    "family": "sulfide",
+    "chemsys": "Cr-Cs-Li-S",
+    "literature_precursors": [
+      "CrS",
+      "Cs",
+      "Li",
+      "S"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 CrS + 1 Cs + 1 Li + 1 S == 1 CsLiCrS2",
+    "synthesis_method": "unknown",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "Polycrystalline samples of CsLiCrSe2 , RbLiCrS2 and CsLiCrS2",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": ", 3 millimoles of Se or S and home - made CrSe or CrS powders",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": ", 3 millimoles of Se or S and home - made CrSe or CrS powders",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 499.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The tubes",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "kept",
+        "subject": "The tubes",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 25.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The tubes",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pulverized",
+        "subject": "the obtained mixtures",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "the obtained mixtures",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 799.85,
+        "temperature_range": [
+          649.85,
+          799.85
+        ],
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The tubes",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "kept",
+        "subject": "The tubes",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "crystal_growth",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grown",
+        "subject": "Single crystals of CsLiCrSe2 and RbLiCrS2",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 919.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The samples of CsLiCrSe2 and RbLiCrS2",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "kept",
+        "subject": "The samples of CsLiCrSe2 and RbLiCrS2",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 649.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The samples of CsLiCrSe2 and RbLiCrS2",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "Plate - like single crystals of CsLiCrSe2 and RbLiCrS2 and",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 919.85,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 CrS + 1 Cs + 1 Li + 1 S == 1 CsLiCrS2'; attributed primary synthesis_reaction at 919.85 \u00b0C.",
+    "eligibility_status": "EXTRACTION_CORRUPTION",
+    "eligibility_reasons": [
+      "Paper 10.1039/c9dt03657a synthesizes CsLiCrSe2 and RbLiCrS2; extractor cross-paired cation and anion."
+    ]
+  },
+  {
+    "qid": "ab026",
+    "record_id": "B:32142",
+    "raw_id": 32142,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.materresbull.2019.02.004",
+    "publisher_title": "Enhanced energy storage performance of Ba0.94(Bi0.5K0.5)0.06Ti0.85Zr0.15O3 relaxor ceramics by two-step sintering method",
+    "publisher_journal": "Materials Research Bulletin",
+    "publisher_year": 2019,
+    "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+    "target_raw": "Ba0.94(Bi0.5K0.5)0.06Ti0.85Zr0.15O3",
+    "family": "oxide",
+    "chemsys": "Ba-Bi-K-O-Ti-Zr",
+    "literature_precursors": [
+      "BaCO3",
+      "Bi2O3",
+      "K2CO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "0.94 BaCO3 + 0.015 Bi2O3 + 0.015 K2CO3 + 0.85 TiO2 + 0.15 ZrO2 == 1 Ba0.94(Bi0.5K0.5)0.06Ti0.85Zr0.15O3 + 0.955 CO2",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fabricated",
+        "subject": "A series of Ba0.94(Bi0.5K0.5)0.06Ti0.85Zr0.15O3",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 1250.0,
+        "temperature_range": null,
+        "time_h": 6.0,
+        "act_token": "sintered",
+        "subject": "the optimal sample",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 100.0,
+        "temperature_range": null,
+        "time_h": 24.0,
+        "act_token": "heated",
+        "subject": "All the raw materials",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "All the raw materials",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "The weighted powders",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": 4.0,
+        "act_token": "milling",
+        "subject": "The weighted powders",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "dried",
+        "subject": "The weighted powders",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "treated",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "calcination",
+        "temperature_C": 1000.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "calcined",
+        "subject": "The treated mixtures",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The treated mixtures , green powder compacts , with the diameter of 10 mm and the thickness of about 1 mm",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "embedded",
+        "subject": "The green powder compacts",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "The green powder compacts",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "Temperature",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "Temperature",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": true
+      }
+    ],
+    "primary_synthesis_T_C": 1250.0,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '0.94 BaCO3 + 0.015 Bi2O3 + 0.015 K2CO3 + 0.85 TiO2 + 0.15 ZrO2 == 1 Ba0.94(Bi0.5K0.5)0.06Ti0.85Zr0.15O3 + 0.955 CO2'; attributed primary sintering at 1250.0 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 1250.0 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab027",
+    "record_id": "B:76032",
+    "raw_id": 76032,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1039/d2dt03209k",
+    "publisher_title": "Ba\n                    <sub>4</sub>\n                    FeAgS\n                    <sub>6</sub>\n                    : a new antiferromagnetic and semiconducting quaternary sulfide",
+    "publisher_journal": "Dalton Transactions",
+    "publisher_year": 2023,
+    "target": "Ba4FeAgS6",
+    "target_raw": "Ba4FeAgS6",
+    "family": "sulfide",
+    "chemsys": "Ag-Ba-Fe-S",
+    "literature_precursors": [
+      "Ag",
+      "Ba",
+      "Fe",
+      "S"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 Ag + 4 Ba + 1 Fe + 6 S == 1 Ba4FeAgS6",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The single crystals of a quaternary sulfide , Ba4FeAgS6 ,",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "A polycrystalline sample of Ba4FeAgS6",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 749.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The vacuum - sealed ampoule",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "annealing",
+        "temperature_C": 749.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "annealed",
+        "subject": "The reaction mixture",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cool",
+        "subject": "the furnace",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "A homogeneous - looking black product",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heat",
+        "subject": "A homogeneous - looking black product",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "treatment",
+        "subject": "A homogeneous - looking black product",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "ground",
+        "subject": "The product",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "fabricated",
+        "subject": "A cylindrical pellet",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "preheating_drying",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "compacting",
+        "subject": "A cylindrical pellet",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 699.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintering",
+        "subject": "The pellet",
+        "provenance_path": "B:conditions_forDOI[11]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "collected",
+        "subject": "powder X - ray diffraction data of this black polycrystalline product",
+        "provenance_path": "B:conditions_forDOI[12]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "The black - colored crystals of the new quaternary compound Ba4FeAgS6",
+        "provenance_path": "B:conditions_forDOI[13]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "carried",
+        "subject": "A series of stoichiometric solid - state reactions of Ba , Ag , Fe , and S elements",
+        "provenance_path": "B:conditions_forDOI[14]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The best quality sample",
+        "provenance_path": "B:conditions_forDOI[15]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 749.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heating",
+        "subject": "The best quality sample",
+        "provenance_path": "B:conditions_forDOI[16]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grinding",
+        "subject": "The best quality sample",
+        "provenance_path": "B:conditions_forDOI[17]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "separated",
+        "subject": "that",
+        "provenance_path": "B:conditions_forDOI[18]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "mixed",
+        "subject": "the Cu and In atoms",
+        "provenance_path": "B:conditions_forDOI[19]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "collected",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[20]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "The temperature - dependent field",
+        "provenance_path": "B:conditions_forDOI[21]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooling",
+        "subject": "The temperature - dependent field",
+        "provenance_path": "B:conditions_forDOI[22]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the temperature - dependent zero field",
+        "provenance_path": "B:conditions_forDOI[23]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "11b",
+        "provenance_path": "B:conditions_forDOI[24]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "The optical parameters such as absorption coefficient \u03b1 ( \u03c9 ) , refractive index , etc .",
+        "provenance_path": "B:conditions_forDOI[25]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "E plot the indirect optical bandgap",
+        "provenance_path": "B:conditions_forDOI[26]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "characterization_testing",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "compensated",
+        "subject": "the underestimation of the bandgap value due to the use of the GGA scheme",
+        "provenance_path": "B:conditions_forDOI[27]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 699.85,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 Ag + 4 Ba + 1 Fe + 6 S == 1 Ba4FeAgS6'; attributed primary sintering at 699.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 699.85 \u00b0C."
+    ]
+  },
+  {
+    "qid": "ab028",
+    "record_id": "B:75072",
+    "raw_id": 75072,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1002/pssr.202000085",
+    "publisher_title": "Air\u2010Stable Wide\u2010Bandgap 2D Semiconductor ZnIn<sub>2</sub>S<sub>4</sub>",
+    "publisher_journal": "physica status solidi (RRL) \u2013 Rapid Research Letters",
+    "publisher_year": 2020,
+    "target": "Zn(InS2)2",
+    "target_raw": "ZnIn2S4",
+    "family": "sulfide",
+    "chemsys": "In-S-Zn",
+    "literature_precursors": [
+      "In2S3",
+      "ZnS"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "1 In2S3 + 1 ZnS == 1 ZnIn2S4",
+    "synthesis_method": "chemical_vapor_transport",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "obtained",
+        "subject": "2D semiconductor specimens",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "crystal_growth",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "grown",
+        "subject": "The single crystals of ZnIn2S4 with dimensions up to 10 \u00d7 10 \u00d7 0.05 mm3",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "the content of iodine vapor",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 732.0,
+        "temperature_range": [
+          682.0,
+          732.0
+        ],
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "The two - temperature range furnace",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "maintained",
+        "subject": "The two - temperature range furnace",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 652.0,
+        "temperature_range": [
+          602.0,
+          652.0
+        ],
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the furnace",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": 25.0,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cooled",
+        "subject": "the furnace",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 732.0,
+    "primary_stage_name": "synthesis_reaction",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '1 In2S3 + 1 ZnS == 1 ZnIn2S4'; attributed primary synthesis_reaction at 732.0 \u00b0C.",
+    "eligibility_status": "OUT_OF_SCOPE",
+    "eligibility_reasons": [
+      "Chemical vapor transport (CVT) single crystal growth using I2 carrier in two-zone furnace."
+    ]
+  },
+  {
+    "qid": "ab029",
+    "record_id": "B:1739",
+    "raw_id": 1739,
+    "source_dataset": "B_lee2025_impurity",
+    "doi": "10.1016/j.jssc.2022.122960",
+    "publisher_title": "Cu\u2013S-based thermoelectric compounds with a sphalerite-derived disordered crystal structure",
+    "publisher_journal": "Journal of Solid State Chemistry",
+    "publisher_year": 2022,
+    "target": "Nb0.25Cu3.1Sn0.9S4",
+    "target_raw": "Cu3.1Nb0.25Sn0.9S4",
+    "family": "sulfide",
+    "chemsys": "Cu-Nb-S-Sn",
+    "literature_precursors": [
+      "Cu",
+      "Nb",
+      "S",
+      "Sn"
+    ],
+    "precursor_evidence_type": "balanced_target_reaction",
+    "balanced_reaction": "3.1 Cu + 0.25 Nb + 4 S + 0.9 Sn == 1 Cu3.1Nb0.25Sn0.9S4",
+    "synthesis_method": "bulk_solid_state",
+    "thermal_stages": [
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "we",
+        "provenance_path": "B:conditions_forDOI[0]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "synthesized",
+        "subject": "We",
+        "provenance_path": "B:conditions_forDOI[1]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "synthesis_reaction",
+        "temperature_C": 1099.85,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "heated",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[2]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pulverized",
+        "subject": "The obtained sample",
+        "provenance_path": "B:conditions_forDOI[3]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": 749.85,
+        "temperature_range": null,
+        "time_h": 0.67,
+        "act_token": "sintered",
+        "subject": "the sample",
+        "provenance_path": "B:conditions_forDOI[4]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "sintered",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[5]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "cut",
+        "subject": "The sintered sample",
+        "provenance_path": "B:conditions_forDOI[6]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "sintering",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "polished",
+        "subject": "The sintered sample",
+        "provenance_path": "B:conditions_forDOI[7]",
+        "is_synthesis_eligible": true
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[8]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "pressed",
+        "subject": "",
+        "provenance_path": "B:conditions_forDOI[9]",
+        "is_synthesis_eligible": false
+      },
+      {
+        "stage_type": "unknown",
+        "temperature_C": null,
+        "temperature_range": null,
+        "time_h": null,
+        "act_token": "passed",
+        "subject": "Additional small peak at 2\u03b8 \u223c13.5 \u00b0 for Nb0.25",
+        "provenance_path": "B:conditions_forDOI[10]",
+        "is_synthesis_eligible": false
+      }
+    ],
+    "primary_synthesis_T_C": 749.85,
+    "primary_stage_name": "sintering",
+    "conditions_scope": "reaction",
+    "source_evidence_snippet": "Reaction-level linkage confirmed via reaction '3.1 Cu + 0.25 Nb + 4 S + 0.9 Sn == 1 Cu3.1Nb0.25Sn0.9S4'; attributed primary sintering at 749.85 \u00b0C.",
+    "eligibility_status": "VERIFIED_REACTION_LEVEL",
+    "eligibility_reasons": [
+      "Bulk solid-state ceramic / powder synthesis.",
+      "Reaction-level ground truth verified: balanced reaction present, primary sintering temperature attributed at 749.85 \u00b0C."
+    ]
+  }
+]

@@ -1,0 +1,3348 @@
+[
+  {
+    "qid": "ib001",
+    "target": "Ga0.03Cu1.95S1",
+    "family": "sulfide",
+    "doi": "10.1002/aelm.201900486",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "abstain",
+    "new_f_dec": "abstain",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": false,
+    "new_f_adm": false,
+    "old_precs": [],
+    "new_precs": [],
+    "truth_precs": [
+      "Cu",
+      "Ga",
+      "S"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib002",
+    "target": "AlBW",
+    "family": "other",
+    "doi": "10.1016/j.jeurceramsoc.2020.10.066",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "B",
+      "W"
+    ],
+    "new_precs": [
+      "Al",
+      "B",
+      "W"
+    ],
+    "truth_precs": [
+      "Al",
+      "B",
+      "W"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib003",
+    "target": "Mn5.5Fe30Co29Cu5.5Ni30",
+    "family": "other",
+    "doi": "10.1016/j.apmt.2019.04.014",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Mn",
+      "Ni"
+    ],
+    "new_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Mn",
+      "Ni"
+    ],
+    "truth_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Mn",
+      "Ni"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib004",
+    "target": "La3CrAs5",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2022.164214",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "As",
+      "Cr",
+      "La"
+    ],
+    "new_precs": [
+      "As",
+      "Cr",
+      "La"
+    ],
+    "truth_precs": [
+      "As",
+      "Cr",
+      "LaAs"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib005",
+    "target": "SrAl2Pt",
+    "family": "other",
+    "doi": "10.1002/chem.201901867",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "Pt",
+      "Sr"
+    ],
+    "new_precs": [
+      "Al",
+      "Pt",
+      "Sr"
+    ],
+    "truth_precs": [
+      "Al",
+      "Pt",
+      "Sr"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib006",
+    "target": "Cr9Fe9Co9Ni9Ag",
+    "family": "other",
+    "doi": "10.1016/j.jmst.2020.08.065",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ag",
+      "Co",
+      "Cr",
+      "Fe",
+      "Ni"
+    ],
+    "new_precs": [
+      "Ag",
+      "Co",
+      "Cr",
+      "Fe",
+      "Ni"
+    ],
+    "truth_precs": [
+      "Ag",
+      "Co",
+      "Cr",
+      "Fe",
+      "Ni"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib007",
+    "target": "ZrSbIr",
+    "family": "other",
+    "doi": "10.1088/1361-6463/ac1dd8",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ir",
+      "Sb",
+      "Zr"
+    ],
+    "new_precs": [
+      "Ir",
+      "Sb",
+      "Zr"
+    ],
+    "truth_precs": [
+      "Ir",
+      "Sb",
+      "Zr"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib008",
+    "target": "Eu3Sb4Se9",
+    "family": "selenide_telluride",
+    "doi": "10.1063/5.0032920",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Eu",
+      "Sb",
+      "Se"
+    ],
+    "new_precs": [
+      "Eu",
+      "Sb",
+      "Se"
+    ],
+    "truth_precs": [
+      "Eu",
+      "Sb",
+      "Se"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib009",
+    "target": "Zr1Ti1Nb1Al1Mo0.8W0.2",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2021.163129",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "Mo",
+      "Nb",
+      "Ti",
+      "W",
+      "Zr"
+    ],
+    "new_precs": [
+      "Al",
+      "Mo",
+      "Nb",
+      "Ti",
+      "W",
+      "Zr"
+    ],
+    "truth_precs": [
+      "Al",
+      "Mo",
+      "Nb",
+      "Ti",
+      "W",
+      "Zr"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib010",
+    "target": "Mn2.8Ni0.2Sn1C1",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2020.154548",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "abstain",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": false,
+    "old_precs": [
+      "MnCO3",
+      "Ni",
+      "Sn"
+    ],
+    "new_precs": [],
+    "truth_precs": [
+      "C",
+      "Mn",
+      "Ni",
+      "Sn"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": true,
+    "reason": "Chemical Plausibility: Carbonate-to-carbide reduction without reductant rejected; artifact eliminated."
+  },
+  {
+    "qid": "ib011",
+    "target": "Sr2TlCl5",
+    "family": "halide",
+    "doi": "10.1016/j.radmeas.2020.106328",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "SrCl2",
+      "TlCl"
+    ],
+    "new_precs": [
+      "SrCl2",
+      "TlCl"
+    ],
+    "truth_precs": [
+      "SrCl2",
+      "TlCl"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib012",
+    "target": "Sm25Zr2Fe20Co48Cu5",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2021.162684",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Sm",
+      "Zr"
+    ],
+    "new_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Sm",
+      "Zr"
+    ],
+    "truth_precs": [
+      "Co",
+      "Cu",
+      "Fe",
+      "Sm",
+      "Zr"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib013",
+    "target": "Tm(Al10V)2",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2020.156184",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "Tm",
+      "V"
+    ],
+    "new_precs": [
+      "Al",
+      "Tm",
+      "V"
+    ],
+    "truth_precs": [
+      "Al",
+      "Tm",
+      "V"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib014",
+    "target": "Cu0.01Ge0.98Bi0.01Te1",
+    "family": "selenide_telluride",
+    "doi": "10.1016/j.actamat.2021.117406",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi",
+      "Cu",
+      "Ge",
+      "Te"
+    ],
+    "new_precs": [
+      "Bi",
+      "Cu",
+      "Ge",
+      "Te"
+    ],
+    "truth_precs": [
+      "Bi",
+      "Cu",
+      "Ge",
+      "Te"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib015",
+    "target": "Al11Fe19Si20",
+    "family": "other",
+    "doi": "10.1088/2053-1591/acd438",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "Fe",
+      "Si"
+    ],
+    "new_precs": [
+      "Al",
+      "Fe",
+      "Si"
+    ],
+    "truth_precs": [
+      "Al",
+      "Fe",
+      "Si"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib016",
+    "target": "Ti2FeS4",
+    "family": "sulfide",
+    "doi": "10.1016/j.jmmm.2019.165285",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "abstain",
+    "new_f_dec": "abstain",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": false,
+    "new_f_adm": false,
+    "old_precs": [],
+    "new_precs": [],
+    "truth_precs": [
+      "Fe",
+      "S",
+      "Ti"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib017",
+    "target": "Fe0.01Bi2Te3",
+    "family": "selenide_telluride",
+    "doi": "10.1016/j.jallcom.2020.156153",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi",
+      "Fe",
+      "Te"
+    ],
+    "new_precs": [
+      "Bi",
+      "Fe",
+      "Te"
+    ],
+    "truth_precs": [
+      "Bi",
+      "Fe",
+      "Te"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib018",
+    "target": "BaZnSnS4",
+    "family": "sulfide",
+    "doi": "10.1039/D1TC01806J",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaS",
+      "SnS2",
+      "ZnS"
+    ],
+    "new_precs": [
+      "BaS",
+      "SnS2",
+      "ZnS"
+    ],
+    "truth_precs": [
+      "Ba",
+      "S",
+      "Sn",
+      "ZnS"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib019",
+    "target": "Na2ZrCl6",
+    "family": "halide",
+    "doi": "10.1016/j.ensm.2021.01.026",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "abstain",
+    "new_f_dec": "abstain",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": false,
+    "new_f_adm": false,
+    "old_precs": [],
+    "new_precs": [],
+    "truth_precs": [
+      "NaCl",
+      "ZrCl4"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib020",
+    "target": "AgBiTeSe",
+    "family": "selenide_telluride",
+    "doi": "10.1039/D1CP03676A",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ag",
+      "Bi",
+      "Se",
+      "Te"
+    ],
+    "new_precs": [
+      "Ag",
+      "Bi",
+      "Se",
+      "Te"
+    ],
+    "truth_precs": [
+      "Ag",
+      "Bi",
+      "Se",
+      "Te"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib021",
+    "target": "ZrCrCu",
+    "family": "other",
+    "doi": "10.1016/j.msea.2021.141919",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Cr",
+      "Cu",
+      "Zr"
+    ],
+    "new_precs": [
+      "Cr",
+      "Cu",
+      "Zr"
+    ],
+    "truth_precs": [
+      "Cr",
+      "Cu",
+      "Zr"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib022",
+    "target": "LiTh4F17",
+    "family": "halide",
+    "doi": "10.1016/j.jallcom.2020.157112",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "LiF",
+      "ThF4"
+    ],
+    "new_precs": [
+      "LiF",
+      "ThF4"
+    ],
+    "truth_precs": [
+      "LiF",
+      "ThF4"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib023",
+    "target": "Zn0.75Fe0.25Cu2Sn1S4",
+    "family": "sulfide",
+    "doi": "10.1016/j.jallcom.2022.164359",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Cu",
+      "Fe",
+      "S",
+      "Sn",
+      "ZnS"
+    ],
+    "new_precs": [
+      "Cu",
+      "Fe",
+      "S",
+      "Sn",
+      "ZnS"
+    ],
+    "truth_precs": [
+      "Cu2S",
+      "FeS",
+      "SnS2",
+      "ZnS"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib024",
+    "target": "Ti10Al9Si",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2019.05.047",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al",
+      "Si",
+      "Ti"
+    ],
+    "new_precs": [
+      "Al",
+      "Si",
+      "Ti"
+    ],
+    "truth_precs": [
+      "Al",
+      "Si",
+      "Ti"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib025",
+    "target": "BaVSe3",
+    "family": "selenide_telluride",
+    "doi": "10.1039/D2NJ04129D",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ba",
+      "Se",
+      "V"
+    ],
+    "new_precs": [
+      "Ba",
+      "Se",
+      "V"
+    ],
+    "truth_precs": [
+      "Ba",
+      "Se",
+      "V"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib026",
+    "target": "U3Si",
+    "family": "other",
+    "doi": "10.1016/j.anucene.2019.05.028",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Si",
+      "U"
+    ],
+    "new_precs": [
+      "Si",
+      "U"
+    ],
+    "truth_precs": [
+      "Si",
+      "U"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib027",
+    "target": "CaErMgNi9",
+    "family": "other",
+    "doi": "10.1016/j.jallcom.2019.04.236",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ca",
+      "Er",
+      "Mg",
+      "Ni"
+    ],
+    "new_precs": [
+      "Ca",
+      "Er",
+      "Mg",
+      "Ni"
+    ],
+    "truth_precs": [
+      "Ca",
+      "Er",
+      "Mg",
+      "Ni"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib028",
+    "target": "CaAsPd",
+    "family": "other",
+    "doi": "10.1039/D0QI00284D",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "As",
+      "Ca",
+      "Pd"
+    ],
+    "new_precs": [
+      "As",
+      "Ca",
+      "Pd"
+    ],
+    "truth_precs": [
+      "As",
+      "Ca",
+      "Pd"
+    ],
+    "old_atm": "inert",
+    "new_atm": "inert",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib029",
+    "target": "In0.01Bi1.99S3",
+    "family": "sulfide",
+    "doi": "10.1007/s10854-022-09007-w",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi",
+      "In",
+      "S"
+    ],
+    "new_precs": [
+      "Bi",
+      "In",
+      "S"
+    ],
+    "truth_precs": [
+      "Bi",
+      "In",
+      "S"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "vacuum",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib030",
+    "target": "Ba0.91Ca0.09Zr0.2Ti0.8O3",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2020.12.013",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "CaCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "CaCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "BaTiO3",
+      "CaCO3",
+      "ZrO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib031",
+    "target": "Nd10Mo2O21",
+    "family": "oxide",
+    "doi": "10.1039/C8QI01142G",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "MoO3",
+      "Nd2O3"
+    ],
+    "new_precs": [
+      "MoO3",
+      "Nd2O3"
+    ],
+    "truth_precs": [
+      "MoO3",
+      "Nd2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib032",
+    "target": "Ba0.25Sr0.25Ca0.25Ti1Pb0.25O3",
+    "family": "oxide",
+    "doi": "10.1016/j.jeurceramsoc.2020.11.030",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "BaCO3",
+      "CaCO3",
+      "PbO",
+      "SrCO3",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "CaCO3",
+      "PbO",
+      "SrCO3",
+      "TiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib033",
+    "target": "Ba1Ti0.3Fe11.4Co0.3O19",
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2022.169523",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "TiO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "Co2O3",
+      "Fe2O3",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib034",
+    "target": "RbPrNb2O7",
+    "family": "oxide",
+    "doi": "10.1016/j.actamat.2020.09.066",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Nb2O5",
+      "Pr6O11",
+      "Rb2CO3"
+    ],
+    "new_precs": [
+      "Nb2O5",
+      "Pr6O11",
+      "Rb2CO3"
+    ],
+    "truth_precs": [
+      "Nb2O5",
+      "Pr6O11",
+      "Rb2CO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib035",
+    "target": "Er0.907Mn3.093O6",
+    "family": "oxide",
+    "doi": "10.1016/j.jssc.2019.04.004",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Er2O3",
+      "Mn2O3"
+    ],
+    "new_precs": [
+      "Er2O3",
+      "Mn2O3"
+    ],
+    "truth_precs": [
+      "Er2O3",
+      "Mn2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib036",
+    "target": "Ca0.3La0.7Mn0.95Ni0.05O3",
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2022.170255",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "NiO"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "NiO"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "NiO"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib037",
+    "target": "La3Fe5O12",
+    "family": "oxide",
+    "doi": "10.1016/j.matpr.2021.12.084",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "La2O3"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "La2O3"
+    ],
+    "truth_precs": [
+      "Fe2O3",
+      "La2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib038",
+    "target": "Na2Fe0.2Co0.8Si1O4",
+    "family": "oxide",
+    "doi": "10.1016/j.electacta.2021.138935",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co3O4",
+      "Fe2O3",
+      "Na2CO3",
+      "SiO2"
+    ],
+    "new_precs": [
+      "Co3O4",
+      "Fe2O3",
+      "Na2CO3",
+      "SiO2"
+    ],
+    "truth_precs": [
+      "Co3O4",
+      "FeH4(CO3)2",
+      "Na2CO3",
+      "SiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib039",
+    "target": "Ba1Ca1Al0.06Co3.94O7",
+    "family": "oxide",
+    "doi": "10.1007/s10854-022-09353-9",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al2O3",
+      "BaCO3",
+      "CaCO3",
+      "Co3O4"
+    ],
+    "new_precs": [
+      "Al2O3",
+      "BaCO3",
+      "CaCO3",
+      "Co3O4"
+    ],
+    "truth_precs": [
+      "Al2O3",
+      "BaCO3",
+      "CaCO3",
+      "Co3O4"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib040",
+    "target": "Ti0.9Tc0.1O2",
+    "family": "oxide",
+    "doi": "10.1007/s10967-021-07737-5",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "TcO2",
+      "TiO2"
+    ],
+    "new_precs": [
+      "TcO2",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "TcO2",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib041",
+    "target": "TbCd4B3O10",
+    "family": "oxide",
+    "doi": "10.1039/D2CE00080F",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "B(HO)3",
+      "CdO",
+      "Tb4O7"
+    ],
+    "new_precs": [
+      "B(HO)3",
+      "CdO",
+      "Tb4O7"
+    ],
+    "truth_precs": [
+      "B(HO)3",
+      "CdCO3",
+      "Tb4O7"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib042",
+    "target": "Sr0.85Li0.15Pd3O4",
+    "family": "oxide",
+    "doi": "10.1088/1361-648X/abcf60",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "Li2CO3",
+      "PdO",
+      "SrCO3"
+    ],
+    "truth_precs": [
+      "Li2CO3",
+      "PdO",
+      "SrCO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Atmosphere Context Repair: Target containing Sr/Sm/Sn correctly processed in open air rather than misrouted to vacuum."
+  },
+  {
+    "qid": "ib043",
+    "target": "Ba3Ca4SiB3ClO13",
+    "family": "oxide",
+    "doi": "10.1039/C9QI00670B",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "B(HO)3",
+      "BaCO3",
+      "BaH4(ClO)2",
+      "CaCO3",
+      "SiO2"
+    ],
+    "truth_precs": [
+      "B(HO)3",
+      "BaCO3",
+      "BaH4(ClO)2",
+      "CaCO3",
+      "SiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib044",
+    "target": "Ca0.97Mn1Bi0.03O3",
+    "family": "oxide",
+    "doi": "10.1016/j.materresbull.2021.111359",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "CaCO3",
+      "MnO2"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "CaCO3",
+      "MnO2"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "CaCO3",
+      "MnO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib045",
+    "target": "Li0.95Co1O2",
+    "family": "oxide",
+    "doi": "10.1088/2053-1591/ab4050",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co2O3",
+      "LiCoO2"
+    ],
+    "new_precs": [
+      "Co3O4",
+      "Li2CO3"
+    ],
+    "truth_precs": [
+      "Co3O4",
+      "Li2CO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib046",
+    "target": "Sr0.5Ca0.5Zr0.15Ti0.85O3",
+    "family": "oxide",
+    "doi": "10.1039/C9TC04738G",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "SrCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "SrCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "SrCO3",
+      "TiO2",
+      "ZrO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib047",
+    "target": "Nd2TiCoO6",
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2019.165338",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co3O4",
+      "Nd2O3",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Co3O4",
+      "Nd2O3",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "CoO",
+      "Nd2O3",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib048",
+    "target": "Zr0.1Mn0.9Bi1O3",
+    "family": "oxide",
+    "doi": "10.1016/j.mseb.2022.116225",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "Mn2O3",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "Mn2O3",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "Mn2O3",
+      "ZrO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib049",
+    "target": "Ba0.7Ti0.7Mn0.3Bi0.3O3",
+    "family": "oxide",
+    "doi": "10.1016/j.matchemphys.2021.124302",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "Bi2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "Bi2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "BiH10N3O14",
+      "MnH8(NO5)2",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib050",
+    "target": "Ba3Eu1Al2O7.5",
+    "family": "oxide",
+    "doi": "10.1016/j.jlumin.2023.119768",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al2O3",
+      "BaCO3",
+      "Eu2O3"
+    ],
+    "new_precs": [
+      "Al2O3",
+      "BaCO3",
+      "Eu2O3"
+    ],
+    "truth_precs": [
+      "Al(HO)3",
+      "BaCO3",
+      "Eu2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib051",
+    "target": "La0.7Mn0.4Fe0.6Pb0.3O3",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2021.10.197",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "La2O3",
+      "MnO2",
+      "PbO"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "La2O3",
+      "MnO2",
+      "PbO"
+    ],
+    "truth_precs": [
+      "Fe2O3",
+      "HPbCO4",
+      "La2O3",
+      "MnO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib052",
+    "target": "Nb12W11O63",
+    "family": "oxide",
+    "doi": "10.1016/j.electacta.2019.135380",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "new_precs": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "truth_precs": [
+      "Nb2O5",
+      "WO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib053",
+    "target": "KLi2Bi(PO4)2",
+    "family": "oxide",
+    "doi": "10.1039/D0QI00778A",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "K2CO3",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "K2CO3",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "K2CO3",
+      "Li2CO3",
+      "PH6NO4"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib054",
+    "target": "Hf0.25Zr0.75O2",
+    "family": "oxide",
+    "doi": "10.1007/s12034-022-02887-y",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "HfO2",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "HfO2",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "HfO2",
+      "ZrO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib055",
+    "target": "Tb2MoO6",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2022.07.088",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "MoO3",
+      "Tb4O7"
+    ],
+    "new_precs": [
+      "MoO3",
+      "Tb4O7"
+    ],
+    "truth_precs": [
+      "MoH8(NO2)2",
+      "Tb2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib056",
+    "target": "Ca2Al1.3Fe0.7O5",
+    "family": "oxide",
+    "doi": "10.1111/jace.16384",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al2O3",
+      "CaCO3",
+      "Fe2O3"
+    ],
+    "new_precs": [
+      "Al2O3",
+      "CaCO3",
+      "Fe2O3"
+    ],
+    "truth_precs": [
+      "Al2O3",
+      "Ca(HO)2",
+      "Fe2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib057",
+    "target": "Ca0.35La0.26Pr0.39Mn1O3",
+    "family": "oxide",
+    "doi": "10.1016/j.apsusc.2021.151131",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "Pr6O11"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "Pr6O11"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "Pr6O11"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib058",
+    "target": "La1Mg0.4Ti0.4Fe0.2O3",
+    "family": "oxide",
+    "doi": "10.1016/j.jssc.2021.122085",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "La2O3",
+      "MgO",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "La2O3",
+      "MgO",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "Fe2O3",
+      "La2O3",
+      "MgO",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib059",
+    "target": "La0.1Zr0.57Ti0.43Pb0.86O2.86",
+    "family": "oxide",
+    "doi": "10.1007/s10832-021-00254-7",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "La2O3",
+      "PbO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "La2O3",
+      "PbO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "La2O3",
+      "PbO",
+      "TiO2",
+      "ZrO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib060",
+    "target": "Ti0.2V0.8O2",
+    "family": "oxide",
+    "doi": "10.1016/j.tsf.2022.139210",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "TiO2",
+      "V2O5"
+    ],
+    "new_precs": [
+      "TiO2",
+      "V2O5"
+    ],
+    "truth_precs": [
+      "TiO2",
+      "V2O5"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib061",
+    "target": "Ba1Ce0.7Sm0.13Y0.07Zr0.1O3",
+    "family": "oxide",
+    "doi": "10.1016/j.materresbull.2021.111446",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "BaCO3",
+      "CeO2",
+      "Sm2O3",
+      "Y2O3",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "CeO2",
+      "Sm2O3",
+      "Y2O3",
+      "ZrO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Atmosphere Context Repair: Target containing Sr/Sm/Sn correctly processed in open air rather than misrouted to vacuum."
+  },
+  {
+    "qid": "ib062",
+    "target": "GeBiSbO6",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2019.11.237",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "GeO2",
+      "Sb2O5"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "GeO2",
+      "Sb2O3"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "GeO2",
+      "Sb2O3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Precursor Exact Alignment: Top candidate Sb2O3 balanced with environmental O2 uptake matching ground truth."
+  },
+  {
+    "qid": "ib063",
+    "target": "Sr0.5Sm0.5Fe0.8Cu0.2O3",
+    "family": "oxide",
+    "doi": "10.1039/D1SE01054A",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "CuO",
+      "Fe2O3",
+      "Sm2O3",
+      "SrCO3"
+    ],
+    "truth_precs": [
+      "CuO",
+      "Fe2O3",
+      "Sm2O3",
+      "SrCO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Atmosphere Context Repair: Target containing Sr/Sm/Sn correctly processed in open air rather than misrouted to vacuum."
+  },
+  {
+    "qid": "ib064",
+    "target": "Ba3FeCoRuO9",
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2023.170372",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaO",
+      "BaRuO3",
+      "Co2O3",
+      "Fe2O3"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "RuO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "Co3O4",
+      "Fe2O3",
+      "RuO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib065",
+    "target": "Y1Er0.1Lu0.9O3",
+    "family": "oxide",
+    "doi": "10.1016/j.jlumin.2021.118347",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Er2O3",
+      "Lu2O3",
+      "Y2O3"
+    ],
+    "new_precs": [
+      "Er2O3",
+      "Lu2O3",
+      "Y2O3"
+    ],
+    "truth_precs": [
+      "Er2O3",
+      "Lu2O3",
+      "Y2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib066",
+    "target": "La0.85Gd0.15Ti0.1Fe0.9O3",
+    "family": "oxide",
+    "doi": "10.1016/j.mseb.2020.114810",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "Gd2O3",
+      "La2O3",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "Gd2O3",
+      "La2O3",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "Fe2O3",
+      "Gd2O3",
+      "La2O3",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib067",
+    "target": "Ba0.1Gd0.9Mn1O3",
+    "family": "oxide",
+    "doi": "10.1007/s10948-022-06159-y",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "Gd2O3",
+      "MnO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "Gd2O3",
+      "MnO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "Gd2O3",
+      "Mn2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib068",
+    "target": "Sr0.13La0.57Nd0.1Mn1Ag0.2O3",
+    "family": "oxide",
+    "doi": "10.1007/s10909-019-02190-x",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ag2O",
+      "La2O3",
+      "MnO2",
+      "Nd2O3",
+      "SrCO3"
+    ],
+    "new_precs": [
+      "Ag2O",
+      "La2O3",
+      "MnO2",
+      "Nd2O3",
+      "SrCO3"
+    ],
+    "truth_precs": [
+      "AgO",
+      "La2O3",
+      "MnO2",
+      "Nd2O3",
+      "SrCO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib069",
+    "target": "Sr1In1.2Fe10.8O19",
+    "family": "oxide",
+    "doi": "10.1016/j.materresbull.2021.111236",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "In2O3",
+      "SrCO3"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "In2O3",
+      "SrCO3"
+    ],
+    "truth_precs": [
+      "Fe2O3",
+      "In2O3",
+      "SrCO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib070",
+    "target": "Li1.25Al0.5Ge1.5Mo0.25P2.75O12",
+    "family": "oxide",
+    "doi": "10.1016/j.matchemphys.2022.127291",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al2O3",
+      "GeO2",
+      "Li2CO3",
+      "MoO3",
+      "PH6NO4"
+    ],
+    "new_precs": [
+      "Al2O3",
+      "GeO2",
+      "Li2CO3",
+      "MoO3",
+      "PH6NO4"
+    ],
+    "truth_precs": [
+      "Al2O3",
+      "GeO2",
+      "Li2CO3",
+      "MoO3",
+      "PH6NO4"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib071",
+    "target": "Y2.997Ga5Bi0.003O12",
+    "family": "oxide",
+    "doi": "10.1039/D1TC01922H",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "Ga2O3",
+      "Y2O3"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "Ga2O3",
+      "Y2O3"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "Ga2O3",
+      "Y2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib072",
+    "target": "Er0.8Nb0.2Bi3O6.2",
+    "family": "oxide",
+    "doi": "10.1016/j.matpr.2019.12.092",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "Er2O3",
+      "Nb2O5"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "Er2O3",
+      "Nb2O5"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "Er2O3",
+      "Nb2O5"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib073",
+    "target": "Mn1.28Fe0.15Co1.28Cu0.29O4",
+    "family": "oxide",
+    "doi": "10.1016/j.jeurceramsoc.2022.02.008",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co3O4",
+      "CuO",
+      "Fe2O3",
+      "MnO"
+    ],
+    "new_precs": [
+      "Co3O4",
+      "CuO",
+      "Fe2O3",
+      "MnO"
+    ],
+    "truth_precs": [
+      "CuO",
+      "Fe2O3",
+      "Mn1.5Co1.5O4"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib074",
+    "target": "Nd0.25Dy0.75Fe1O3",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2020.06.126",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Dy2O3",
+      "Fe2O3",
+      "Nd2O3"
+    ],
+    "new_precs": [
+      "Dy2O3",
+      "Fe2O3",
+      "Nd2O3"
+    ],
+    "truth_precs": [
+      "Dy2O3",
+      "Fe2O3",
+      "Nd2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib075",
+    "target": "Ca0.1Mn0.1Fe0.9Bi0.9O3",
+    "family": "oxide",
+    "doi": "10.1016/j.matchemphys.2020.122719",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "CaCO3",
+      "Fe2O3",
+      "MnO2"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "CaCO3",
+      "Fe2O3",
+      "MnO2"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "CaO",
+      "Fe2O3",
+      "MnO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib076",
+    "target": "Ca3Yb3Ce7Ta2O26.5",
+    "family": "oxide",
+    "doi": "10.1016/j.ceramint.2020.02.103",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "CeO2",
+      "Ta2O5",
+      "Yb2O3"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "CeO2",
+      "Ta2O5",
+      "Yb2O3"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "CeO2",
+      "Ta2O5",
+      "Yb2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib077",
+    "target": "TaIn(PbO3)2",
+    "family": "oxide",
+    "doi": "10.1016/j.matpr.2020.06.062",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "In2O3",
+      "PbO",
+      "Ta2O5"
+    ],
+    "new_precs": [
+      "In2O3",
+      "PbO",
+      "Ta2O5"
+    ],
+    "truth_precs": [
+      "PbO",
+      "TaInO4"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib078",
+    "target": "BaY(CoO3)2",
+    "family": "oxide",
+    "doi": "10.1016/j.tca.2021.178886",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "BaCO3",
+      "Co3O4",
+      "Y2O3"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "Co",
+      "Y2O3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib079",
+    "target": "Rb0.95Nb1.375Mo0.625O5.79",
+    "family": "oxide",
+    "doi": "10.1016/j.jssc.2022.123083",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "MoO3",
+      "Nb2O5",
+      "Rb2MoO4"
+    ],
+    "new_precs": [
+      "MoO3",
+      "Nb2O5",
+      "Rb2CO3"
+    ],
+    "truth_precs": [
+      "MoO3",
+      "Nb2O5",
+      "RbNO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib080",
+    "target": "Ca3Mn1Co0.8Ni0.2O6",
+    "family": "oxide",
+    "doi": "10.1016/j.jmmm.2019.165264",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "Co3O4",
+      "MnO2",
+      "NiO"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "Co3O4",
+      "MnO2",
+      "NiO"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "Co3O4",
+      "MnO2",
+      "NiO"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib081",
+    "target": "Ho2MoO6",
+    "family": "oxide",
+    "doi": "10.1016/j.jre.2022.03.016",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ho2O3",
+      "MoO3"
+    ],
+    "new_precs": [
+      "Ho2O3",
+      "MoO3"
+    ],
+    "truth_precs": [
+      "Ho2O3",
+      "MoO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib082",
+    "target": "Ba4.75Ce0.25Si8O21",
+    "family": "oxide",
+    "doi": "10.1039/C9CP05576B",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "CeO2",
+      "SiO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "CeO2",
+      "SiO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "CeO2",
+      "SiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib083",
+    "target": "FeSiO3",
+    "family": "oxide",
+    "doi": "10.1016/j.pepi.2019.106297",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Fe2O3",
+      "SiO2"
+    ],
+    "new_precs": [
+      "Fe2O3",
+      "SiO2"
+    ],
+    "truth_precs": [
+      "Fe2SiO4",
+      "SiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib084",
+    "target": "Rb2CaPO4F",
+    "family": "oxide",
+    "doi": "10.1039/C9NJ01051C",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "guard_blocked",
+    "old_f_dec": "abstain",
+    "new_f_dec": "abstain",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": false,
+    "new_f_adm": false,
+    "old_precs": [],
+    "new_precs": [],
+    "truth_precs": [
+      "CaCO3",
+      "PH6NO4",
+      "Rb2CO3",
+      "RbF"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib085",
+    "target": "Ta0.025Ti0.95Al0.025O2",
+    "family": "oxide",
+    "doi": "10.1007/s10854-022-08482-5",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Al2O3",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Al2O3",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "Al2O3",
+      "Ta2O5",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib086",
+    "target": "Li2Sn0.9Bi0.1O3",
+    "family": "oxide",
+    "doi": "10.1016/j.ijhydene.2022.02.116",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "Bi2O3",
+      "Li2CO3",
+      "SnO2"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "Li2CO3",
+      "SnO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Atmosphere Context Repair: Target containing Sr/Sm/Sn correctly processed in open air rather than misrouted to vacuum."
+  },
+  {
+    "qid": "ib087",
+    "target": "Ca0.25La1.75Mn1Fe1O6",
+    "family": "oxide",
+    "doi": "10.1007/s10948-022-06174-z",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "new_precs": [
+      "CaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "Fe2O3",
+      "La2O3",
+      "MnO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib088",
+    "target": "Cs2V2Cd(ClO3)2",
+    "family": "oxide",
+    "doi": "10.1039/C9DT02099C",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CdO",
+      "CsCl",
+      "V2O5"
+    ],
+    "new_precs": [
+      "CdO",
+      "CsCl",
+      "V2O5"
+    ],
+    "truth_precs": [
+      "CdO",
+      "Cs2CO3",
+      "CsCl",
+      "V2O5"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib089",
+    "target": "KCrCu(PO4)2",
+    "family": "oxide",
+    "doi": "10.1016/j.molstruc.2022.132640",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Cr2O3",
+      "CuO",
+      "K2CO3",
+      "PH6NO4"
+    ],
+    "new_precs": [
+      "Cr2O3",
+      "CuO",
+      "K2CO3",
+      "PH6NO4"
+    ],
+    "truth_precs": [
+      "Cr2O3",
+      "CuO",
+      "K2CO3",
+      "PH9(NO2)2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib090",
+    "target": "Mn1.71Zn0.42Fe1.1Co2.77O8",
+    "family": "oxide",
+    "doi": "10.1016/j.sna.2021.113156",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Co3O4",
+      "Fe2O3",
+      "MnO",
+      "ZnO"
+    ],
+    "new_precs": [
+      "Co3O4",
+      "Fe2O3",
+      "MnO",
+      "ZnO"
+    ],
+    "truth_precs": [
+      "Co2O3",
+      "Fe2O3",
+      "Mn3O4",
+      "ZnO"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib091",
+    "target": "Na0.94Ti0.15Mn0.3Fe0.16Cu0.1Ni0.29O2",
+    "family": "oxide",
+    "doi": "10.1016/j.cej.2021.128704",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "CuO",
+      "Fe2O3",
+      "MnO2",
+      "Na2CO3",
+      "NiO",
+      "TiO2"
+    ],
+    "new_precs": [
+      "CuO",
+      "Fe2O3",
+      "MnO2",
+      "Na2CO3",
+      "NiO",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "CuO",
+      "Fe2O3",
+      "MnO2",
+      "Na2CO3",
+      "NiO",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib092",
+    "target": "Ca3Ti2Ga2SiO12",
+    "family": "oxide",
+    "doi": "10.1016/j.jeurceramsoc.2020.10.051",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "TiO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib093",
+    "target": "Dy1Ti0.5Mn0.5O3",
+    "family": "oxide",
+    "doi": "10.1007/s10854-022-08976-2",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Dy2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Dy2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "Dy2O3",
+      "MnO2",
+      "TiO2"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib094",
+    "target": "VAgMoO6",
+    "family": "oxide",
+    "doi": "10.1007/s00339-023-06836-2",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Ag2O",
+      "MoO3",
+      "V2O5"
+    ],
+    "new_precs": [
+      "Ag2O",
+      "MoO3",
+      "V2O5"
+    ],
+    "truth_precs": [
+      "Ag2O",
+      "MoO3",
+      "V2O5"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib095",
+    "target": "K0.05Li1.12Mn0.57Nb0.02Ni0.24O2",
+    "family": "oxide",
+    "doi": "10.1039/D1NR06824E",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "K2CO3",
+      "Li2CO3",
+      "MnO2",
+      "Nb2O5",
+      "NiO"
+    ],
+    "new_precs": [
+      "K2CO3",
+      "Li2CO3",
+      "MnCO3",
+      "Nb2O5",
+      "NiO"
+    ],
+    "truth_precs": [
+      "K2CO3",
+      "Li2CO3",
+      "MnO2",
+      "Nb2O5",
+      "NiCO3"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib096",
+    "target": "Ba1Ca1Zr0.05Ti0.84Sn0.11O3",
+    "family": "oxide",
+    "doi": "10.1088/1361-6463/ac0bda",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "BaCO3",
+      "CaCO3",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "new_precs": [
+      "BaCO3",
+      "CaCO3",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "truth_precs": [
+      "BaCO3",
+      "CaCO3",
+      "SnO2",
+      "TiO2",
+      "ZrO2"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib097",
+    "target": "Sm0.1Ti0.8Fe0.2Bi0.1Pb0.8O3",
+    "family": "oxide",
+    "doi": "10.1007/s10853-022-07254-0",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "Fe2O3",
+      "PbO",
+      "Sm2O3",
+      "TiO2"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "Fe2O3",
+      "PbO",
+      "Sm2O3",
+      "TiO2"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "FeCO3",
+      "Sm2O3",
+      "TiPbO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib098",
+    "target": "Pr0.25Bi0.75O1.5",
+    "family": "oxide",
+    "doi": "10.1016/j.ssi.2020.115284",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": true,
+    "new_f_exact": true,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Bi2O3",
+      "Pr6O11"
+    ],
+    "new_precs": [
+      "Bi2O3",
+      "Pr6O11"
+    ],
+    "truth_precs": [
+      "Bi2O3",
+      "Pr6O11"
+    ],
+    "old_atm": "air",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  },
+  {
+    "qid": "ib099",
+    "target": "Ca3Ta1Al1.5Ga1.5Si2O14",
+    "family": "oxide",
+    "doi": "10.1016/j.jcrysgro.2020.125525",
+    "old_e_dec": "guard_blocked",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "abstain",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": true,
+    "old_f_adm": false,
+    "new_f_adm": true,
+    "old_precs": [],
+    "new_precs": [
+      "Al2O3",
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "Ta2O5"
+    ],
+    "truth_precs": [
+      "Al2O3",
+      "CaCO3",
+      "Ga2O3",
+      "SiO2",
+      "Ta2O5"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": true,
+    "reason": "Gas-Phase Boundary Repair: Allowed environmental O2 uptake and CO2 release in open air without artificial CO generation."
+  },
+  {
+    "qid": "ib100",
+    "target": "SrNb2V2O11",
+    "family": "oxide",
+    "doi": "10.1039/C9TC00410F",
+    "old_e_dec": "recommendation",
+    "new_e_dec": "recommendation",
+    "old_f_dec": "recommendation",
+    "new_f_dec": "recommendation",
+    "old_f_exact": false,
+    "new_f_exact": false,
+    "old_f_adm": true,
+    "new_f_adm": true,
+    "old_precs": [
+      "Nb2O5",
+      "SrCO3",
+      "V2O5"
+    ],
+    "new_precs": [
+      "Nb2O5",
+      "SrCO3",
+      "V2O5"
+    ],
+    "truth_precs": [
+      "Nb2O5",
+      "SrCO3",
+      "VH4NO3"
+    ],
+    "old_atm": "vacuum",
+    "new_atm": "air",
+    "is_changed": false,
+    "reason": "Unchanged"
+  }
+]

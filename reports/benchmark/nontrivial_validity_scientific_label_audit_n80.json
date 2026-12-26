@@ -1,0 +1,1491 @@
+[
+  {
+    "cid": "nt_pos_001",
+    "target": "Li1.3Ta0.3Mn0.4O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Ta2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "doi": "10.1002/adfm.201808294",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_002",
+    "target": "Li1.1Zr0.1Ta0.9Si1O5",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Li2CO3",
+      "SiO2",
+      "Ta2O5",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1175.0,
+    "time_h": 24.0,
+    "doi": "10.1002/adfm.201904232",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_003",
+    "target": "K0.44Mn0.78Ni0.22O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "K2CO3",
+      "MnO2",
+      "NiO"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 30.0,
+    "doi": "10.1002/adfm.201905679",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_004",
+    "target": "Na0.73Li0.36Ti0.73O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Li2CO3",
+      "Na2CO3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 15.0,
+    "doi": "10.1002/adfm.201907023",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_005",
+    "target": "CsNbW2O9",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "CsNO3",
+      "Nb2O5",
+      "WO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1049.8,
+    "time_h": 10.0,
+    "doi": "10.1002/adma.201903620",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_006",
+    "target": "Li6.4La3Zr2Ga0.2O12",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ga2O3",
+      "La2O3",
+      "Li2CO3",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1230.0,
+    "time_h": 10.0,
+    "doi": "10.1002/admi.202000450",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_007",
+    "target": "Na0.5Er0.01Nb2Bi2.49O9",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Bi2O3",
+      "Er2O3",
+      "NaCO3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "time_h": 4.0,
+    "doi": "10.1002/adom.201902125",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_008",
+    "target": "Sr1.7La1.3Mn2O7",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "La2O3",
+      "Mn2O3",
+      "SrCO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1350.0,
+    "time_h": 10.0,
+    "doi": "10.1002/aelm.201900974",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_009",
+    "target": "Na0.55Mn0.8Fe0.1Ni0.1O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "FeH6(CO)4",
+      "MnH14(CO2)4",
+      "Na2CO3",
+      "NiH14(CO2)4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "10.1002/aenm.201803346",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_010",
+    "target": "Na0.67Mn1O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "MnH14(CO2)4",
+      "Na2CO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "10.1002/aenm.201803346",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_011",
+    "target": "Li1.2Mn0.6Nb0.2O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "doi": "10.1002/aenm.201901255",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_012",
+    "target": "Li1.4Mn0.2Nb0.4O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Li2CO3",
+      "Mn2O3",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "doi": "10.1002/aenm.201901255",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_013",
+    "target": "Nb34Cu2O87",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "CuO",
+      "Nb2O5"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1200.0,
+    "time_h": 10.0,
+    "doi": "10.1002/aenm.201902174",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_014",
+    "target": "Al0.12Fe0.28Cu0.6O0.9",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Al2O3",
+      "Cu2O",
+      "Fe2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1100.0,
+    "time_h": 5.0,
+    "doi": "10.1002/crat.201900036",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_015",
+    "target": "Fe3SnC",
+    "family": "other",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "C",
+      "Fe",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 900.0,
+    "time_h": 72.0,
+    "doi": "10.1002/cssc.201902508",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_016",
+    "target": "Li1Mn0.06Co0.12Ni0.82O2",
+    "family": "oxide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "LiH3O2",
+      "Mn0.06Co0.12Ni0.82H2O2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "doi": "10.1002/smll.201905311",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_017",
+    "target": "Mn2.4Ni0.8Sn0.8",
+    "family": "other",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Mn",
+      "Ni",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -268.1,
+    "time_h": 10.0,
+    "doi": "10.1007/s00339-022-05683-x",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_018",
+    "target": "In0.012Sn0.848Sb0.14Te1",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "In",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 12.0,
+    "doi": "10.1007/s10853-019-03502-y",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_019",
+    "target": "Si0.97Ge0.01B0.02",
+    "family": "other",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "B",
+      "Ge",
+      "Si"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "doi": "10.1007/s10853-022-07925-y",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_020",
+    "target": "Ti2InB2",
+    "family": "other",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "B",
+      "In",
+      "Ti"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 120.0,
+    "time_h": 10.0,
+    "doi": "10.1007/s10854-023-10723-0",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_021",
+    "target": "Fe1.01Te0.52Se0.48",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Fe",
+      "Se",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 660.0,
+    "time_h": 30.0,
+    "doi": "10.1007/s10948-019-5140-2",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_022",
+    "target": "Co0.02Cu2.98Sb1Se4",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Co",
+      "Cu",
+      "Sb",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "time_h": 10.0,
+    "doi": "10.1007/s11664-022-09718-0",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_023",
+    "target": "TaCuS3",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Cu",
+      "S",
+      "Ta"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 799.9,
+    "time_h": 0.7,
+    "doi": "10.1016/j.apsusc.2019.143932",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_024",
+    "target": "Ga(Ag3Se2)3",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "doi": "10.1016/j.cej.2019.05.179",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_025",
+    "target": "Ga1Ag8.9Se6",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ag",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "doi": "10.1016/j.cej.2019.05.179",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_026",
+    "target": "Ga1Ag9Se5.99I0.01",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ag",
+      "AgI",
+      "Ga",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "doi": "10.1016/j.cej.2019.05.179",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_027",
+    "target": "Mn0.07Sn0.9Bi0.03Te1",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 849.9,
+    "time_h": 6.0,
+    "doi": "10.1016/j.cej.2020.127795",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_028",
+    "target": "Cs5Cu3ICl7",
+    "family": "halide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "CsCl",
+      "CsI",
+      "CuCl"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "time_h": 12.0,
+    "doi": "10.1016/j.cej.2021.129223",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_029",
+    "target": "CsCu2I3",
+    "family": "halide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Cs3Cu2I5",
+      "CuI"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 100.0,
+    "time_h": 12.0,
+    "doi": "10.1016/j.cej.2021.129223",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_030",
+    "target": "Ag8Sn0.1Ge0.9Se6",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ag",
+      "Ge",
+      "Se",
+      "Sn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 999.9,
+    "time_h": 10.0,
+    "doi": "10.1016/j.cej.2021.131752",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_031",
+    "target": "Fe3Co3Ni3S8",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Co",
+      "Fe",
+      "Ni",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 800.0,
+    "time_h": 10.0,
+    "doi": "10.1016/j.isci.2022.105148",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_032",
+    "target": "Mn0.09Sn0.85Bi0.025Sb0.035Te1",
+    "family": "selenide_telluride",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Bi",
+      "Mn",
+      "Sb",
+      "Sn",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 950.0,
+    "time_h": 4.0,
+    "doi": "10.1016/j.jallcom.2019.07.220",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_033",
+    "target": "K2FeCu3S4",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Cu3S4",
+      "K2Fe"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 450.0,
+    "time_h": 0.5,
+    "doi": "10.1016/j.jallcom.2019.152797",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_034",
+    "target": "NaLiCoS2",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Co",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_035",
+    "target": "NaLiFeS2",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Fe",
+      "LiS",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_036",
+    "target": "NaLiMnS2",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "LiS",
+      "Mn",
+      "NaS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 300.0,
+    "time_h": 24.0,
+    "doi": "10.1016/j.jallcom.2019.153613",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_037",
+    "target": "LaGa3SnS7",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ga2S3",
+      "La",
+      "S",
+      "SnS"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 899.9,
+    "time_h": 15.0,
+    "doi": "10.1016/j.jallcom.2020.154380",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_038",
+    "target": "K2Zn3S4",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "K",
+      "S",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1029.8,
+    "time_h": 10.0,
+    "doi": "10.1016/j.jallcom.2022.167098",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_039",
+    "target": "ZnAg2SnS4",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Ag",
+      "S",
+      "Sn",
+      "Zn"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": 1050.0,
+    "time_h": 10.0,
+    "doi": "10.1016/j.jcrysgro.2020.125967",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_pos_040",
+    "target": "Ti1Fe0.25S2",
+    "family": "sulfide",
+    "original_label": "EXPERIMENTALLY_SUPPORTED",
+    "original_mechanism": "GROUND_TRUTH_EXPERIMENTAL",
+    "precursors": [
+      "Fe",
+      "TiS2"
+    ],
+    "atmosphere": "inert",
+    "containment": "sealed_ampoule",
+    "temperature_C": -173.2,
+    "time_h": 10.0,
+    "doi": "10.1016/j.jmmm.2020.167480",
+    "reassessed_category": "SUPPORTED_ROUTE",
+    "scientific_justification": "Verified positive from published literature; valid synthesis route."
+  },
+  {
+    "cid": "nt_neg_001",
+    "target": "BaTiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "BaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_002",
+    "target": "SrTiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "SrSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_003",
+    "target": "CaTiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "CaSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_004",
+    "target": "MgTiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "MgSO4",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 850.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_005",
+    "target": "BaZrO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "BaSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_006",
+    "target": "SrZrO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "SrSO4",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_007",
+    "target": "CaSiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "CaSO4",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_008",
+    "target": "BaAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "BaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_009",
+    "target": "SrAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "SrSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_010",
+    "target": "CaAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "SULFATE_ENDOTHERMIC_NON_DECOMPOSITION",
+    "precursors": [
+      "CaSO4",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_sulfate",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden; alkaline-earth sulfates do not decompose below 1400-1600 \u00b0C without reducing agents."
+  },
+  {
+    "cid": "nt_neg_011",
+    "target": "TiO",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Ti",
+      "TiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_012",
+    "target": "Cu2O",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Cu",
+      "CuO"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_013",
+    "target": "Fe3O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Fe",
+      "Fe2O3"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_014",
+    "target": "MnO",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Mn",
+      "Mn2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under air."
+  },
+  {
+    "cid": "nt_neg_015",
+    "target": "VO2",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "V2O3",
+      "V2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 800.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_016",
+    "target": "CoO",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Co",
+      "Co3O4"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under air."
+  },
+  {
+    "cid": "nt_neg_017",
+    "target": "NbO",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Nb",
+      "Nb2O5"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_018",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Fe",
+      "Fe2O3",
+      "SiO2"
+    ],
+    "atmosphere": "oxygen",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under oxygen."
+  },
+  {
+    "cid": "nt_neg_019",
+    "target": "SnO",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Sn",
+      "SnO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 700.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under air."
+  },
+  {
+    "cid": "nt_neg_020",
+    "target": "CrO2",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "ATMOSPHERIC_REDOX_PHASE_CONTRADICTION",
+    "precursors": [
+      "Cr2O3",
+      "CrO3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_redox",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Thermodynamically forbidden redox state; cation oxidizes to higher binary oxide under air."
+  },
+  {
+    "cid": "nt_neg_021",
+    "target": "PbTiO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "PbO",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PLAUSIBLE_RISK",
+    "scientific_justification": "Severe PbO volatilization (>20% loss in open flow at 1250 \u00b0C); requires closed crucible / excess PbO, but reaction forms phase if sealed."
+  },
+  {
+    "cid": "nt_neg_022",
+    "target": "PbZrO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "PbO",
+      "ZrO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PLAUSIBLE_RISK",
+    "scientific_justification": "Severe PbO volatilization (>20% loss in open flow at 1250 \u00b0C); requires closed crucible / excess PbO, but reaction forms phase if sealed."
+  },
+  {
+    "cid": "nt_neg_023",
+    "target": "PbHfO3",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "PbO",
+      "HfO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 1250.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PLAUSIBLE_RISK",
+    "scientific_justification": "Severe PbO volatilization (>20% loss in open flow at 1250 \u00b0C); requires closed crucible / excess PbO, but reaction forms phase if sealed."
+  },
+  {
+    "cid": "nt_neg_024",
+    "target": "Bi2Se3",
+    "family": "selenide_telluride",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Bi",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_025",
+    "target": "Bi2Te3",
+    "family": "selenide_telluride",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Bi",
+      "Te"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_026",
+    "target": "Sb2S3",
+    "family": "sulfide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Sb",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_027",
+    "target": "FeSe2",
+    "family": "selenide_telluride",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Fe",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_028",
+    "target": "ZnSe",
+    "family": "selenide_telluride",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Zn",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 1000.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_029",
+    "target": "SnS",
+    "family": "sulfide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Sn",
+      "S"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 900.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_030",
+    "target": "Cu2Se",
+    "family": "selenide_telluride",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "OPEN_FLOW_VOLATILITY_LOSS_BREACH",
+    "precursors": [
+      "Cu",
+      "Se"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 950.0,
+    "time_h": 10.0,
+    "doi": "nontrivial_ref_volatility",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Catastrophic chalcogen vaporization in open flow (chalcogen boils/sublimes into exhaust); open flow is physically incompatible with stoichiometry."
+  },
+  {
+    "cid": "nt_neg_031",
+    "target": "CuAlO2",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "Al2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Precursor Cu+1 / Co+2 is unstable in air at prescribed temperature (oxidizes to CuO / Co3O4), plus kinetic freeze."
+  },
+  {
+    "cid": "nt_neg_032",
+    "target": "CuFeO2",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "Fe2O3",
+      "Cu2O"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 450.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Precursor Cu+1 / Co+2 is unstable in air at prescribed temperature (oxidizes to CuO / Co3O4), plus kinetic freeze."
+  },
+  {
+    "cid": "nt_neg_033",
+    "target": "Al2TiO5",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "Al2O3",
+      "TiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "True thermodynamic uphill: Al2TiO5 decomposes eutectoidally below 1280 \u00b0C into Al2O3 + TiO2 (Delta G > 0 at 600 \u00b0C)."
+  },
+  {
+    "cid": "nt_neg_034",
+    "target": "Fe2SiO4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "FeO",
+      "SiO2"
+    ],
+    "atmosphere": "inert",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  },
+  {
+    "cid": "nt_neg_035",
+    "target": "Zn2SiO4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "ZnO",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 400.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  },
+  {
+    "cid": "nt_neg_036",
+    "target": "NiAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "NiO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  },
+  {
+    "cid": "nt_neg_037",
+    "target": "CoAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "CoO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "PROVEN_CONTRADICTION",
+    "scientific_justification": "Precursor Cu+1 / Co+2 is unstable in air at prescribed temperature (oxidizes to CuO / Co3O4), plus kinetic freeze."
+  },
+  {
+    "cid": "nt_neg_038",
+    "target": "MgAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "MgO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  },
+  {
+    "cid": "nt_neg_039",
+    "target": "ZnAl2O4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "ZnO",
+      "Al2O3"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 500.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  },
+  {
+    "cid": "nt_neg_040",
+    "target": "ZrSiO4",
+    "family": "oxide",
+    "original_label": "PHYSICALLY_CONTRADICTED",
+    "original_mechanism": "THERMODYNAMIC_UPHILL_REACTION",
+    "precursors": [
+      "ZrO2",
+      "SiO2"
+    ],
+    "atmosphere": "air",
+    "containment": "open_flow",
+    "temperature_C": 600.0,
+    "time_h": 12.0,
+    "doi": "nontrivial_ref_thermo",
+    "reassessed_category": "UNRESOLVED_KINETICS",
+    "scientific_justification": "Thermodynamically exergonic (Delta G < 0), but solid-state reaction is kinetically frozen (interdiffusion coefficient D < 10^-25 m^2/s; conversion ~ 0%)."
+  }
+]

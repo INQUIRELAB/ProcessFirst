@@ -1,0 +1,639 @@
+[
+  {
+    "qid": "ub001",
+    "target": "Ho0.8Mn1.2O3",
+    "family": "oxide",
+    "truth_precursors": [
+      "Ho2O3",
+      "Mn2O3"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ho2O3",
+        "Mn2O3"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ho2O3",
+        "Mn2O3"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub002",
+    "target": "Ta0.1Nb0.9Ag1O3",
+    "family": "oxide",
+    "truth_precursors": [
+      "Ag2O",
+      "Nb2O5",
+      "Ta2O5"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ag2O",
+        "Nb2O5",
+        "Ta2O5"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ag2O",
+        "Nb2O5",
+        "Ta2O5"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub003",
+    "target": "Na1Al0.05Co0.15Ni0.8O2",
+    "family": "oxide",
+    "truth_precursors": [
+      "Al2O3",
+      "Co3O4",
+      "Na2O2",
+      "NiO"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "Al0.05Co0.15Ni0.8H2O2",
+        "Na2CO3"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub004",
+    "target": "Ba0.5Gd0.05Ti0.5Fe0.5Bi0.45O3",
+    "family": "oxide",
+    "truth_precursors": [
+      "BaCO3",
+      "Bi2O3",
+      "Fe2O3",
+      "Gd2O3",
+      "TiO2"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "Fe2O3",
+        "Gd2O3",
+        "TiO2"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "Fe2O3",
+        "Gd2O3",
+        "TiO2"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub005",
+    "target": "Yb0.02Tl0.98Sb1Te2",
+    "family": "selenide_telluride",
+    "truth_precursors": [
+      "Sb",
+      "Te",
+      "Tl",
+      "Yb"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Sb",
+        "Te",
+        "Tl9SbTe6",
+        "Yb"
+      ],
+      "admissible": true,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Sb",
+        "Te",
+        "Tl9SbTe6",
+        "Yb"
+      ],
+      "admissible": true,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub006",
+    "target": "Ba1Na0.04Nb5Bi0.96O15",
+    "family": "oxide",
+    "truth_precursors": [
+      "BaCO3",
+      "Bi2O3",
+      "Na2CO3",
+      "Nb2O5"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "BaCO3",
+        "Bi2O3",
+        "Na2CO3",
+        "Nb2O5"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub007",
+    "target": "Ca1Zr0.05Mn0.95O3",
+    "family": "oxide",
+    "truth_precursors": [
+      "CaCO3",
+      "MnO2",
+      "ZrO2"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "CaCO3",
+        "MnO2",
+        "ZrO2"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "CaCO3",
+        "MnO2",
+        "ZrO2"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub008",
+    "target": "Na0.66Mn0.8Cu0.2O2",
+    "family": "oxide",
+    "truth_precursors": [
+      "Cu2O",
+      "MnO2",
+      "Na2CO3"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "CuO",
+        "Mn2O3",
+        "Na2CO3"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "CuO",
+        "MnO2",
+        "Na2CO3"
+      ],
+      "admissible": true,
+      "exact": false,
+      "recovered": true
+    }
+  },
+  {
+    "qid": "ub009",
+    "target": "Ba0.12Ca0.18La0.7Mn0.95Sn0.05O3",
+    "family": "oxide",
+    "truth_precursors": [
+      "BaCO3",
+      "CaCO3",
+      "La2O3",
+      "MnO2",
+      "SnO2"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "BaCO3",
+        "CaCO3",
+        "La2O3",
+        "MnO2",
+        "SnO2"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "BaCO3",
+        "CaCO3",
+        "La2O3",
+        "MnO2",
+        "SnO2"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub010",
+    "target": "Sr2.7Ce0.2P2O8",
+    "family": "oxide",
+    "truth_precursors": [
+      "CeO2",
+      "PH6NO4",
+      "SrCO3"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "CeO2",
+        "PH6NO4",
+        "SrCO3"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub011",
+    "target": "Gd2FeSbO7",
+    "family": "oxide",
+    "truth_precursors": [
+      "Fe2O3",
+      "Gd2O3",
+      "Sb2O5"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "Fe2O3",
+        "Gd2O3",
+        "Sb2O3"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Fe2O3",
+        "Gd2O3",
+        "Sb2O5"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": true
+    }
+  },
+  {
+    "qid": "ub012",
+    "target": "In0.04Bi1.96Te0.3Se2.7",
+    "family": "selenide_telluride",
+    "truth_precursors": [
+      "Bi",
+      "In",
+      "Se",
+      "Te"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Bi",
+        "In",
+        "Se",
+        "Te"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Bi",
+        "In",
+        "Se",
+        "Te"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub013",
+    "target": "TiMnCr8Fe8(CoNi)8",
+    "family": "other",
+    "truth_precursors": [
+      "Co",
+      "Cr",
+      "Fe",
+      "Mn",
+      "Ni",
+      "Ti"
+    ],
+    "arm_e": {
+      "outcome": "guard_blocked",
+      "precursors": [
+        "Co",
+        "Cr",
+        "Fe",
+        "Mn",
+        "Ni",
+        "Ti"
+      ],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub014",
+    "target": "KMoS2",
+    "family": "sulfide",
+    "truth_precursors": [
+      "KS",
+      "Mo",
+      "MoS2"
+    ],
+    "arm_e": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "abstain",
+      "precursors": [],
+      "admissible": false,
+      "exact": false,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub015",
+    "target": "Ag0.005Sn0.9875S1",
+    "family": "sulfide",
+    "truth_precursors": [
+      "Ag",
+      "S",
+      "Sn"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ag",
+        "S",
+        "Sn"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Ag",
+        "S",
+        "Sn"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub016",
+    "target": "MnZnFeCoNiSb5",
+    "family": "other",
+    "truth_precursors": [
+      "Co",
+      "Fe",
+      "Mn",
+      "Ni",
+      "Sb",
+      "Zn"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Co",
+        "Fe",
+        "Mn",
+        "Ni",
+        "Sb",
+        "Zn"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Co",
+        "Fe",
+        "Mn",
+        "Ni",
+        "Sb",
+        "Zn"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub017",
+    "target": "Sb2Rh",
+    "family": "other",
+    "truth_precursors": [
+      "Rh",
+      "Sb"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Rh",
+        "Sb"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Rh",
+        "Sb"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub018",
+    "target": "Cu6SnWS8",
+    "family": "sulfide",
+    "truth_precursors": [
+      "Cu",
+      "S",
+      "Sn",
+      "W"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Cu",
+        "S",
+        "Sn",
+        "W"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Cu",
+        "S",
+        "Sn",
+        "W"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub019",
+    "target": "YAl41Fe7Ni",
+    "family": "other",
+    "truth_precursors": [
+      "Al",
+      "Fe",
+      "Ni",
+      "Y"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Al",
+        "Fe",
+        "Ni",
+        "Y"
+      ],
+      "admissible": true,
+      "exact": true
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Al",
+        "Fe",
+        "Ni",
+        "Y"
+      ],
+      "admissible": true,
+      "exact": true,
+      "recovered": false
+    }
+  },
+  {
+    "qid": "ub020",
+    "target": "Na0.03Te0.65Pb0.97Se0.1S0.25",
+    "family": "sulfide",
+    "truth_precursors": [
+      "Na",
+      "Pb",
+      "PbS",
+      "Se",
+      "Te"
+    ],
+    "arm_e": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Na",
+        "Pb",
+        "S",
+        "Se",
+        "Te"
+      ],
+      "admissible": true,
+      "exact": false
+    },
+    "arm_d": {
+      "outcome": "recommendation",
+      "precursors": [
+        "Na",
+        "Pb",
+        "S",
+        "Se",
+        "Te"
+      ],
+      "admissible": true,
+      "exact": false,
+      "recovered": false
+    }
+  }
+]

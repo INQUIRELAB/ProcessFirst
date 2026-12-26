@@ -1,0 +1,2685 @@
+{
+  "execution_time_s": 91.38,
+  "controlled_interventions": {
+    "1_desired_product_form": {
+      "intervention": "desired_product_form: bulk_powder -> thin_film (and test unmapped 'epitaxial_film' string)",
+      "observed_behavior": [
+        {
+          "target": "SrTiO3",
+          "bulk_powder": {
+            "method": "bulk_solid_state",
+            "T_C": 1250.4,
+            "precursors": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "dG_eff_kJ": -86.45
+          },
+          "thin_film": {
+            "method": "molecular_beam_epitaxy",
+            "T_C": 1031.8,
+            "precursors": [
+              "O3",
+              "Sr",
+              "Ti(NMe2)4"
+            ],
+            "dG_eff_kJ": null
+          },
+          "raw_epitaxial_string_maps_to": "bulk_solid_state",
+          "method_changed": true,
+          "precursor_changed": true
+        },
+        {
+          "target": "ZnO",
+          "bulk_powder": {
+            "method": "bulk_solid_state",
+            "T_C": 1020.4,
+            "precursors": [
+              "ZnO"
+            ],
+            "dG_eff_kJ": 0.0
+          },
+          "thin_film": {
+            "method": "pulsed_laser_deposition",
+            "T_C": 534.4,
+            "precursors": [
+              "ZnO"
+            ],
+            "dG_eff_kJ": 0.0
+          },
+          "raw_epitaxial_string_maps_to": "atomic_layer_deposition",
+          "method_changed": true,
+          "precursor_changed": false
+        },
+        {
+          "target": "BaTiO3",
+          "bulk_powder": {
+            "method": "bulk_solid_state",
+            "T_C": 1228.8,
+            "precursors": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "dG_eff_kJ": -61.4
+          },
+          "thin_film": {
+            "method": "molecular_beam_epitaxy",
+            "T_C": 1127.8,
+            "precursors": [
+              "Ba",
+              "O3",
+              "Ti(NMe2)4"
+            ],
+            "dG_eff_kJ": null
+          },
+          "raw_epitaxial_string_maps_to": "bulk_solid_state",
+          "method_changed": true,
+          "precursor_changed": true
+        },
+        {
+          "target": "Al2O3",
+          "bulk_powder": {
+            "method": "bulk_solid_state",
+            "T_C": 1426.5,
+            "precursors": [
+              "Al2O3"
+            ],
+            "dG_eff_kJ": 0.0
+          },
+          "thin_film": {
+            "method": "atomic_layer_deposition",
+            "T_C": 862.4,
+            "precursors": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "dG_eff_kJ": null
+          },
+          "raw_epitaxial_string_maps_to": "atomic_layer_deposition",
+          "method_changed": true,
+          "precursor_changed": true
+        }
+      ],
+      "attribution": "Stage 1 form conditioning shifts method_family probabilities -> cascades to Stage 2 process-conditioned precursors and Stage 3 chamber pressure.",
+      "api_caveat": "Existing FORM_TO_IDX only maps {'unknown','bulk_powder','thin_film'}; passing 'epitaxial_film' literally falls back to 'unknown' unless canonicalized to 'thin_film'."
+    },
+    "2_available_equipment": {
+      "intervention": "Restrict available deposition equipment via Stage 1 method probability mask (and planner override_method_family)",
+      "observed_behavior": [
+        {
+          "target": "SrTiO3",
+          "equipment_scenarios": {
+            "unrestricted": {
+              "unmasked_stage1": "molecular_beam_epitaxy",
+              "selected_method": "molecular_beam_epitaxy",
+              "deprioritized_count": 0,
+              "precursors": [
+                "O3",
+                "Sr",
+                "Ti(NMe2)4"
+              ],
+              "dG_eff_kJ": null
+            },
+            "ceramic_furnace_only": {
+              "unmasked_stage1": "bulk_solid_state",
+              "selected_method": "bulk_solid_state",
+              "deprioritized_count": 0,
+              "precursors": [
+                "SrCO3",
+                "TiO2"
+              ],
+              "dG_eff_kJ": -86.45
+            },
+            "ald_reactor_only": {
+              "unmasked_stage1": "molecular_beam_epitaxy",
+              "selected_method": "atomic_layer_deposition",
+              "deprioritized_count": 5,
+              "precursors": [
+                "O2 plasma",
+                "Sr(H9O5)2",
+                "Ti(NMe2)4"
+              ],
+              "dG_eff_kJ": null
+            },
+            "mbe_uhv_only": {
+              "unmasked_stage1": "molecular_beam_epitaxy",
+              "selected_method": "molecular_beam_epitaxy",
+              "deprioritized_count": 0,
+              "precursors": [
+                "O3",
+                "Sr",
+                "Ti(NMe2)4"
+              ],
+              "dG_eff_kJ": null
+            },
+            "pld_laser_only": {
+              "unmasked_stage1": "molecular_beam_epitaxy",
+              "selected_method": "pulsed_laser_deposition",
+              "deprioritized_count": 5,
+              "precursors": [
+                "SrCO3",
+                "Ti(NMe2)4"
+              ],
+              "dG_eff_kJ": null
+            }
+          }
+        },
+        {
+          "target": "Al2O3",
+          "equipment_scenarios": {
+            "unrestricted": {
+              "unmasked_stage1": "atomic_layer_deposition",
+              "selected_method": "atomic_layer_deposition",
+              "deprioritized_count": 0,
+              "precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "dG_eff_kJ": null
+            },
+            "ceramic_furnace_only": {
+              "unmasked_stage1": "bulk_solid_state",
+              "selected_method": "bulk_solid_state",
+              "deprioritized_count": 0,
+              "precursors": [
+                "Al2O3"
+              ],
+              "dG_eff_kJ": 0.0
+            },
+            "ald_reactor_only": {
+              "unmasked_stage1": "atomic_layer_deposition",
+              "selected_method": "atomic_layer_deposition",
+              "deprioritized_count": 0,
+              "precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "dG_eff_kJ": null
+            },
+            "mbe_uhv_only": {
+              "unmasked_stage1": "atomic_layer_deposition",
+              "selected_method": "molecular_beam_epitaxy",
+              "deprioritized_count": 5,
+              "precursors": [
+                "AlMe3",
+                "O3"
+              ],
+              "dG_eff_kJ": null
+            },
+            "pld_laser_only": {
+              "unmasked_stage1": "atomic_layer_deposition",
+              "selected_method": "pulsed_laser_deposition",
+              "deprioritized_count": 5,
+              "precursors": [
+                "AlMe3"
+              ],
+              "dG_eff_kJ": null
+            }
+          }
+        },
+        {
+          "target": "ZnO",
+          "equipment_scenarios": {
+            "unrestricted": {
+              "unmasked_stage1": "pulsed_laser_deposition",
+              "selected_method": "pulsed_laser_deposition",
+              "deprioritized_count": 0,
+              "precursors": [
+                "ZnO"
+              ],
+              "dG_eff_kJ": 0.0
+            },
+            "ceramic_furnace_only": {
+              "unmasked_stage1": "bulk_solid_state",
+              "selected_method": "bulk_solid_state",
+              "deprioritized_count": 0,
+              "precursors": [
+                "ZnO"
+              ],
+              "dG_eff_kJ": 0.0
+            },
+            "ald_reactor_only": {
+              "unmasked_stage1": "pulsed_laser_deposition",
+              "selected_method": "atomic_layer_deposition",
+              "deprioritized_count": 5,
+              "precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "dG_eff_kJ": null
+            },
+            "mbe_uhv_only": {
+              "unmasked_stage1": "pulsed_laser_deposition",
+              "selected_method": "molecular_beam_epitaxy",
+              "deprioritized_count": 5,
+              "precursors": [
+                "O3",
+                "ZnEt2"
+              ],
+              "dG_eff_kJ": null
+            },
+            "pld_laser_only": {
+              "unmasked_stage1": "pulsed_laser_deposition",
+              "selected_method": "pulsed_laser_deposition",
+              "deprioritized_count": 0,
+              "precursors": [
+                "ZnO"
+              ],
+              "dG_eff_kJ": 0.0
+            }
+          }
+        }
+      ],
+      "attribution": "Stage 1 probability masking removes unavailable methods; Stage 2 immediately adapts precursor class (e.g. ceramic carbonate -> ALD alkyl/amide -> MBE elemental/O3); Stage 3 adjusts gas pressure & physics score."
+    },
+    "3_max_allowable_temperature": {
+      "intervention": "max_temp_C: None -> 800 -> 450 -> 250 \u00b0C (desired_product_form='bulk_powder')",
+      "observed_behavior": [
+        {
+          "target": "BaTiO3",
+          "stage1_unclamped_T_C": 1228.8,
+          "sweep": [
+            {
+              "max_temp_C": null,
+              "stage1_method_prob_bulk": 0.9997,
+              "stage1_clamped_T_C": 1228.8,
+              "neural_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": 2.246,
+                "combined": 1.931,
+                "dG_eff_kJ": -61.4,
+                "T_over_Tm": 0.71
+              },
+              "joint_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": 2.246,
+                "combined": 1.931,
+                "dG_eff_kJ": -61.4,
+                "T_over_Tm": 0.71
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 800.0,
+              "stage1_method_prob_bulk": 0.9997,
+              "stage1_clamped_T_C": 800.0,
+              "neural_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": 1.378,
+                "combined": 1.063,
+                "dG_eff_kJ": 22.19,
+                "T_over_Tm": 0.507
+              },
+              "joint_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": 1.378,
+                "combined": 1.063,
+                "dG_eff_kJ": 22.19,
+                "T_over_Tm": 0.507
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 450.0,
+              "stage1_method_prob_bulk": 0.9997,
+              "stage1_clamped_T_C": 450.0,
+              "neural_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": -2.476,
+                "combined": -2.791,
+                "dG_eff_kJ": 90.42,
+                "T_over_Tm": 0.342
+              },
+              "joint_top1": {
+                "precursors": [
+                  "BaTiO3"
+                ],
+                "neural_lp": -2.231,
+                "phys_score": 1.362,
+                "combined": -0.869,
+                "dG_eff_kJ": 0.0,
+                "T_over_Tm": 0.381
+              },
+              "reranked": true
+            },
+            {
+              "max_temp_C": 250.0,
+              "stage1_method_prob_bulk": 0.9997,
+              "stage1_clamped_T_C": 250.0,
+              "neural_top1": {
+                "precursors": [
+                  "BaCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.315,
+                "phys_score": -2.906,
+                "combined": -3.221,
+                "dG_eff_kJ": 129.41,
+                "T_over_Tm": 0.247
+              },
+              "joint_top1": {
+                "precursors": [
+                  "BaO",
+                  "TiO2"
+                ],
+                "neural_lp": -3.448,
+                "phys_score": 2.507,
+                "combined": -0.941,
+                "dG_eff_kJ": -124.46,
+                "T_over_Tm": 0.238
+              },
+              "reranked": true
+            }
+          ]
+        },
+        {
+          "target": "SrTiO3",
+          "stage1_unclamped_T_C": 1250.4,
+          "sweep": [
+            {
+              "max_temp_C": null,
+              "stage1_method_prob_bulk": 0.9992,
+              "stage1_clamped_T_C": 1250.4,
+              "neural_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": 2.341,
+                "combined": 2.185,
+                "dG_eff_kJ": -86.45,
+                "T_over_Tm": 0.72
+              },
+              "joint_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": 2.341,
+                "combined": 2.185,
+                "dG_eff_kJ": -86.45,
+                "T_over_Tm": 0.72
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 800.0,
+              "stage1_method_prob_bulk": 0.9991,
+              "stage1_clamped_T_C": 800.0,
+              "neural_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": 1.962,
+                "combined": 1.806,
+                "dG_eff_kJ": 1.35,
+                "T_over_Tm": 0.507
+              },
+              "joint_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": 1.962,
+                "combined": 1.806,
+                "dG_eff_kJ": 1.35,
+                "T_over_Tm": 0.507
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 450.0,
+              "stage1_method_prob_bulk": 0.9992,
+              "stage1_clamped_T_C": 450.0,
+              "neural_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": -1.609,
+                "combined": -1.765,
+                "dG_eff_kJ": 69.58,
+                "T_over_Tm": 0.342
+              },
+              "joint_top1": {
+                "precursors": [
+                  "SrO",
+                  "TiO2"
+                ],
+                "neural_lp": -3.125,
+                "phys_score": 1.985,
+                "combined": -1.14,
+                "dG_eff_kJ": -104.48,
+                "T_over_Tm": 0.258
+              },
+              "reranked": true
+            },
+            {
+              "max_temp_C": 250.0,
+              "stage1_method_prob_bulk": 0.9992,
+              "stage1_clamped_T_C": 250.0,
+              "neural_top1": {
+                "precursors": [
+                  "SrCO3",
+                  "TiO2"
+                ],
+                "neural_lp": -0.156,
+                "phys_score": -2.906,
+                "combined": -3.062,
+                "dG_eff_kJ": 108.57,
+                "T_over_Tm": 0.247
+              },
+              "joint_top1": {
+                "precursors": [
+                  "SrO",
+                  "TiO2"
+                ],
+                "neural_lp": -3.125,
+                "phys_score": 2.175,
+                "combined": -0.95,
+                "dG_eff_kJ": -104.48,
+                "T_over_Tm": 0.187
+              },
+              "reranked": true
+            }
+          ]
+        },
+        {
+          "target": "LiFePO4",
+          "stage1_unclamped_T_C": 715.0,
+          "sweep": [
+            {
+              "max_temp_C": null,
+              "stage1_method_prob_bulk": 0.9998,
+              "stage1_clamped_T_C": 715.0,
+              "neural_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -628.59,
+                "T_over_Tm": 0.992
+              },
+              "joint_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -628.59,
+                "T_over_Tm": 0.992
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 800.0,
+              "stage1_method_prob_bulk": 0.9998,
+              "stage1_clamped_T_C": 725.3,
+              "neural_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -643.83,
+                "T_over_Tm": 1.002
+              },
+              "joint_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -643.83,
+                "T_over_Tm": 1.002
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 450.0,
+              "stage1_method_prob_bulk": 0.9998,
+              "stage1_clamped_T_C": 450.0,
+              "neural_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -235.25,
+                "T_over_Tm": 0.726
+              },
+              "joint_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": 3.5,
+                "combined": 1.713,
+                "dG_eff_kJ": -235.25,
+                "T_over_Tm": 0.726
+              },
+              "reranked": false
+            },
+            {
+              "max_temp_C": 250.0,
+              "stage1_method_prob_bulk": 0.9998,
+              "stage1_clamped_T_C": 250.0,
+              "neural_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "Li2CO3",
+                  "PH6NO4"
+                ],
+                "neural_lp": -1.787,
+                "phys_score": -1.542,
+                "combined": -3.328,
+                "dG_eff_kJ": 61.62,
+                "T_over_Tm": 0.525
+              },
+              "joint_top1": {
+                "precursors": [
+                  "FeH4(CO3)2",
+                  "LiP(HO2)2"
+                ],
+                "neural_lp": -3.513,
+                "phys_score": 1.576,
+                "combined": -1.938,
+                "dG_eff_kJ": -6.58,
+                "T_over_Tm": null
+              },
+              "reranked": true
+            }
+          ]
+        }
+      ],
+      "attribution": "Stage 1 neural logits respond weakly to max_temp_C (never seen during training: has_t_lim=0 in corpus), but deterministic T_C = min(pred_T, max_T) clamp alters Stage 2 neural T-conditioning AND Stage 3 physics (reducing homologous T/Tm from ~0.55 to <0.25 diffusion penalty and shifting \u0394rG_eff(T) for endothermic CO2 release)."
+    },
+    "4_chamber_pressure": {
+      "intervention": "Sweep pressure_mtorr [1e-5 .. 760000] holding target, method, T_C, atm constant",
+      "observed_behavior": [
+        {
+          "target": "SrTiO3",
+          "fixed_method": "pulsed_laser_deposition",
+          "fixed_T_C": 750.0,
+          "fixed_atm": "oxygen",
+          "neural_precursor_set_changed": true,
+          "neural_log_prob_span": 0.2595,
+          "physics_dG_span_kJ_mol": 0.0,
+          "sweep": [
+            {
+              "pressure_mtorr": 1e-05,
+              "neural_only_top1": [
+                "SrCl2",
+                "Ti(NMe2)4"
+              ],
+              "neural_only_log_prob": -1.2181,
+              "physics_only_fixed_precursors": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "physics_only_eff_gas_bar": 1.333223684e-11,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": 0.4994,
+              "joint_top1": [
+                "SrO",
+                "Ti"
+              ],
+              "joint_dG_eff_kJ": -773.88
+            },
+            {
+              "pressure_mtorr": 1.0,
+              "neural_only_top1": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "neural_only_log_prob": -1.2647,
+              "physics_only_fixed_precursors": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "physics_only_eff_gas_bar": 1.333223684e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": 0.4994,
+              "joint_top1": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 100.0,
+              "neural_only_top1": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "neural_only_log_prob": -1.4776,
+              "physics_only_fixed_precursors": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "physics_only_eff_gas_bar": 0.0001333223684,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": 0.4994,
+              "joint_top1": [
+                "SrTiO3"
+              ],
+              "joint_dG_eff_kJ": 0.0
+            },
+            {
+              "pressure_mtorr": 10000.0,
+              "neural_only_top1": [
+                "SrCO3",
+                "Ti(NMe2)4"
+              ],
+              "neural_only_log_prob": -1.3369,
+              "physics_only_fixed_precursors": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "physics_only_eff_gas_bar": 0.01333223684,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": 0.4994,
+              "joint_top1": [
+                "SrTiO3"
+              ],
+              "joint_dG_eff_kJ": 0.0
+            },
+            {
+              "pressure_mtorr": 760000.0,
+              "neural_only_top1": [
+                "SrCO3",
+                "Ti(NMe2)4"
+              ],
+              "neural_only_log_prob": -1.2536,
+              "physics_only_fixed_precursors": [
+                "SrO",
+                "Ti(NMe2)4"
+              ],
+              "physics_only_eff_gas_bar": 1.01324999984,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": 0.4994,
+              "joint_top1": [
+                "SrCO3",
+                "Ti(NMe2)4"
+              ],
+              "joint_dG_eff_kJ": null
+            }
+          ]
+        },
+        {
+          "target": "BaTiO3",
+          "fixed_method": "bulk_solid_state",
+          "fixed_T_C": 1100.0,
+          "fixed_atm": "air",
+          "neural_precursor_set_changed": false,
+          "neural_log_prob_span": 0.0312,
+          "physics_dG_span_kJ_mol": 68.56,
+          "sweep": [
+            {
+              "pressure_mtorr": 1e-05,
+              "neural_only_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "neural_only_log_prob": -0.3272,
+              "physics_only_fixed_precursors": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "physics_only_eff_gas_bar": 2.79310361798e-12,
+              "physics_only_dG_eff_kJ": -104.85,
+              "physics_only_score": 2.4592,
+              "joint_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "joint_dG_eff_kJ": -104.85
+            },
+            {
+              "pressure_mtorr": 1.0,
+              "neural_only_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "neural_only_log_prob": -0.3013,
+              "physics_only_fixed_precursors": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "physics_only_eff_gas_bar": 2.79310361798e-07,
+              "physics_only_dG_eff_kJ": -104.85,
+              "physics_only_score": 2.4592,
+              "joint_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "joint_dG_eff_kJ": -104.85
+            },
+            {
+              "pressure_mtorr": 100.0,
+              "neural_only_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "neural_only_log_prob": -0.296,
+              "physics_only_fixed_precursors": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "physics_only_eff_gas_bar": 2.7931036179799998e-05,
+              "physics_only_dG_eff_kJ": -104.85,
+              "physics_only_score": 2.4592,
+              "joint_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "joint_dG_eff_kJ": -104.85
+            },
+            {
+              "pressure_mtorr": 10000.0,
+              "neural_only_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "neural_only_log_prob": -0.301,
+              "physics_only_fixed_precursors": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "physics_only_eff_gas_bar": 0.0027931036179799995,
+              "physics_only_dG_eff_kJ": -85.74,
+              "physics_only_score": 2.3755,
+              "joint_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "joint_dG_eff_kJ": -85.74
+            },
+            {
+              "pressure_mtorr": 760000.0,
+              "neural_only_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "neural_only_log_prob": -0.3161,
+              "physics_only_fixed_precursors": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "physics_only_eff_gas_bar": 0.21227587496647998,
+              "physics_only_dG_eff_kJ": -36.29,
+              "physics_only_score": 2.1589,
+              "joint_top1": [
+                "BaCO3",
+                "TiO2"
+              ],
+              "joint_dG_eff_kJ": -36.29
+            }
+          ]
+        },
+        {
+          "target": "ZnO",
+          "fixed_method": "atomic_layer_deposition",
+          "fixed_T_C": 200.0,
+          "fixed_atm": "vacuum",
+          "neural_precursor_set_changed": false,
+          "neural_log_prob_span": 0.0681,
+          "physics_dG_span_kJ_mol": 0.0,
+          "sweep": [
+            {
+              "pressure_mtorr": 1e-05,
+              "neural_only_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "neural_only_log_prob": -0.1261,
+              "physics_only_fixed_precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "physics_only_eff_gas_bar": 6.66611842e-13,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 1.0,
+              "neural_only_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "neural_only_log_prob": -0.1448,
+              "physics_only_fixed_precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "physics_only_eff_gas_bar": 6.66611842e-08,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 100.0,
+              "neural_only_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "neural_only_log_prob": -0.1574,
+              "physics_only_fixed_precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 10000.0,
+              "neural_only_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "neural_only_log_prob": -0.1741,
+              "physics_only_fixed_precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 760000.0,
+              "neural_only_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "neural_only_log_prob": -0.1942,
+              "physics_only_fixed_precursors": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "H2O",
+                "ZnEt2"
+              ],
+              "joint_dG_eff_kJ": null
+            }
+          ]
+        },
+        {
+          "target": "Al2O3",
+          "fixed_method": "atomic_layer_deposition",
+          "fixed_T_C": 250.0,
+          "fixed_atm": "vacuum",
+          "neural_precursor_set_changed": false,
+          "neural_log_prob_span": 0.1109,
+          "physics_dG_span_kJ_mol": 0.0,
+          "sweep": [
+            {
+              "pressure_mtorr": 1e-05,
+              "neural_only_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "neural_only_log_prob": -0.5241,
+              "physics_only_fixed_precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "physics_only_eff_gas_bar": 6.66611842e-13,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 1.0,
+              "neural_only_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "neural_only_log_prob": -0.4728,
+              "physics_only_fixed_precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "physics_only_eff_gas_bar": 6.66611842e-08,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 100.0,
+              "neural_only_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "neural_only_log_prob": -0.452,
+              "physics_only_fixed_precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 10000.0,
+              "neural_only_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "neural_only_log_prob": -0.4316,
+              "physics_only_fixed_precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "joint_dG_eff_kJ": null
+            },
+            {
+              "pressure_mtorr": 760000.0,
+              "neural_only_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "neural_only_log_prob": -0.4132,
+              "physics_only_fixed_precursors": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "physics_only_eff_gas_bar": 1e-06,
+              "physics_only_dG_eff_kJ": null,
+              "physics_only_score": -2.0,
+              "joint_top1": [
+                "AlMe3",
+                "O2 plasma"
+              ],
+              "joint_dG_eff_kJ": null
+            }
+          ]
+        }
+      ],
+      "attribution": "Explicitly separates Stage 2 neural logP sensitivity (tiny neural perturbation because pressure_mtorr was mostly populated only for 102 PLD libraries in training) from Stage 3 physical RT*ln(p_g/p0) sensitivity (large monotonic \u0394rG_eff shift of tens to hundreds of kJ/mol whenever gases like CO2/O2/H2O participate in the reaction!)."
+    },
+    "5_atmosphere": {
+      "intervention": "Vary atmosphere_kind across {air, oxygen, inert, vacuum, reducing}",
+      "observed_behavior": [
+        {
+          "target": "BaTiO3",
+          "fixed_precursors": [
+            "BaCO3",
+            "TiO2"
+          ],
+          "physics_dG_span_kJ_mol": 159.61,
+          "sweep": [
+            {
+              "atmosphere": "air",
+              "effective_chamber_gas_bar": 0.21227587499999998,
+              "delta_G_eff_kJ_mol": -26.55,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "oxygen",
+              "effective_chamber_gas_bar": 1.0,
+              "delta_G_eff_kJ_mol": 59.38,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "inert",
+              "effective_chamber_gas_bar": 1e-06,
+              "delta_G_eff_kJ_mol": -92.6,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "vacuum",
+              "effective_chamber_gas_bar": 5.000000000000001e-07,
+              "delta_G_eff_kJ_mol": -100.23,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "reducing",
+              "effective_chamber_gas_bar": 0.05,
+              "delta_G_eff_kJ_mol": 59.38,
+              "balanced_ok": true
+            }
+          ]
+        },
+        {
+          "target": "SrTiO3",
+          "fixed_precursors": [
+            "SrCO3",
+            "TiO2"
+          ],
+          "physics_dG_span_kJ_mol": 165.64,
+          "sweep": [
+            {
+              "atmosphere": "air",
+              "effective_chamber_gas_bar": 0.21227587499999998,
+              "delta_G_eff_kJ_mol": -57.13,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "oxygen",
+              "effective_chamber_gas_bar": 1.0,
+              "delta_G_eff_kJ_mol": 32.04,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "inert",
+              "effective_chamber_gas_bar": 1e-06,
+              "delta_G_eff_kJ_mol": -125.69,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "vacuum",
+              "effective_chamber_gas_bar": 5.000000000000001e-07,
+              "delta_G_eff_kJ_mol": -133.6,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "reducing",
+              "effective_chamber_gas_bar": 0.05,
+              "delta_G_eff_kJ_mol": 32.04,
+              "balanced_ok": true
+            }
+          ]
+        },
+        {
+          "target": "MnFe2O4",
+          "fixed_precursors": [
+            "Fe2O3",
+            "MnCO3"
+          ],
+          "physics_dG_span_kJ_mol": 177.71,
+          "sweep": [
+            {
+              "atmosphere": "air",
+              "effective_chamber_gas_bar": 0.21227587499999998,
+              "delta_G_eff_kJ_mol": -126.14,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "oxygen",
+              "effective_chamber_gas_bar": 1.0,
+              "delta_G_eff_kJ_mol": -30.46,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "inert",
+              "effective_chamber_gas_bar": 1e-06,
+              "delta_G_eff_kJ_mol": -199.68,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "vacuum",
+              "effective_chamber_gas_bar": 5.000000000000001e-07,
+              "delta_G_eff_kJ_mol": -208.17,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "reducing",
+              "effective_chamber_gas_bar": 0.05,
+              "delta_G_eff_kJ_mol": -30.46,
+              "balanced_ok": true
+            }
+          ]
+        },
+        {
+          "target": "TiSbCo",
+          "fixed_precursors": [
+            "TiCoSb"
+          ],
+          "physics_dG_span_kJ_mol": 0.0,
+          "sweep": [
+            {
+              "atmosphere": "air",
+              "effective_chamber_gas_bar": 1.0475e-05,
+              "delta_G_eff_kJ_mol": 0.0,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "oxygen",
+              "effective_chamber_gas_bar": 5e-05,
+              "delta_G_eff_kJ_mol": 0.0,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "inert",
+              "effective_chamber_gas_bar": 1e-06,
+              "delta_G_eff_kJ_mol": 0.0,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "vacuum",
+              "effective_chamber_gas_bar": 1e-06,
+              "delta_G_eff_kJ_mol": 0.0,
+              "balanced_ok": true
+            },
+            {
+              "atmosphere": "reducing",
+              "effective_chamber_gas_bar": 2.5e-06,
+              "delta_G_eff_kJ_mol": 0.0,
+              "balanced_ok": true
+            }
+          ]
+        }
+      ],
+      "attribution": "Stage 3 Physics Evaluator updates gas partial pressures p_O2/p_CO2/p_H2 and shifts \u0394rG_eff continuously (e.g. vacuum/inert lowers CO2/O2 partial pressure, making decarbonation ~90-140 kJ/mol more favorable). HOWEVER, Stage 1 ProcessProtocolPredictor predicts atmosphere (cannot accept it as constraint) and Stage 2 ProcessPrecursorSelector does NOT condition on atmosphere yet \u2014 nor does solution_thermo invoke valence redox compatibility yet."
+    },
+    "6_permitted_substrate": {
+      "intervention": "Vary permitted substrate_material across {'none', 'SrTiO3', 'Al2O3', 'Si', 'Glass'}",
+      "api_supports_substrate": false,
+      "targets_changed": "0/4 (Zero causal effect in existing implementation)",
+      "unmodeled_gap": "While `NOMADSubstrateSpec` exists in `nomad_process_schema.py` and `nomad_unified_processes.parquet` stores 1,113 labeled substrates (1,095 HTEM + 18 PARADIM), neither `ProcessProtocolPredictor`, `ProcessPrecursorSelector`, nor `evaluate_process_physics` accepts or conditions on `substrate_material` yet (no thermal budget or lattice-mismatch coupling)."
+    },
+    "7_precursor_availability": {
+      "intervention": "Withhold default precursors across top-K beam candidates and alternative thin-film processes",
+      "observed_behavior": [
+        {
+          "target": "SrTiO3",
+          "scenario": "Exclude SrCO3 (force non-carbonate Sr source)",
+          "unconstrained_top1": {
+            "precursors": [
+              "SrCO3",
+              "TiO2"
+            ],
+            "neural_log_prob": -0.1564,
+            "physics_score": 2.3412,
+            "combined_score": 2.1849,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": -86.45,
+            "homologous_T_over_Tm": 0.72,
+            "effective_chamber_gas_bar": 0.21227587499999998,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "with_exclusion_same_method_top1": {
+            "precursors": [
+              "SrO",
+              "TiO2"
+            ],
+            "neural_log_prob": -3.1249,
+            "physics_score": 2.4124,
+            "combined_score": -0.7125,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": -104.48,
+            "homologous_T_over_Tm": 0.543,
+            "effective_chamber_gas_bar": 0.21227587499999998,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "cross_method_alternatives": {}
+        },
+        {
+          "target": "BaTiO3",
+          "scenario": "Exclude BaCO3 (force alternative Ba source)",
+          "unconstrained_top1": {
+            "precursors": [
+              "BaCO3",
+              "TiO2"
+            ],
+            "neural_log_prob": -0.3152,
+            "physics_score": 2.2458,
+            "combined_score": 1.9307,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": -61.4,
+            "homologous_T_over_Tm": 0.71,
+            "effective_chamber_gas_bar": 0.21227587499999998,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "with_exclusion_same_method_top1": {
+            "precursors": [
+              "BaTiO3"
+            ],
+            "neural_log_prob": -2.2306,
+            "physics_score": 2.0,
+            "combined_score": -0.2306,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": 0.0,
+            "homologous_T_over_Tm": 0.791,
+            "effective_chamber_gas_bar": 0.21227587499999998,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "cross_method_alternatives": {}
+        },
+        {
+          "target": "ZnO",
+          "scenario": "Exclude ZnEt2 (compare ALD vs PLD fallback)",
+          "unconstrained_top1": {
+            "precursors": [
+              "ZnO"
+            ],
+            "neural_log_prob": -0.0014,
+            "physics_score": 1.7998,
+            "combined_score": 1.7984,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": 0.0,
+            "homologous_T_over_Tm": 0.359,
+            "effective_chamber_gas_bar": 1.244323063279866e-09,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "with_exclusion_same_method_top1": {
+            "precursors": [
+              "ZnO"
+            ],
+            "neural_log_prob": -0.0014,
+            "physics_score": 1.7998,
+            "combined_score": 1.7984,
+            "balanced_ok": true,
+            "delta_G_eff_kJ_mol": 0.0,
+            "homologous_T_over_Tm": 0.359,
+            "effective_chamber_gas_bar": 1.244323063279866e-09,
+            "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+          },
+          "cross_method_alternatives": {
+            "atomic_layer_deposition": {
+              "precursors": [
+                "H2O",
+                "ZnO"
+              ],
+              "neural_log_prob": -5.5404,
+              "physics_score": -1.7002,
+              "combined_score": -7.2406,
+              "balanced_ok": false,
+              "delta_G_eff_kJ_mol": null,
+              "homologous_T_over_Tm": 0.359,
+              "effective_chamber_gas_bar": 1.244323063279866e-09,
+              "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+            },
+            "pulsed_laser_deposition": {
+              "precursors": [
+                "ZnO"
+              ],
+              "neural_log_prob": -0.0014,
+              "physics_score": 1.7998,
+              "combined_score": 1.7984,
+              "balanced_ok": true,
+              "delta_G_eff_kJ_mol": 0.0,
+              "homologous_T_over_Tm": 0.359,
+              "effective_chamber_gas_bar": 1.244323063279866e-09,
+              "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+            },
+            "sputter_deposition": {
+              "precursors": [
+                "ZnO"
+              ],
+              "neural_log_prob": -0.0113,
+              "physics_score": 1.7998,
+              "combined_score": 1.7885,
+              "balanced_ok": true,
+              "delta_G_eff_kJ_mol": 0.0,
+              "homologous_T_over_Tm": 0.359,
+              "effective_chamber_gas_bar": 1.244323063279866e-09,
+              "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+            },
+            "molecular_beam_epitaxy": {
+              "precursors": [
+                "O3",
+                "Zn"
+              ],
+              "neural_log_prob": -7.2007,
+              "physics_score": 3.0012,
+              "combined_score": -4.1995,
+              "balanced_ok": true,
+              "delta_G_eff_kJ_mol": -271.41,
+              "homologous_T_over_Tm": 1.166,
+              "effective_chamber_gas_bar": 1.244323063279866e-09,
+              "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+            }
+          }
+        },
+        {
+          "target": "Al2O3",
+          "scenario": "Exclude AlMe3 (alternative volatile Al amide/alkoxide)",
+          "unconstrained_top1": {
+            "precursors": [
+              "AlMe3",
+              "O2 plasma"
+            ],
+            "neural_log_prob": -0.5019,
+            "physics_score": -2.0,
+            "combined_score": -2.5019,
+            "balanced_ok": false,
+            "delta_G_eff_kJ_mol": null,
+            "homologous_T_over_Tm": null,
+            "effective_chamber_gas_bar": 1.0350344369719489e-10,
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          "with_exclusion_same_method_top1": {
+            "precursors": [
+              "Al2(SO4)3",
+              "O2 plasma"
+            ],
+            "neural_log_prob": -9.8807,
+            "physics_score": -2.0,
+            "combined_score": -11.8807,
+            "balanced_ok": false,
+            "delta_G_eff_kJ_mol": null,
+            "homologous_T_over_Tm": null,
+            "effective_chamber_gas_bar": 1.0350344369719489e-10,
+            "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+          },
+          "cross_method_alternatives": {
+            "atomic_layer_deposition": {
+              "precursors": [
+                "Al2(SO4)3",
+                "O2 plasma"
+              ],
+              "neural_log_prob": -9.8807,
+              "physics_score": -2.0,
+              "combined_score": -11.8807,
+              "balanced_ok": false,
+              "delta_G_eff_kJ_mol": null,
+              "homologous_T_over_Tm": null,
+              "effective_chamber_gas_bar": 1.0350344369719489e-10,
+              "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+            },
+            "pulsed_laser_deposition": {
+              "precursors": [
+                "Al(HO)3"
+              ],
+              "neural_log_prob": -3.5165,
+              "physics_score": 3.0,
+              "combined_score": -0.5165,
+              "balanced_ok": true,
+              "delta_G_eff_kJ_mol": -712.6,
+              "homologous_T_over_Tm": null,
+              "effective_chamber_gas_bar": 1.0350344369719489e-10,
+              "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)"
+            },
+            "sputter_deposition": {
+              "precursors": [
+                "Al2S3"
+              ],
+              "neural_log_prob": -2.5664,
+              "physics_score": 2.597,
+              "combined_score": 0.0306,
+              "balanced_ok": true,
+              "delta_G_eff_kJ_mol": -207.15,
+              "homologous_T_over_Tm": null,
+              "effective_chamber_gas_bar": 1.0350344369719489e-10,
+              "thermo_tier": "Tier 1 (NIST-JANAF/NASA-CEA Tabulated Finite-T)"
+            },
+            "molecular_beam_epitaxy": {
+              "precursors": [
+                "Al2O3",
+                "O3"
+              ],
+              "neural_log_prob": -11.2076,
+              "physics_score": 0.4583,
+              "combined_score": -10.7493,
+              "balanced_ok": false,
+              "delta_G_eff_kJ_mol": null,
+              "homologous_T_over_Tm": 0.484,
+              "effective_chamber_gas_bar": 1.0350344369719489e-10,
+              "thermo_tier": "Tier 2 (Materials Project Exact 0K DFT)"
+            }
+          }
+        }
+      ],
+      "attribution": "Existing `ProcessFirstSynthesisPlanner.plan()` does not expose an `excluded_precursors` parameter directly, but filtering Stage 2's top-K beam predictions cleanly surfaces physically balanced fallback routes (`SrO+TiO2`, `BaO+TiO2`) or alternative thin-film processes (`ZnO` sputtering/PLD when `ZnEt2` ALD is unavailable)."
+    }
+  },
+  "four_config_ablation_multiprocess_test": {
+    "thin_film": {
+      "n": 175,
+      "Config_A_agnostic": {
+        "top1_exact": 0.7943,
+        "top1_recall": 0.8276
+      },
+      "Config_B_process_only": {
+        "top1_exact": 0.7943,
+        "top1_recall": 0.8352
+      },
+      "Config_C_process_plus_physics_eval": {
+        "proposal_top1_exact": 0.7943,
+        "proposal_balanced_rate": 0.8743,
+        "accepted_coverage": 0.8743
+      },
+      "Config_D_joint_ranking_and_gate": {
+        "proposal_top1_exact": 0.7886,
+        "proposal_balanced_rate": 0.8914,
+        "proposal_recall": 0.8276,
+        "accepted_coverage": 0.9314,
+        "accepted_top1_exact_on_accepted": 0.7914,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "overall": {
+      "n": 975,
+      "Config_A_agnostic": {
+        "top1_exact": 0.6482,
+        "top1_recall": 0.8006
+      },
+      "Config_B_process_only": {
+        "top1_exact": 0.6492,
+        "top1_recall": 0.8009
+      },
+      "Config_C_process_plus_physics_eval": {
+        "proposal_top1_exact": 0.6492,
+        "proposal_balanced_rate": 0.8872,
+        "accepted_coverage": 0.8872
+      },
+      "Config_D_joint_ranking_and_gate": {
+        "proposal_top1_exact": 0.6195,
+        "proposal_balanced_rate": 0.9518,
+        "proposal_recall": 0.7868,
+        "accepted_coverage": 0.9631,
+        "accepted_top1_exact_on_accepted": 0.6337,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "bulk_solid_state": {
+      "n": 800,
+      "Config_A_agnostic": {
+        "top1_exact": 0.6162,
+        "top1_recall": 0.7946
+      },
+      "Config_B_process_only": {
+        "top1_exact": 0.6175,
+        "top1_recall": 0.7934
+      },
+      "Config_C_process_plus_physics_eval": {
+        "proposal_top1_exact": 0.6175,
+        "proposal_balanced_rate": 0.89,
+        "accepted_coverage": 0.89
+      },
+      "Config_D_joint_ranking_and_gate": {
+        "proposal_top1_exact": 0.5825,
+        "proposal_balanced_rate": 0.965,
+        "proposal_recall": 0.7779,
+        "accepted_coverage": 0.97,
+        "accepted_top1_exact_on_accepted": 0.6005,
+        "accepted_balanced_rate": 1.0
+      }
+    }
+  },
+  "four_config_ablation_frozen_n30": {
+    "frozen_n30": {
+      "n": 30,
+      "Config_A_agnostic": {
+        "top1_exact": 0.6333,
+        "top1_recall": 0.8361
+      },
+      "Config_B_process_only": {
+        "top1_exact": 0.6333,
+        "top1_recall": 0.8278
+      },
+      "Config_C_process_plus_physics_eval": {
+        "proposal_top1_exact": 0.6333,
+        "proposal_balanced_rate": 0.9333,
+        "accepted_coverage": 0.9333
+      },
+      "Config_D_joint_ranking_and_gate": {
+        "proposal_top1_exact": 0.6,
+        "proposal_balanced_rate": 0.9667,
+        "proposal_recall": 0.8194,
+        "accepted_coverage": 0.9667,
+        "accepted_top1_exact_on_accepted": 0.6207,
+        "accepted_balanced_rate": 1.0
+      }
+    },
+    "overall": {
+      "n": 30,
+      "Config_A_agnostic": {
+        "top1_exact": 0.6333,
+        "top1_recall": 0.8361
+      },
+      "Config_B_process_only": {
+        "top1_exact": 0.6333,
+        "top1_recall": 0.8278
+      },
+      "Config_C_process_plus_physics_eval": {
+        "proposal_top1_exact": 0.6333,
+        "proposal_balanced_rate": 0.9333,
+        "accepted_coverage": 0.9333
+      },
+      "Config_D_joint_ranking_and_gate": {
+        "proposal_top1_exact": 0.6,
+        "proposal_balanced_rate": 0.9667,
+        "proposal_recall": 0.8194,
+        "accepted_coverage": 0.9667,
+        "accepted_top1_exact_on_accepted": 0.6207,
+        "accepted_balanced_rate": 1.0
+      }
+    }
+  },
+  "protocol_level_comparison": {
+    "earlier_planner_summary": {
+      "n_total": 30,
+      "precursor_set": {
+        "exp_a": "Provided (30/30)",
+        "exp_b_exact": "15/30 (50.0%)",
+        "exp_c_exact": "19/30 (63.3%)",
+        "exp_c_recall": 0.797
+      },
+      "synthesis_method": {
+        "gt_documented_count": 27,
+        "matches": 20,
+        "agreement_pct": 74.1
+      },
+      "mixing_and_grinding": {
+        "gt_documented_count": 21,
+        "planner_explicit_stage_count": 0,
+        "agreement": "0/30 explicit operation match (Planner treats milling as unmodeled assumption)"
+      },
+      "preliminary_calcination": {
+        "gt_explicit_count": 9,
+        "pred_a_count": 9,
+        "recall_on_gt_explicit_a": "7/9 (77.8%)",
+        "binary_agreement_a": "26/30 (86.7%)",
+        "binary_agreement_c": "26/30 (86.7%)"
+      },
+      "reaction_temperature": {
+        "exp_a_mae_C": 177.0,
+        "exp_a_median_ae_C": 149.2,
+        "exp_b_mae_C": 181.9,
+        "exp_c_mae_C": 178.0
+      },
+      "reaction_duration": {
+        "gt_documented_count": 30,
+        "exp_a_mae_h": 107.1,
+        "exp_a_median_ae_h": 13.5,
+        "within_2_5x_count": "13/30 (43.3%)"
+      },
+      "atmosphere": {
+        "gt_structured_coverage": "0/30 in records.parquet (not reliably parsed by NLP)",
+        "physical_soundness_a": "26/30 (86.7%)"
+      },
+      "containment": {
+        "gt_explicit_count": 8,
+        "agreement_on_documented": "8/8 (100.0%)",
+        "physical_soundness_a": "30/30 (100.0%)"
+      },
+      "cooling_procedure": {
+        "gt_explicit_count": 16,
+        "gt_furnace_standard_count": 13,
+        "gt_quench_count": 3,
+        "planner_controlled_cooling_count": "30/30 (furnace_cool)",
+        "agreement_on_documented": "13/16 (81.2%)"
+      }
+    },
+    "new_process_first_summary": {
+      "n_total": 30,
+      "conservation_gate": {
+        "proposal_balanced": "29/30 (96.7%)",
+        "accepted_recommendations": "29/30 (96.7%)",
+        "accepted_balanced_rate": "29/29 (100.0%)",
+        "rejected_unbalanced": [
+          {
+            "qid": "ab019",
+            "target": "Ho(AlC)3",
+            "proposed_precursors": [
+              "Al",
+              "Ho"
+            ],
+            "truth_precursors": [
+              "Al",
+              "C",
+              "Ho"
+            ],
+            "root_cause": "Missing source element excluded by FRAMEWORK ('C' treated as carbonate carrier in carbide target)"
+          }
+        ]
+      },
+      "1_precursor_set": {
+        "proposal_top1_exact": "18/30 (60.0%)",
+        "proposal_top5_exact": "25/30 (83.3%)",
+        "accepted_top1_exact": "18/29 (62.1%)",
+        "mean_recall": 0.8194
+      },
+      "2_synthesis_method": {
+        "gt_documented_count": 27,
+        "blind_matches": "20/27 (74.1%)",
+        "form_cond_matches": "20/27 (74.1%)"
+      },
+      "3_mixing_and_grinding": {
+        "gt_documented_count": 21,
+        "planner_emitted_count": 30,
+        "recall_on_gt_explicit": "21/21 (100.0%)"
+      },
+      "4_preliminary_calcination": {
+        "gt_explicit_count": 9,
+        "planner_emitted_count": 30,
+        "recall_on_gt_explicit": "9/9 (100.0%)",
+        "binary_agreement_30": "9/30 (30.0%)"
+      },
+      "5_reaction_temperature": {
+        "mae_C": 160.2,
+        "median_ae_C": 139.9
+      },
+      "6_reaction_duration": {
+        "mae_h": 101.3,
+        "median_ae_h": 10.9,
+        "within_2_5x": "14/30 (46.7%)"
+      },
+      "7_atmosphere": {
+        "physical_soundness": "30/30 (100.0%)"
+      },
+      "8_containment": {
+        "gt_explicit_count": 8,
+        "matches_on_explicit": "0/8",
+        "note": "ProcessFirstSynthesisPlanner currently emits pellet/shaping ops, not sealed_ampoule vs open_flow containment."
+      },
+      "9_cooling_procedure": {
+        "gt_explicit_count": 16,
+        "gt_quench_count": 3,
+        "furnace_cool_matches": "6/16 (37.5%)"
+      }
+    },
+    "per_target": [
+      {
+        "qid": "ab000",
+        "target": "V0.5Fe1Co1Ni2Mo0.2",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "arc_or_induction_melting",
+        "pred_precursors": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "truth_precursors": [
+          "Co",
+          "Fe",
+          "Mo",
+          "Ni",
+          "V"
+        ],
+        "pred_T_C": 919.9,
+        "truth_T_C": 600.0,
+        "pred_dur_h": 6.14,
+        "truth_dur_h": 1.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab001",
+        "target": "Ba0.2Na0.8Ti0.2Nb0.8O3",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "truth_precursors": [
+          "BaCO3",
+          "Na2CO3",
+          "Nb2O5",
+          "TiO2"
+        ],
+        "pred_T_C": 1160.0,
+        "truth_T_C": 1179.85,
+        "pred_dur_h": 5.1,
+        "truth_dur_h": 1.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab002",
+        "target": "ScSb",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "arc_or_induction_melting",
+        "pred_precursors": [
+          "Sb",
+          "Sc"
+        ],
+        "truth_precursors": [
+          "Sb",
+          "Sc"
+        ],
+        "pred_T_C": 1071.2,
+        "truth_T_C": 750.0,
+        "pred_dur_h": 21.0,
+        "truth_dur_h": 12.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab003",
+        "target": "KVPO4F",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "KF",
+          "VPO4"
+        ],
+        "truth_precursors": [
+          "KF",
+          "VPO4"
+        ],
+        "pred_T_C": 681.5,
+        "truth_T_C": 750.0,
+        "pred_dur_h": 9.1,
+        "truth_dur_h": 8.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab004",
+        "target": "CrTe3",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "unknown",
+        "pred_precursors": [
+          "Cr",
+          "Te"
+        ],
+        "truth_precursors": [
+          "Cr",
+          "Te"
+        ],
+        "pred_T_C": 844.3,
+        "truth_T_C": 850.0,
+        "pred_dur_h": 25.58,
+        "truth_dur_h": 30.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab005",
+        "target": "Ti1Fe0.5Se2",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Fe",
+          "Se",
+          "Ti"
+        ],
+        "truth_precursors": [
+          "Fe",
+          "TiSe2"
+        ],
+        "pred_T_C": 807.6,
+        "truth_T_C": 1000.0,
+        "pred_dur_h": 11.65,
+        "truth_dur_h": 168.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab006",
+        "target": "Ta1.5Ti0.75Ni0.75O6",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "truth_precursors": [
+          "NiO",
+          "Ta2O5",
+          "TiO2"
+        ],
+        "pred_T_C": 1266.3,
+        "truth_T_C": 1150.0,
+        "pred_dur_h": 5.82,
+        "truth_dur_h": 4.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab007",
+        "target": "KLi2CO3F",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "KF",
+          "LiF"
+        ],
+        "truth_precursors": [
+          "K2CO3",
+          "Li2CO3",
+          "LiF"
+        ],
+        "pred_T_C": 704.4,
+        "truth_T_C": 600.0,
+        "pred_dur_h": 8.38,
+        "truth_dur_h": 48.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab008",
+        "target": "NaMgSi2O5F",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "MgF2",
+          "Na2CO3",
+          "SiO2"
+        ],
+        "truth_precursors": [
+          "MgO",
+          "NaF",
+          "SiO2"
+        ],
+        "pred_T_C": 1150.4,
+        "truth_T_C": 620.0,
+        "pred_dur_h": 4.98,
+        "truth_dur_h": 1.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab009",
+        "target": "Li1Mg0.9Zn0.1P1O4",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Li2CO3",
+          "MgO",
+          "PH6NO4",
+          "ZnO"
+        ],
+        "truth_precursors": [
+          "Li2CO3",
+          "Mg5H12C4O19",
+          "PH6NO4",
+          "ZnO"
+        ],
+        "pred_T_C": 821.6,
+        "truth_T_C": 850.0,
+        "pred_dur_h": 5.13,
+        "truth_dur_h": 4.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab010",
+        "target": "Ho1Mn0.45Fe0.55O3",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Fe2O3",
+          "Ho2O3",
+          "Mn2O3"
+        ],
+        "truth_precursors": [
+          "Fe3O4",
+          "Ho2O3",
+          "MnO2"
+        ],
+        "pred_T_C": 1282.0,
+        "truth_T_C": 1099.85,
+        "pred_dur_h": 12.9,
+        "truth_dur_h": 24.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab011",
+        "target": "MnFe2Sn",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "arc_or_induction_melting",
+        "pred_precursors": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "truth_precursors": [
+          "Fe",
+          "Mn",
+          "Sn"
+        ],
+        "pred_T_C": 786.4,
+        "truth_T_C": 800.0,
+        "pred_dur_h": 15.33,
+        "truth_dur_h": 72.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab012",
+        "target": "LaAl15Rh4",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "molten_flux_growth",
+        "pred_precursors": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "truth_precursors": [
+          "Al",
+          "La",
+          "Rh"
+        ],
+        "pred_T_C": 839.0,
+        "truth_T_C": 600.0,
+        "pred_dur_h": 33.14,
+        "truth_dur_h": 1440.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab013",
+        "target": "Mn1.5Al1.5O4",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Al2O3",
+          "MnO"
+        ],
+        "truth_precursors": [
+          "Al2O3",
+          "Mn2O3"
+        ],
+        "pred_T_C": 1228.2,
+        "truth_T_C": 1200.0,
+        "pred_dur_h": 5.75,
+        "truth_dur_h": 48.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab014",
+        "target": "Ge12Te13",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "melt_quenching",
+        "pred_precursors": [
+          "Ge",
+          "Te"
+        ],
+        "truth_precursors": [
+          "Ge",
+          "Te"
+        ],
+        "pred_T_C": 809.3,
+        "truth_T_C": 950.0,
+        "pred_dur_h": 25.54,
+        "truth_dur_h": 12.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab015",
+        "target": "La0.4Nd0.4Sm0.4Eu0.4Gd0.4Zr2O7",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Eu2O3",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "truth_precursors": [
+          "Eu2O3",
+          "Gd2O3",
+          "La2O3",
+          "Nd2O3",
+          "Sm2O3",
+          "ZrO2"
+        ],
+        "pred_T_C": 1378.7,
+        "truth_T_C": 1600.0,
+        "pred_dur_h": 6.94,
+        "truth_dur_h": 1008.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab016",
+        "target": "YbGdSi",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "unknown",
+        "pred_precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "truth_precursors": [
+          "Gd",
+          "Si",
+          "Yb"
+        ],
+        "pred_T_C": 989.8,
+        "truth_T_C": 1200.0,
+        "pred_dur_h": 81.48,
+        "truth_dur_h": 8.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab017",
+        "target": "Li1.4Al0.4Ge1.6P3O12",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Al2O3",
+          "GeO2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "truth_precursors": [
+          "Al(HO)3",
+          "GeO2",
+          "Li2CO3",
+          "PH6NO4"
+        ],
+        "pred_T_C": 895.6,
+        "truth_T_C": 900.0,
+        "pred_dur_h": 6.68,
+        "truth_dur_h": 24.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab018",
+        "target": "Sn4Pt",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "physical_vapor_deposition_other",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "molten_flux_growth",
+        "pred_precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "truth_precursors": [
+          "Pt",
+          "Sn"
+        ],
+        "pred_T_C": 762.5,
+        "truth_T_C": 600.0,
+        "pred_dur_h": 17.39,
+        "truth_dur_h": 6.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab019",
+        "target": "Ho(AlC)3",
+        "proposal_balanced": false,
+        "accepted": false,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Al",
+          "Ho"
+        ],
+        "truth_precursors": [
+          "Al",
+          "C",
+          "Ho"
+        ],
+        "pred_T_C": 1153.9,
+        "truth_T_C": 1499.85,
+        "pred_dur_h": 8.61,
+        "truth_dur_h": 12.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab020",
+        "target": "Nb18W16O93",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "truth_precursors": [
+          "Nb2O5",
+          "WO3"
+        ],
+        "pred_T_C": 1044.6,
+        "truth_T_C": 1199.85,
+        "pred_dur_h": 5.56,
+        "truth_dur_h": 72.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab021",
+        "target": "Ti2Ag(PO4)3",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "AgNO3",
+          "PH6NO4",
+          "TiO2"
+        ],
+        "truth_precursors": [
+          "AgNO3",
+          "PH9(NO2)2",
+          "TiO2"
+        ],
+        "pred_T_C": 942.3,
+        "truth_T_C": 900.0,
+        "pred_dur_h": 6.35,
+        "truth_dur_h": 48.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab022",
+        "target": "Cs2Ti6O13",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Cs2O",
+          "TiO2"
+        ],
+        "truth_precursors": [
+          "Cs2CO3",
+          "TiO2"
+        ],
+        "pred_T_C": 897.2,
+        "truth_T_C": 1299.85,
+        "pred_dur_h": 5.77,
+        "truth_dur_h": 10.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab023",
+        "target": "Li2Mo0.1W0.9O4",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "truth_precursors": [
+          "Li2CO3",
+          "MoO3",
+          "WO3"
+        ],
+        "pred_T_C": 792.2,
+        "truth_T_C": 720.0,
+        "pred_dur_h": 6.88,
+        "truth_dur_h": 5.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab024",
+        "target": "BaLaMnFeO6",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "truth_precursors": [
+          "BaCO3",
+          "Fe2O3",
+          "La2O3",
+          "MnO2"
+        ],
+        "pred_T_C": 1243.7,
+        "truth_T_C": 1150.0,
+        "pred_dur_h": 11.4,
+        "truth_dur_h": 24.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab025",
+        "target": "CsLiCrS2",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "unknown",
+        "pred_precursors": [
+          "Cr",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "truth_precursors": [
+          "CrS",
+          "Cs",
+          "Li",
+          "S"
+        ],
+        "pred_T_C": 711.1,
+        "truth_T_C": 919.85,
+        "pred_dur_h": 22.64,
+        "truth_dur_h": 12.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab026",
+        "target": "K0.03Ba0.94Zr0.15Ti0.85Bi0.03O3",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "truth_precursors": [
+          "BaCO3",
+          "Bi2O3",
+          "K2CO3",
+          "TiO2",
+          "ZrO2"
+        ],
+        "pred_T_C": 1264.7,
+        "truth_T_C": 1250.0,
+        "pred_dur_h": 5.12,
+        "truth_dur_h": 24.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "pellet_shaping",
+          "high_temperature_reaction"
+        ],
+        "pred_atm": "air",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab027",
+        "target": "Ba4FeAgS6",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "truth_precursors": [
+          "Ag",
+          "Ba",
+          "Fe",
+          "S"
+        ],
+        "pred_T_C": 888.9,
+        "truth_T_C": 749.85,
+        "pred_dur_h": 13.45,
+        "truth_dur_h": 12.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab028",
+        "target": "Zn(InS2)2",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "chemical_vapor_transport",
+        "pred_precursors": [
+          "In",
+          "S",
+          "ZnS"
+        ],
+        "truth_precursors": [
+          "In2S3",
+          "ZnS"
+        ],
+        "pred_T_C": 683.2,
+        "truth_T_C": 732.0,
+        "pred_dur_h": 13.41,
+        "truth_dur_h": 24.0,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      },
+      {
+        "qid": "ab029",
+        "target": "Nb0.25Cu3.1Sn0.9S4",
+        "proposal_balanced": true,
+        "accepted": true,
+        "pred_method_blind": "bulk_solid_state",
+        "pred_method_form": "bulk_solid_state",
+        "gt_method": "bulk_solid_state",
+        "pred_precursors": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "truth_precursors": [
+          "Cu",
+          "Nb",
+          "S",
+          "Sn"
+        ],
+        "pred_T_C": 724.8,
+        "truth_T_C": 1099.85,
+        "pred_dur_h": 8.76,
+        "truth_dur_h": 0.6666666666666666,
+        "steps": [
+          "mechanical_mixing",
+          "preliminary_calcination",
+          "high_temperature_reaction",
+          "controlled_cooling"
+        ],
+        "pred_atm": "inert",
+        "pred_cont": "unspecified"
+      }
+    ]
+  }
+}
