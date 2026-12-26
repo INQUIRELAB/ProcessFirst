@@ -1,0 +1,48 @@
+# Core numerics
+numpy
+scipy
+pandas
+pyarrow
+# Deep learning / LLM (torch installed separately from the CUDA wheel index)
+transformers>=4.57
+accelerate
+peft
+trl
+bitsandbytes
+datasets
+huggingface_hub[hf_transfer]
+safetensors
+sentencepiece
+tokenizers
+# Triton kernels for Qwen3.5 gated-delta-rule layers (otherwise a slow PyTorch reference path)
+flash-linear-attention
+# Hugging Face kernel hub; only for evaluation/llm_kernel_check.py (hub kernels are off by default)
+kernels>=0.17.2,<0.18
+# Validation / CLI / config
+pydantic>=2
+typer
+pyyaml
+rich
+# Materials science
+pymatgen
+mp-api
+# mp-api leaves boto3 unconstrained; without these floors the resolver backtracks to
+# boto3==0.0.3 / six==1.7.3, which break imports on Python 3.12.
+boto3>=1.35
+botocore>=1.35
+six>=1.16
+python-dateutil>=2.8
+pycalphad
+cantera
+# PDE / PINN
+fipy
+deepxde
+# Tabular ML
+catboost
+xgboost
+scikit-learn
+# Retrieval
+rank-bm25
+sentence-transformers
+# Testing
+pytest
