@@ -1,0 +1,15 @@
+{
+  "janaf_species_count": 1789,
+  "janaf_temperature_points": 82596,
+  "nasa_cea_species_count": 2086,
+  "materials_project_phases": 1852,
+  "units": {
+    "temperature": "Kelvin (K)",
+    "Cp": "J / (mol * K)",
+    "entropy_S": "J / (mol * K)",
+    "enthalpy_H": "kJ / mol (JANAF) or J / mol (CEA)",
+    "gibbs_energy_G": "kJ / mol",
+    "energy_above_hull": "eV / atom",
+    "formation_energy": "eV / atom"
+  }
+}
