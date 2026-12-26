@@ -1,0 +1,339 @@
+{
+  "execution_time_s": 151.41,
+  "task2_impurity_without_leakage": {
+    "n_pure_unseen_ge2018": 120,
+    "n_impure_unseen_ge2018": 120,
+    "strictly_zero_doi_and_target_overlap_verified": true,
+    "comparisons": [
+      {
+        "model": "ImpurityClassifier_Clean_LeakageFree",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.6044,
+        "roc_auc_95ci_bootstrap": [
+          0.5321,
+          0.6753
+        ],
+        "pr_auc": 0.5802,
+        "mean_impure": 0.3108,
+        "mean_pure": 0.2659,
+        "mann_whitney_p": 0.005095903831547672
+      },
+      {
+        "model": "Legacy_Chemsys_ImpurityClassifier_WithTrainOverlap",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.7912,
+        "roc_auc_95ci_bootstrap": [
+          0.7301,
+          0.845
+        ],
+        "pr_auc": 0.7841,
+        "mean_impure": 0.421,
+        "mean_pure": 0.2489,
+        "mann_whitney_p": 5.323712087483029e-15
+      },
+      {
+        "model": "Target_MP_EaboveHull_Alone",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.4879,
+        "roc_auc_95ci_bootstrap": [
+          0.4554,
+          0.5174
+        ],
+        "pr_auc": 0.5053,
+        "mean_impure": 0.0044,
+        "mean_pure": 0.0024,
+        "mann_whitney_p": 0.4419079773412854
+      }
+    ]
+  },
+  "task5_paired_ablations_and_holdout_post_fix": {
+    "n_paired": 220,
+    "paired_mcnemar_and_bootstrap": [
+      {
+        "n": 220,
+        "rate_A": 0.3955,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.5682,
+        "n10_B_wins": 126,
+        "n01_A_wins": 1,
+        "mcnemar_exact_p": 1.504632769052528e-36,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__conserved_or_cond",
+        "bootstrap_95ci": [
+          0.5045,
+          0.6318
+        ],
+        "holm_bonferroni_p": 1.0532429383367696e-35
+      },
+      {
+        "n": 220,
+        "rate_A": 0.6727,
+        "rate_B": 0.6545,
+        "delta_B_minus_A": -0.0182,
+        "n10_B_wins": 14,
+        "n01_A_wins": 18,
+        "mcnemar_exact_p": 0.5966148958541453,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__precursor_top1",
+        "bootstrap_95ci": [
+          -0.0682,
+          0.0318
+        ],
+        "holm_bonferroni_p": 1.0
+      },
+      {
+        "n": 220,
+        "rate_A": 0.5455,
+        "rate_B": 0.9364,
+        "delta_B_minus_A": 0.3909,
+        "n10_B_wins": 87,
+        "n01_A_wins": 1,
+        "mcnemar_exact_p": 5.751490196657771e-25,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst_Matched__method_accuracy",
+        "bootstrap_95ci": [
+          0.3273,
+          0.4545
+        ],
+        "holm_bonferroni_p": 3.450894117994662e-24
+      },
+      {
+        "n": 220,
+        "rate_A": 0.8591,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1045,
+        "n10_B_wins": 23,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 2.384185791015625e-07,
+        "comparison": "ProcessFirst_D_vs_MethodAgnostic__conserved_or_cond",
+        "bootstrap_95ci": [
+          0.0682,
+          0.1455
+        ],
+        "holm_bonferroni_p": 9.5367431640625e-07
+      },
+      {
+        "n": 220,
+        "rate_A": 0.8318,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1318,
+        "n10_B_wins": 29,
+        "n01_A_wins": 0,
+        "mcnemar_exact_p": 3.725290298461914e-09,
+        "comparison": "ProcessFirst_D_vs_Stage2NoPhysics_B__conserved_or_cond",
+        "bootstrap_95ci": [
+          0.0909,
+          0.1773
+        ],
+        "holm_bonferroni_p": 1.862645149230957e-08
+      },
+      {
+        "n": 220,
+        "rate_A": 0.6545,
+        "rate_B": 0.6591,
+        "delta_B_minus_A": 0.0045,
+        "n10_B_wins": 9,
+        "n01_A_wins": 8,
+        "mcnemar_exact_p": 1.0,
+        "comparison": "GroundTruthCond_vs_ProcessFirst_D__precursor_top1",
+        "bootstrap_95ci": [
+          -0.0318,
+          0.0409
+        ],
+        "holm_bonferroni_p": 1.0
+      }
+    ],
+    "continuous_temperature_mae": {
+      "n_with_both_T": 185,
+      "PrecursorFirst_Matched_mae_C": 184.1,
+      "ProcessFirst_D_mae_C": 206.7,
+      "mean_delta_D_minus_PF_C": 22.6,
+      "bootstrap_95ci_delta_C": [
+        -1.331,
+        45.2202
+      ],
+      "wilcoxon_p": 0.000179647170341615,
+      "holm_bonferroni_p": 0.0005389415110248451
+    },
+    "failure_holdout_after_anion_and_redox_fixes": {
+      "n_total": 110,
+      "overall_detection_rate": 0.9545,
+      "overall_detection_wilson_95ci": [
+        0.898,
+        0.9804
+      ],
+      "overall_false_acceptance_rate": 0.0455,
+      "false_acceptance_wilson_95ci": [
+        0.0196,
+        0.102
+      ],
+      "by_category": {
+        "1_stoich_or_anion_deficit": {
+          "n": 16,
+          "detected": 15,
+          "false_accepted": 1,
+          "detection_rate": 0.9375,
+          "detection_wilson_95ci": [
+            0.7167,
+            0.9889
+          ]
+        },
+        "2_thermodynamic_endothermic": {
+          "n": 20,
+          "detected": 18,
+          "false_accepted": 2,
+          "detection_rate": 0.9,
+          "detection_wilson_95ci": [
+            0.699,
+            0.9721
+          ]
+        },
+        "3_substrate_or_tammann_kinetic": {
+          "n": 14,
+          "detected": 14,
+          "false_accepted": 0,
+          "detection_rate": 1.0,
+          "detection_wilson_95ci": [
+            0.7847,
+            1.0
+          ]
+        },
+        "4_atmosphere_redox_conflict": {
+          "n": 20,
+          "detected": 18,
+          "false_accepted": 2,
+          "detection_rate": 0.9,
+          "detection_wilson_95ci": [
+            0.699,
+            0.9721
+          ]
+        },
+        "5_trivial_id_or_flux_mismatch": {
+          "n": 20,
+          "detected": 20,
+          "false_accepted": 0,
+          "detection_rate": 1.0,
+          "detection_wilson_95ci": [
+            0.8389,
+            1.0
+          ]
+        },
+        "6_tier4_ood_abstention": {
+          "n": 20,
+          "detected": 20,
+          "false_accepted": 0,
+          "detection_rate": 1.0,
+          "detection_wilson_95ci": [
+            0.8389,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "task6_ald_curated_source_independence": {
+    "curated_entries_total": 17,
+    "unique_curated_dois": 14,
+    "curated_doi_overlap_by_split": {
+      "in_train_ald": 4,
+      "in_val_ald": 1,
+      "in_test13_ald": 6,
+      "test13_rows_from_exact_same_curated_doi": "10/13"
+    },
+    "circular_same_doi_vs_source_independent_curated_eval": {
+      "same_doi_curated_matches_n": 15,
+      "same_doi_curated_mae_C": 1.6,
+      "strictly_independent_doi_ald_pool_n": 125,
+      "strictly_independent_doi_curated_matches_n": 10,
+      "strictly_independent_doi_curated_coverage": 0.08,
+      "strictly_independent_doi_curated_mae_C": 104.5,
+      "strictly_independent_doi_curated_signed_bias_C": -102.5
+    },
+    "provenance_conclusion": "The 17-entry curated ALD table overlaps 10/13 test13 rows by exact same DOI (causing 1.6 C same-DOI MAE). Across 125 strictly DOI-independent AtomicLimits recipes, curated coverage is 8.0% (10/125) with 104.5 C MAE because precursor-only tables ignore co-reactant and substrate variation."
+  },
+  "task7_reference_physics_verification": {
+    "carbonate_decomposition_T_eq_1bar": {
+      "CaCO3_model_Teq_C": 901.9,
+      "CaCO3_janaf_ref_Teq_C": 895.0,
+      "MgCO3_model_Teq_C": 426.9,
+      "MgCO3_janaf_ref_Teq_C": 397.0,
+      "BaCO3_1400K_dG0_kJ_mol": 50.18
+    },
+    "analytical_nernst_law_residual_kJ_mol": 0.0,
+    "ellingham_1000K_benchmarks": [
+      {
+        "reaction": "2 Fe + O2 -> 2 FeO",
+        "status": "ok",
+        "missing": [],
+        "o2_stoich_in_1mol_product_basis": 0.5,
+        "model_dG0_1000K_kJ_per_mol_oxide": -206.96,
+        "model_dG0_1000K_kJ_per_molO2": -413.91,
+        "janaf_reference_kJ_per_molO2": -412.2,
+        "abs_diff_kJ_per_molO2": 1.71
+      },
+      {
+        "reaction": "2 Co + O2 -> 2 CoO",
+        "status": "ok",
+        "missing": [],
+        "o2_stoich_in_1mol_product_basis": 0.5,
+        "model_dG0_1000K_kJ_per_mol_oxide": -163.25,
+        "model_dG0_1000K_kJ_per_molO2": -326.5,
+        "janaf_reference_kJ_per_molO2": -331.4,
+        "abs_diff_kJ_per_molO2": 4.9
+      },
+      {
+        "reaction": "2 Ni + O2 -> 2 NiO",
+        "status": "missing_data",
+        "missing": [
+          "NiO(cond)"
+        ],
+        "o2_stoich_in_1mol_product_basis": 0.5,
+        "model_dG0_1000K_kJ_per_mol_oxide": null,
+        "model_dG0_1000K_kJ_per_molO2": null,
+        "janaf_reference_kJ_per_molO2": -298.8,
+        "abs_diff_kJ_per_molO2": null
+      }
+    ],
+    "cu_predominance_oxygen_check_1000K": {
+      "low_pO2_1e-10_bar": "Cu",
+      "air_pO2_0.21_bar": "CuO",
+      "expected_switch_confirmed": true
+    },
+    "knudsen_mean_free_path_cm_800K_10mTorr": {
+      "model_cm": 1.522,
+      "analytical_exact_cm": 1.522,
+      "rel_error": 0.0
+    }
+  },
+  "task8_temporal_external_benchmark_2021_2024": {
+    "n_future_unseen_targets_2021_to_2024": 150,
+    "strictly_zero_doi_target_chemsys_overlap": true,
+    "PrecursorFirst_Matched": {
+      "precursor_top1_exact": 0.5067,
+      "strict_accepted_rate": 0.64,
+      "temp_mae_C": 214.9
+    },
+    "ProcessFirst_Integrated": {
+      "precursor_top1_exact": 0.5467,
+      "strict_accepted_rate": 0.88,
+      "temp_mae_C": 212.1,
+      "conformal_q80_coverage": 0.7217,
+      "dag_valid_rate": 1.0
+    },
+    "mcnemar_strict_accepted_ProcessFirst_vs_PrecursorFirst": {
+      "n": 150,
+      "rate_A": 0.64,
+      "rate_B": 0.88,
+      "delta_B_minus_A": 0.24,
+      "n10_B_wins": 42,
+      "n01_A_wins": 6,
+      "mcnemar_exact_p": 1.0087482138487759e-07
+    },
+    "mcnemar_precursor_top1_ProcessFirst_vs_PrecursorFirst": {
+      "n": 150,
+      "rate_A": 0.5067,
+      "rate_B": 0.5467,
+      "delta_B_minus_A": 0.04,
+      "n10_B_wins": 11,
+      "n01_A_wins": 5,
+      "mcnemar_exact_p": 0.210113525390625
+    }
+  }
+}

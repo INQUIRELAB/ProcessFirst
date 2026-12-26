@@ -1,0 +1,280 @@
+{
+  "execution_time_s": 94.4,
+  "weakness_1_constraint_propagation": {
+    "n_scenarios": 8,
+    "legacy_posthoc_recovery_rate": 0.75,
+    "upgraded_constraint_prop_recovery_rate": 1.0,
+    "scenarios": [
+      {
+        "scenario": "BaTiO3_exclude_BaCO3_use_lab_BaO_or_BaOH2",
+        "legacy_posthoc_found": true,
+        "legacy_method": "bulk_solid_state",
+        "legacy_precursors": [
+          "BaO",
+          "TiO2"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "RECOMMENDED",
+        "upgraded_method": "bulk_solid_state",
+        "upgraded_precursors": [
+          "BaO",
+          "TiO2"
+        ]
+      },
+      {
+        "scenario": "LiCoO2_strict_OOV_hydroxide_nitrate_inventory",
+        "legacy_posthoc_found": false,
+        "legacy_method": "bulk_solid_state",
+        "legacy_precursors": null,
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "RECOMMENDED",
+        "upgraded_method": "bulk_solid_state",
+        "upgraded_precursors": [
+          "Co(NO3)2",
+          "LiHO"
+        ]
+      },
+      {
+        "scenario": "SrTiO3_exclude_SrCO3_inventory_SrO_TiO2",
+        "legacy_posthoc_found": true,
+        "legacy_method": "bulk_solid_state",
+        "legacy_precursors": [
+          "SrO",
+          "TiO2"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "RECOMMENDED",
+        "upgraded_method": "bulk_solid_state",
+        "upgraded_precursors": [
+          "SrO",
+          "TiO2"
+        ]
+      },
+      {
+        "scenario": "LaFeO3_strict_nitrate_inventory",
+        "legacy_posthoc_found": false,
+        "legacy_method": "bulk_solid_state",
+        "legacy_precursors": null,
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "RECOMMENDED",
+        "upgraded_method": "bulk_solid_state",
+        "upgraded_precursors": [
+          "Fe(NO3)3",
+          "La(NO3)3"
+        ]
+      },
+      {
+        "scenario": "Al2O3_polymer_substrate_ALD_ligand_routing",
+        "legacy_posthoc_found": true,
+        "legacy_method": "atomic_layer_deposition",
+        "legacy_precursors": [
+          "AlMe3",
+          "H2O"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "CONDITIONAL_RECOMMENDATION",
+        "upgraded_method": "atomic_layer_deposition",
+        "upgraded_precursors": [
+          "AlMe3",
+          "H2O"
+        ]
+      },
+      {
+        "scenario": "TiO2_polymer_substrate_ALD_routing",
+        "legacy_posthoc_found": true,
+        "legacy_method": "atomic_layer_deposition",
+        "legacy_precursors": [
+          "H2O",
+          "TiCl4"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "RECOMMENDED",
+        "upgraded_method": "atomic_layer_deposition",
+        "upgraded_precursors": [
+          "H2O",
+          "TiCl4"
+        ]
+      },
+      {
+        "scenario": "SrTiO3_UHV_MBE_pressure_routing",
+        "legacy_posthoc_found": true,
+        "legacy_method": "molecular_beam_epitaxy",
+        "legacy_precursors": [
+          "O3",
+          "Sr",
+          "Ti(NMe2)4"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": true,
+        "upgraded_status": "EXPLORATORY_PROPOSAL_ONLY",
+        "upgraded_method": "molecular_beam_epitaxy",
+        "upgraded_precursors": [
+          "O3",
+          "SrO",
+          "Ti(NMe2)4"
+        ]
+      },
+      {
+        "scenario": "BaTiO3_low_T_550C_exclude_carbonates",
+        "legacy_posthoc_found": true,
+        "legacy_method": "bulk_solid_state",
+        "legacy_precursors": [
+          "BaTiO3"
+        ],
+        "upgraded_found_route": true,
+        "upgraded_feasible_or_cond": false,
+        "upgraded_status": "GROWTH_INFEASIBLE",
+        "upgraded_method": "bulk_solid_state",
+        "upgraded_precursors": [
+          "BaO",
+          "TiO2"
+        ]
+      }
+    ]
+  },
+  "weakness_2_scoring_and_cardinality": {
+    "n_targets": 36,
+    "weight_sensitivity": {
+      "scale_0.25x": {
+        "top1_agreement": 0.8611,
+        "mean_kendall_tau": 0.8393
+      },
+      "scale_0.50x": {
+        "top1_agreement": 0.9167,
+        "mean_kendall_tau": 0.881
+      },
+      "scale_2.00x": {
+        "top1_agreement": 0.7778,
+        "mean_kendall_tau": 0.8472
+      },
+      "scale_4.00x": {
+        "top1_agreement": 0.6111,
+        "mean_kendall_tau": 0.7103
+      },
+      "thermo_plus50pct": {
+        "top1_agreement": 0.8611,
+        "mean_kendall_tau": 0.9246
+      },
+      "thermo_minus50pct": {
+        "top1_agreement": 0.9167,
+        "mean_kendall_tau": 0.9087
+      },
+      "kinetics_plus50pct": {
+        "top1_agreement": 0.9444,
+        "mean_kendall_tau": 0.9722
+      },
+      "kinetics_minus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 0.9663
+      },
+      "redox_plus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 1.0
+      },
+      "redox_minus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 1.0
+      },
+      "containment_plus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 0.998
+      },
+      "containment_minus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 1.0
+      },
+      "precursor_chem_plus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 1.0
+      },
+      "precursor_chem_minus50pct": {
+        "top1_agreement": 1.0,
+        "mean_kendall_tau": 1.0
+      }
+    },
+    "cardinality_bias_audit": {
+      "unnormalized_sum_logP_vs_K_corr": 0.1069,
+      "length_normalized_logP_vs_K_corr": 0.4629,
+      "mean_top1_cardinality_unnormalized": 2.722,
+      "mean_top1_cardinality_normalized": 2.778,
+      "multi_component_gt2_top1_rate_unnormalized": 0.5278,
+      "multi_component_gt2_top1_rate_normalized": 0.5556
+    }
+  },
+  "weakness_3_process_graph_and_n30": {
+    "n30_total": 30,
+    "n30_accepted_stoichiometrically_conserved": 30,
+    "n30_dag_valid_rate": 1.0,
+    "n30_full_ramp_state_equipment_rate": 1.0,
+    "n30_mean_steps": 4.17,
+    "n30_mean_thermal_cycles": 1.57,
+    "n30_route_proposal_terminology_rate": 1.0,
+    "thin_film_dag_probes": [
+      {
+        "target": "SrTiO3",
+        "method": "pulsed_laser_deposition",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "dag_valid": true,
+        "n_steps": 6,
+        "ordered_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "pulsed_laser_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ]
+      },
+      {
+        "target": "ZnO",
+        "method": "sputter_deposition",
+        "status": "RECOMMENDED",
+        "dag_valid": true,
+        "n_steps": 7,
+        "ordered_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "target_pre_sputter_conditioning",
+          "sputter_deposition_deposition",
+          "post_deposition_anneal",
+          "in_situ_cooldown"
+        ]
+      },
+      {
+        "target": "Al2O3",
+        "method": "atomic_layer_deposition",
+        "status": "CONDITIONAL_RECOMMENDATION",
+        "dag_valid": true,
+        "n_steps": 5,
+        "ordered_operations": [
+          "substrate_clean_and_load",
+          "reactor_pumpdown_and_purge",
+          "ald_self_limiting_pulsed_cycles",
+          "post_deposition_anneal",
+          "chamber_cooldown"
+        ]
+      },
+      {
+        "target": "GaAs",
+        "method": "molecular_beam_epitaxy",
+        "status": "EXPLORATORY_PROPOSAL_ONLY",
+        "dag_valid": true,
+        "n_steps": 5,
+        "ordered_operations": [
+          "substrate_clean_and_load",
+          "chamber_pumpdown_to_base_pressure",
+          "substrate_degas_and_thermal_ramp",
+          "molecular_beam_epitaxy_deposition",
+          "in_situ_cooldown"
+        ]
+      }
+    ]
+  }
+}

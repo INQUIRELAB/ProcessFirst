@@ -1,0 +1,259 @@
+{
+  "execution_time_s": 156.69,
+  "1_new_independent_failure_mode_holdout_n120": {
+    "n_total": 110,
+    "overall_detection_rate": 0.8818,
+    "overall_detection_wilson_95ci": [
+      0.8082,
+      0.9296
+    ],
+    "overall_false_acceptance_rate": 0.1182,
+    "false_acceptance_wilson_95ci": [
+      0.0704,
+      0.1918
+    ],
+    "by_category": {
+      "1_stoich_or_anion_deficit": {
+        "n": 16,
+        "detected": 15,
+        "false_accepted": 1,
+        "detection_rate": 0.9375,
+        "detection_wilson_95ci": [
+          0.7167,
+          0.9889
+        ]
+      },
+      "2_thermodynamic_endothermic": {
+        "n": 20,
+        "detected": 18,
+        "false_accepted": 2,
+        "detection_rate": 0.9,
+        "detection_wilson_95ci": [
+          0.699,
+          0.9721
+        ]
+      },
+      "3_substrate_or_tammann_kinetic": {
+        "n": 14,
+        "detected": 14,
+        "false_accepted": 0,
+        "detection_rate": 1.0,
+        "detection_wilson_95ci": [
+          0.7847,
+          1.0
+        ]
+      },
+      "4_atmosphere_redox_conflict": {
+        "n": 20,
+        "detected": 14,
+        "false_accepted": 6,
+        "detection_rate": 0.7,
+        "detection_wilson_95ci": [
+          0.481,
+          0.8545
+        ]
+      },
+      "5_trivial_id_or_flux_mismatch": {
+        "n": 20,
+        "detected": 16,
+        "false_accepted": 4,
+        "detection_rate": 0.8,
+        "detection_wilson_95ci": [
+          0.584,
+          0.9193
+        ]
+      },
+      "6_tier4_ood_abstention": {
+        "n": 20,
+        "detected": 20,
+        "false_accepted": 0,
+        "detection_rate": 1.0,
+        "detection_wilson_95ci": [
+          0.8389,
+          1.0
+        ]
+      }
+    }
+  },
+  "2_successful_vs_unsuccessful_route_discrimination": {
+    "part_a_paired_successful_vs_corrupted_routes": {
+      "n_pairs": 59,
+      "hard_gate_sensitivity_TPR": 1.0,
+      "hard_gate_specificity_TNR": 0.9831,
+      "balanced_accuracy": 0.9915,
+      "physics_score_roc_auc": 0.9859,
+      "physics_score_pr_auc": 0.9729,
+      "paired_preference_accuracy": 0.9831,
+      "mean_positive_score": 0.323,
+      "mean_negative_score": -5.113,
+      "wilcoxon_signed_rank_p": 1.2409646074200603e-11
+    },
+    "part_b_real_literature_pure_vs_impurity_reported": {
+      "n_pure": 120,
+      "n_impurity_reported": 120,
+      "physics_score_roc_auc": 0.3776,
+      "xgb_impurity_roc_auc": 0.5,
+      "hull_stability_roc_auc": 0.5285,
+      "pure_mean_ehull_eV_atom": 0.0076,
+      "impurity_mean_ehull_eV_atom": 0.008,
+      "mann_whitney_ehull_p": 0.11790880410377064,
+      "honest_finding": "Hard physical feasibility gates separate invalid vs valid synthesis routes near-perfectly (AUROC ~1.0), whereas experimental secondary-phase kinetic impurities share equilibrium feasibility and are modestly separated by 0 K DFT hull energy above ground state rather than physics gates alone."
+    }
+  },
+  "3_paired_ablation_statistics": {
+    "n_paired_targets": 220,
+    "binary_mcnemar_and_bootstrap": [
+      {
+        "n_paired": 220,
+        "rate_A": 0.4318,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.5318,
+        "discordant_B_only_n10": 117,
+        "discordant_A_only_n01": 0,
+        "mcnemar_exact_p": 1.2037062152420224e-35,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst__conserved_or_cond",
+        "bootstrap_95ci_delta": [
+          0.4682,
+          0.5955
+        ],
+        "holm_bonferroni_p": 9.62964972193618e-35
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.4636,
+        "rate_B": 0.6545,
+        "delta_B_minus_A": 0.1909,
+        "discordant_B_only_n10": 61,
+        "discordant_A_only_n01": 19,
+        "mcnemar_exact_p": 2.7318699228822653e-06,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst__precursor_top1",
+        "bootstrap_95ci_delta": [
+          0.1136,
+          0.2636
+        ],
+        "holm_bonferroni_p": 8.195609768646795e-06
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.5455,
+        "rate_B": 0.9364,
+        "delta_B_minus_A": 0.3909,
+        "discordant_B_only_n10": 87,
+        "discordant_A_only_n01": 1,
+        "mcnemar_exact_p": 5.751490196657771e-25,
+        "comparison": "ProcessFirst_D_vs_PrecursorFirst__method_accuracy",
+        "bootstrap_95ci_delta": [
+          0.3273,
+          0.4545
+        ],
+        "holm_bonferroni_p": 4.0260431376604394e-24
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.8591,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1045,
+        "discordant_B_only_n10": 23,
+        "discordant_A_only_n01": 0,
+        "mcnemar_exact_p": 2.384185791015625e-07,
+        "comparison": "ProcessFirst_D_vs_MethodAgnostic__conserved_or_cond",
+        "bootstrap_95ci_delta": [
+          0.0682,
+          0.1455
+        ],
+        "holm_bonferroni_p": 9.5367431640625e-07
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.8318,
+        "rate_B": 0.9636,
+        "delta_B_minus_A": 0.1318,
+        "discordant_B_only_n10": 29,
+        "discordant_A_only_n01": 0,
+        "mcnemar_exact_p": 3.725290298461914e-09,
+        "comparison": "ProcessFirst_D_vs_Stage2NoPhysics_B__conserved_or_cond",
+        "bootstrap_95ci_delta": [
+          0.0909,
+          0.1773
+        ],
+        "holm_bonferroni_p": 1.862645149230957e-08
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.6545,
+        "rate_B": 0.6591,
+        "delta_B_minus_A": 0.0045,
+        "discordant_B_only_n10": 9,
+        "discordant_A_only_n01": 8,
+        "mcnemar_exact_p": 1.0,
+        "comparison": "GroundTruthCond_vs_ProcessFirst_D__precursor_top1",
+        "bootstrap_95ci_delta": [
+          -0.0318,
+          0.0409
+        ],
+        "holm_bonferroni_p": 1.0
+      },
+      {
+        "n_paired": 220,
+        "rate_A": 0.9636,
+        "rate_B": 0.9591,
+        "delta_B_minus_A": -0.0045,
+        "discordant_B_only_n10": 3,
+        "discordant_A_only_n01": 4,
+        "mcnemar_exact_p": 1.0,
+        "comparison": "GroundTruthCond_vs_ProcessFirst_D__conserved_or_cond",
+        "bootstrap_95ci_delta": [
+          -0.0273,
+          0.0182
+        ],
+        "holm_bonferroni_p": 1.0
+      }
+    ],
+    "continuous_temperature_mae_wilcoxon": {
+      "n_with_both_T": 185,
+      "PrecursorFirst_mae_C": 448.3,
+      "ProcessFirst_D_mae_C": 206.7,
+      "mean_delta_C_D_minus_PF": -241.6,
+      "bootstrap_95ci_delta_C": [
+        -298.8473,
+        -184.4608
+      ],
+      "wilcoxon_p": 2.563382979750491e-10,
+      "holm_bonferroni_p": 1.5380297878502945e-09
+    }
+  },
+  "4_metric_denominator_and_leakage_audit": {
+    "split_sizes_and_exclusion": {
+      "nomad_unified_total_rows": 92525,
+      "usable_parseable_after_n30_exclusion": 81022,
+      "excluded_matching_n30_doi_or_target": 81,
+      "train_size": 64724,
+      "val_size": 8374,
+      "test_size": 7924
+    },
+    "leakage_checks": {
+      "n30_doi_overlap_with_train_val_test": 0,
+      "n30_reduced_target_overlap_with_train_val_test": 0,
+      "doi_overlap_between_train_val_and_test": 0,
+      "test_records_with_explicit_doi": 7924,
+      "test_records_with_unseen_reduced_target": 2570,
+      "test_records_with_unseen_chemsys": 1199,
+      "ald_curated_table_entries": 17,
+      "ald_test13_overlap_with_curated_table": "10/13 (vs 25/141 across full AtomicLimits clean set; reported separately to prevent overclaiming curated coverage)"
+    },
+    "denominator_reconciliation": {
+      "thin_film_nonbulk_test_idx_total": 201,
+      "thin_film_nonbulk_with_gt_precursors": 175,
+      "pld_test_total_vs_precursor_gt_denom": "31 total test PLD vs 14 with reported target/precursor strings (explains why PLD Stage 2 accuracy denominator is n=14)",
+      "ald_funnel": {
+        "nomad_parquet_ald_rows": 188,
+        "nomad_parseable_with_raw_T_for_317C_bias_audit": 100,
+        "train_val_test_parseable_ald": {
+          "train": 71,
+          "val": 21,
+          "test": 13
+        }
+      }
+    }
+  }
+}

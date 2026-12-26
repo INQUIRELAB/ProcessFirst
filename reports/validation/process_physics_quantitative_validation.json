@@ -1,0 +1,473 @@
+{
+  "execution_time_s": 27.3,
+  "architecture_status": "FROZEN (no weights or representation rules altered)",
+  "suite1_thermochemistry": {
+    "loo_convex_hull_validation": {
+      "n_held_out_ternaries_quaternaries": 198,
+      "mae_eV_atom": 0.2122,
+      "mae_kJ_mol_atom": 20.48,
+      "rmse_eV_atom": 0.3336,
+      "mean_signed_bias_eV_atom": 0.2076,
+      "pearson_r": 0.9732,
+      "pearson_p_value": 4.32325968478741e-127,
+      "r2_score": 0.9471,
+      "interpretation": "Signed bias > 0 confirms convex-hull projection gives a systematic, well-correlated upper bound to true multi-element DFT stabilization enthalpy (R^2=0.9471).",
+      "sample_examples": [
+        {
+          "formula": "AlPO4",
+          "true_ef_eV_atom": -3.1272,
+          "loo_hull_ef_eV_atom": -2.8563,
+          "abs_err_eV_atom": 0.2708,
+          "n_sub_phases": 5
+        },
+        {
+          "formula": "Ba2YCu3O7",
+          "true_ef_eV_atom": -2.167,
+          "loo_hull_ef_eV_atom": -2.1378,
+          "abs_err_eV_atom": 0.0292,
+          "n_sub_phases": 11
+        },
+        {
+          "formula": "BaCO3",
+          "true_ef_eV_atom": -2.6699,
+          "loo_hull_ef_eV_atom": -2.1778,
+          "abs_err_eV_atom": 0.4921,
+          "n_sub_phases": 4
+        },
+        {
+          "formula": "BaTiO3",
+          "true_ef_eV_atom": -3.4794,
+          "loo_hull_ef_eV_atom": -3.2938,
+          "abs_err_eV_atom": 0.1857,
+          "n_sub_phases": 9
+        },
+        {
+          "formula": "Ca3(PO4)2",
+          "true_ef_eV_atom": -3.3257,
+          "loo_hull_ef_eV_atom": -3.2784,
+          "abs_err_eV_atom": 0.0473,
+          "n_sub_phases": 6
+        },
+        {
+          "formula": "CaCO3",
+          "true_ef_eV_atom": -2.6875,
+          "loo_hull_ef_eV_atom": -2.3836,
+          "abs_err_eV_atom": 0.3039,
+          "n_sub_phases": 3
+        },
+        {
+          "formula": "CaTiO3",
+          "true_ef_eV_atom": -3.5561,
+          "loo_hull_ef_eV_atom": -3.4272,
+          "abs_err_eV_atom": 0.1288,
+          "n_sub_phases": 7
+        },
+        {
+          "formula": "Fe2CoO4",
+          "true_ef_eV_atom": -1.5725,
+          "loo_hull_ef_eV_atom": -1.5827,
+          "abs_err_eV_atom": 0.0102,
+          "n_sub_phases": 9
+        },
+        {
+          "formula": "Fe2NiO4",
+          "true_ef_eV_atom": -1.591,
+          "loo_hull_ef_eV_atom": -1.5674,
+          "abs_err_eV_atom": 0.0237,
+          "n_sub_phases": 9
+        },
+        {
+          "formula": "FeBiO3",
+          "true_ef_eV_atom": -1.6728,
+          "loo_hull_ef_eV_atom": -1.6744,
+          "abs_err_eV_atom": 0.0016,
+          "n_sub_phases": 8
+        },
+        {
+          "formula": "FePO4",
+          "true_ef_eV_atom": -2.3516,
+          "loo_hull_ef_eV_atom": -2.1399,
+          "abs_err_eV_atom": 0.2117,
+          "n_sub_phases": 7
+        },
+        {
+          "formula": "K2CO3",
+          "true_ef_eV_atom": -2.1097,
+          "loo_hull_ef_eV_atom": -1.5013,
+          "abs_err_eV_atom": 0.6084,
+          "n_sub_phases": 4
+        }
+      ]
+    },
+    "carbonate_decomposition_equilibrium": {
+      "rows": [
+        {
+          "carbonate": "MgCO3",
+          "product_oxide": "MgO",
+          "crc_ref_1bar_window_C": [
+            350.0,
+            540.0
+          ],
+          "janaf_1bar_T_decomp_C": null,
+          "janaf_air_T_decomp_C": null,
+          "frozen_physics_air_T_decomp_C": 215.4
+        },
+        {
+          "carbonate": "CaCO3",
+          "product_oxide": "CaO",
+          "crc_ref_1bar_window_C": [
+            898.0,
+            898.0
+          ],
+          "janaf_1bar_T_decomp_C": 885.9,
+          "janaf_air_T_decomp_C": 529.4,
+          "frozen_physics_air_T_decomp_C": 529.8
+        },
+        {
+          "carbonate": "SrCO3",
+          "product_oxide": "SrO",
+          "crc_ref_1bar_window_C": [
+            1150.0,
+            1289.0
+          ],
+          "janaf_1bar_T_decomp_C": 1222.3,
+          "janaf_air_T_decomp_C": 761.7,
+          "frozen_physics_air_T_decomp_C": 762.3
+        },
+        {
+          "carbonate": "BaCO3",
+          "product_oxide": "BaO",
+          "crc_ref_1bar_window_C": [
+            1300.0,
+            1360.0
+          ],
+          "janaf_1bar_T_decomp_C": 1557.7,
+          "janaf_air_T_decomp_C": 914.3,
+          "frozen_physics_air_T_decomp_C": 914.9
+        },
+        {
+          "carbonate": "Li2CO3",
+          "product_oxide": "Li2O",
+          "crc_ref_1bar_window_C": [
+            723.0,
+            1310.0
+          ],
+          "janaf_1bar_T_decomp_C": null,
+          "janaf_air_T_decomp_C": null,
+          "frozen_physics_air_T_decomp_C": 768.2
+        }
+      ],
+      "mean_abs_diff_frozen_vs_exact_janaf_air_C": 0.52
+    }
+  },
+  "suite2_redox_boundaries": {
+    "n_couples": 7,
+    "exact_transition_matches": 4,
+    "transition_agreement_rate": 0.5714,
+    "couples": [
+      {
+        "couple": "Cu2O <-> CuO",
+        "T_C": 1100.0,
+        "janaf_eq_log10_pO2_bar": -0.16,
+        "predom_above_pEq": "CuO",
+        "predom_below_pEq": "Cu2O",
+        "transition_matches_boundary": true
+      },
+      {
+        "couple": "MnO <-> Mn3O4",
+        "T_C": 1200.0,
+        "janaf_eq_log10_pO2_bar": null,
+        "predom_above_pEq": null,
+        "predom_below_pEq": null,
+        "transition_matches_boundary": false
+      },
+      {
+        "couple": "Mn3O4 <-> Mn2O3",
+        "T_C": 1000.0,
+        "janaf_eq_log10_pO2_bar": null,
+        "predom_above_pEq": null,
+        "predom_below_pEq": null,
+        "transition_matches_boundary": false
+      },
+      {
+        "couple": "CoO <-> Co3O4",
+        "T_C": 900.0,
+        "janaf_eq_log10_pO2_bar": -0.65,
+        "predom_above_pEq": "Co3O4",
+        "predom_below_pEq": "CoO",
+        "transition_matches_boundary": true
+      },
+      {
+        "couple": "FeO <-> Fe3O4",
+        "T_C": 1100.0,
+        "janaf_eq_log10_pO2_bar": -9.87,
+        "predom_above_pEq": "Fe3O4",
+        "predom_below_pEq": "FeO",
+        "transition_matches_boundary": true
+      },
+      {
+        "couple": "Fe3O4 <-> Fe2O3",
+        "T_C": 1200.0,
+        "janaf_eq_log10_pO2_bar": -2.52,
+        "predom_above_pEq": "Fe2O3",
+        "predom_below_pEq": "Fe3O4",
+        "transition_matches_boundary": true
+      },
+      {
+        "couple": "Ni <-> NiO",
+        "T_C": 1000.0,
+        "janaf_eq_log10_pO2_bar": null,
+        "predom_above_pEq": null,
+        "predom_below_pEq": null,
+        "transition_matches_boundary": false
+      }
+    ]
+  },
+  "suite3_htem_thin_film_experimental": {
+    "substrate_operating_validation": {
+      "mapped_substrate_experiments": 134,
+      "within_frozen_ceiling_rate": 0.9776,
+      "exceeded_ceiling_count": 3,
+      "top_unmapped_industrial_substrates": {
+        "Eagle 2k": 586,
+        "EXG": 124,
+        "Quartz": 87,
+        "exg": 49,
+        "ExG": 35,
+        "Eagle": 25,
+        "quartz": 23,
+        "QUARTZ": 7
+      },
+      "major_substrate_empirical_windows": [
+        {
+          "substrate_normalized": "eagle 2k",
+          "n_experiments": 586,
+          "T_median_C": 230.0,
+          "T_p95_C": 600.0,
+          "T_max_C": 800.0,
+          "frozen_ceiling_C": null
+        },
+        {
+          "substrate_normalized": "exg",
+          "n_experiments": 208,
+          "T_median_C": 200.0,
+          "T_p95_C": 400.0,
+          "T_max_C": 600.0,
+          "frozen_ceiling_C": null
+        },
+        {
+          "substrate_normalized": "quartz",
+          "n_experiments": 117,
+          "T_median_C": 300.0,
+          "T_p95_C": 500.0,
+          "T_max_C": 500.0,
+          "frozen_ceiling_C": null
+        },
+        {
+          "substrate_normalized": "glass",
+          "n_experiments": 59,
+          "T_median_C": 300.0,
+          "T_p95_C": 400.0,
+          "T_max_C": 400.0,
+          "frozen_ceiling_C": 550.0
+        },
+        {
+          "substrate_normalized": "eagle",
+          "n_experiments": 26,
+          "T_median_C": 25.0,
+          "T_p95_C": 300.0,
+          "T_max_C": 350.0,
+          "frozen_ceiling_C": null
+        },
+        {
+          "substrate_normalized": "psi(100)",
+          "n_experiments": 14,
+          "T_median_C": 400.0,
+          "T_p95_C": 410.0,
+          "T_max_C": 410.0,
+          "frozen_ceiling_C": 900.0
+        },
+        {
+          "substrate_normalized": "exg glass",
+          "n_experiments": 11,
+          "T_median_C": 200.0,
+          "T_p95_C": 625.0,
+          "T_max_C": 650.0,
+          "frozen_ceiling_C": 550.0
+        },
+        {
+          "substrate_normalized": "sio2",
+          "n_experiments": 8,
+          "T_median_C": 850.0,
+          "T_p95_C": 850.0,
+          "T_max_C": 850.0,
+          "frozen_ceiling_C": 900.0
+        },
+        {
+          "substrate_normalized": "silicon",
+          "n_experiments": 7,
+          "T_median_C": 25.0,
+          "T_p95_C": 200.0,
+          "T_max_C": 200.0,
+          "frozen_ceiling_C": 900.0
+        },
+        {
+          "substrate_normalized": "al2o3",
+          "n_experiments": 5,
+          "T_median_C": 200.0,
+          "T_p95_C": 520.0,
+          "T_max_C": 600.0,
+          "frozen_ceiling_C": 1450.0
+        },
+        {
+          "substrate_normalized": "silicon with 100nm sio2",
+          "n_experiments": 5,
+          "T_median_C": 500.0,
+          "T_p95_C": 500.0,
+          "T_max_C": 500.0,
+          "frozen_ceiling_C": 900.0
+        },
+        {
+          "substrate_normalized": "fused silica",
+          "n_experiments": 5,
+          "T_median_C": 700.0,
+          "T_p95_C": 700.0,
+          "T_max_C": 700.0,
+          "frozen_ceiling_C": 900.0
+        }
+      ]
+    },
+    "xrd_crystallinity_vs_homologous_T_over_Tm": {
+      "n_htem_libraries": 1594,
+      "overall_xrd_rate": 0.8225,
+      "mean_T_over_Tm_xrd_pos": 0.7816,
+      "mean_T_over_Tm_xrd_neg": 0.789,
+      "mann_whitney_p_value": 0.26973811427996996,
+      "auroc_xrd_from_T_over_Tm": 0.5209,
+      "quartiles": [
+        {
+          "quartile": "Q1",
+          "T_over_Tm_range": [
+            0.162,
+            0.515
+          ],
+          "n": 398,
+          "xrd_positive_rate": 0.7462
+        },
+        {
+          "quartile": "Q2",
+          "T_over_Tm_range": [
+            0.515,
+            0.707
+          ],
+          "n": 399,
+          "xrd_positive_rate": 0.9173
+        },
+        {
+          "quartile": "Q3",
+          "T_over_Tm_range": [
+            0.707,
+            0.953
+          ],
+          "n": 395,
+          "xrd_positive_rate": 0.8228
+        },
+        {
+          "quartile": "Q4",
+          "T_over_Tm_range": [
+            0.953,
+            12.284
+          ],
+          "n": 402,
+          "xrd_positive_rate": 0.8035
+        }
+      ]
+    },
+    "htem_pld_plume_knudsen_validation": {
+      "n_pressure_labeled_pld_runs": 102,
+      "regime_counts": {
+        "ballistic": 76,
+        "thermalized_plume": 25,
+        "collisional_diffusive": 1
+      },
+      "median_knudsen_lambda_over_dTS": 5801.113,
+      "iqr_knudsen": [
+        0.996,
+        13612.832
+      ]
+    }
+  },
+  "suite4_ald_experimental": {
+    "n_ald_records_with_precursors": 105,
+    "organometallic_stoichiometric_closure_count": 49,
+    "organometallic_stoichiometric_closure_rate": 0.4667,
+    "thermo_dG_evaluated_count": 49,
+    "thermo_favorable_rate_among_evaluated": 0.8367,
+    "median_dG_kJ_mol": -272.2,
+    "sample_unbalanced_precursor_sets": [
+      [
+        "Ti(OiPr)4",
+        "O2 plasma"
+      ],
+      [
+        "CoCp2",
+        "NH3 plasma"
+      ],
+      [
+        "Ru(thd)3",
+        "O2"
+      ],
+      [
+        "Pt(CpMe)Me3",
+        "O2 plasma"
+      ],
+      [
+        "Ti(OiPr)4",
+        "H2O"
+      ],
+      [
+        "RuCp2",
+        "O2"
+      ],
+      [
+        "Hf(NEtMe)4",
+        "H2O"
+      ],
+      [
+        "Hf(NEtMe)4",
+        "O2 plasma"
+      ],
+      [
+        "Pt(CpMe)Me3",
+        "O2"
+      ],
+      [
+        "ReCl5",
+        "NH3"
+      ]
+    ],
+    "stage1_ald_temperature_mae_C": 317.4,
+    "stage1_ald_gpc_mae_A": 0.325,
+    "n_gpc_compared": 64
+  },
+  "suite5_bulk_kinetics_and_containment": {
+    "n_experimental_protocols": 30,
+    "tammann_pass_rate_on_real_experiments": 0.8276,
+    "tammann_evaluated_count": 29,
+    "median_experimental_T_over_Tm": 0.569,
+    "iqr_experimental_T_over_Tm": [
+      0.51,
+      0.743
+    ],
+    "d4_conversion_median_alpha": 0.9812,
+    "d4_conversion_above_0_8_rate": 0.5517,
+    "calcination_confusion_on_truth_precursors": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 2,
+      "tn": 19,
+      "accuracy": 0.8667
+    },
+    "containment_agreement_on_documented": "8/8"
+  }
+}

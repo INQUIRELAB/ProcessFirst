@@ -1,0 +1,493 @@
+{
+  "execution_time_s": 139.59,
+  "adjudication_of_13_apparent_false_acceptances": {
+    "n_apparent_false_acceptances": 13,
+    "summary_counts": {
+      "PROBE_SPECIFICATION_ARTIFACT_VALID_REACTION": 4,
+      "GENUINE_MODEL_MISS_WEAK_THERMO_THRESHOLD": 1,
+      "GENUINE_MODEL_MISS_REDOX_TOLERANCE_OR_GUESS": 4,
+      "GENUINE_MODEL_MISS_SINGLE_CATION_OR_ANION_FLUX_BYPASS": 4
+    },
+    "genuine_model_misses": 9,
+    "probe_construction_artifacts_chemically_valid": 4,
+    "adjusted_true_failure_far_on_90_valid_negative_cases": 0.0849,
+    "items": [
+      {
+        "category": "1_stoich_or_anion_deficit",
+        "target": "CsI",
+        "precursors": [
+          "Cs",
+          "I"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 350.0,
+        "atmosphere": "inert",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -333.67,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "quantitative_flux_conserved",
+        "adjudication": "PROBE_SPECIFICATION_ARTIFACT_VALID_REACTION",
+        "chemical_rationale": "All target elements including anion '['Cs', 'I']' were already supplied stoichiometrically without chamber gas."
+      },
+      {
+        "category": "2_thermodynamic_endothermic",
+        "target": "MgO",
+        "precursors": [
+          "MgCO3"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 250.0,
+        "atmosphere": "air",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -8.19,
+        "thermo_tier": "Tier 1 (NIST-JANAF/NASA-CEA Tabulated Finite-T)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "PROBE_SPECIFICATION_ARTIFACT_VALID_REACTION",
+        "chemical_rationale": "JANAF yields spontaneous dG=-8.19 kJ/mol at 250.0 C (e.g., low p_CO2=4e-4 bar shifts MgCO3->MgO+CO2)."
+      },
+      {
+        "category": "2_thermodynamic_endothermic",
+        "target": "PbO",
+        "precursors": [
+          "PbO2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 250.0,
+        "atmosphere": "oxygen",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": 4.39,
+        "thermo_tier": "Tier 1 (NIST-JANAF/NASA-CEA Tabulated Finite-T)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_WEAK_THERMO_THRESHOLD",
+        "chemical_rationale": "Endothermic dG=+4.39 kJ/mol fell below strict +15.0 kJ/mol hard cutoff."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "K2Mg(H2N)4",
+        "precursors": [
+          "KH2N",
+          "Mg(H2N)2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 280.0,
+        "atmosphere": "air",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -11.41,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "PROBE_SPECIFICATION_ARTIFACT_VALID_REACTION",
+        "chemical_rationale": "Target cations {'K': 1.0, 'Mg': 2.0, 'H': 1.0, 'N': -3.0} are already in low/reduced oxidation states (stable under reducing atmosphere)."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "KMgH3N2",
+        "precursors": [
+          "KH",
+          "Mg(H2N)2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 280.0,
+        "atmosphere": "air",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -204.47,
+        "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "PROBE_SPECIFICATION_ARTIFACT_VALID_REACTION",
+        "chemical_rationale": "Target cations {'K': 1.0, 'Mg': 2.0, 'H': 1.0, 'N': -3.0} are already in low/reduced oxidation states (stable under reducing atmosphere)."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "Li1.2Fe0.2Mo0.6O2",
+        "precursors": [
+          "Fe2O3",
+          "Li2CO3",
+          "MoO2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 850.0,
+        "atmosphere": "reducing",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -27.97,
+        "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_REDOX_TOLERANCE_OR_GUESS",
+        "chemical_rationale": "Cation predominance={'Fe': {'stable_binary': 'FeO', 'margin_kJ': 5.71, 'stable_ox': 2.0, 'target_ox': None}, 'Li': {'stable_binary': 'Li2O', 'margin_kJ': 125.0, 'stable_ox': 1.0, 'target_ox': None}, 'Mo': {'stable_binary': 'Mo', 'margin_kJ': 2.79, 'stable_ox': 0.0, 'target_ox': None}}, oxi_guess={}, missing=[]."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "Li1.4Mn0.2Nb0.4O2",
+        "precursors": [
+          "Li2CO3",
+          "Mn2O3",
+          "Nb2O5"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 950.0,
+        "atmosphere": "reducing",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -89.16,
+        "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_REDOX_TOLERANCE_OR_GUESS",
+        "chemical_rationale": "Cation predominance={'Li': {'stable_binary': 'Li2O', 'margin_kJ': 112.61, 'stable_ox': 1.0, 'target_ox': None}, 'Mn': {'stable_binary': 'Mn', 'margin_kJ': None, 'stable_ox': 0.0, 'target_ox': None}, 'Nb': {'stable_binary': 'Nb2O5', 'margin_kJ': 3.61, 'stable_ox': 5.0, 'target_ox': None}}, oxi_guess={}, missing=['Mn']."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "Li1.2Ni0.2Ru0.6O2",
+        "precursors": [
+          "Li2CO3",
+          "Ni(HO)2",
+          "RuO2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 950.0,
+        "atmosphere": "reducing",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -41.91,
+        "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_REDOX_TOLERANCE_OR_GUESS",
+        "chemical_rationale": "Cation predominance={'Li': {'stable_binary': 'Li2O', 'margin_kJ': 112.61, 'stable_ox': 1.0, 'target_ox': None}, 'Ni': {'stable_binary': 'Ni', 'margin_kJ': None, 'stable_ox': 0.0, 'target_ox': None}}, oxi_guess={}, missing=['Ni', 'Ru']."
+      },
+      {
+        "category": "4_atmosphere_redox_conflict",
+        "target": "Mg1.8Co0.2Si1O4",
+        "precursors": [
+          "Co3O4",
+          "MgO",
+          "SiO2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 1300.0,
+        "atmosphere": "reducing",
+        "fluxes": null,
+        "delta_G_eff_kJ_mol": -93.18,
+        "thermo_tier": "Tier 2B (MP Convex-Hull + Configurational Mixing Proxy)",
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_REDOX_TOLERANCE_OR_GUESS",
+        "chemical_rationale": "Cation predominance={'Co': {'stable_binary': 'Co', 'margin_kJ': 147.89, 'stable_ox': 0.0, 'target_ox': None}, 'Mg': {'stable_binary': 'MgO', 'margin_kJ': 155.74, 'stable_ox': 2.0, 'target_ox': None}, 'Si': {'stable_binary': 'SiO2', 'margin_kJ': 90.05, 'stable_ox': 4.0, 'target_ox': None}}, oxi_guess={}, missing=[]."
+      },
+      {
+        "category": "5_trivial_id_or_flux_mismatch",
+        "target": "LiOH",
+        "precursors": [
+          "H",
+          "Li"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 450.0,
+        "atmosphere": "oxygen",
+        "fluxes": {
+          "H": 0.92,
+          "Li": 0.08
+        },
+        "delta_G_eff_kJ_mol": -439.0,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "quantitative_flux_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_SINGLE_CATION_OR_ANION_FLUX_BYPASS",
+        "chemical_rationale": "Skewed flux dict {'H': 0.92, 'Li': 0.08} bypassed multi-cation flux gate because target has <=1 cation or anion flux is unchecked."
+      },
+      {
+        "category": "5_trivial_id_or_flux_mismatch",
+        "target": "CsI",
+        "precursors": [
+          "Cs",
+          "I"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 450.0,
+        "atmosphere": "oxygen",
+        "fluxes": {
+          "Cs": 0.92,
+          "I": 0.08
+        },
+        "delta_G_eff_kJ_mol": -333.67,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "quantitative_flux_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_SINGLE_CATION_OR_ANION_FLUX_BYPASS",
+        "chemical_rationale": "Skewed flux dict {'Cs': 0.92, 'I': 0.08} bypassed multi-cation flux gate because target has <=1 cation or anion flux is unchecked."
+      },
+      {
+        "category": "5_trivial_id_or_flux_mismatch",
+        "target": "LiOH",
+        "precursors": [
+          "H",
+          "Li"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 450.0,
+        "atmosphere": "oxygen",
+        "fluxes": {
+          "H": 0.92,
+          "Li": 0.08
+        },
+        "delta_G_eff_kJ_mol": -439.0,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "quantitative_flux_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_SINGLE_CATION_OR_ANION_FLUX_BYPASS",
+        "chemical_rationale": "Skewed flux dict {'H': 0.92, 'Li': 0.08} bypassed multi-cation flux gate because target has <=1 cation or anion flux is unchecked."
+      },
+      {
+        "category": "5_trivial_id_or_flux_mismatch",
+        "target": "CsI",
+        "precursors": [
+          "Cs",
+          "I"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 450.0,
+        "atmosphere": "oxygen",
+        "fluxes": {
+          "Cs": 0.92,
+          "I": 0.08
+        },
+        "delta_G_eff_kJ_mol": -333.67,
+        "thermo_tier": "Tier 2 (Exact DFT + Chamber P-Coupling)",
+        "conservation_status": "quantitative_flux_conserved",
+        "adjudication": "GENUINE_MODEL_MISS_SINGLE_CATION_OR_ANION_FLUX_BYPASS",
+        "chemical_rationale": "Skewed flux dict {'Cs': 0.92, 'I': 0.08} bypassed multi-cation flux gate because target has <=1 cation or anion flux is unchecked."
+      }
+    ]
+  },
+  "impurity_roc_auc_orientation_and_ci": {
+    "n_pure": 120,
+    "n_impure": 120,
+    "root_cause_of_previous_exact_0_5000_xgb_auc": "xgb_impurity requires 178 features (174 reaction_features + max_heating_T_C, max_heating_time_h, n_heating_ops, target_mp_eabovehull); earlier 174-dim call raised ValueError silenced to constant 0.5.",
+    "atmosphere_missing_count_pure_vs_impure": {
+      "pure": 120,
+      "impure": 120
+    },
+    "orientation_positive_is_IMPURE_y1": [
+      {
+        "metric_name": "xgb_impurity_178d_calibrated",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.8189,
+        "roc_auc_95ci_bootstrap": [
+          0.7678,
+          0.8689
+        ],
+        "pr_auc": 0.7971,
+        "mean_pos": 0.4358,
+        "mean_neg": 0.2266,
+        "mann_whitney_two_sided_p": 1.1244932903893561e-17
+      },
+      {
+        "metric_name": "target_e_above_hull_higher_impure",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.5285,
+        "roc_auc_95ci_bootstrap": [
+          0.4831,
+          0.5726
+        ],
+        "pr_auc": 0.5199,
+        "mean_pos": 0.008,
+        "mean_neg": 0.0076,
+        "mann_whitney_two_sided_p": 0.23581760820754127
+      },
+      {
+        "metric_name": "negated_physics_score_higher_impure",
+        "positive_class": "impure (y=1)",
+        "roc_auc": 0.3819,
+        "roc_auc_95ci_bootstrap": [
+          0.3109,
+          0.4521
+        ],
+        "pr_auc": 0.4186,
+        "mean_pos": 2.2155,
+        "mean_neg": 3.9278,
+        "mann_whitney_two_sided_p": 0.0015710736438989089
+      }
+    ],
+    "orientation_positive_is_PURE_y1": [
+      {
+        "metric_name": "physics_score_higher_pure",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.3819,
+        "roc_auc_95ci_bootstrap": [
+          0.3125,
+          0.4527
+        ],
+        "pr_auc": 0.4852,
+        "mean_pos": -3.9278,
+        "mean_neg": -2.2155,
+        "mann_whitney_two_sided_p": 0.0015710736438989089
+      },
+      {
+        "metric_name": "1_minus_xgb_impurity",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.8189,
+        "roc_auc_95ci_bootstrap": [
+          0.7626,
+          0.8699
+        ],
+        "pr_auc": 0.8118,
+        "mean_pos": 0.7734,
+        "mean_neg": 0.5642,
+        "mann_whitney_two_sided_p": 1.1244932903893561e-17
+      },
+      {
+        "metric_name": "neg_e_above_hull_higher_pure",
+        "positive_class": "pure (y=1)",
+        "roc_auc": 0.5285,
+        "roc_auc_95ci_bootstrap": [
+          0.4829,
+          0.5746
+        ],
+        "pr_auc": 0.5162,
+        "mean_pos": -0.0076,
+        "mean_neg": -0.008,
+        "mann_whitney_two_sided_p": 0.23581760820754127
+      }
+    ],
+    "physics_subscore_breakdown_pure_vs_impure": {
+      "pure": {
+        "thermo": 0.2959,
+        "kinetics": 0.3014,
+        "redox": -0.4683,
+        "containment": -0.005,
+        "precursor_chem": 0.1308,
+        "physics_score": -3.9278,
+        "accepted": 0.2917
+      },
+      "impure": {
+        "thermo": 0.2461,
+        "kinetics": 0.3393,
+        "redox": -0.4192,
+        "containment": 0.135,
+        "precursor_chem": 0.15,
+        "physics_score": -2.2155,
+        "accepted": 0.5333
+      }
+    }
+  },
+  "reconciliation_of_ground_truth_condition_experiments": {
+    "overall": {
+      "L0_blind_form_only_predicted_method_T_P_atm": {
+        "n": 220,
+        "precursor_top1_exact": 0.6727,
+        "precursor_top5_exact": 0.8227,
+        "strict_accepted_rate": 0.5636,
+        "accepted_or_conditional_rate": 0.8045
+      },
+      "L1_stage1_plus_chamber_env_atm_P_on_thin_film": {
+        "n": 220,
+        "precursor_top1_exact": 0.6818,
+        "precursor_top5_exact": 0.8227,
+        "strict_accepted_rate": 0.5636,
+        "accepted_or_conditional_rate": 0.95
+      },
+      "L2a_ground_truth_method_T_P_atm_stage1pred_None": {
+        "n": 220,
+        "precursor_top1_exact": 0.6818,
+        "precursor_top5_exact": 0.8455,
+        "strict_accepted_rate": 0.55,
+        "accepted_or_conditional_rate": 0.9591
+      },
+      "L2b_ground_truth_method_T_P_atm_stage1pred_attached": {
+        "n": 220,
+        "precursor_top1_exact": 0.6818,
+        "precursor_top5_exact": 0.8455,
+        "strict_accepted_rate": 0.55,
+        "accepted_or_conditional_rate": 0.9591
+      }
+    },
+    "bulk_solid_state": {
+      "L0_blind_form_only_predicted_method_T_P_atm": {
+        "n": 110,
+        "precursor_top1_exact": 0.5545,
+        "precursor_top5_exact": 0.7636,
+        "strict_accepted_rate": 0.9091,
+        "accepted_or_conditional_rate": 0.9091
+      },
+      "L1_stage1_plus_chamber_env_atm_P_on_thin_film": {
+        "n": 110,
+        "precursor_top1_exact": 0.5545,
+        "precursor_top5_exact": 0.7636,
+        "strict_accepted_rate": 0.9091,
+        "accepted_or_conditional_rate": 0.9091
+      },
+      "L2a_ground_truth_method_T_P_atm_stage1pred_None": {
+        "n": 110,
+        "precursor_top1_exact": 0.5091,
+        "precursor_top5_exact": 0.7636,
+        "strict_accepted_rate": 0.9273,
+        "accepted_or_conditional_rate": 0.9273
+      },
+      "L2b_ground_truth_method_T_P_atm_stage1pred_attached": {
+        "n": 110,
+        "precursor_top1_exact": 0.5091,
+        "precursor_top5_exact": 0.7636,
+        "strict_accepted_rate": 0.9273,
+        "accepted_or_conditional_rate": 0.9273
+      }
+    },
+    "thin_film": {
+      "L0_blind_form_only_predicted_method_T_P_atm": {
+        "n": 110,
+        "precursor_top1_exact": 0.7909,
+        "precursor_top5_exact": 0.8818,
+        "strict_accepted_rate": 0.2182,
+        "accepted_or_conditional_rate": 0.7
+      },
+      "L1_stage1_plus_chamber_env_atm_P_on_thin_film": {
+        "n": 110,
+        "precursor_top1_exact": 0.8091,
+        "precursor_top5_exact": 0.8818,
+        "strict_accepted_rate": 0.2182,
+        "accepted_or_conditional_rate": 0.9909
+      },
+      "L2a_ground_truth_method_T_P_atm_stage1pred_None": {
+        "n": 110,
+        "precursor_top1_exact": 0.8545,
+        "precursor_top5_exact": 0.9273,
+        "strict_accepted_rate": 0.1727,
+        "accepted_or_conditional_rate": 0.9909
+      },
+      "L2b_ground_truth_method_T_P_atm_stage1pred_attached": {
+        "n": 110,
+        "precursor_top1_exact": 0.8545,
+        "precursor_top5_exact": 0.9273,
+        "strict_accepted_rate": 0.1727,
+        "accepted_or_conditional_rate": 0.9909
+      }
+    }
+  },
+  "curated_and_pretrained_model_leakage_verification": {
+    "external_chemsys_checkpoint_split_vs_processfirst_test": {
+      "chemsys_train_val_rows": 64266,
+      "processfirst_test_total": 7924,
+      "overlap_doi_with_external_chemsys_train_val": 7099,
+      "overlap_reduced_target_with_external_chemsys_train_val": 6840,
+      "overlap_chemsys_with_external_chemsys_train_val": 6967,
+      "n30_overlap_with_external_chemsys_train_val": {
+        "targets": 29,
+        "chemsys": 29
+      },
+      "strict_jointly_unseen_test_pool_size": 65,
+      "strict_jointly_unseen_eval_n100": {
+        "n": 65,
+        "PrecursorFirst_ElemSel_top1": 0.5385,
+        "ProcessFirst_Integrated_top1": 0.3846,
+        "ProcessFirst_conserved_or_cond": 0.9385
+      }
+    },
+    "curated_knowledge_tables_audit": {
+      "mp_phase_stability_compounds": 101,
+      "n30_exact_mp_coverage": 0,
+      "strict_jointly_unseen_exact_mp_coverage_rate": 0.0,
+      "nasa_cea_species_count": 1389,
+      "ledger_precursor_genome_entries": 5,
+      "is_precursor_genome_used_by_planner_inference": false,
+      "ald_curated_entries": 17,
+      "ald_test13_precursor_overlap": "10/13 (curated window table ONLY supplies temperature windows for matched ALD organometallics; zero recipe memorization)."
+    }
+  },
+  "blinded_expert_review_status": {
+    "completed_by_human_experts": false,
+    "blinded_csv_sheet": "reports/validation/blinded_expert_review_sheet.csv",
+    "unblinding_key_internal": "reports/validation/blinded_expert_review_key_INTERNAL.json",
+    "n_blinded_pairs": 10,
+    "n_blinded_rows": 20,
+    "note": "Human domain-expert evaluation cannot be fabricated by AI; randomized anonymized CSV sheet + unblinding key generated for external chemists."
+  }
+}

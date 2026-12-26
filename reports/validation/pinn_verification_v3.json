@@ -1,0 +1,188 @@
+{
+  "training": {
+    "train_seconds": 528.9110004439995,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_params": 66689,
+    "config": {
+      "log10_da_min": 0.0,
+      "log10_da_max": 2.0,
+      "tau_end": 1.0,
+      "width": 128,
+      "depth": 5,
+      "n_collocation": 8192,
+      "n_bc": 2048,
+      "lambda_bc": 1.0,
+      "residual_weight_power": 1.0,
+      "adam_iters": 20000,
+      "adam_lr": 0.001,
+      "lbfgs_iters": 1500,
+      "seed": 1234,
+      "lambda_balance": 0.1,
+      "n_balance": 256,
+      "n_quad": 64
+    },
+    "final_losses": {
+      "phase": "lbfgs_end",
+      "total": 0.0003180844651069492,
+      "pde": 0.000301210064208135,
+      "bc": 6.251052582229022e-06,
+      "balance": 0.00010623334674164653,
+      "elapsed_s": 528.9103833369995
+    }
+  },
+  "reload_max_abs_diff": 0.0,
+  "in_range": [
+    {
+      "Da": 1.0,
+      "l2_rel": 0.002536890793403965,
+      "l2_rel_full": 0.002527054822203942,
+      "linf": 0.004293732326091648,
+      "pde_residual_rms_raw": 0.028627779334783554,
+      "neumann_bc_rms": 0.003995242528617382,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.004867652443645065,
+      "conservation_err_exact_same_quadrature": 6.493698349596677e-07,
+      "interface_flux_max_rel_err": 0.010099020606085259,
+      "inference_s_201x100": 0.0028946749998794985
+    },
+    {
+      "Da": 3.0,
+      "l2_rel": 0.001147893226544909,
+      "l2_rel_full": 0.0011432067734587121,
+      "linf": 0.0018722817940388936,
+      "pde_residual_rms_raw": 0.02204696647822857,
+      "neumann_bc_rms": 0.0030319883953779936,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.004321990455500746,
+      "conservation_err_exact_same_quadrature": 4.895224404721787e-07,
+      "interface_flux_max_rel_err": 0.0025539852090897355,
+      "inference_s_201x100": 0.001887219999844092
+    },
+    {
+      "Da": 10.0,
+      "l2_rel": 0.0030596194178151253,
+      "l2_rel_full": 0.0030272784283141914,
+      "linf": 0.0042241274556927624,
+      "pde_residual_rms_raw": 0.08495762199163437,
+      "neumann_bc_rms": 0.0020568682812154293,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.0013210602074105182,
+      "conservation_err_exact_same_quadrature": 3.2321906581617155e-06,
+      "interface_flux_max_rel_err": 0.005619463176798882,
+      "inference_s_201x100": 0.0018875499999921885
+    },
+    {
+      "Da": 30.0,
+      "l2_rel": 0.002381586840188183,
+      "l2_rel_full": 0.0027236634749758497,
+      "linf": 0.00405896242374984,
+      "pde_residual_rms_raw": 0.1560458540916443,
+      "neumann_bc_rms": 0.0017487445147708058,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.0011522255499585299,
+      "conservation_err_exact_same_quadrature": 1.9850584198358168e-05,
+      "interface_flux_max_rel_err": 0.006600860753745277,
+      "inference_s_201x100": 0.0018667309996089898
+    },
+    {
+      "Da": 100.0,
+      "l2_rel": 0.0027190509372820135,
+      "l2_rel_full": 0.0065663052989922395,
+      "linf": 0.004997142460282391,
+      "pde_residual_rms_raw": 0.9485622048377991,
+      "neumann_bc_rms": 0.0029303706251084805,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.004201502314390412,
+      "conservation_err_exact_same_quadrature": 0.00012359561849162678,
+      "interface_flux_max_rel_err": 0.005241900129614255,
+      "inference_s_201x100": 0.0040983219996633125
+    }
+  ],
+  "out_of_range": [
+    {
+      "Da": 0.3,
+      "l2_rel": 0.07529946943931835,
+      "l2_rel_full": 0.07496161060104088,
+      "linf": 0.0956744171663425,
+      "pde_residual_rms_raw": 0.2228420227766037,
+      "neumann_bc_rms": 0.07303396612405777,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.17056345609482382,
+      "conservation_err_exact_same_quadrature": 7.683733699304085e-07,
+      "interface_flux_max_rel_err": 0.29513677843108144,
+      "inference_s_201x100": 0.0017137220002041431
+    },
+    {
+      "Da": 300.0,
+      "l2_rel": 0.00836314182680812,
+      "l2_rel_full": 0.009882905299347475,
+      "linf": 0.006136464897635059,
+      "pde_residual_rms_raw": 1.7116589546203613,
+      "neumann_bc_rms": 0.013588989153504372,
+      "ic_rms": 0.0,
+      "dirichlet_bc_rms": 0.0,
+      "conservation_err_tau_gt_min": 0.2818837039396098,
+      "conservation_err_exact_same_quadrature": 0.000642409915116514,
+      "interface_flux_max_rel_err": 0.0005124521447971897,
+      "inference_s_201x100": 0.0023004470003797906
+    }
+  ],
+  "uq": {
+    "quantity": "penetration depth \u03be(u=0.1) at \u03c4=0.5",
+    "Da_lognormal_median": 10.0,
+    "sigma_ln": 0.5,
+    "n_samples": 200,
+    "fraction_in_training_range": 1.0,
+    "pinn": {
+      "mean": 0.8286421178678305,
+      "std": 0.1755531141303039,
+      "quantiles": [
+        0.5258246415016306,
+        0.8536800473047058,
+        1.0
+      ],
+      "wall_s": 0.18040266299976793
+    },
+    "mol_nx400": {
+      "mean": 0.833262239604246,
+      "std": 0.17617909605277185,
+      "quantiles": [
+        0.5247653331742379,
+        0.8728876371859167,
+        1.0
+      ],
+      "wall_s": 9.217431035999653
+    },
+    "max_abs_sample_diff": 0.07319771652536955
+  },
+  "conventional_costs_Da10": {
+    "mol_nx50": {
+      "wall_s": 0.02479603999927349,
+      "l2_rel": 0.00013077773237631427
+    },
+    "mol_nx200": {
+      "wall_s": 0.038729122999939136,
+      "l2_rel": 8.343639315848248e-06
+    },
+    "fipy_nx200_dt1e-3": {
+      "wall_s": 2.9343720939996274,
+      "l2_rel": 0.0005785344624370068
+    }
+  },
+  "verdict": {
+    "status": "VALIDATED",
+    "scope": "Da in training range only",
+    "ood_l2_rel": {
+      "0.3": 0.07529946943931835,
+      "300.0": 0.00836314182680812
+    },
+    "rule": "Decision rule fixed before evaluation: VALIDATED (within training range) iff every in-range\n    case has l2_rel < 1e-2, Neumann BC RMS < 1e-2, IC RMS < 1e-2 and conservation error < 1e-2.\n    1 % is the accuracy at which the MOL nx=50 reference already operates (see pde_convergence)."
+  },
+  "variant": "v3"
+}

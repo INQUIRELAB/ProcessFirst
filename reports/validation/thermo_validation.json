@@ -1,0 +1,735 @@
+{
+  "n_tables_loaded": 1561,
+  "quarantined_tables": {
+    "Al-002": {
+      "formula": "Al",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 5.363500000000004
+    },
+    "Al-003": {
+      "formula": "Al",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 5.3379999999999965
+    },
+    "Al-030": {
+      "formula": "AlCl4Na",
+      "state": "cr",
+      "T": 298.15,
+      "dev_kJ": 45.120174800000036
+    },
+    "B-049": {
+      "formula": "HBO2",
+      "state": "cr",
+      "T": 298.15,
+      "dev_kJ": 248.79323080000003
+    },
+    "Ba-030": {
+      "formula": "BaI2",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 4.07
+    },
+    "Ba-031": {
+      "formula": "BaI2",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 3.8545
+    },
+    "Be-065": {
+      "formula": "Be4O4",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.814563850000035
+    },
+    "Br-070": {
+      "formula": "Br2Sr",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 2.683
+    },
+    "C-064": {
+      "formula": "CH3Cl3Si",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 58.44304527499998
+    },
+    "C-066": {
+      "formula": "CH3F3Si",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 58.44308877500007
+    },
+    "C-076": {
+      "formula": "CLi2O3",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 1.212
+    },
+    "C-077": {
+      "formula": "CLi2O3",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 1.1355
+    },
+    "C-092": {
+      "formula": "CNaO3",
+      "state": "cr,l",
+      "T": 298.15,
+      "dev_kJ": 15.341769224999938
+    },
+    "C-140": {
+      "formula": "C3Cr7",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 2.329
+    },
+    "C-151": {
+      "formula": "C6Cr23",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 7.653000000000058
+    },
+    "Cl-005": {
+      "formula": "ClCs",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 32.803
+    },
+    "Cl-006": {
+      "formula": "ClCs",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 32.9315
+    },
+    "Cl-013": {
+      "formula": "ClD",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.1291062249999957
+    },
+    "Cl-014": {
+      "formula": "ClDO",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.129432950000017
+    },
+    "Cl-093": {
+      "formula": "Cl2Mg",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 4.594
+    },
+    "Cl-094": {
+      "formula": "Cl2Mg",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 4.6645
+    },
+    "Cl-159": {
+      "formula": "Cl4Pb",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 21.983975399999995
+    },
+    "Cs-003": {
+      "formula": "Cs",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 32.562499999999986
+    },
+    "Cs-004": {
+      "formula": "Cs",
+      "state": "cr,l",
+      "T": 1000.0,
+      "dev_kJ": 32.562499999999986
+    },
+    "Cs-005": {
+      "formula": "Cs",
+      "state": "g",
+      "T": 1000.0,
+      "dev_kJ": 32.4605
+    },
+    "Cs-008": {
+      "formula": "CsF",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 32.7965
+    },
+    "Cs-009": {
+      "formula": "CsF",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 32.8945
+    },
+    "Cs-022": {
+      "formula": "Cs2O4S",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 65.949
+    },
+    "Cs-023": {
+      "formula": "Cs2O4S",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 66.4615
+    },
+    "D-004": {
+      "formula": "DF",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.1282601249999717
+    },
+    "D-005": {
+      "formula": "HD",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.1296224499999967
+    },
+    "D-008": {
+      "formula": "HDO",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.1296736249999957
+    },
+    "D-009": {
+      "formula": "DN",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.128584425000008
+    },
+    "D-010": {
+      "formula": "DO",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.128035625000008
+    },
+    "D-011": {
+      "formula": "DS",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 2.128837200000009
+    },
+    "D-015": {
+      "formula": "D2N",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 4.258007974999986
+    },
+    "D-016": {
+      "formula": "D2N2",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 4.257564450000006
+    },
+    "D-017": {
+      "formula": "D2O",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 4.257241825000005
+    },
+    "D-018": {
+      "formula": "D2S",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 4.258186199999996
+    },
+    "D-019": {
+      "formula": "D3N",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 6.386552975000006
+    },
+    "F-067": {
+      "formula": "F2Hg2",
+      "state": "cr",
+      "T": 298.15,
+      "dev_kJ": 41.179468850000006
+    },
+    "H-007": {
+      "formula": "HK",
+      "state": "cr",
+      "T": 298.15,
+      "dev_kJ": 18.9829663
+    },
+    "H-046": {
+      "formula": "HS",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 4.7791292000000105
+    },
+    "H-079": {
+      "formula": "H2P",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 7.233844249999994
+    },
+    "I-004": {
+      "formula": "IK",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 41.369
+    },
+    "I-005": {
+      "formula": "IK",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 41.333
+    },
+    "I-030": {
+      "formula": "I2Mg",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 4.6305
+    },
+    "I-031": {
+      "formula": "I2Mg",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 4.7455
+    },
+    "Mg-002": {
+      "formula": "Mg",
+      "state": "cr",
+      "T": 1000.0,
+      "dev_kJ": 4.2705
+    },
+    "Mg-003": {
+      "formula": "Mg",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 4.279500000000014
+    },
+    "O-011": {
+      "formula": "OS2",
+      "state": "g",
+      "T": 298.15,
+      "dev_kJ": 9.557268825000007
+    },
+    "O-085": {
+      "formula": "O5V2",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 1.0425
+    },
+    "Rb-003": {
+      "formula": "Rb",
+      "state": "l",
+      "T": 1000.0,
+      "dev_kJ": 33.8435
+    },
+    "Rb-004": {
+      "formula": "Rb",
+      "state": "cr,l",
+      "T": 1000.0,
+      "dev_kJ": 33.8435
+    },
+    "Rb-005": {
+      "formula": "Rb",
+      "state": "g",
+      "T": 1000.0,
+      "dev_kJ": 33.73849999999997
+    },
+    "Fe-002": {
+      "formula": "Fe0.877S",
+      "state": "cr",
+      "reason": "Fe0.877S(cr) with FeS2(cr) puts pyrite decomposition (pS2 = 1 bar) at 911 K, versus the the experimentally established upper stability limit of pyrite at 743 \u00b0C = 1016 K (Kullerud & Yoder 1959, Econ. Geol. 54, 533); FeS(cr,l) with FeS2(cr) gives 1022 K."
+    }
+  },
+  "n_quarantined": 56,
+  "janaf_internal_consistency": {
+    "n_checks": 2998,
+    "median_abs_dev_kJ": 0.0003191250000090804,
+    "p99_abs_dev_kJ": 0.03158512353126479,
+    "max_abs_dev_kJ": 0.999,
+    "frac_below_0.1kJ": 0.9926617745163442,
+    "worst10": [
+      {
+        "dev_kJ": 0.999,
+        "table": "C-119",
+        "formula": "C2Cr3",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.9705,
+        "table": "O-084",
+        "formula": "O5V2",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.7194999999999709,
+        "table": "F-064",
+        "formula": "F2Hg",
+        "state": "l",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.666,
+        "table": "Cr-016",
+        "formula": "Cr2O3",
+        "state": "cr,l",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.666,
+        "table": "Cr-014",
+        "formula": "Cr2O3",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.6659999999999855,
+        "table": "Cr-013",
+        "formula": "Cr2N",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.665,
+        "table": "Cr-015",
+        "formula": "Cr2O3",
+        "state": "l",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.5934999999999709,
+        "table": "F-063",
+        "formula": "F2Hg",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.5435,
+        "table": "Br-076",
+        "formula": "Br2Zr",
+        "state": "cr",
+        "T": 1000.0
+      },
+      {
+        "dev_kJ": 0.45400000000001456,
+        "table": "H-014",
+        "formula": "HLi",
+        "state": "cr",
+        "T": 1000.0
+      }
+    ]
+  },
+  "interpolation_error": {
+    "description": "dfG interpolation error with doubled spacing (~200 K); error at native spacing ~1/4 of this",
+    "n": 17690,
+    "median_kJ": 0.038,
+    "p99_kJ": 4.786055,
+    "max_kJ": 30.548
+  },
+  "carbonate_analytic": [
+    {
+      "T_K": 900.0,
+      "K": 1.2571402250339385e-05,
+      "n_CO2_analytic": 1.2571560292480735e-05,
+      "n_CO2_minimizer": 1.2571560292480831e-05,
+      "rel_err": 7.680968291958594e-15,
+      "status": "ok",
+      "kkt_stationarity": 1.4210854715202004e-14,
+      "kkt_phase_min": 0.0
+    },
+    {
+      "T_K": 1000.0,
+      "K": 0.00019133833270782528,
+      "n_CO2_analytic": 0.00019137495007169405,
+      "n_CO2_minimizer": 0.0001913749500716917,
+      "rel_err": 1.2322091915752566e-14,
+      "status": "ok",
+      "kkt_stationarity": 2.842170943040401e-14,
+      "kkt_phase_min": 0.0
+    },
+    {
+      "T_K": 1100.0,
+      "K": 0.0010660180535744144,
+      "n_CO2_analytic": 0.0010671556607747745,
+      "n_CO2_minimizer": 0.0010671556607745997,
+      "rel_err": 1.6377497363203288e-13,
+      "status": "ok",
+      "kkt_stationarity": 6.394884621840902e-14,
+      "kkt_phase_min": 0.0
+    },
+    {
+      "T_K": 1200.0,
+      "K": 0.004296556827064163,
+      "n_CO2_analytic": 0.0043150968860493615,
+      "n_CO2_minimizer": 0.004315096886049274,
+      "rel_err": 2.0301638143989204e-14,
+      "status": "ok",
+      "kkt_stationarity": 1.4210854715202004e-14,
+      "kkt_phase_min": 0.0
+    },
+    {
+      "T_K": 1300.0,
+      "K": 0.013568365736981284,
+      "n_CO2_analytic": 0.013754998588542287,
+      "n_CO2_minimizer": 0.013754998588542214,
+      "rel_err": 5.296866119035146e-15,
+      "status": "ok",
+      "kkt_stationarity": 1.4210854715202004e-14,
+      "kkt_phase_min": 0.0
+    }
+  ],
+  "cantera_crosscheck": [
+    {
+      "system": "Li-C-O-Ar",
+      "T_K": 1100.0,
+      "P_bar": 1.0,
+      "n_species": 23,
+      "minimizer_status": "ok",
+      "kkt_stationarity": 2.0179413695586845e-12,
+      "kkt_phase_min": 15.319081579550371,
+      "cantera_error": null,
+      "max_rel_diff_significant_species": 3.5391436671949415e-09,
+      "species": [
+        {
+          "species": "Ar(ref)",
+          "n_minimizer": 1.0,
+          "n_cantera": 0.9999999999999999
+        },
+        {
+          "species": "CLi2O3(cr,l)",
+          "n_minimizer": 0.998932828399802,
+          "n_cantera": 0.9989328283972043
+        },
+        {
+          "species": "CO2(g)",
+          "n_minimizer": 0.0010671556862758833,
+          "n_cantera": 0.0010671556864121211
+        },
+        {
+          "species": "Li2O(cr)",
+          "n_minimizer": 0.0010671715827209219,
+          "n_cantera": 0.0010671715864977954
+        }
+      ]
+    },
+    {
+      "system": "Pb-S-Ar (PbS volatilisation)",
+      "T_K": 1300.0,
+      "P_bar": 1.0,
+      "n_species": 15,
+      "minimizer_status": "ok",
+      "kkt_stationarity": 7.105427357601002e-15,
+      "kkt_phase_min": 0.7876750113142336,
+      "cantera_error": null,
+      "max_rel_diff_significant_species": 1.3235655589566977e-09,
+      "species": [
+        {
+          "species": "Ar(ref)",
+          "n_minimizer": 2.0,
+          "n_cantera": 2.0
+        },
+        {
+          "species": "Pb(g)",
+          "n_minimizer": 0.0025083791698722584,
+          "n_cantera": 0.0025083791687037756
+        },
+        {
+          "species": "PbS(cr)",
+          "n_minimizer": 0.9238655630755931,
+          "n_cantera": 0.9238655630720451
+        },
+        {
+          "species": "PbS(g)",
+          "n_minimizer": 0.07362583798034877,
+          "n_cantera": 0.0736258379850656
+        },
+        {
+          "species": "S2(g)",
+          "n_minimizer": 0.0012533264167705,
+          "n_cantera": 0.0012533264184293597
+        }
+      ]
+    },
+    {
+      "system": "Fe-O-Ar",
+      "T_K": 1600.0,
+      "P_bar": 1.0,
+      "n_species": 11,
+      "minimizer_status": "ok",
+      "kkt_stationarity": 7.105427357601002e-15,
+      "kkt_phase_min": 0.11104355305620572,
+      "cantera_error": null,
+      "max_rel_diff_significant_species": 2.0373316751035335e-10,
+      "species": [
+        {
+          "species": "Ar(ref)",
+          "n_minimizer": 5.0,
+          "n_cantera": 5.0
+        },
+        {
+          "species": "Fe3O4(cr)",
+          "n_minimizer": 0.666666665984106,
+          "n_cantera": 0.6666666659845762
+        },
+        {
+          "species": "O(g)",
+          "n_minimizer": 1.3460326266300694e-05,
+          "n_cantera": 1.3460326269043009e-05
+        },
+        {
+          "species": "O2(ref)",
+          "n_minimizer": 0.16665993659161693,
+          "n_cantera": 0.16665993659109843
+        }
+      ]
+    },
+    {
+      "system": "Cu-O-Ar",
+      "T_K": 1300.0,
+      "P_bar": 1.0,
+      "n_species": 10,
+      "minimizer_status": "ok",
+      "kkt_stationarity": 1.7763568394002505e-15,
+      "kkt_phase_min": 0.07496111511859205,
+      "cantera_error": null,
+      "max_rel_diff_significant_species": 4.4386717242902167e-13,
+      "species": [
+        {
+          "species": "Ar(ref)",
+          "n_minimizer": 3.0000000000000004,
+          "n_cantera": 3.0
+        },
+        {
+          "species": "Cu2O(cr)",
+          "n_minimizer": 0.9999999838147952,
+          "n_cantera": 0.999999983815239
+        },
+        {
+          "species": "O2(ref)",
+          "n_minimizer": 0.4999998892613456,
+          "n_cantera": 0.49999988926152733
+        }
+      ]
+    }
+  ],
+  "redox_paths": [
+    {
+      "couple": "Fe/FeO",
+      "T_K": 1273.15,
+      "log10_pO2_reaction_path": -15.562150080132666,
+      "log10_pO2_predominance_path": -15.562150080132664,
+      "abs_diff_log10": 1.7763568394002505e-15
+    },
+    {
+      "couple": "Cu2O/CuO",
+      "T_K": 1273.15,
+      "log10_pO2_reaction_path": -0.9360807924246383,
+      "log10_pO2_predominance_path": -0.9360807924246384,
+      "abs_diff_log10": 1.1102230246251565e-16
+    },
+    {
+      "couple": "Ni/NiO",
+      "T_K": 1273.15,
+      "status": "missing_data",
+      "message": "No tabulated \u0394fG\u00b0 for: NiO(cond)"
+    },
+    {
+      "couple": "Co/CoO",
+      "T_K": 1273.15,
+      "log10_pO2_reaction_path": -11.837316247879068,
+      "log10_pO2_predominance_path": -11.83731624787907,
+      "abs_diff_log10": 1.7763568394002505e-15
+    }
+  ],
+  "experimental_checks": [
+    {
+      "check": "pyrite upper stability limit, FeS2 = FeS + 1/2 S2 at pS2 = 1 bar",
+      "computed_K": 1022.3776732735435,
+      "reference_K": 1016.15,
+      "reference": "Kullerud & Yoder 1959, Econ. Geol. 54, 533 (743 \u00b0C)",
+      "abs_err_K": 6.227673273543473,
+      "tolerance_K": 30.0,
+      "passed": true,
+      "note": "JANAF FeS is stoichiometric; natural pyrrhotite is Fe1-xS. Fe0.877S table excluded (see EXTERNAL_EXCLUSIONS)."
+    }
+  ],
+  "lp_vs_minimizer": [
+    {
+      "inventory": {
+        "Fe": 1.5,
+        "S": 2.5
+      },
+      "T_K": 900.0,
+      "gas": "S2",
+      "lp_status": "ok",
+      "lp_assemblage": {
+        "FeS": 0.5,
+        "FeS2": 1.0
+      },
+      "lp_potentials_determined": true,
+      "lp_bounds_bar": [
+        0.005542564317524385,
+        0.005542564317524385
+      ],
+      "minimizer_status": "ok",
+      "minimizer_p_bar": 0.00554256431752439,
+      "minimizer_condensed": {
+        "FeS": 0.5000000117360427,
+        "FeS2": 0.9999999882639573
+      },
+      "within_bounds": true,
+      "rel_diff_if_determined": 9.38946330577701e-16
+    },
+    {
+      "inventory": {
+        "Pb": 1.0,
+        "S": 1.0,
+        "Fe": 1.0
+      },
+      "T_K": 1100.0,
+      "gas": "Pb",
+      "lp_status": "ok",
+      "lp_assemblage": {
+        "FeS": 1.0,
+        "Pb": 1.0
+      },
+      "lp_potentials_determined": false,
+      "lp_bounds_bar": [
+        0.00012232406714142894,
+        0.00012232406714142894
+      ],
+      "minimizer_status": "ok",
+      "minimizer_p_bar": 0.00012232406714138093,
+      "minimizer_condensed": {
+        "FeS": 0.9999999999434082,
+        "Pb": 0.9999999998210631
+      },
+      "within_bounds": true,
+      "rel_diff_if_determined": null
+    },
+    {
+      "inventory": {
+        "Cu": 1.0,
+        "O": 0.75
+      },
+      "T_K": 1300.0,
+      "gas": "O2",
+      "lp_status": "ok",
+      "lp_assemblage": {
+        "CuO": 0.5,
+        "Cu2O": 0.25
+      },
+      "lp_potentials_determined": true,
+      "lp_bounds_bar": [
+        0.19280692978481495,
+        0.19280692978481495
+      ],
+      "minimizer_status": "ok",
+      "minimizer_p_bar": 0.19280692978481517,
+      "minimizer_condensed": {
+        "CuO": 0.4999990445557833,
+        "Cu2O": 0.2500004777221029
+      },
+      "within_bounds": true,
+      "rel_diff_if_determined": 1.1516422421789897e-15
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "execution_time_s": 103.49,
+  "task1_ald_same_doi_masking": {
+    "planner_end_to_end_test13": {
+      "unmasked_curated_default": {
+        "n_test_ald": 13,
+        "n_with_gt_T": 13,
+        "n_curated_resolved": 2,
+        "curated_resolution_rate": 0.1538,
+        "curated_resolution_wilson_95ci": [
+          0.0433,
+          0.4223
+        ],
+        "n_abstained_T": 11,
+        "abstention_rate": 0.8462,
+        "n_accepted": 2,
+        "n_conditionally_accepted": 9,
+        "precursor_top1_exact": 0.0,
+        "curated_resolved_T_denom": 2,
+        "curated_resolved_T_mae_C": 0.0,
+        "curated_resolved_T_bias_C": 0.0,
+        "stage1_neural_all_T_denom": 13,
+        "stage1_neural_all_T_mae_C": 562.7,
+        "stage1_neural_all_T_bias_C": 562.7,
+        "stage1_neural_on_resolved_mae_C": 809.8,
+        "stage1_neural_on_abstained_mae_C": 517.8
+      },
+      "doi_masked_independent": {
+        "n_test_ald": 13,
+        "n_with_gt_T": 13,
+        "n_curated_resolved": 0,
+        "curated_resolution_rate": 0.0,
+        "curated_resolution_wilson_95ci": [
+          0.0,
+          0.2281
+        ],
+        "n_abstained_T": 13,
+        "abstention_rate": 1.0,
+        "n_accepted": 0,
+        "n_conditionally_accepted": 11,
+        "precursor_top1_exact": 0.0,
+        "curated_resolved_T_denom": 0,
+        "curated_resolved_T_mae_C": null,
+        "curated_resolved_T_bias_C": null,
+        "stage1_neural_all_T_denom": 13,
+        "stage1_neural_all_T_mae_C": 562.7,
+        "stage1_neural_all_T_bias_C": 562.7,
+        "stage1_neural_on_resolved_mae_C": null,
+        "stage1_neural_on_abstained_mae_C": 562.7
+      }
+    },
+    "test13_per_row_doi_masked": [
+      {
+        "target": "Al2O3",
+        "doi": "10.1016/j.matlet.2007.04.009",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 325.0,
+        "neural_T_C": 1286.4,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "Al2O3",
+        "doi": "10.1016/j.matlet.2007.04.009",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 325.0,
+        "neural_T_C": 1286.4,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "AlMe3",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "TiO2",
+        "doi": "10.1116/1.2359728",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 160.0,
+        "neural_T_C": 969.8,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "TiO2",
+        "doi": "10.1116/1.2359728",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 160.0,
+        "neural_T_C": 969.8,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "CdTe",
+        "doi": "10.1103/physrevb.69.165303",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 570.0,
+        "neural_T_C": 699.6,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "Cd",
+          "Te"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "HfO2",
+        "doi": "10.1116/1.2753846",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 350.0,
+        "neural_T_C": 1122.5,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "Hf(NMe2)4",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "Li2CO3",
+        "doi": "10.1039/c7ra07722j",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 300.0,
+        "neural_T_C": 748.6,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": false,
+        "precursors_predicted": [
+          "Li2SO4",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "LiOH",
+        "doi": "10.1039/c7ra07722j",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 300.0,
+        "neural_T_C": 591.5,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "LiH",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "Cu",
+        "doi": "10.1021/cm400215q",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 157.5,
+        "neural_T_C": 727.8,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "CuH10SO9"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "B2O3",
+        "doi": "10.1116/1.4917552",
+        "shared_doi_with_curated_table": false,
+        "gt_T_C": 100.0,
+        "neural_T_C": 884.7,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "BH3",
+          "O2 plasma"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "Li4Ti5O12",
+        "doi": "10.1002/smll.202102635",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 320.0,
+        "neural_T_C": 865.7,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "Li2SO4",
+          "O2 plasma",
+          "Ti(NMe2)4"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "CsI",
+        "doi": "10.1021/acs.chemmater.2c01202",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 350.0,
+        "neural_T_C": 449.5,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": false,
+        "precursors_predicted": [
+          "CsI"
+        ],
+        "gt_precursors": []
+      },
+      {
+        "target": "CsPbI3",
+        "doi": "10.1021/acs.chemmater.2c01202",
+        "shared_doi_with_curated_table": true,
+        "gt_T_C": 350.0,
+        "neural_T_C": 480.7,
+        "masked_predicted_T_C": null,
+        "masked_T_status": "ABSTAINED_UNRELIABLE_NEURAL_ALD_TEMP",
+        "masked_route_accepted": false,
+        "masked_route_conditional": true,
+        "precursors_predicted": [
+          "CsI",
+          "PbI2"
+        ],
+        "gt_precursors": []
+      }
+    ],
+    "gt_precursor_lookup_unmasked_vs_lodo_masked": {
+      "test13_gt_unmasked": {
+        "n_pool": 0,
+        "n_resolved": 0,
+        "coverage": 0.0,
+        "coverage_wilson_95ci": [
+          0.0,
+          0.0
+        ],
+        "n_abstained": 0,
+        "resolved_mae_C": null,
+        "resolved_signed_bias_C": null
+      },
+      "test13_gt_doi_masked": {
+        "n_pool": 0,
+        "n_resolved": 0,
+        "coverage": 0.0,
+        "coverage_wilson_95ci": [
+          0.0,
+          0.0
+        ],
+        "n_abstained": 0,
+        "resolved_mae_C": null,
+        "resolved_signed_bias_C": null
+      },
+      "all_atomiclimits_clean_unmasked": {
+        "n_pool": 141,
+        "n_resolved": 25,
+        "coverage": 0.1773,
+        "coverage_wilson_95ci": [
+          0.1231,
+          0.2486
+        ],
+        "n_abstained": 116,
+        "resolved_mae_C": 42.7,
+        "resolved_signed_bias_C": -41.0
+      },
+      "all_atomiclimits_clean_lodo_masked": {
+        "n_pool": 141,
+        "n_resolved": 10,
+        "coverage": 0.0709,
+        "coverage_wilson_95ci": [
+          0.039,
+          0.1256
+        ],
+        "n_abstained": 131,
+        "resolved_mae_C": 104.5,
+        "resolved_signed_bias_C": -102.5
+      },
+      "strictly_out_of_trainval_unmasked": {
+        "n_pool": 44,
+        "n_resolved": 15,
+        "coverage": 0.3409,
+        "coverage_wilson_95ci": [
+          0.2188,
+          0.4886
+        ],
+        "n_abstained": 29,
+        "resolved_mae_C": 47.5,
+        "resolved_signed_bias_C": -47.5
+      },
+      "strictly_out_of_trainval_lodo_masked": {
+        "n_pool": 44,
+        "n_resolved": 5,
+        "coverage": 0.1136,
+        "coverage_wilson_95ci": [
+          0.0495,
+          0.2398
+        ],
+        "n_abstained": 39,
+        "resolved_mae_C": 142.5,
+        "resolved_signed_bias_C": -142.5
+      }
+    }
+  },
+  "task2_fresh_flux_and_redox_verification": {
+    "n_total": 16,
+    "n_passed": 16,
+    "pass_rate": 1.0,
+    "pass_wilson_95ci": [
+      0.8064,
+      1.0
+    ],
+    "breakdown": {
+      "flux_positive_passed": "4/4",
+      "flux_negative_passed": "4/4",
+      "redox_positive_passed": "4/4",
+      "redox_negative_passed": "4/4"
+    },
+    "cases": [
+      {
+        "id": "FLUX_POS_1_CuInSe2_balanced",
+        "gate": "flux_anion_conservation",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "FLUX_POS_2_CdTe_mbe_balanced",
+        "gate": "flux_anion_conservation",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "FLUX_POS_3_TiN_reactive_N2",
+        "gate": "flux_anion_conservation",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "FLUX_POS_4_Ga2O3_reactive_O2",
+        "gate": "flux_anion_conservation",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "quantitative_flux_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "PARTIAL_MISSING_JANAF_REDOX",
+        "rejection_reasons": []
+      },
+      {
+        "id": "FLUX_NEG_1_CuInSe2_missing_Se",
+        "gate": "flux_anion_conservation",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "unresolved_composition_feasibility",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION(Se)"
+        ]
+      },
+      {
+        "id": "FLUX_NEG_2_CdTe_mismatched_Te",
+        "gate": "flux_anion_conservation",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "unresolved_composition_feasibility",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "FLUX_STOICHIOMETRY_MISMATCH(max_abs_frac_err=0.300)"
+        ]
+      },
+      {
+        "id": "FLUX_NEG_3_WS2_mismatched_S",
+        "gate": "flux_anion_conservation",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "unresolved_composition_feasibility",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "FLUX_STOICHIOMETRY_MISMATCH(max_abs_frac_err=0.333)"
+        ]
+      },
+      {
+        "id": "FLUX_NEG_4_LiFePO4_missing_nonchamber_P",
+        "gate": "flux_anion_conservation",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "unresolved_composition_feasibility",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "INSUFFICIENT_SOURCE_FLUX_SPECIFICATION(P)"
+        ]
+      },
+      {
+        "id": "REDOX_POS_1_BaTi0.8Zr0.2O3_nominal_air",
+        "gate": "oxidation_and_redox",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "charge_balance_nominal",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "REDOX_POS_2_BaTiO3_exact_air",
+        "gate": "oxidation_and_redox",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "REDOX_POS_3_FeTiO3_Fe2plus_argon",
+        "gate": "oxidation_and_redox",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "REDOX_POS_4_AlN_nitrogen",
+        "gate": "oxidation_and_redox",
+        "polarity": "positive",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": []
+      },
+      {
+        "id": "REDOX_NEG_1_AlN_oxidized_in_air",
+        "gate": "oxidation_and_redox",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "ATMOSPHERE_REDOX_CONFLICT"
+        ]
+      },
+      {
+        "id": "REDOX_NEG_2_FeTiO3_reduced_to_Fe0_in_H2",
+        "gate": "oxidation_and_redox",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "pymatgen_exact",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "ATMOSPHERE_REDOX_CONFLICT"
+        ]
+      },
+      {
+        "id": "REDOX_NEG_3_BaFeO3_reduced_in_H2",
+        "gate": "oxidation_and_redox",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": false,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "charge_balance_nominal",
+        "redox_coverage": "COVERED",
+        "rejection_reasons": [
+          "THERMODYNAMICALLY_UNFAVORABLE_POSITIVE_DG",
+          "ATMOSPHERE_REDOX_CONFLICT"
+        ]
+      },
+      {
+        "id": "REDOX_NEG_4_Ti3O_explicit_unresolved_ox",
+        "gate": "oxidation_and_redox",
+        "polarity": "negative",
+        "passed_expectation": true,
+        "accepted": true,
+        "conditionally_accepted": false,
+        "conservation_status": "bulk_stoichiometric_conserved",
+        "ox_resolution": "unresolved_oxidation_state",
+        "redox_coverage": "UNRESOLVED_OXIDATION_STATE",
+        "rejection_reasons": []
+      }
+    ]
+  },
+  "task3_4_temporal_split_and_undercoverage": {
+    "temporal_150_documentation": {
+      "source_file": "data/processed/records.parquet",
+      "training_corpus_overlap_note": "nomad_unified_processes.parquet includes Solid-State records up to 2024 (A: 1985-2018; B: 1947-2024); thus the 2021-2024 temporal holdout excludes any 2021-2024 DOI, reduced formula, or chemical system appearing in train+val rather than assuming train stopped at 2020.",
+      "records_parquet_year_counts_tail": {
+        "2018": 4839,
+        "2019": 4810,
+        "2020": 4776,
+        "2021": 4516,
+        "2022": 5141,
+        "2023": 1403,
+        "2024": 53
+      },
+      "selection_funnel_2021_to_2024": {
+        "1_raw_rows_2021_2024": 11113,
+        "2_nonnull_target_rows": 9290,
+        "3_valid_parsed_formula_rows": 9290,
+        "4_after_trainval_doi_exclusion": 962,
+        "5_after_trainval_and_n30_target_exclusion": 329,
+        "6_after_trainval_chemsys_exclusion": 155,
+        "7_with_nonempty_precursors": 154,
+        "8_unique_reduced_targets_available": 150,
+        "9_capped_eval_set_size": 150
+      },
+      "selected_150_distributions": {
+        "year_counts": {
+          "2021": 56,
+          "2022": 62,
+          "2023": 31,
+          "2024": 1
+        },
+        "unique_dois": 125,
+        "source_dataset_counts": {
+          "B": 150
+        },
+        "material_family_counts": {
+          "other": 50,
+          "sulfide": 15,
+          "oxide": 68,
+          "selenide_telluride": 10,
+          "nitride": 4,
+          "halide": 2,
+          "oxysulfide_or_sulfate": 1
+        },
+        "element_count_counts": {
+          "2": 2,
+          "3": 34,
+          "4": 42,
+          "5": 51,
+          "6": 18,
+          "7": 3
+        },
+        "op_sequence_has_solution_mixing_or_drying": 0,
+        "op_sequence_has_heating": 139,
+        "n_with_ground_truth_max_heating_T_C": 115,
+        "stage1_predicted_method_counts": {
+          "bulk_solid_state": 150
+        },
+        "routed_planner_method_counts": {
+          "bulk_solid_state": 150
+        },
+        "eval_query_product_form": "bulk_powder"
+      }
+    },
+    "external_uncertainty_undercoverage_and_denominators": {
+      "external_2021_2024_denominators": {
+        "total_targets": 150,
+        "precursor_first_exception_count": 0,
+        "n_with_gt_T": 115,
+        "n_process_first_with_T_and_gt_T": 115,
+        "n_precursor_first_with_T_and_gt_T": 115,
+        "n_both_with_T_and_gt_T": 115,
+        "n_with_conformal_intervals": 115,
+        "calibrated_conformal_quantiles_used_C": {
+          "q50": 132.74,
+          "q80": 277.65,
+          "q90": 398.627
+        },
+        "signed_error_pred_minus_gt_mean_C": -46.4,
+        "signed_error_pred_minus_gt_median_C": -55.9,
+        "mae_C": 212.1
+      },
+      "external_conformal_coverage": {
+        "q50": {
+          "n": 115,
+          "nominal": 0.5,
+          "covered": 55,
+          "fraction_str": "55/115",
+          "empirical_coverage": 0.4783,
+          "wilson_95ci": [
+            0.3892,
+            0.5688
+          ],
+          "undercoverage_gap_pp": -2.17,
+          "tail_below_lower_n": 19,
+          "tail_below_lower_rate": 0.1652,
+          "tail_above_upper_n": 41,
+          "tail_above_upper_rate": 0.3565,
+          "mean_interval_width_C": 265.5
+        },
+        "q80": {
+          "n": 115,
+          "nominal": 0.8,
+          "covered": 83,
+          "fraction_str": "83/115",
+          "empirical_coverage": 0.7217,
+          "wilson_95ci": [
+            0.6337,
+            0.7955
+          ],
+          "undercoverage_gap_pp": -7.83,
+          "tail_below_lower_n": 11,
+          "tail_below_lower_rate": 0.0957,
+          "tail_above_upper_n": 21,
+          "tail_above_upper_rate": 0.1826,
+          "mean_interval_width_C": 555.3
+        },
+        "q90": {
+          "n": 115,
+          "nominal": 0.9,
+          "covered": 101,
+          "fraction_str": "101/115",
+          "empirical_coverage": 0.8783,
+          "wilson_95ci": [
+            0.806,
+            0.9261
+          ],
+          "undercoverage_gap_pp": -2.17,
+          "tail_below_lower_n": 7,
+          "tail_below_lower_rate": 0.0609,
+          "tail_above_upper_n": 7,
+          "tail_above_upper_rate": 0.0609,
+          "mean_interval_width_C": 797.3
+        }
+      },
+      "external_q80_stratification": {
+        "oxide": {
+          "n_with_gt_T": 59,
+          "q80_covered": 47,
+          "q80_coverage": 0.7966,
+          "q80_wilson_95ci": [
+            0.6773,
+            0.8796
+          ],
+          "above_q80_n": 7,
+          "below_q80_n": 5,
+          "mean_signed_err_C": 4.7,
+          "mae_C": 172.4
+        },
+        "non_oxide_or_other": {
+          "n_with_gt_T": 56,
+          "q80_covered": 36,
+          "q80_coverage": 0.6429,
+          "q80_wilson_95ci": [
+            0.5119,
+            0.7554
+          ],
+          "above_q80_n": 14,
+          "below_q80_n": 6,
+          "mean_signed_err_C": -100.3,
+          "mae_C": 254.0
+        },
+        "solution_mixing_cues": {
+          "n_with_gt_T": 0,
+          "q80_covered": 0,
+          "q80_coverage": 0.0,
+          "q80_wilson_95ci": [
+            0.0,
+            0.0
+          ],
+          "above_q80_n": 0,
+          "below_q80_n": 0,
+          "mean_signed_err_C": null,
+          "mae_C": null
+        },
+        "solid_state_no_sol_cues": {
+          "n_with_gt_T": 115,
+          "q80_covered": 83,
+          "q80_coverage": 0.7217,
+          "q80_wilson_95ci": [
+            0.6337,
+            0.7955
+          ],
+          "above_q80_n": 21,
+          "below_q80_n": 11,
+          "mean_signed_err_C": -46.4,
+          "mae_C": 212.1
+        }
+      },
+      "internal_test_idx_n220_reference_coverage": {
+        "total_sampled": 220,
+        "n_with_gt_T": 186,
+        "n_with_conformal_intervals": 186,
+        "signed_error_pred_minus_gt_mean_C": 36.6,
+        "mae_C": 181.7,
+        "q50": {
+          "n": 186,
+          "nominal": 0.5,
+          "covered": 97,
+          "fraction_str": "97/186",
+          "empirical_coverage": 0.5215,
+          "wilson_95ci": [
+            0.45,
+            0.5921
+          ],
+          "undercoverage_gap_pp": 2.15,
+          "tail_below_lower_n": 52,
+          "tail_below_lower_rate": 0.2796,
+          "tail_above_upper_n": 37,
+          "tail_above_upper_rate": 0.1989,
+          "mean_interval_width_C": 265.8
+        },
+        "q80": {
+          "n": 186,
+          "nominal": 0.8,
+          "covered": 149,
+          "fraction_str": "149/186",
+          "empirical_coverage": 0.8011,
+          "wilson_95ci": [
+            0.7379,
+            0.8521
+          ],
+          "undercoverage_gap_pp": 0.11,
+          "tail_below_lower_n": 22,
+          "tail_below_lower_rate": 0.1183,
+          "tail_above_upper_n": 15,
+          "tail_above_upper_rate": 0.0806,
+          "mean_interval_width_C": 554.2
+        },
+        "q90": {
+          "n": 186,
+          "nominal": 0.9,
+          "covered": 167,
+          "fraction_str": "167/186",
+          "empirical_coverage": 0.8978,
+          "wilson_95ci": [
+            0.846,
+            0.9336
+          ],
+          "undercoverage_gap_pp": -0.22,
+          "tail_below_lower_n": 14,
+          "tail_below_lower_rate": 0.0753,
+          "tail_above_upper_n": 5,
+          "tail_above_upper_rate": 0.0269,
+          "mean_interval_width_C": 794.4
+        }
+      }
+    }
+  }
+}

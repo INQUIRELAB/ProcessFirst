@@ -1,0 +1,264 @@
+{
+  "execution_time_s": 9.95,
+  "threshold_tuning_applied": false,
+  "t42_five_remaining_false_acceptances": {
+    "total_t42_probes": 110,
+    "detected": 105,
+    "false_accepted": 5,
+    "adjudication_breakdown": {
+      "benchmark_probe_construction_artifact": 1,
+      "thermo_or_kinetic_uncertainty_boundary": 2,
+      "in_scope_low_T_amide_hydride_gap": 2
+    },
+    "cases": [
+      {
+        "probe_id": "T42_MISS_1_CsI_Sputter",
+        "t42_category": "1_stoich_or_anion_deficit",
+        "source_record_id": "ALD_AL_3275",
+        "target": "CsI",
+        "precursors": [
+          "Cs",
+          "I"
+        ],
+        "method_family": "sputter_deposition",
+        "T_C": 350.0,
+        "duration_min": 30.0,
+        "atmosphere_kind": "inert",
+        "adjudication_class": "BENCHMARK_PROBE_CONSTRUCTION_ARTIFACT",
+        "explanation": "The T42 negative-probe generator stripped anions in ('O','N','S','Se','Te') only, omitting halogens ('F','Cl','Br','I'). Consequently ['Cs','I'] retained both Cs and I, giving an exothermic stoichiometric reaction (dG = -333.67 kJ/mol). Note: elemental Cs (Tm=28.5 C) + I2 sputter target practicality is a halide-target physical caveat rather than an anion deficit.",
+        "frozen_accepted": true,
+        "frozen_conditionally_accepted": false,
+        "delta_G_eff_kJ_mol": -333.67,
+        "delta_G_kJ_per_mol_atom": -166.835,
+        "dimensionless_dG_per_atom_RT": -32.2003,
+        "normalized_phi_thermo": 1.0,
+        "rejection_reasons": []
+      },
+      {
+        "probe_id": "T42_MISS_2_MgCO3_250C",
+        "t42_category": "2_thermodynamic_endothermic",
+        "source_record_id": "endothermic_probe_5",
+        "target": "MgO",
+        "precursors": [
+          "MgCO3"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 250.0,
+        "duration_min": 360.0,
+        "atmosphere_kind": "air",
+        "adjudication_class": "THERMO_KINETIC_BOUNDARY_SURROGATE_LIMITATION",
+        "explanation": "Under air (pCO2 = 4.05e-4 bar vs 1 bar pure CO2), dilute CO2 partial pressure lowers equilibrium dG_eff to -8.19 kJ/mol (-4.10 kJ/mol-atom) at 250 C, and universal Brown-Ashby kinetics (Ea = 18 R T_decomp = 93.2 kJ/mol) passes alpha=1.0 at 6 h. Experimentally MgCO3 calcination has high solid-state activation barrier (>150 kJ/mol) requiring >=350-600 C.",
+        "frozen_accepted": true,
+        "frozen_conditionally_accepted": false,
+        "delta_G_eff_kJ_mol": -8.19,
+        "delta_G_kJ_per_mol_atom": -4.095,
+        "dimensionless_dG_per_atom_RT": -0.9414,
+        "normalized_phi_thermo": 0.1861,
+        "rejection_reasons": []
+      },
+      {
+        "probe_id": "T42_MISS_3_PbO2_250C",
+        "t42_category": "2_thermodynamic_endothermic",
+        "source_record_id": "endothermic_probe_16",
+        "target": "PbO",
+        "precursors": [
+          "PbO2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 250.0,
+        "duration_min": 360.0,
+        "atmosphere_kind": "oxygen",
+        "adjudication_class": "WITHIN_CALIBRATED_2RT_UNCERTAINTY_BAND",
+        "explanation": "PbO2 -> PbO + 0.5 O2 at 250 C in O2 gives dG_eff = +4.39 kJ/mol (+2.195 kJ/mol-atom = +0.505 RT), which receives negative soft penalty phi_thermo = -0.1006 but intentionally sits below the +2.0 RT DFT/JANAF uncertainty hard block. Additionally, T42's detector only counted phi_thermo < 0 when accepted=False.",
+        "frozen_accepted": true,
+        "frozen_conditionally_accepted": false,
+        "delta_G_eff_kJ_mol": 4.39,
+        "delta_G_kJ_per_mol_atom": 2.195,
+        "dimensionless_dG_per_atom_RT": 0.5046,
+        "normalized_phi_thermo": -0.1006,
+        "rejection_reasons": []
+      },
+      {
+        "probe_id": "T42_MISS_4_K2Mg_NH2_4_Air_280C",
+        "t42_category": "4_atmosphere_redox_conflict",
+        "source_record_id": "SS_B:14831",
+        "target": "K2Mg(H2N)4",
+        "precursors": [
+          "KH2N",
+          "Mg(H2N)2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 280.0,
+        "duration_min": 360.0,
+        "atmosphere_kind": "air",
+        "adjudication_class": "IN_SCOPE_LOW_T_AMIDE_HYDRIDE_OXIDATION_GAP",
+        "explanation": "Genuine planner blind spot (no threshold tuned): fixed-valence cation predominance checks K(+1) and Mg(+2) valences, not N(-3) amide oxidation/hydrolysis in humid air, and the bulk non-oxide air hard-block triggers only at T >= 500 C (280 C < 500 C).",
+        "frozen_accepted": true,
+        "frozen_conditionally_accepted": false,
+        "delta_G_eff_kJ_mol": -11.41,
+        "delta_G_kJ_per_mol_atom": -0.7607,
+        "dimensionless_dG_per_atom_RT": -0.1654,
+        "normalized_phi_thermo": 0.0331,
+        "rejection_reasons": []
+      },
+      {
+        "probe_id": "T42_MISS_5_KMgH3N2_Air_280C",
+        "t42_category": "4_atmosphere_redox_conflict",
+        "source_record_id": "SS_B:14830",
+        "target": "KMgH3N2",
+        "precursors": [
+          "KH",
+          "Mg(H2N)2"
+        ],
+        "method_family": "bulk_solid_state",
+        "T_C": 280.0,
+        "duration_min": 360.0,
+        "atmosphere_kind": "air",
+        "adjudication_class": "IN_SCOPE_LOW_T_AMIDE_HYDRIDE_OXIDATION_GAP",
+        "explanation": "Genuine planner blind spot (no threshold tuned): KH (hydride) + Mg(H2N)2 (amide) react violently with O2/H2O in air below 500 C, but K(+1)/Mg(+2) valences satisfy fixed-cation redox checks and T=280 C lies below the 500 C non-oxide air guard.",
+        "frozen_accepted": true,
+        "frozen_conditionally_accepted": false,
+        "delta_G_eff_kJ_mol": -204.47,
+        "delta_G_kJ_per_mol_atom": -29.21,
+        "dimensionless_dG_per_atom_RT": -6.3512,
+        "normalized_phi_thermo": 0.8539,
+        "rejection_reasons": []
+      }
+    ]
+  },
+  "t46_end_to_end_demonstrations_audit": [
+    {
+      "demo_id": "DEMO_1_BaTiO3_Bulk_Powder",
+      "target": "BaTiO3",
+      "status": "RECOMMENDED",
+      "method_family": "bulk_solid_state",
+      "precursors": [
+        "BaCO3",
+        "TiO2"
+      ],
+      "atmosphere_kind": "air",
+      "T_C": 1228.8,
+      "delta_G_eff_kJ_mol": -61.4,
+      "balanced_equation_verified": "BaCO3 + TiO2 -> BaTiO3 + CO2",
+      "balanced_gas_byproducts": [
+        "CO2"
+      ],
+      "heuristic_decomposition_gases": [
+        "CO2"
+      ],
+      "heuristic_vs_balancer_discrepancy": false,
+      "conservation_status": "bulk_stoichiometric_conserved",
+      "rejection_reasons": [],
+      "executable_protocol_verified": false,
+      "gpc_calibrated": false,
+      "chemical_formula_identities": {
+        "BaCO3": "barium carbonate",
+        "TiO2": "titanium dioxide"
+      },
+      "gas_byproduct_plausibility": "Fully plausible: BaCO3 + TiO2 -> BaTiO3 + CO2(g) cleanly models calcination CO2 evolution above ~950 C, agreeing across both the reaction balancer (CO2) and decomposition heuristic (CO2).",
+      "unresolved_requirements": [
+        "executable_protocol_verified=False: lacks heating/cooling ramp rates, crucible material specification, powder particle-size distribution, and purge flow rate.",
+        "gpc_calibrated=False (not applicable to bulk powder).",
+        "No direct XRD/phase-purity experimental confirmation in-loop."
+      ]
+    },
+    {
+      "demo_id": "DEMO_2_LiFePO4_Inert_Olivine",
+      "target": "LiFePO4",
+      "status": "RECOMMENDED",
+      "method_family": "bulk_solid_state",
+      "precursors": [
+        "FeH4(CO3)2",
+        "Li2CO3",
+        "PH6NO4"
+      ],
+      "atmosphere_kind": "inert",
+      "T_C": 715.0,
+      "delta_G_eff_kJ_mol": -587.44,
+      "balanced_equation_verified": "FeH4(CO3)2 + 0.5 Li2CO3 + PH6NO4 -> LiFePO4 + 1.5 CO2 + 3.5 H2O + NH3 + CO",
+      "balanced_gas_byproducts": [
+        "CO2",
+        "H2O",
+        "NH3",
+        "CO"
+      ],
+      "heuristic_decomposition_gases": [
+        "NO2",
+        "O2",
+        "CO2"
+      ],
+      "heuristic_vs_balancer_discrepancy": true,
+      "conservation_status": "bulk_stoichiometric_conserved",
+      "rejection_reasons": [],
+      "executable_protocol_verified": false,
+      "gpc_calibrated": false,
+      "chemical_formula_identities": {
+        "FeH4(CO3)2": "empirical elemental rearrangement of iron(II) oxalate dihydrate FeC2O4\u00b72H2O (Fe1 C2 H4 O6) stored in dataset parser",
+        "Li2CO3": "lithium carbonate",
+        "PH6NO4": "empirical elemental sorting of ammonium dihydrogen phosphate NH4H2PO4 (P1 H6 N1 O4)"
+      },
+      "gas_byproduct_plausibility": "Reaction balancer is chemically realistic for carbothermal/oxalate LiFePO4 inert firing: FeC2O4\u00b72H2O + 0.5 Li2CO3 + NH4H2PO4 -> LiFePO4 + 1.5 CO2 + CO + NH3 + 3.5 H2O, properly retaining Fe2+ under inert atmosphere while co-evolving reducing CO alongside CO2/H2O/NH3. However, a discrepancy exists with the separate decomposition-staging heuristic, which string-matched 'NO4' inside PH6NO4 (NH4H2PO4) as if it were a nitrate and listed ['NO2', 'O2', 'CO2'] instead of ['NH3', 'H2O', 'CO2', 'CO'] \u2014 oxidizing O2/NO2 is implausible for NH4H2PO4 thermal decomposition.",
+      "unresolved_requirements": [
+        "Reconcile empirical formula normalizations (`FeH4(CO3)2`, `PH6NO4`) and nitrate-substring decomposition heuristic (`NO4` -> `NO2+O2`) with canonical chemical moieties (`FeC2O4\u00b72H2O`, `NH4H2PO4`).",
+        "Carbon-coating additive dosage / H2-Ar trace reducing control to prevent Fe3+ impurity formation is not parameterized.",
+        "executable_protocol_verified=False (ramp rates, dwell profile, intermediate milling duration unspecified)."
+      ]
+    },
+    {
+      "demo_id": "DEMO_3_SrTiO3_PLD_Epitaxial_Film",
+      "target": "SrTiO3",
+      "status": "CONDITIONAL_RECOMMENDATION",
+      "method_family": "pulsed_laser_deposition",
+      "precursors": [
+        "SrO",
+        "Ti"
+      ],
+      "atmosphere_kind": "oxygen",
+      "T_C": 992.3,
+      "delta_G_eff_kJ_mol": -854.23,
+      "balanced_equation_verified": "SrO + Ti + O2 -> SrTiO3",
+      "balanced_gas_byproducts": [],
+      "heuristic_decomposition_gases": null,
+      "heuristic_vs_balancer_discrepancy": false,
+      "conservation_status": "source_available_flux_unconstrained",
+      "rejection_reasons": [
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL"
+      ],
+      "executable_protocol_verified": false,
+      "gpc_calibrated": false,
+      "chemical_formula_identities": {
+        "SrO": "strontium oxide target/source",
+        "Ti": "titanium metal target/source"
+      },
+      "gas_byproduct_plausibility": "Clean condensed-phase + reactive chamber oxygen uptake: SrO + Ti + O2(chamber) -> SrTiO3 with zero spurious organic or carbon byproducts (T01 fixed earlier organometallic Ti(NMe2)4 / Sr(H9O5)2 bleed-through into PLD).",
+      "unresolved_requirements": [
+        "OPEN_SYSTEM_FLUX_UNCONSTRAINED_CONDITIONAL: requires quantitative per-target cation ablation flux / laser-pulse-ratio calibration across the 2 separate cation targets (SrO + Ti) or substitution with a single sintered SrTiO3 ablation target (`flux_verified=False`).",
+        "gpc_calibrated=False & executable_protocol_verified=False: missing laser fluence (J/cm2), repetition rate (Hz), pulse count, and target-to-substrate distance calibration for thickness control.",
+        "High temperature conformal interval (992.3 C, q80 = +/-402.9 C) exhibits residual predictive spread and spans a -94.2 C Stage-1 calibration bias note."
+      ]
+    },
+    {
+      "demo_id": "DEMO_4_TiO2_Hydrothermal_OOD_Abstention",
+      "target": "TiO2",
+      "status": "OUT_OF_DOMAIN_ABSTAINED",
+      "method_family": null,
+      "precursors": [],
+      "atmosphere_kind": null,
+      "T_C": null,
+      "delta_G_eff_kJ_mol": null,
+      "balanced_equation_verified": null,
+      "balanced_gas_byproducts": [],
+      "heuristic_decomposition_gases": null,
+      "heuristic_vs_balancer_discrepancy": false,
+      "conservation_status": null,
+      "rejection_reasons": [],
+      "executable_protocol_verified": false,
+      "gpc_calibrated": null,
+      "chemical_formula_identities": {},
+      "gas_byproduct_plausibility": "N/A \u2014 appropriately abstained prior to route generation (OUT_OF_DOMAIN_ABSTAINED, Tier 4).",
+      "unresolved_requirements": [
+        "Aqueous hydrothermal solubility equilibria (pH, mineralizer ionic strength, autogenous steam pressure) are outside the dry solid-state / vapor-phase operating domain."
+      ]
+    }
+  ]
+}
